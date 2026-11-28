@@ -150,14 +150,15 @@ main { padding-bottom: 6rem; }
 
 /* ---------- Plates ---------- */
 .plates { max-width: var(--wide); margin: clamp(2.2rem, 5vw, 3.6rem) auto; display: grid; gap: clamp(1.2rem, 3vw, 2.4rem); align-items: end; }
-.plates.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.plates.two { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; }
+.plates.three { align-items: center; }
 .plates.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .plates.one { max-width: 44rem; }
 .plates.one.tall { max-width: 34rem; }
 .plates.one.wide { max-width: var(--wide); }
 .plate { margin: 0; min-width: 0; }
 .plate .frame { position: relative; }
-.plate img { display: block; width: 100%; height: auto; max-width: 100%; mix-blend-mode: var(--plate-blend); filter: var(--plate-filter); }
+.plate img { display: block; width: auto; height: auto; max-width: 100%; max-height: min(82vh, 42rem); margin-inline: auto; mix-blend-mode: var(--plate-blend); filter: var(--plate-filter); }
 .plate figcaption { margin-top: 0.7rem; font-size: 0.8rem; line-height: 1.45; color: var(--ink-2); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.6rem; }
 .plate figcaption .pl { font-family: var(--f-sc); letter-spacing: 0.08em; color: var(--verdigris); white-space: nowrap; }
 .plate figcaption i { color: var(--ink); }
@@ -251,7 +252,7 @@ main { padding-bottom: 6rem; }
     <p class="hero-kicker">Field notes on a planet that counts</p>
     <h1>What time <span class="q">is it?</span></h1>
     <p class="hero-pair"><span>is a simple question.</span><span class="muted">What is time? is not.</span></p>
-    <p class="hero-lede">A visitor with no idea of time arrives and asks about it. What follows is the report: <b>sixteen chapters</b> on how humans have counted, feared, sold, hurried and doubted the hours, illustrated with engravings from the sixteenth to the eighteenth century.</p>
+    <p class="hero-lede">A visitor with no idea of time arrives and asks about it. What follows is the report: <b>sixteen chapters</b> on how humans have counted, feared, sold, hurried and doubted the hours, illustrated with engravings from the fifteenth to the nineteenth century.</p>
   </div>
   <div class="orrery" aria-hidden="true">
     {{HERO_IMG}}

@@ -1,38 +1,5 @@
 [
  {
-  "file": "ages-of-man-bertelli.jpg",
-  "title": "The ages of man represented as a step scheme. Reproduction of an engraving by C. Bertelli.",
-  "creator": "Bertelli, Cristofano, fl. 16th century.",
-  "date": "undated",
-  "license": "Public Domain Mark",
-  "source_url": "https://wellcomecollection.org/works/qh5yjsjc",
-  "iiif_id": "V0007592",
-  "description": "Bertelli's \"Échelle de la vie humaine\": the ages of man as a staircase rising and falling, with death below.",
-  "themes": [
-   "ages-of-man",
-   "life-cycle",
-   "death"
-  ],
-  "quality": 4
- },
- {
-  "file": "amman-astronomer-woodcut-1568.jpg",
-  "title": "An astronomer and astrologer in his study, plotting points on a globe with a pair of dividers. Woodcut by J. Amman, 1568.",
-  "creator": "Jost Amman",
-  "date": "[1568]",
-  "license": "Public Domain Mark",
-  "source_url": "https://wellcomecollection.org/works/egcu9yww",
-  "iiif_id": "V0024829",
-  "description": "Jost Amman woodcut of a bearded astronomer measuring a globe with dividers, armillary sphere beside him.",
-  "themes": [
-   "astronomer",
-   "globe",
-   "armillary",
-   "woodcut"
-  ],
-  "quality": 5
- },
- {
   "file": "atalanta-saturn-stone-1618.jpg",
   "title": "Atalanta fvgiens, hoc est emblemata nova de secretis naturae chymica. Accommodata partim oculis & intellectui, figuris cupro incisis, adjectisqúe sententiis, epigrammatis & notis, partim auribus & recreationi animi plus minus 50 fugis musicalibus trium vocum, quarum duÆ ad unam simplicem melodiam distichis canendis peraptam, correspondeant ... / authore Michaele Majero.",
   "creator": "Michael Maier",
@@ -46,6 +13,23 @@
    "maier",
    "saturn",
    "emblem"
+  ],
+  "quality": 5
+ },
+ {
+  "file": "barthel-beham-sleeping-child-hourglass-skulls.jpg",
+  "title": "Sleeping Child with an Hourglass and Four Skulls",
+  "creator": "Barthel Beham",
+  "date": "1512–1540",
+  "license": "Public domain, Rijksmuseum Amsterdam",
+  "source_url": "https://www.rijksmuseum.nl/en/collection/RP-P-OB-4201",
+  "description": "A plump infant sleeps propped on four skulls beside an hourglass, under the motto that all things die.",
+  "themes": [
+   "hourglass",
+   "memento-mori",
+   "vanitas",
+   "ages-of-man",
+   "engraving"
   ],
   "quality": 5
  },
@@ -67,6 +51,23 @@
   "quality": 4
  },
  {
+  "file": "beham-saturn-seven-planets.jpg",
+  "title": "Saturn, from The Seven Planets with the Zodiacs",
+  "creator": "Sebald Beham",
+  "date": "1539",
+  "license": "Public domain, Rijksmuseum Amsterdam",
+  "source_url": "https://www.rijksmuseum.nl/en/collection/RP-P-OB-10.827",
+  "description": "Ragged Saturn, sickle in hand and devouring a child, stands with his signs Capricorn and Aquarius.",
+  "themes": [
+   "saturn",
+   "chronos",
+   "planets",
+   "zodiac",
+   "engraving"
+  ],
+  "quality": 4
+ },
+ {
   "file": "bhavacakra-yama.jpg",
   "title": "Yama holding the Bhavacakra or Wheel of life. Ink drawing.",
   "creator": "Unknown",
@@ -84,54 +85,88 @@
   "quality": 4
  },
  {
-  "file": "blindfolded-mower-17c.jpg",
-  "title": "A blindfolded naked man is mowing a field with his scythe; representing the mercilessness of death. Engraving.",
-  "creator": "Unknown",
-  "date": "[between 1600 and 1699]",
-  "license": "Public Domain Mark",
-  "source_url": "https://wellcomecollection.org/works/qpryav6g",
-  "iiif_id": "V0047963",
-  "description": "A blindfolded naked man scythes a field of grain, an emblem of death's indifference.",
+  "file": "chapman-dendera-egyptian-zodiac.jpg",
+  "title": "The Egyptian Zodiac in the Temple of Tentyra",
+  "creator": "John Chapman (publ. John Wilkes)",
+  "date": "1804",
+  "license": "Public domain, Rijksmuseum Amsterdam",
+  "source_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2003-472",
+  "description": "The long rectangular zodiac ceiling of Dendera, with the sky goddess Nut arching over registers of star-gods, boats and zodiac signs.",
   "themes": [
-   "scythe",
-   "death",
-   "harvest",
-   "emblem"
-  ],
-  "quality": 4
- },
- {
-  "file": "chronos-passes-reading-woman.jpg",
-  "title": "A reading woman tries in vain to stop Chronos as he passes by; representing the inexorable passing of time. Stipple engraving.",
-  "creator": "Unknown",
-  "date": "undated",
-  "license": "Public Domain Mark",
-  "source_url": "https://wellcomecollection.org/works/skhq7xtu",
-  "iiif_id": "V0047955",
-  "description": "Winged Chronos with scythe and hourglass strides past a reading woman who vainly tries to hold him back.",
-  "themes": [
-   "chronos",
-   "father-time",
-   "hourglass",
-   "scythe",
-   "passing-of-time"
+   "egypt",
+   "zodiac",
+   "dendera",
+   "star-calendar",
+   "engraving"
   ],
   "quality": 5
  },
  {
-  "file": "death-spear-hourglass-hondius-17c.jpg",
-  "title": "Death stands armed with spear and hourglass. Etching by H.H. (Hendrik Hondius I).",
-  "creator": "Hendrik Hondius I",
-  "date": "[between 1600 and 1699]",
-  "license": "Public Domain Mark",
-  "source_url": "https://wellcomecollection.org/works/kbnjc3fv",
-  "iiif_id": "V0042100",
-  "description": "A skeleton leans on a spear beside an hourglass above the motto \"Post funera vita\".",
+  "file": "daumier-railway-too-late.jpg",
+  "title": "The Railway: Too Late",
+  "creator": "Honoré Daumier",
+  "date": "1862, printed 1920",
+  "license": "CC0, Cleveland Museum of Art Open Access",
+  "source_url": "https://clevelandart.org/art/1921.1495",
+  "description": "A family runs desperately across the platform as their train steams off without them.",
   "themes": [
-   "death",
+   "railway",
+   "industrial-time",
+   "punctuality",
+   "wood-engraving",
+   "caricature"
+  ],
+  "quality": 4
+ },
+ {
+  "file": "durer-celestial-map-northern-sky.jpg",
+  "title": "Celestial Map of the Northern Sky with the Twelve Zodiac Signs",
+  "creator": "Albrecht Dürer (with Johann Stabius and Conrad Heinfogel)",
+  "date": "1515",
+  "license": "Public domain (CC0), Art Institute of Chicago",
+  "source_url": "https://www.artic.edu/artworks/106550",
+  "description": "The first printed star chart of the northern hemisphere, its constellation figures ringed by the twelve signs of the zodiac with astronomers in the corners.",
+  "themes": [
+   "celestial-chart",
+   "zodiac",
+   "astronomy",
+   "woodcut",
+   "stars"
+  ],
+  "quality": 5
+ },
+ {
+  "file": "durer-four-horsemen-apocalypse.jpg",
+  "title": "The Four Horsemen, from The Apocalypse",
+  "creator": "Albrecht Dürer",
+  "date": "c. 1498",
+  "license": "CC0, Cleveland Museum of Art Open Access",
+  "source_url": "https://clevelandart.org/art/1932.313",
+  "description": "Death, Famine, War and Conquest ride down upon humanity in Dürer's thundering woodcut of Revelation 6.",
+  "themes": [
+   "apocalypse",
+   "christian-time",
+   "end-of-time",
+   "woodcut",
+   "death"
+  ],
+  "quality": 5
+ },
+ {
+  "file": "durer-melencolia-i.jpg",
+  "title": "Melencolia I",
+  "creator": "Albrecht Dürer",
+  "date": "1514",
+  "license": "CC0, Cleveland Museum of Art Open Access",
+  "source_url": "https://clevelandart.org/art/1926.211",
+  "description": "A brooding winged genius sits amid geometric tools beneath an hourglass, bell, magic square and scales, with a comet blazing over the sea.",
+  "themes": [
+   "melancholy",
    "hourglass",
-   "memento-mori",
-   "vanitas"
+   "saturn",
+   "renaissance",
+   "engraving",
+   "alchemy"
   ],
   "quality": 5
  },
@@ -150,23 +185,6 @@
    "sun",
    "moon",
    "london"
-  ],
-  "quality": 5
- },
- {
-  "file": "egyptian-zodiac-barberini.jpg",
-  "title": "Astronomy: the twelve signs of the zodiac. Engraving by Barlow.",
-  "creator": "Barlow, Inigo; Thomas Maurice; Wilford, F. (Francis)",
-  "date": "undated",
-  "license": "Public Domain Mark",
-  "source_url": "https://wellcomecollection.org/works/uudv6zd7",
-  "iiif_id": "V0024914",
-  "description": "The \"ancient zodiac of Egypt\" from the Barberini Museum: a radiant sun circled by the twelve signs.",
-  "themes": [
-   "zodiac",
-   "egypt",
-   "sun",
-   "calendar"
   ],
   "quality": 5
  },
@@ -223,6 +241,39 @@
   "quality": 5
  },
  {
+  "file": "holbein-hezekiah-sundial-shadow.jpg",
+  "title": "The Shadow on the Sundial Turned Back for Hezekiah",
+  "creator": "Hans Holbein the Younger (cut by Veit Rudolf Specklin)",
+  "date": "1538",
+  "license": "Public domain, Rijksmuseum Amsterdam",
+  "source_url": "https://www.rijksmuseum.nl/en/collection/RP-P-OB-4511KK(R)",
+  "description": "Two great dial faces under a radiant sun show the miracle of the shadow going backward ten degrees on the dial of Ahaz.",
+  "themes": [
+   "sundial",
+   "miracle",
+   "biblical",
+   "woodcut"
+  ],
+  "quality": 4
+ },
+ {
+  "file": "homer-another-year-by-the-old-clock.jpg",
+  "title": "Another Year by the Old Clock",
+  "creator": "Winslow Homer",
+  "date": "1870",
+  "license": "CC0, Cleveland Museum of Art Open Access",
+  "source_url": "https://clevelandart.org/art/1942.1414",
+  "description": "An elderly couple sit by the fireside waiting out the old year beside a tall-case clock.",
+  "themes": [
+   "clock",
+   "new-year",
+   "old-age",
+   "wood-engraving",
+   "19th-century"
+  ],
+  "quality": 3
+ },
+ {
   "file": "kircher-arithmologia-1665.jpg",
   "title": "Arithmologia sive de abditis numerorum mysterijs qua origo, antiquitas et fabrica numerorum exponitur; abditae eorundem proprietates demonstrantur; fontes superstitionum in amuletorum fabrica aperiuntur; denique post cabalistarum, Arabum, gnosticorum, aliorumque magicas impietates detectas, vera et licita numerorum mystica significatio ostenditur / [Athanasius Kircher].",
   "creator": "Athanasius Kircher",
@@ -274,37 +325,86 @@
   "quality": 5
  },
  {
-  "file": "melencolia-durer-facsimile.jpg",
-  "title": "A despondent winged woman holding a geometrical instrument surrounded by attributes associated with knowledge; representing melancholia. Heliogravure attributed to C. Amand-Durand, 18--, after A. Dürer, 1514.",
-  "creator": "Albrecht Dürer; Amand-Durand, Charles, 1831-1905.",
-  "date": "1800-1899 (facsimile of Dürer's 1514 engraving)",
-  "license": "Public Domain Mark",
-  "source_url": "https://wellcomecollection.org/works/sdrkq9e2",
-  "iiif_id": "V0016656",
-  "description": "Copy of Dürer's Melencolia I: a brooding winged figure amid hourglass, bell, magic square, polyhedron and comet.",
+  "file": "luyken-beijing-observatory.jpg",
+  "title": "The Observatory at Peking",
+  "creator": "Caspar Luyken (publ. Engelbrecht Boucquet)",
+  "date": "1698",
+  "license": "Public domain, Rijksmuseum Amsterdam",
+  "source_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1896-A-19368-1303",
+  "description": "A bird's-eye view of the Beijing imperial observatory platform with its great bronze armillary spheres, quadrants and celestial globe.",
   "themes": [
-   "melancholy",
-   "saturn",
-   "hourglass",
-   "bell",
-   "renaissance"
+   "chinese-astronomy",
+   "observatory",
+   "armillary-sphere",
+   "etching"
   ],
   "quality": 5
  },
  {
-  "file": "moon-phases-miotte-1646.jpg",
-  "title": "Astronomy: the 28 phases of the moon in a lunar month. Engraving by P. Miotte.",
-  "creator": "Miotte, Pierre.; Athanasius Kircher",
-  "date": "[1646]",
-  "license": "Public Domain Mark",
-  "source_url": "https://wellcomecollection.org/works/kfzjpurt",
-  "iiif_id": "V0024882",
-  "description": "The 28 phases of a lunar month arranged in two spiralling wheels with sun and moon faces.",
+  "file": "luyken-the-clockmaker.jpg",
+  "title": "The Clockmaker (De Horlogiemaker), from Het Menselyk Bedryf",
+  "creator": "Jan Luyken",
+  "date": "1694",
+  "license": "Public domain, Rijksmuseum Amsterdam",
+  "source_url": "https://www.rijksmuseum.nl/en/collection/RP-P-OB-44.521",
+  "description": "A clockmaker works at his bench among hanging clocks and watches, with a moralising verse on the clockwork of life.",
   "themes": [
-   "moon",
-   "lunar-calendar",
-   "month",
-   "cosmos"
+   "clockmaker",
+   "mechanical-clock",
+   "trades",
+   "etching",
+   "emblem"
+  ],
+  "quality": 5
+ },
+ {
+  "file": "meunier-industrial-landscape-train.jpg",
+  "title": "Industrial Landscape with Viaduct and Passing Train",
+  "creator": "Karl Meunier",
+  "date": "1892",
+  "license": "Public domain, Rijksmuseum Amsterdam",
+  "source_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1913-1685",
+  "description": "Smoking chimneys of a mining district loom over a timber viaduct as a steam train passes below.",
+  "themes": [
+   "railway",
+   "industrial-time",
+   "factory",
+   "etching",
+   "19th-century"
+  ],
+  "quality": 4
+ },
+ {
+  "file": "muybridge-animal-locomotion-bird-in-flight.jpg",
+  "title": "Animal Locomotion, Plate 758",
+  "creator": "Eadweard Muybridge",
+  "date": "1887",
+  "license": "Public domain (CC0), Art Institute of Chicago",
+  "source_url": "https://www.artic.edu/artworks/195560",
+  "description": "A grid of sequential photographs freezing the successive wing positions of a bird in flight.",
+  "themes": [
+   "chronophotography",
+   "measured-time",
+   "motion",
+   "photograph",
+   "19th-century"
+  ],
+  "quality": 3
+ },
+ {
+  "file": "nuremberg-chronicle-dance-of-death.jpg",
+  "title": "Dance of Death (Imago mortis), from the Nuremberg Chronicle",
+  "creator": "workshop of Michael Wolgemut and Wilhelm Pleydenwurff",
+  "date": "1493",
+  "license": "Public domain, Rijksmuseum Amsterdam",
+  "source_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2016-49-96-2",
+  "description": "Four grinning skeletons caper over an open grave, one playing a pipe, under the banner 'Imago mortis'.",
+  "themes": [
+   "dance-of-death",
+   "death",
+   "woodcut",
+   "incunabula",
+   "memento-mori"
   ],
   "quality": 5
  },
@@ -326,6 +426,23 @@
   "quality": 4
  },
  {
+  "file": "pencz-triumph-of-time.jpg",
+  "title": "The Triumph of Time, from The Triumphs of Petrarch",
+  "creator": "Georg Pencz",
+  "date": "c. 1539",
+  "license": "Public domain (CC0), Art Institute of Chicago",
+  "source_url": "https://www.artic.edu/artworks/77867",
+  "description": "Winged old Time with crutches rides a chariot drawn by stags, trampling crowds and ruins beneath him.",
+  "themes": [
+   "father-time",
+   "triumph",
+   "petrarch",
+   "engraving",
+   "transience"
+  ],
+  "quality": 5
+ },
+ {
   "file": "phoenix-droeshout.jpg",
   "title": "The phoenix immolating itself on a funeral pyre; representing rebirth and eternity. Engraving by J. Droeshout.",
   "creator": "Droeshout, John, approximately 1596-1652.",
@@ -341,6 +458,39 @@
    "cyclical-time"
   ],
   "quality": 5
+ },
+ {
+  "file": "picart-incarnations-of-vishnu.jpg",
+  "title": "Incarnations of the Indian God Vishnu",
+  "creator": "workshop of Bernard Picart",
+  "date": "1721",
+  "license": "Public domain, Rijksmuseum Amsterdam",
+  "source_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1930-156",
+  "description": "Four panels illustrating avatars of Vishnu, beginning with the fish incarnation, who returns age after age to renew the world.",
+  "themes": [
+   "hindu-cosmology",
+   "vishnu",
+   "avatars",
+   "yugas",
+   "engraving"
+  ],
+  "quality": 4
+ },
+ {
+  "file": "picart-mexican-calendar-stone.jpg",
+  "title": "Mexican Calendar with Hieroglyphs",
+  "creator": "workshop of Bernard Picart",
+  "date": "1723",
+  "license": "Public domain, Rijksmuseum Amsterdam",
+  "source_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1911-3204",
+  "description": "A round Mexican calendar wheel ringed with day-sign hieroglyphs, accompanied by text explaining the Aztec cycles of days and years.",
+  "themes": [
+   "aztec",
+   "mesoamerican-calendar",
+   "calendar",
+   "engraving"
+  ],
+  "quality": 4
  },
  {
   "file": "pythagorean-celestial-orbs-1605.jpg",
@@ -378,6 +528,23 @@
   "quality": 4
  },
  {
+  "file": "sadeler-occasio.jpg",
+  "title": "Occasio (Opportunity)",
+  "creator": "Aegidius Sadeler II",
+  "date": "1594–1597",
+  "license": "Public domain, Rijksmuseum Amsterdam",
+  "source_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1964-497",
+  "description": "Naked Occasio, with a forelock to be seized, balances on a globe on the sea holding a billowing sail above her head.",
+  "themes": [
+   "kairos",
+   "occasio",
+   "fortune",
+   "opportunity",
+   "engraving"
+  ],
+  "quality": 5
+ },
+ {
   "file": "saturn-scythe-dorigny-1695.jpg",
   "title": "Astronomy: Saturn with his scythe, above, an angel looking heavenward. Engraving by N. Dorigny, 1695, after Raphael, 1516.",
   "creator": "Raphael; Nicolas Dorigny",
@@ -393,23 +560,6 @@
    "scythe",
    "planets",
    "zodiac"
-  ],
-  "quality": 5
- },
- {
-  "file": "skeleton-nescitis-diem.jpg",
-  "title": "Death holds a scroll while standing at an open grave. Etching.",
-  "creator": "Unknown",
-  "date": "undated",
-  "license": "Public Domain Mark",
-  "source_url": "https://wellcomecollection.org/works/dbukxhwc",
-  "iiif_id": "V0042083",
-  "description": "A skeleton holding an hourglass and banner \"Nescitis diem neque horam\" rises over an open grave in a town.",
-  "themes": [
-   "death",
-   "hourglass",
-   "apocalypse",
-   "memento-mori"
   ],
   "quality": 5
  },
@@ -466,24 +616,6 @@
   "quality": 4
  },
  {
-  "file": "stimmer-skeleton-old-man-1580.jpg",
-  "title": "An elderly man taunted by a skeleton, as he sits and ponders in a vanitas conceit. Woodcut by Tobias Stimmer, 1580.",
-  "creator": "Tobias Stimmer",
-  "date": "[1580]",
-  "license": "Public Domain Mark",
-  "source_url": "https://wellcomecollection.org/works/f87kgrd3",
-  "iiif_id": "V0049728EL",
-  "description": "Bold woodcut of Death with hourglass whispering to a weary old man.",
-  "themes": [
-   "death",
-   "hourglass",
-   "vanitas",
-   "woodcut",
-   "old-age"
-  ],
-  "quality": 5
- },
- {
   "file": "strasbourg-astronomical-clock.jpg",
   "title": "Astronomical Clock in Strasbourg Cathedral",
   "creator": "Anonymous",
@@ -500,19 +632,19 @@
   "quality": 5
  },
  {
-  "file": "time-and-death-clock-1746.jpg",
-  "title": "A winged man (Time) and a winged skeleton (Death) record the passing of the Holy Roman Emperor Charles VII; a lion skin in the background. Etching by F.X. Jungwierth after N. Stuber, 1746.",
-  "creator": "Stuber, Nikolaus Gottfried, 1688-1749.; Jungwierth, Franz-Xaver Andreas, approximately 1720-1790.",
-  "date": "1746",
-  "license": "Public Domain Mark",
-  "source_url": "https://wellcomecollection.org/works/dhnmp8xu",
-  "iiif_id": "V0049821",
-  "description": "Winged Time and a skeleton Death flank a clock face below a draped memorial inscription for Emperor Charles VII.",
+  "file": "tarocchi-genius-of-time-chronico.jpg",
+  "title": "Genius of Time (Chronico), Tarocchi card #32",
+  "creator": "Master of the E-Series Tarocchi",
+  "date": "before 1467",
+  "license": "CC0, Cleveland Museum of Art Open Access",
+  "source_url": "https://clevelandart.org/art/1924.432.32",
+  "description": "A winged youth labelled CHRONICO holds aloft a serpent biting its tail — the ouroboros of eternity — on an early Italian engraved card.",
   "themes": [
-   "father-time",
-   "death",
-   "clock",
-   "memento-mori"
+   "chronos",
+   "ouroboros",
+   "eternity",
+   "engraving",
+   "quattrocento"
   ],
   "quality": 4
  },
@@ -546,6 +678,72 @@
    "sundial",
    "timekeeping",
    "instrument"
+  ],
+  "quality": 4
+ },
+ {
+  "file": "van-aelst-celestial-spheres-and-apocalypse.jpg",
+  "title": "Celestial Map with a Cross-section of the Heavenly Spheres and the Revelation of St John",
+  "creator": "published by Nicolaus van Aelst",
+  "date": "1593",
+  "license": "Public domain, Rijksmuseum Amsterdam",
+  "source_url": "https://www.rijksmuseum.nl/en/collection/RP-P-2011-59",
+  "description": "A ladder rises from the Mediterranean through the planetary spheres and zodiac to the Trinity enthroned in the Empyrean among choirs of saints.",
+  "themes": [
+   "cosmos",
+   "celestial-spheres",
+   "apocalypse",
+   "ptolemaic",
+   "engraving"
+  ],
+  "quality": 5
+ },
+ {
+  "file": "van-de-velde-twelve-months-november.jpg",
+  "title": "The Twelve Months: November",
+  "creator": "Jan van de Velde II",
+  "date": "1608–18",
+  "license": "CC0, Cleveland Museum of Art Open Access",
+  "source_url": "https://clevelandart.org/art/1960.143.12",
+  "description": "Villagers slaughter and drive pigs beside a farmhouse and bridge — the traditional November labour of the months.",
+  "themes": [
+   "labours-of-the-months",
+   "calendar",
+   "seasons",
+   "etching"
+  ],
+  "quality": 4
+ },
+ {
+  "file": "van-der-borcht-galle-alchemist.jpg",
+  "title": "The Alchemist",
+  "creator": "Pieter van der Borcht I (publ. Philips Galle), after Pieter Bruegel the Elder",
+  "date": "1558–1608",
+  "license": "Public domain, Rijksmuseum Amsterdam",
+  "source_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1891-A-16318",
+  "description": "A chaotic alchemist's workshop of crucibles, bellows and retorts, with the ruined family in the poorhouse seen through the window.",
+  "themes": [
+   "alchemy",
+   "transmutation",
+   "folly",
+   "engraving"
+  ],
+  "quality": 4
+ },
+ {
+  "file": "yver-fossils.jpg",
+  "title": "Fossils (Les pierres figurées)",
+  "creator": "Pieter Yver",
+  "date": "1722–1782",
+  "license": "Public domain, Rijksmuseum Amsterdam",
+  "source_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1909-4190",
+  "description": "A plate of fossil fern fronds, leaves and an insect imprinted in stone, the evidence of deep time.",
+  "themes": [
+   "deep-time",
+   "geology",
+   "fossils",
+   "natural-history",
+   "engraving"
   ],
   "quality": 4
  }
