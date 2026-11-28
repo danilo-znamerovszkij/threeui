@@ -1,0 +1,327 @@
+{
+ "episodes": {
+  "three-clues": {
+   "title": "Three Clues",
+   "hook_voice": "Three clues. Name them before the time runs out.",
+   "open": true
+  },
+  "world-tour": {
+   "title": "The World Tour",
+   "hook_voice": "Geography night. Keep score.",
+   "open": false
+  },
+  "flag-night": {
+   "title": "Flag Night",
+   "hook_voice": "Flag round. No options. Shout it out.",
+   "open": true
+  }
+ },
+ "questions": {
+  "hard-clues-007": {
+   "format": "clues",
+   "prompt": "Who am I?",
+   "voice": "Three clues, one electric genius. Who am I?",
+   "options": [
+    "Nikola Tesla",
+    "G. Marconi",
+    "G. Westinghouse"
+   ],
+   "answer_index": 0,
+   "fact": "The SI unit of magnetic flux density, the tesla, is named after him.",
+   "fact_voice": null,
+   "visual_text": {
+    "clues": [
+     "I once worked for Thomas Edison",
+     "I championed alternating current",
+     "I adored pigeons"
+    ]
+   }
+  },
+  "hard-clues-004": {
+   "format": "clues",
+   "prompt": "Who am I?",
+   "voice": "Three clues, one very tall tsar. Who am I?",
+   "options": [
+    "Peter the Great",
+    "Catherine II",
+    "Ivan the Terrible"
+   ],
+   "answer_index": 0,
+   "fact": "Peter stood about two metres tall, a giant in any age.",
+   "fact_voice": null,
+   "visual_text": {
+    "clues": [
+     "I worked in a Dutch shipyard in disguise",
+     "I put a tax on beards",
+     "I built a new capital on the Neva"
+    ]
+   }
+  },
+  "hard-clues-002": {
+   "format": "clues",
+   "prompt": "Who am I?",
+   "voice": "Three clues, one Crimean War heroine. Who am I?",
+   "options": [
+    "Edith Cavell",
+    "Mary Seacole",
+    "F. Nightingale"
+   ],
+   "answer_index": 1,
+   "fact": "She paid her own way to Crimea after the War Office turned her down.",
+   "fact_voice": null,
+   "visual_text": {
+    "clues": [
+     "I was born in Jamaica",
+     "I ran the 'British Hotel' in Crimea",
+     "I nursed soldiers near the front"
+    ]
+   }
+  },
+  "hard-clues-003": {
+   "format": "clues",
+   "prompt": "Who am I?",
+   "voice": "Three clues, one famous princess. Who am I?",
+   "options": [
+    "Sacagawea",
+    "Malinche",
+    "Pocahontas"
+   ],
+   "answer_index": 2,
+   "fact": "Her real name was Matoaka; she died at Gravesend in 1617, aged about 21.",
+   "fact_voice": null,
+   "visual_text": {
+    "clues": [
+     "I married an English tobacco planter",
+     "I visited London in 1616",
+     "I am buried in Gravesend, Kent"
+    ]
+   }
+  },
+  "hard-clues-005": {
+   "format": "clues",
+   "prompt": "Who am I?",
+   "voice": "Three clues, one fearsome pirate. Who am I?",
+   "options": [
+    "Grace O'Malley",
+    "Ching Shih",
+    "Anne Bonny"
+   ],
+   "answer_index": 1,
+   "fact": "Ching Shih led the Red Flag Fleet, then retired under amnesty and died in 1844.",
+   "fact_voice": null,
+   "visual_text": {
+    "clues": [
+     "I commanded a vast pirate fleet",
+     "I ruled the South China Sea",
+     "I retired rich, with a pardon"
+    ]
+   }
+  },
+  "hard-classic-006": {
+   "format": "classic",
+   "prompt": "What is the capital of Turkey?",
+   "voice": "Turkey's capital. It's not the famous one.",
+   "options": [
+    "Izmir",
+    "Istanbul",
+    "Ankara"
+   ],
+   "answer_index": 2,
+   "fact": "Atatürk made Ankara the capital in 1923; Istanbul is still the biggest city.",
+   "fact_voice": null,
+   "visual_text": {}
+  },
+  "geo-silhouette-012": {
+   "format": "silhouette",
+   "prompt": "Name this landlocked country",
+   "voice": "Big, landlocked, and wedged between two giants.",
+   "options": [
+    "Bolivia",
+    "Kazakhstan",
+    "Mongolia"
+   ],
+   "answer_index": 2,
+   "fact": "Mongolia is the most sparsely populated sovereign country in the world.",
+   "fact_voice": null,
+   "visual_text": {}
+  },
+  "hard-higher-008": {
+   "format": "higher",
+   "prompt": "Which island is biggest?",
+   "voice": "Two island nations' main islands, plus Cuba. Biggest?",
+   "options": [
+    "Cuba",
+    "Honshu",
+    "Great Britain"
+   ],
+   "answer_index": 1,
+   "fact": "Honshu edges out Great Britain: they're the world's 7th and 9th biggest islands.",
+   "fact_voice": null,
+   "visual_text": {
+    "unit": "km²"
+   }
+  },
+  "hard-pins-006": {
+   "format": "pins",
+   "prompt": "Which pin is Kraków?",
+   "voice": "Poland's old royal capital. Find Kraków.",
+   "options": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answer_index": 2,
+   "fact": "Kraków was Poland's capital until the royal court moved to Warsaw around 1596.",
+   "fact_voice": null,
+   "visual_text": {
+    "target": "Kraków"
+   }
+  },
+  "hard-river-006": {
+   "format": "river",
+   "prompt": "Name this European river",
+   "voice": "Through two Polish cities to the Baltic. Which?",
+   "options": [
+    "Elbe",
+    "Oder",
+    "Vistula"
+   ],
+   "answer_index": 2,
+   "fact": "The Vistula flows through both Kraków and Warsaw on its way to the Baltic.",
+   "fact_voice": null,
+   "visual_text": {}
+  },
+  "hard-flag-009": {
+   "format": "flag",
+   "prompt": "Whose flag is this?",
+   "voice": "Red, gold, green and a black star. Whose?",
+   "options": [
+    "Bolivia",
+    "Cameroon",
+    "Ghana"
+   ],
+   "answer_index": 2,
+   "fact": "Ghana's black star gave its football team their nickname: the Black Stars.",
+   "fact_voice": null,
+   "visual_text": {}
+  },
+  "geo-flag-005": {
+   "format": "flag",
+   "prompt": "Whose flag is this?",
+   "voice": "Not even a rectangle. Whose flag?",
+   "options": [
+    "Bhutan",
+    "Sri Lanka",
+    "Nepal"
+   ],
+   "answer_index": 2,
+   "fact": "Nepal's is the only national flag that isn't a rectangle.",
+   "fact_voice": null,
+   "visual_text": {}
+  },
+  "hard-flag-005": {
+   "format": "flag",
+   "prompt": "Whose flag is this?",
+   "voice": "A red cross edged in white, on blue. Whose?",
+   "options": [
+    "Norway",
+    "Iceland",
+    "Denmark"
+   ],
+   "answer_index": 1,
+   "fact": "Iceland's flag is Norway's with the colours swapped: a blue field, a red cross.",
+   "fact_voice": null,
+   "visual_text": {}
+  },
+  "geo-flag-013": {
+   "format": "flag",
+   "prompt": "Whose flag is this?",
+   "voice": "Green with carpet patterns. Whose flag?",
+   "options": [
+    "Uzbekistan",
+    "Azerbaijan",
+    "Turkmenistan"
+   ],
+   "answer_index": 2,
+   "fact": "Turkmenistan's flag features five intricate traditional carpet patterns.",
+   "fact_voice": null,
+   "visual_text": {}
+  },
+  "hard-flag-001": {
+   "format": "flag",
+   "prompt": "Whose flag is this?",
+   "voice": "Red over white. Which European country?",
+   "options": [
+    "Monaco",
+    "Poland",
+    "Austria"
+   ],
+   "answer_index": 0,
+   "fact": "Monaco's red and white come from the Grimaldi family coat of arms.",
+   "fact_voice": null,
+   "visual_text": {}
+  }
+ },
+ "ui": {
+  "brand": "Last Orders",
+  "tagline": "Quiz night",
+  "number": "No. {n} / {total}",
+  "left": "{n} left",
+  "worth_knowing": "Worth knowing",
+  "double": "Double points",
+  "final_question": "Final question · double points",
+  "last_orders_card": "Last orders.",
+  "scoreboard": "The scoreboard",
+  "how_did": "How did your table do?",
+  "your_table": "Your table",
+  "ranks": [
+   "Designated driver",
+   "Pub regular",
+   "Quizmaster"
+  ],
+  "open_prompt": "Say it out loud",
+  "answer": "Answer",
+  "outro_cap": "Time at the bar",
+  "outro_title": "Got it? Tell the table.",
+  "outro_sub": "the comments are the bar",
+  "format_names": {
+   "silhouette": "Silhouette round",
+   "zoom": "Zoom round",
+   "pins": "Map round",
+   "borders": "Neighbours round",
+   "flag": "Flag round",
+   "river": "River round",
+   "classic": "General round",
+   "higher": "Higher or lower",
+   "image": "Picture round",
+   "timeline": "Timeline round",
+   "year": "What year?",
+   "clues": "Three clues",
+   "quote": "Who said it?"
+  },
+  "difficulty_labels": {
+   "1": "Easy",
+   "2": "Warm-up",
+   "3": "Getting tricky",
+   "4": "Hard",
+   "5": "Fiendish"
+  }
+ },
+ "voice_lines": {
+  "reveal_templates": [
+   "It's {a}.",
+   "The answer: {a}.",
+   "{a}, of course.",
+   "Correct answer: {a}.",
+   "That's {a}."
+  ],
+  "last_orders": "Last orders! Double points.",
+  "score": "How did your table do? Score in the comments.",
+  "open_go": "Five seconds. Say it out loud.",
+  "pins_answer": "{letter}, {target}"
+ },
+ "teams": [
+  "Les Quizerables",
+  "Quizteama Aguilera"
+ ]
+}

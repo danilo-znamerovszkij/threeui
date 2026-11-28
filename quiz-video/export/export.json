@@ -1,0 +1,834 @@
+[
+ {
+  "id": "01_shape-shifters",
+  "title": "Shape Shifters",
+  "lang": "en",
+  "langName": "English",
+  "voice": "American woman · Kokoro “Heart”",
+  "mode": "open",
+  "duration": 62,
+  "src": "media/01_shape-shifters.mp4",
+  "poster": "media/01_shape-shifters.jpg",
+  "theme": "night",
+  "ladder": [
+   62,
+   44,
+   32,
+   23,
+   13
+  ],
+  "questions": [
+   {
+    "q": "Whose noodle-thin outline is this?",
+    "a": "Chile"
+   },
+   {
+    "q": "Whose S-shaped outline is this?",
+    "a": "Vietnam"
+   },
+   {
+    "q": "Name this island nation",
+    "a": "Philippines"
+   },
+   {
+    "q": "Which Balkan country is this?",
+    "a": "Croatia"
+   },
+   {
+    "q": "Name this Indian Ocean island",
+    "a": "Sri Lanka"
+   }
+  ],
+  "caption": "name the country from its shape. no options, no googling\n\nq5 is where it gets personal. drop your score /6 👇",
+  "alt": "5 outlines. if you get the last one you're the person who reads maps for fun",
+  "hashtags": [
+   "#geography",
+   "#countryquiz",
+   "#maptok",
+   "#quiz",
+   "#lastorders"
+  ],
+  "pinned": "answers: chile, vietnam, philippines, croatia, sri lanka (double points). 0–2 designated driver · 3–4 pub regular · 5–6 quizmaster",
+  "cover": "name the country. no options."
+ },
+ {
+  "id": "02_portrait-gallery",
+  "title": "The Portrait Gallery",
+  "lang": "en",
+  "langName": "English",
+  "voice": "British man · Kokoro “George”",
+  "mode": "mc",
+  "duration": 61,
+  "src": "media/02_portrait-gallery.mp4",
+  "poster": "media/02_portrait-gallery.jpg",
+  "theme": "paper",
+  "ladder": [
+   58,
+   50,
+   40,
+   28,
+   22
+  ],
+  "questions": [
+   {
+    "q": "Who took this photo?",
+    "a": "Neil Armstrong"
+   },
+   {
+    "q": "How tall was he for his era?",
+    "a": "About average"
+   },
+   {
+    "q": "Which civilisation built this?",
+    "a": "Maya"
+   },
+   {
+    "q": "Who is this emperor?",
+    "a": "Qianlong Emperor"
+   },
+   {
+    "q": "About how old was he when he died?",
+    "a": "About 19"
+   }
+  ],
+  "caption": "picture round. 5 photos, 3 options each, one of them is a trap\n\nwhat did you put for q2 be honest",
+  "alt": "the apollo 11 one gets everyone",
+  "hashtags": [
+   "#history",
+   "#historytok",
+   "#pubquiz",
+   "#trivia",
+   "#lastorders"
+  ],
+  "pinned": "answers: neil armstrong, about average, maya, qianlong emperor, about 19 (double points)",
+  "cover": "picture round"
+ },
+ {
+  "id": "03_which-came-first",
+  "title": "Which Came First?",
+  "lang": "en",
+  "langName": "English",
+  "voice": "American woman · Kokoro “Heart”",
+  "mode": "mc",
+  "duration": 56,
+  "src": "media/03_which-came-first.mp4",
+  "poster": "media/03_which-came-first.jpg",
+  "theme": "navy",
+  "ladder": [
+   60,
+   42,
+   40,
+   30,
+   25
+  ],
+  "questions": [
+   {
+    "q": "Which came FIRST?",
+    "a": "Columbus sails"
+   },
+   {
+    "q": "Which came FIRST?",
+    "a": "Indira Gandhi PM"
+   },
+   {
+    "q": "Which came FIRST?",
+    "a": "South Pole reached"
+   },
+   {
+    "q": "Which came FIRST?",
+    "a": "Brooklyn Bridge"
+   },
+   {
+    "q": "Which came FIRST?",
+    "a": "Ottoman Empire"
+   }
+  ],
+  "caption": "which came first. 5 rounds. your history teacher is watching\n\nq4 broke the table next to us. score /6?",
+  "alt": "timelines are lying to you, part 1",
+  "hashtags": [
+   "#history",
+   "#historytok",
+   "#whichcamefirst",
+   "#quiz",
+   "#lastorders"
+  ],
+  "pinned": "answers: columbus sails, indira gandhi becomes pm, south pole reached, brooklyn bridge, ottoman empire (double points)",
+  "cover": "which came first?"
+ },
+ {
+  "id": "04_flag-night-es",
+  "title": "Noche de banderas",
+  "lang": "es",
+  "langName": "Español (España)",
+  "voice": "Castilian man · Piper “sharvard”",
+  "mode": "open",
+  "duration": 66,
+  "src": "media/04_flag-night-es.mp4",
+  "poster": "media/04_flag-night-es.jpg",
+  "theme": "green",
+  "ladder": [
+   55,
+   45,
+   32,
+   26,
+   12
+  ],
+  "questions": [
+   {
+    "q": "¿De qué país es esta bandera?",
+    "a": "Ghana"
+   },
+   {
+    "q": "¿De qué país es esta bandera?",
+    "a": "Nepal"
+   },
+   {
+    "q": "¿De qué país es esta bandera?",
+    "a": "Islandia"
+   },
+   {
+    "q": "¿De qué país es esta bandera?",
+    "a": "Turkmenistán"
+   },
+   {
+    "q": "¿De qué país es esta bandera?",
+    "a": "Mónaco"
+   }
+  ],
+  "caption": "ronda de banderas sin opciones. solo tú y tu memoria\n\nsi acertaste la 4 explícanos cómo 👇",
+  "alt": "5 banderas, 5 segundos cada una. dilo en voz alta antes de mirar los comentarios",
+  "hashtags": [
+   "#banderas",
+   "#geografia",
+   "#culturageneral",
+   "#quiz",
+   "#lapenultima"
+  ],
+  "pinned": "respuestas: ghana, nepal, islandia, turkmenistán, mónaco (puntos dobles). mónaco vs indonesia, el eterno debate",
+  "cover": "banderas. sin opciones."
+ },
+ {
+  "id": "04_flag-night-fr",
+  "title": "Soirée drapeaux",
+  "lang": "fr",
+  "langName": "Français",
+  "voice": "French woman · Kokoro “Siwis”",
+  "mode": "open",
+  "duration": 61,
+  "src": "media/04_flag-night-fr.mp4",
+  "poster": "media/04_flag-night-fr.jpg",
+  "theme": "green",
+  "ladder": [
+   55,
+   45,
+   32,
+   26,
+   12
+  ],
+  "questions": [
+   {
+    "q": "De quel pays est ce drapeau ?",
+    "a": "Ghana"
+   },
+   {
+    "q": "De quel pays est ce drapeau ?",
+    "a": "Népal"
+   },
+   {
+    "q": "De quel pays est ce drapeau ?",
+    "a": "Islande"
+   },
+   {
+    "q": "De quel pays est ce drapeau ?",
+    "a": "Turkménistan"
+   },
+   {
+    "q": "De quel pays est ce drapeau ?",
+    "a": "Monaco"
+   }
+  ],
+  "caption": "manche drapeaux, sans choix. juste toi et ta mémoire\n\nsi t'as eu la 4 explique-nous comment 👇",
+  "alt": "5 drapeaux, 5 secondes chacun. dis-le à voix haute avant de lire les commentaires",
+  "hashtags": [
+   "#drapeau",
+   "#géographie",
+   "#culturegénérale",
+   "#quiz",
+   "#dernieretournee"
+  ],
+  "pinned": "réponses : ghana, népal, islande, turkménistan, monaco (points doublés). monaco vs indonésie, le débat éternel",
+  "cover": "drapeaux. sans choix."
+ },
+ {
+  "id": "04_flag-night",
+  "title": "Flag Night",
+  "lang": "en",
+  "langName": "English",
+  "voice": "British man · Kokoro “George”",
+  "mode": "open",
+  "duration": 62,
+  "src": "media/04_flag-night.mp4",
+  "poster": "media/04_flag-night.jpg",
+  "theme": "green",
+  "ladder": [
+   55,
+   45,
+   32,
+   26,
+   12
+  ],
+  "questions": [
+   {
+    "q": "Whose flag is this?",
+    "a": "Ghana"
+   },
+   {
+    "q": "Whose flag is this?",
+    "a": "Nepal"
+   },
+   {
+    "q": "Whose flag is this?",
+    "a": "Iceland"
+   },
+   {
+    "q": "Whose flag is this?",
+    "a": "Turkmenistan"
+   },
+   {
+    "q": "Whose flag is this?",
+    "a": "Monaco"
+   }
+  ],
+  "caption": "flag round but there are no options. just you and your memory\n\nif you got q4 you have to tell us how 👇",
+  "alt": "5 flags. say it out loud before the timer, no peeking at the comments",
+  "hashtags": [
+   "#flags",
+   "#flagquiz",
+   "#geography",
+   "#vexillology",
+   "#lastorders"
+  ],
+  "pinned": "answers: ghana, nepal, iceland, turkmenistan, monaco (double points). monaco vs indonesia is the eternal fight",
+  "cover": "flag round. no options."
+ },
+ {
+  "id": "05_three-clues-es",
+  "title": "Tres pistas",
+  "lang": "es",
+  "langName": "Español (España)",
+  "voice": "Castilian man · Piper “sharvard”",
+  "mode": "open",
+  "duration": 65,
+  "src": "media/05_three-clues-es.mp4",
+  "poster": "media/05_three-clues-es.jpg",
+  "theme": "paper",
+  "ladder": [
+   62,
+   52,
+   28,
+   25,
+   12
+  ],
+  "questions": [
+   {
+    "q": "¿Quién soy?",
+    "a": "Nikola Tesla"
+   },
+   {
+    "q": "¿Quién soy?",
+    "a": "Pedro el Grande"
+   },
+   {
+    "q": "¿Quién soy?",
+    "a": "Mary Seacole"
+   },
+   {
+    "q": "¿Quién soy?",
+    "a": "Pocahontas"
+   },
+   {
+    "q": "¿Quién soy?",
+    "a": "Ching Shih"
+   }
+  ],
+  "caption": "tres pistas, un personaje. adivina antes de que se acabe el tiempo\n\n¿a quién sacaste con la primera pista? presume en comentarios",
+  "alt": "la última es una pirata y merece su propia serie",
+  "hashtags": [
+   "#historia",
+   "#culturageneral",
+   "#quiensoy",
+   "#trivial",
+   "#lapenultima"
+  ],
+  "pinned": "respuestas: nikola tesla, pedro el grande, mary seacole, pocahontas, ching shih (puntos dobles)",
+  "cover": "¿quién soy? 3 pistas"
+ },
+ {
+  "id": "05_three-clues-fr",
+  "title": "Trois indices",
+  "lang": "fr",
+  "langName": "Français",
+  "voice": "French woman · Kokoro “Siwis”",
+  "mode": "open",
+  "duration": 66,
+  "src": "media/05_three-clues-fr.mp4",
+  "poster": "media/05_three-clues-fr.jpg",
+  "theme": "paper",
+  "ladder": [
+   62,
+   52,
+   28,
+   25,
+   12
+  ],
+  "questions": [
+   {
+    "q": "Qui suis-je ?",
+    "a": "Nikola Tesla"
+   },
+   {
+    "q": "Qui suis-je ?",
+    "a": "Pierre le Grand"
+   },
+   {
+    "q": "Qui suis-je ?",
+    "a": "Mary Seacole"
+   },
+   {
+    "q": "Qui suis-je ?",
+    "a": "Pocahontas"
+   },
+   {
+    "q": "Qui suis-je ?",
+    "a": "Ching Shih"
+   }
+  ],
+  "caption": "trois indices, un personnage. trouve avant la fin du chrono\n\nt'as trouvé qui dès le premier indice ? frime en commentaire",
+  "alt": "la dernière est une pirate et elle mérite sa série",
+  "hashtags": [
+   "#histoire",
+   "#culturegénérale",
+   "#quisuisje",
+   "#quiz",
+   "#dernieretournee"
+  ],
+  "pinned": "réponses : nikola tesla, pierre le grand, mary seacole, pocahontas, ching shih (points doublés)",
+  "cover": "qui suis-je ? 3 indices"
+ },
+ {
+  "id": "05_three-clues",
+  "title": "Three Clues",
+  "lang": "en",
+  "langName": "English",
+  "voice": "American woman · Kokoro “Bella”",
+  "mode": "open",
+  "duration": 64,
+  "src": "media/05_three-clues.mp4",
+  "poster": "media/05_three-clues.jpg",
+  "theme": "paper",
+  "ladder": [
+   62,
+   52,
+   28,
+   25,
+   12
+  ],
+  "questions": [
+   {
+    "q": "Who am I?",
+    "a": "Nikola Tesla"
+   },
+   {
+    "q": "Who am I?",
+    "a": "Peter the Great"
+   },
+   {
+    "q": "Who am I?",
+    "a": "Mary Seacole"
+   },
+   {
+    "q": "Who am I?",
+    "a": "Pocahontas"
+   },
+   {
+    "q": "Who am I?",
+    "a": "Ching Shih"
+   }
+  ],
+  "caption": "three clues, one famous person. guess before the timer runs out\n\nwho did you get on clue one? flex in the comments",
+  "alt": "the last one is a pirate and honestly she deserves a movie",
+  "hashtags": [
+   "#history",
+   "#historytok",
+   "#guesswho",
+   "#trivia",
+   "#lastorders"
+  ],
+  "pinned": "answers: nikola tesla, peter the great, mary seacole, pocahontas, ching shih (double points)",
+  "cover": "who am i? 3 clues"
+ },
+ {
+  "id": "06_who-said-it",
+  "title": "Who Said It?",
+  "lang": "en",
+  "langName": "English",
+  "voice": "British man · Kokoro “Fable”",
+  "mode": "open",
+  "duration": 67,
+  "src": "media/06_who-said-it.mp4",
+  "poster": "media/06_who-said-it.jpg",
+  "theme": "night",
+  "ladder": [
+   62,
+   44,
+   32,
+   25,
+   14
+  ],
+  "questions": [
+   {
+    "q": "Who said it?",
+    "a": "John F. Kennedy"
+   },
+   {
+    "q": "Who wrote it?",
+    "a": "Robert Burns"
+   },
+   {
+    "q": "Who said it?",
+    "a": "Thomas Edison"
+   },
+   {
+    "q": "Who wrote it?",
+    "a": "Sun Tzu"
+   },
+   {
+    "q": "Who said it FIRST?",
+    "a": "Jack Swigert"
+   }
+  ],
+  "caption": "who said it. no options, 5 seconds each\n\nthe last one everyone gets wrong (it's not who you think). score /6?",
+  "alt": "famous quotes, wrong people. a thread",
+  "hashtags": [
+   "#quotes",
+   "#history",
+   "#historytok",
+   "#quiz",
+   "#lastorders"
+  ],
+  "pinned": "answers: jfk, robert burns, thomas edison, sun tzu, jack swigert said it first, not lovell (double points)",
+  "cover": "who said it?"
+ },
+ {
+  "id": "07_the-year-is",
+  "title": "The Year Is…",
+  "lang": "en",
+  "langName": "English",
+  "voice": "American woman · Kokoro “Heart”",
+  "mode": "open",
+  "duration": 61,
+  "src": "media/07_the-year-is.mp4",
+  "poster": "media/07_the-year-is.jpg",
+  "theme": "navy",
+  "ladder": [
+   46,
+   39,
+   31,
+   24,
+   12
+  ],
+  "questions": [
+   {
+    "q": "When did the Berlin Wall fall?",
+    "a": "1989"
+   },
+   {
+    "q": "When did India gain independence?",
+    "a": "1947"
+   },
+   {
+    "q": "When did the Channel Tunnel open?",
+    "a": "1994"
+   },
+   {
+    "q": "When did the Ottomans take Constantinople?",
+    "a": "1453"
+   },
+   {
+    "q": "When did Britain go decimal?",
+    "a": "1971"
+   }
+  ],
+  "caption": "guess the year. closest wins, like a real pub quiz tiebreak\n\nhow close did you get on q4? 👀",
+  "alt": "5 dates you definitely learned at school and definitely forgot",
+  "hashtags": [
+   "#history",
+   "#historytok",
+   "#guesstheyear",
+   "#pubquiz",
+   "#lastorders"
+  ],
+  "pinned": "answers: 1989, 1947, 1994, 1453, 1971 (double points). within 5 years counts, we're not monsters",
+  "cover": "guess the year"
+ },
+ {
+  "id": "08_world-tour-es",
+  "title": "La vuelta al mundo",
+  "lang": "es",
+  "langName": "Español (España)",
+  "voice": "Castilian man · Piper “sharvard”",
+  "mode": "mc",
+  "duration": 61,
+  "src": "media/08_world-tour-es.mp4",
+  "poster": "media/08_world-tour-es.jpg",
+  "theme": "green",
+  "ladder": [
+   63,
+   51,
+   39,
+   29,
+   18
+  ],
+  "questions": [
+   {
+    "q": "¿Cuál es la capital de Turquía?",
+    "a": "Ankara"
+   },
+   {
+    "q": "¿Qué país sin salida al mar es este?",
+    "a": "Mongolia"
+   },
+   {
+    "q": "¿Qué isla es la más grande?",
+    "a": "Honshu"
+   },
+   {
+    "q": "¿Qué pin es Cracovia?",
+    "a": "Pin C"
+   },
+   {
+    "q": "¿Qué río europeo es este?",
+    "a": "Vístula"
+   }
+  ],
+  "caption": "noche de geografía. capitales, mapas y un río que nadie conoce\n\nla 4 es la clave. ¿cuál pusiste?",
+  "alt": "la capital de turquía no es estambul y lo seguiré diciendo",
+  "hashtags": [
+   "#geografia",
+   "#culturageneral",
+   "#mapas",
+   "#quiz",
+   "#lapenultima"
+  ],
+  "pinned": "respuestas: ankara, mongolia, honshu, pin c (cracovia), vístula (puntos dobles)",
+  "cover": "noche de geografía"
+ },
+ {
+  "id": "08_world-tour-fr",
+  "title": "Le Tour du monde",
+  "lang": "fr",
+  "langName": "Français",
+  "voice": "French woman · Kokoro “Siwis”",
+  "mode": "mc",
+  "duration": 62,
+  "src": "media/08_world-tour-fr.mp4",
+  "poster": "media/08_world-tour-fr.jpg",
+  "theme": "green",
+  "ladder": [
+   63,
+   51,
+   39,
+   29,
+   18
+  ],
+  "questions": [
+   {
+    "q": "Quelle est la capitale de la Turquie ?",
+    "a": "Ankara"
+   },
+   {
+    "q": "Quel est ce pays enclavé ?",
+    "a": "Mongolie"
+   },
+   {
+    "q": "Quelle île est la plus grande ?",
+    "a": "Honshu"
+   },
+   {
+    "q": "Quel point est Cracovie ?",
+    "a": "Point C"
+   },
+   {
+    "q": "Quel est ce fleuve européen ?",
+    "a": "Vistule"
+   }
+  ],
+  "caption": "soirée géo. capitales, cartes et un fleuve que personne ne connaît\n\nla 4 c'est la vraie. t'as mis quoi ?",
+  "alt": "la capitale de la turquie n'est pas istanbul, je le redirai",
+  "hashtags": [
+   "#géographie",
+   "#culturegénérale",
+   "#cartes",
+   "#quiz",
+   "#dernieretournee"
+  ],
+  "pinned": "réponses : ankara, mongolie, honshu, point c (cracovie), vistule (points doublés)",
+  "cover": "soirée géo"
+ },
+ {
+  "id": "08_world-tour",
+  "title": "The World Tour",
+  "lang": "en",
+  "langName": "English",
+  "voice": "British man · Kokoro “Fable”",
+  "mode": "mc",
+  "duration": 59,
+  "src": "media/08_world-tour.mp4",
+  "poster": "media/08_world-tour.jpg",
+  "theme": "green",
+  "ladder": [
+   63,
+   51,
+   39,
+   29,
+   18
+  ],
+  "questions": [
+   {
+    "q": "What is the capital of Turkey?",
+    "a": "Ankara"
+   },
+   {
+    "q": "Name this landlocked country",
+    "a": "Mongolia"
+   },
+   {
+    "q": "Which island is biggest?",
+    "a": "Honshu"
+   },
+   {
+    "q": "Which pin is Kraków?",
+    "a": "Pin C"
+   },
+   {
+    "q": "Name this European river",
+    "a": "Vistula"
+   }
+  ],
+  "caption": "geography night. capitals, maps, one river nobody knows\n\nq4 is the one. what did you pick",
+  "alt": "the capital of turkey is not istanbul and i will keep saying it",
+  "hashtags": [
+   "#geography",
+   "#geographyquiz",
+   "#maptok",
+   "#quiz",
+   "#lastorders"
+  ],
+  "pinned": "answers: ankara, mongolia, honshu, pin c (kraków), vistula (double points)",
+  "cover": "geography night"
+ },
+ {
+  "id": "09_history-night",
+  "title": "History Night",
+  "lang": "en",
+  "langName": "English",
+  "voice": "American woman · Kokoro “Bella”",
+  "mode": "mc",
+  "duration": 58,
+  "src": "media/09_history-night.mp4",
+  "poster": "media/09_history-night.jpg",
+  "theme": "paper",
+  "ladder": [
+   69,
+   53,
+   39,
+   31,
+   22
+  ],
+  "questions": [
+   {
+    "q": "Who said it?",
+    "a": "Ronald Reagan"
+   },
+   {
+    "q": "Who first flew the Atlantic non-stop?",
+    "a": "Alcock and Brown"
+   },
+   {
+    "q": "How long did this first flight last?",
+    "a": "12 seconds"
+   },
+   {
+    "q": "Which came FIRST?",
+    "a": "First TV demo"
+   },
+   {
+    "q": "When did France last use the guillotine?",
+    "a": "1977"
+   }
+  ],
+  "caption": "history night. 5 questions from 'easy' to 'wait, really?'\n\nthe last answer is genuinely unsettling. score /6?",
+  "alt": "france used the guillotine until when??",
+  "hashtags": [
+   "#history",
+   "#historytok",
+   "#historyfacts",
+   "#pubquiz",
+   "#lastorders"
+  ],
+  "pinned": "answers: ronald reagan, alcock and brown, 12 seconds, first tv demo, 1977 (double points)",
+  "cover": "history night"
+ },
+ {
+  "id": "10_grand-final",
+  "title": "The Grand Final",
+  "lang": "en",
+  "langName": "English",
+  "voice": "British man · Kokoro “George”",
+  "mode": "mc",
+  "duration": 61,
+  "src": "media/10_grand-final.mp4",
+  "poster": "media/10_grand-final.jpg",
+  "theme": "night",
+  "ladder": [
+   67,
+   52,
+   39,
+   27,
+   18
+  ],
+  "questions": [
+   {
+    "q": "What was Japan's military ruler called?",
+    "a": "Shogun"
+   },
+   {
+    "q": "Which pin is Edinburgh?",
+    "a": "Pin B"
+   },
+   {
+    "q": "Name this river",
+    "a": "Ganges"
+   },
+   {
+    "q": "Who wrote it?",
+    "a": "E. Bulwer-Lytton"
+   },
+   {
+    "q": "Which Gulf country is this?",
+    "a": "Bahrain"
+   }
+  ],
+  "caption": "grand final. geography and history, last one's double points\n\nif you get 6/6 you're buying the next round, that's the rule",
+  "alt": "the hardest one we've made. comment your score, no lying",
+  "hashtags": [
+   "#pubquiz",
+   "#trivia",
+   "#generalknowledge",
+   "#geography",
+   "#lastorders"
+  ],
+  "pinned": "answers: shogun, pin b (edinburgh), ganges, edward bulwer-lytton, bahrain (double points)",
+  "cover": "grand final"
+ }
+]

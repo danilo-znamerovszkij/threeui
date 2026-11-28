@@ -1,0 +1,133 @@
+<title>Last Orders Export</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an export desk — posting checklist on top, filter row, then one row per video: player left, copy-ready text right. */
+:root{
+  --bg:#F1ECE2; --card:#FAF6EE; --ink:#1A1916; --muted:#6B655C; --hair:rgba(26,25,22,.14); --accent:#A8322A; --ok:#2E6B47; --chip:#E6DFD1;
+  --serif:'Newsreader',Georgia,serif; --sans:'Inter Tight',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#121211;--card:#1B1A18;--ink:#ECE7DC;--muted:#9A9387;--hair:rgba(236,231,220,.13);--accent:#D4A645;--ok:#7CC49A;--chip:#26241F;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121211;--card:#1B1A18;--ink:#ECE7DC;--muted:#9A9387;--hair:rgba(236,231,220,.13);--accent:#D4A645;--ok:#7CC49A;--chip:#26241F;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--sans)}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:36px 80px}
+.eyebrow{font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+h1{font:500 clamp(36px,5.5vw,58px)/1 var(--serif);letter-spacing:-.02em;margin:10px 0 12px;text-wrap:balance}
+.lede{max-width:66ch;color:var(--muted);margin:0 0 22px}
+.check{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0;border-top:2px solid var(--ink);border-bottom:1px solid var(--hair);margin-bottom:26px}
+.check div{padding:14px 16px 14px 0;font-size:14px;min-width:0}
+.check b{display:block;font:600 13px var(--sans);margin-bottom:3px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 18px}
+.filters span{font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.pill{border:1.5px solid var(--hair);background:transparent;color:var(--ink);border-radius:999px;padding:6px 13px;font:500 13px var(--sans);cursor:pointer}
+.pill[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pill:focus-visible,.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.row{display:grid;grid-template-columns:260px 1fr;gap:26px;padding:24px 0;border-top:1px solid var(--hair)}
+@media (max-width:760px){.row{grid-template-columns:1fr}}
+.row video{width:100%;aspect-ratio:9/16;background:#000;display:block;max-width:100%}
+.meta{min-width:0}
+.title{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 14px;margin-bottom:6px}
+.title h2{font:500 30px/1.05 var(--serif);margin:0;letter-spacing:-.01em}
+.tag{font:500 11.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;background:var(--chip);padding:3px 8px;border-radius:4px;color:var(--ink)}
+.tag.open{background:var(--accent);color:var(--bg)}
+.sub{color:var(--muted);font-size:13.5px;margin-bottom:14px}
+.block{border:1px solid var(--hair);background:var(--card);border-radius:8px;padding:12px 14px;margin-bottom:10px;min-width:0}
+.block .h{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}
+.block .h b{font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.block pre{margin:0;white-space:pre-wrap;word-break:break-word;font:15px/1.45 var(--sans)}
+.block .hash{color:var(--accent);margin-top:6px}
+.count{font:12px var(--mono);color:var(--muted)}
+.btn{border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:6px;padding:6px 11px;font:600 12.5px var(--sans);cursor:pointer;white-space:nowrap}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn[disabled]{opacity:.45;cursor:default}
+.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 4px}
+.ladder{display:flex;gap:4px;align-items:flex-end;height:34px}
+.ladder i{width:16px;background:var(--accent);border-radius:2px 2px 0 0;display:block}
+details{margin-top:6px}
+summary{cursor:pointer;font-size:13.5px;color:var(--muted)}
+ol{margin:8px 0 0;padding-left:20px;font-size:14px}
+.status{font-size:13px;color:var(--ok);min-height:18px}
+footer{margin-top:40px;color:var(--muted);font-size:12.5px;max-width:90ch;border-top:1px solid var(--hair);padding-top:14px}
+</style>
+
+<div class="wrap">
+  <div class="eyebrow">Last Orders · La Penúltima · Dernière Tournée</div>
+  <h1>Export desk</h1>
+  <p class="lede">Sixteen 60-second quiz videos at 1080×1920, ready for TikTok, Reels and Shorts: ten in English and three each in Spanish and French. Each has a caption, a backup caption, hashtags, cover text and a pinned comment to paste. Download the MP4, paste the caption, pin the answer key.</p>
+
+  <div class="check">
+    <div><b>Hook in the first line</b>About 80 characters show before "more", so the dare or question goes first.</div>
+    <div><b>3–5 hashtags</b>1–2 broad, 2 niche and the series tag. No #fyp filler; it dilutes what the video is about.</div>
+    <div><b>Pin the answer key</b>Post it as the first comment and pin it. People open the comments to check their score.</div>
+    <div><b>Cover text</b>Use the short line under each video as the cover or thumbnail text.</div>
+    <div><b>Test the backup caption</b>Post the main caption first, then use the backup on a re-post or on Reels.</div>
+  </div>
+
+  <div class="filters" role="group" aria-label="Filters">
+    <span>Language</span>
+    <button class="pill" data-f="lang" data-v="" aria-pressed="true">All</button>
+    <button class="pill" data-f="lang" data-v="en" aria-pressed="false">English</button>
+    <button class="pill" data-f="lang" data-v="es" aria-pressed="false">Español</button>
+    <button class="pill" data-f="lang" data-v="fr" aria-pressed="false">Français</button>
+    <span style="margin-left:14px">Format</span>
+    <button class="pill" data-f="mode" data-v="" aria-pressed="true">All</button>
+    <button class="pill" data-f="mode" data-v="mc" aria-pressed="false">3 options</button>
+    <button class="pill" data-f="mode" data-v="open" aria-pressed="false">Open answer</button>
+  </div>
+  <div id="list"><p class="sub">Loading videos…</p></div>
+  <footer>
+    Voices are open source: Kokoro-82M (Apache-2.0) for English and French, and Piper "sharvard" for Castilian Spanish (voice data CC BY 3.0, University of Edinburgh datashare). Maps are from Natural Earth (public domain). Flags are from flag-icons (MIT). Archive images are public domain from Wikimedia Commons. Fonts are under the SIL OFL. Music and sound effects are synthesised in code.
+    Hashtag guidance comes from vendor guides, not official TikTok data. Check each tag's volume in TikTok search before you post.
+  </footer>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let DATA=[],F={lang:'',mode:''},downloads=null;
+(async()=>{try{downloads=window.claude&&window.claude.use?await window.claude.use('downloads'):null}catch(e){downloads=null}render()})();
+async function copy(text,btn){
+  try{await navigator.clipboard.writeText(text);flash(btn,'Copied')}
+  catch(e){const pre=btn.closest('.block').querySelector('pre');const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);flash(btn,'Selected, press Ctrl+C')}
+}
+function flash(btn,t){const o=btn.dataset.label||btn.textContent;btn.dataset.label=o;btn.textContent=t;setTimeout(()=>btn.textContent=o,1600)}
+async function save(v,btn,st){
+  if(!downloads){st.textContent='Downloads are not available in this view. Open the page in claude.ai in a browser.';return}
+  btn.disabled=true;st.textContent='Preparing the file…';
+  try{const blob=await (await fetch(v.src)).blob();await downloads.save({filename:`${v.id}_1080x1920.mp4`,data:blob});st.textContent='Saved.'}
+  catch(e){st.textContent=e&&e.code==='declined'?'Download cancelled.':`Could not save the file (${e&&e.code||'error'}).`}
+  finally{btn.disabled=false}
+}
+function render(){
+  const L=$('#list');const list=DATA.filter(v=>(!F.lang||v.lang===F.lang)&&(!F.mode||v.mode===F.mode));
+  if(!DATA.length)return;
+  if(!list.length){L.innerHTML='<p class="sub">No videos match these filters.</p>';return}
+  L.innerHTML='';
+  list.forEach(v=>{
+    const full=v.caption+'\n\n'+v.hashtags.join(' ');
+    const row=document.createElement('article');row.className='row';
+    row.innerHTML=`<div><video controls playsinline preload="none" poster="${esc(v.poster)}" src="${esc(v.src)}"></video></div>
+    <div class="meta">
+      <div class="title"><h2>${esc(v.title)}</h2><span class="tag">${esc(v.langName)}</span><span class="tag ${v.mode==='open'?'open':''}">${v.mode==='open'?'Open answer':'3 options'}</span><span class="tag">${v.duration}s</span></div>
+      <div class="sub">${esc(v.voice)} · cover text: <b>${esc(v.cover)}</b></div>
+      <div class="block"><div class="h"><b>Caption + hashtags</b><span class="count">${full.length} chars</span><button class="btn c1">Copy</button></div><pre>${esc(v.caption)}</pre><div class="hash">${esc(v.hashtags.join(' '))}</div></div>
+      <div class="block"><div class="h"><b>Backup caption</b><button class="btn ghost c2">Copy</button></div><pre>${esc(v.alt)}</pre></div>
+      <div class="block"><div class="h"><b>Pinned comment</b><button class="btn ghost c3">Copy</button></div><pre>${esc(v.pinned)}</pre></div>
+      <div class="actions"><button class="btn dl">Download 1080p MP4</button><span class="status"></span></div>
+      <details><summary>Questions and difficulty ladder</summary>
+        <div style="display:flex;gap:18px;align-items:flex-end;margin-top:8px"><div class="ladder" aria-label="Predicted % who get it right">${v.ladder.map(p=>`<i title="${p}% predicted" style="height:${Math.max(4,p/2)}px"></i>`).join('')}</div><span class="count">predicted % who get each one right: ${v.ladder.map(p=>p+'%').join(' · ')}</span></div>
+        <ol>${v.questions.map(q=>`<li>${esc(q.q)} <b>${esc(q.a)}</b></li>`).join('')}</ol></details>
+    </div>`;
+    row.querySelector('.c1').onclick=e=>copy(full,e.target);
+    row.querySelector('.c2').onclick=e=>copy(v.alt+'\n\n'+v.hashtags.join(' '),e.target);
+    row.querySelector('.c3').onclick=e=>copy(v.pinned,e.target);
+    const st=row.querySelector('.status');const dl=row.querySelector('.dl');dl.onclick=()=>save(v,dl,st);
+    row.querySelector('video').addEventListener('play',e=>document.querySelectorAll('video').forEach(o=>{if(o!==e.target)o.pause()}));
+    L.appendChild(row);
+  });
+}
+document.querySelectorAll('.pill').forEach(b=>b.addEventListener('click',()=>{F[b.dataset.f]=b.dataset.v;document.querySelectorAll(`.pill[data-f="${b.dataset.f}"]`).forEach(x=>x.setAttribute('aria-pressed',x===b));render()}));
+fetch('export.json').then(r=>r.json()).then(d=>{DATA=d;render()}).catch(()=>{$('#list').innerHTML='<p class="sub">Could not load the video list.</p>'});
+</script>

@@ -81,7 +81,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
 <body>
 <div id="root">
   <div id="scenes"></div>
-  <div id="mast" class="mono"><span style="display:flex;align-items:center;gap:14px"><i style="display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;border:2px solid var(--accent);font-family:Newsreader;font-style:italic;font-weight:600;font-size:21px;letter-spacing:0;color:var(--accent);text-transform:none">LO</i>Last Orders</span><span class="r" id="qcount"></span></div>
+  <div id="mast" class="mono"><span style="display:flex;align-items:center;gap:14px"><i style="display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;border:2px solid var(--accent);font-family:Newsreader;font-style:italic;font-weight:600;font-size:21px;letter-spacing:0;color:var(--accent);text-transform:none"><span id="mono">LO</span></i><span id="brand">Last Orders</span></span><span class="r" id="qcount"></span></div>
   <div id="rule"></div>
   <canvas id="paper" width="540" height="960"></canvas>
 </div>
@@ -99,6 +99,8 @@ function rng(seed){let s=seed>>>0||1;return()=>{s^=s<<13;s^=s>>>17;s^=s<<5;retur
 const hash=s=>{let h=2166136261;for(const c of String(s))h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};
 const cssv=n=>getComputedStyle(document.getElementById('root')).getPropertyValue(n).trim();
 const txt=(e,s)=>{e.textContent=s;return e};
+const T=(k,d)=>(EP&&EP.strings&&EP.strings[k]!=null)?EP.strings[k]:d;
+const fmtS=(s,o)=>s.replace(/\{(\w+)\}/g,(m,k)=>o[k]!=null?o[k]:m);
 
 let EP=null, COUNTRIES=null, BYID={}, BYNAME={}, RIVERS=null, SEG=[];
 const STW=960, STH=584;
@@ -116,9 +118,15 @@ function locator(parent,f,x,y,r){
   return g;
 }
 
+/* drop small outlying islands (e.g. Easter Island for Chile) so the silhouette fills the frame */
+function mainland(f){const g=f.geometry;if(!g||g.type!=='MultiPolygon')return f;
+  const parts=g.coordinates.map(c=>({c,a:d3.geoArea({type:'Polygon',coordinates:c}),ctr:d3.geoCentroid({type:'Polygon',coordinates:c})}));
+  const big=parts.reduce((m,p)=>p.a>m.a?p:m,parts[0]);
+  const keep=parts.filter(p=>p===big||(p.a>big.a*.004&&d3.geoDistance(p.ctr,big.ctr)<.22)||(d3.geoDistance(p.ctr,big.ctr)<.08));
+  return {...f,geometry:{type:'MultiPolygon',coordinates:keep.map(p=>p.c)}}}
 const V={};
 V.silhouette={
-  build(st,q){const s=sv('svg',{viewBox:`0 0 ${STW} ${STH}`},st);const f=feat(q.visual.iso);const c=d3.geoCentroid(f);
+  build(st,q){const s=sv('svg',{viewBox:`0 0 ${STW} ${STH}`},st);const f=mainland(feat(q.visual.iso));const c=d3.geoCentroid(f);
     const pr=d3.geoAzimuthalEqualArea().rotate([-c[0],-c[1]]);projFit(pr,f,14);
     const g=sv('g',{transform:`rotate(${q.visual.rotate||0} ${STW/2} ${STH/2})`},s);const d=d3.geoPath(pr)(f);
     const fill=sv('path',{d,fill:cssv('--target')},g);
@@ -151,7 +159,7 @@ V.pins={
     const ap=o.pins[q.answer];o.lbl.setAttribute('x',clamp(ap.x,140,STW-140));o.lbl.setAttribute('y',ap.y+(ap.y>STH-120?-50:72));o.lbl.style.opacity=eo(P(lt,m.reveal+.15,.4))}
 };
 V.borders={
-  build(st,q){const s0=sv('svg',{viewBox:`0 0 ${STW} ${STH}`},st);const s=clipRect(s0,'bc'+hash(q.id));const hs=q.visual.highlight.map(feat).filter(Boolean);const ans=byName(q.options[q.answer]);
+  build(st,q){const s0=sv('svg',{viewBox:`0 0 ${STW} ${STH}`},st);const s=clipRect(s0,'bc'+hash(q.id));const hs=q.visual.highlight.map(feat).filter(Boolean);const ans=byName(q.answer_en||q.options[q.answer]);
     const fc={type:'FeatureCollection',features:hs.concat(ans?[ans]:[])};const c=d3.geoCentroid(fc);const pr=d3.geoAzimuthalEqualArea().rotate([-c[0],-c[1]]);projFit(pr,fc,40);const path=d3.geoPath(pr);
     sv('path',{d:path(COUNTRIES),fill:cssv('--land'),stroke:cssv('--landline'),'stroke-width':1.2},s);
     const hl=hs.map((f,i)=>{const p=sv('path',{d:path(f),fill:cssv('--target'),stroke:cssv('--bg'),'stroke-width':2},s);const cc=path.centroid(f);
@@ -217,12 +225,13 @@ function buildQuestion(seg){
   const qt=el('div','qtext',root);q.prompt.split(' ').forEach(w=>txt(el('span','w',qt),w+' '));
   const stage=el('div','stage',root);const vis=V[q.format]||V.classic;const viz=el('div','',stage);css(viz,{position:'absolute',inset:'0'});const vo=vis.build(viz,q);
   const tb=el('div','timebar',root);const bar=el('i','',tb);const big=el('div','bignum',root);
-  const status=el('div','status mono',root);const count=el('div','count',status);const nums=[3,2,1].map(n=>txt(el('span','',count),String(n)));const right=el('div','',status);
+  const status=el('div','status mono',root);const count=el('div','count',status);const NN=Math.max(3,Math.round(seg.marks.thinkEnd-seg.marks.think));const nums=[...Array(NN)].map((_,k)=>txt(el('span','',count),String(NN-k)));const right=el('div','',status);
   const opts=el('div','opts',root);
   const rows=q.options.map((o,i)=>{const r=el('div','opt'+(i===2?' last':''),opts);const tint=el('div','tint',r);const k=txt(el('div','k',r),'ABC'[i]);const lab=txt(el('div','label',r),o);
     return {r,tint,k,lab,strike:el('div','strike',r),sq:el('div','sq',r)}});
-  const fact=el('div','fact',opts);txt(el('div','k mono',fact),seg.factLabel||'Worth knowing');txt(el('div','v',fact),q.fact);
-  return {seg,q,root,round,qt,viz,vo,vis,bar,tb,big,nums,status,count,right,rows,fact};
+  const fact=el('div','fact',opts);txt(el('div','k mono',fact),seg.factLabel||T('worth_knowing','Worth knowing'));
+  if(seg.open){rows.forEach((r,i)=>{if(i!==q.answer)r.r.style.display='none'});const r=rows[q.answer];r.k.textContent='?';r.lab.textContent=T('open_prompt','Say it out loud');r.lab.style.cssText='font-family:Newsreader;font-style:italic;font-weight:400;color:var(--muted)';r.answerText=q.options[q.answer]}txt(el('div','v',fact),q.fact);
+  return {seg,q,root,round,qt,viz,vo,vis,bar,tb,big,nums,NN,status,count,right,rows,fact};
 }
 function updQuestion(S,t){
   const {seg,q}=S;const lt0=t-seg.t0;const m=seg.marks;const dur=seg.t1-seg.t0;
@@ -233,17 +242,18 @@ function updQuestion(S,t){
   S.viz.style.opacity=eo(P(lt,.1,.4));S.vis.upd(S.vo,lt,m,q);
   const D=m.thinkEnd-m.think;const tp=P(lt,m.think,D);S.bar.style.transform=`scaleX(${1-tp})`;
   S.tb.style.opacity=P(lt,m.opts,.3)*(1-P(lt,m.reveal+.3,.3));
-  const cur=lt<m.think||lt>=m.thinkEnd?-1:Math.min(2,Math.floor((lt-m.think)/(D/3)));S.nums.forEach((n,i)=>n.className=i===cur?'on':'');
-  if(cur>=0){const fr=((lt-m.think)/(D/3))%1;S.big.textContent=String(3-cur);S.big.style.opacity=(1-.6*P(fr,.6,.4))*(S.q.format==='quote'||S.q.format==='clues'||S.q.format==='timeline'?0:1);S.big.style.transform=`translateY(${(1-eo(clamp(fr/.25)))*20}px)`}else S.big.style.opacity=0;
+  const NN=S.NN;const cur=lt<m.think||lt>=m.thinkEnd?-1:Math.min(NN-1,Math.floor((lt-m.think)/(D/NN)));S.nums.forEach((n,i)=>n.className=i===cur?'on':'');
+  if(cur>=0){const fr=((lt-m.think)/(D/NN))%1;S.big.textContent=String(NN-cur);S.big.style.opacity=(1-.6*P(fr,.6,.4))*(S.q.format==='quote'||S.q.format==='clues'||S.q.format==='timeline'?0:1);S.big.style.transform=`translateY(${(1-eo(clamp(fr/.25)))*20}px)`}else S.big.style.opacity=0;
   const left=lt<m.elim1+.1?3:lt<m.elim2+.1?2:1;
   if(seg.rival&&lt>=m.reveal+.6){const rs=seg.rival;S.count.style.opacity=0;S.right.className='rival';S.right.textContent=`${rs.team}: ${q.options[rs.pick]} ${rs.pick===q.answer?'✓':'✗'}`;S.right.style.opacity=eo(P(lt,m.reveal+.6,.4))}
-  else{S.count.style.opacity=1;S.right.className='';S.right.textContent=`${left} left`;S.right.style.opacity=1}
+  else{S.count.style.opacity=1;S.right.className='';S.right.textContent=seg.open?'':fmtS(T('left','{n} left'),{n:left});S.right.style.opacity=1}
   S.status.style.opacity=P(lt,m.opts,.3)*(seg.rival?1:(1-P(lt,m.reveal+.3,.3)));
   const col=eio(P(lt,m.fact-.25,.4));
   S.rows.forEach((r,i)=>{
     const a=eo(P(lt,m.opts+i*.07,.35));let op=a,ty=(1-a)*16;const ei=q.eliminate.indexOf(i);
     if(ei>=0){const te=ei===0?m.elim1:m.elim2;const e=eo(P(lt,te,.25));if(!r.w)r.w=r.lab.offsetWidth+8;r.strike.style.width=r.w+'px';r.strike.style.transform=`scaleX(${e})`;op*=(1-.7*P(lt,te+.05,.25))*(1-col)}
-    if(i===q.answer){const rv=eo(P(lt,m.reveal,.35));r.tint.style.transform=`scaleX(${rv})`;r.r.classList.toggle('correct',rv>.3);r.sq.style.transform=`scale(${rv})`;r.k.style.opacity=1-rv;ty-=i*116*col;
+    if(seg.open&&i===q.answer){if(lt>=m.reveal&&r.answerText){r.lab.textContent=r.answerText;r.lab.style.cssText='';r.k.textContent='ABC'[i]}else if(lt<m.reveal&&r.answerText){r.lab.textContent=T('open_prompt','Say it out loud');r.lab.style.cssText='font-family:Newsreader;font-style:italic;font-weight:400;color:var(--muted)';r.k.textContent='?'}}
+    if(i===q.answer){const rv=eo(P(lt,m.reveal,.35));r.tint.style.transform=`scaleX(${rv})`;r.r.classList.toggle('correct',rv>.3);r.sq.style.transform=`scale(${rv})`;r.k.style.opacity=1-rv;if(!seg.open)ty-=i*116*col;
       r.r.style.borderBottom=col>.5?'1.5px solid var(--hair)':''}
     r.r.style.opacity=op;r.r.style.transform=`translateY(${ty}px)`;
   });
@@ -255,9 +265,9 @@ function buildCard(seg){
   const root=el('div','qwrap',document.getElementById('scenes'));const w=el('div','cardwrap',root);
   const lab=(s,top)=>{const d=txt(el('div','mono',w),s);d.style.cssText='font-size:23px;color:var(--accent);font-weight:600';return d};
   const big=(s,size,it)=>{const h=el('div','',w);h.style.cssText=`font-family:Newsreader;${it?'font-style:italic;font-weight:400':'font-weight:500'};font-size:${size}px;line-height:.96;margin:24px 0 44px;letter-spacing:-.02em`;h.textContent=s;return h};
-  if(seg.kind==='lastorders'){css(w,{top:'640px'});lab('Final question · double points');big('Last orders.',200,true)}
-  else if(seg.kind==='score'){css(w,{top:'250px'});lab('The scoreboard');big('How did your table do?',110);
-    [['Your table','__ / '+seg.total]].concat(seg.teams.map(t=>[t.name,t.score+' / '+seg.total])).forEach((r,i)=>{const d=el('div','scoreRow',w);txt(el('span','',d),r[0]);txt(el('span','s',d),r[1]);if(!i)d.style.color='var(--accent)'});
+  if(seg.kind==='lastorders'){css(w,{top:'640px'});lab(T('final_question','Final question · double points'));big(T('last_orders_card','Last orders.'),T('last_orders_card','Last orders.').length>14?150:200,true)}
+  else if(seg.kind==='score'){css(w,{top:'250px'});lab(T('scoreboard','The scoreboard'));big(T('how_did','How did your table do?'),110);
+    [[T('your_table','Your table'),'__ / '+seg.total]].concat(seg.teams.map(t=>[t.name,t.score+' / '+seg.total])).forEach((r,i)=>{const d=el('div','scoreRow',w);txt(el('span','',d),r[0]);txt(el('span','s',d),r[1]);if(!i)d.style.color='var(--accent)'});
     const k=el('div','',w);k.style.cssText='margin-top:56px;border-top:1.5px solid var(--hair);padding-top:26px';
     seg.ranks.forEach(r=>{const d=el('div','mono',k);d.style.cssText='font-size:24px;line-height:1.9;display:flex;gap:30px';txt(el('span','',d),r[0]).style.color='var(--accent)';txt(el('span','',d),r[1])})}
   else{css(w,{top:'700px'});lab(seg.cap||'Time at the bar');big(seg.title||'Got it? Tell the table.',112);const s=el('div','',w);s.style.cssText='font-family:Newsreader;font-style:italic;font-size:46px;color:var(--muted)';s.textContent=(seg.sub||'').replace('↓ ','')}
@@ -276,6 +286,7 @@ window.setup=async function(ep){
   if(ep.segments.some(s=>s.q&&s.q.format==='river'))RIVERS=await (await fetch('../assets/rivers-50m.json')).json();
   await document.fonts.ready;for(const f of ['500 40px Newsreader','italic 400 40px Newsreader','500 40px "Inter Tight"','500 40px "Plex Mono"','600 40px "Plex Mono"'])await document.fonts.load(f);
   paperTexture();
+  {const b=T('brand','Last Orders');document.getElementById('brand').textContent=b;document.getElementById('mono').textContent=b.split(/\s+/).filter(w=>/^[A-ZÀ-Ý]/.test(w)).map(w=>w[0]).join('').slice(0,2)||b.slice(0,2);document.documentElement.lang=EP.lang||'en'}
   SEG=ep.segments.map(s=>s.kind==='question'?Object.assign(buildQuestion(s),{type:'q'}):Object.assign(buildCard(s),{type:'c'}));
   if(ep.hook){HOOK=el('div','hook',document.getElementById('root'));HOOK.textContent=ep.hook.text}
   await Promise.all(SEG.filter(s=>s.vo&&s.vo.img).map(s=>s.vo.img.complete?1:new Promise(r=>{s.vo.img.onload=s.vo.img.onerror=r})));
@@ -285,7 +296,7 @@ window.setup=async function(ep){
 window.renderAt=function(t){
   for(const S of SEG){const on=t>=S.seg.t0-0.001&&t<S.seg.t1;S.root.style.display=on?'':'none';if(on)S.type==='q'?updQuestion(S,t):updCard(S,t)}
   const qs=EP.segments.filter(s=>s.kind==='question');const cur=qs.filter(s=>t>=s.t0).length;
-  document.getElementById('qcount').textContent=qs.length>1?`No. ${Math.max(1,Math.min(cur,qs.length))} / ${qs.length}`:'Quiz night';
+  document.getElementById('qcount').textContent=qs.length>1?fmtS(T('number','No. {n} / {total}'),{n:Math.max(1,Math.min(cur,qs.length)),total:qs.length}):T('tagline','Quiz night');
   if(HOOK){const h=EP.hook;HOOK.style.opacity=eo(P(t,h.t0,.3))*(1-P(t,h.t1-.3,.3))}
 };
 </script>

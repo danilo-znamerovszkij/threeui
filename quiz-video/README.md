@@ -89,3 +89,12 @@ Pass `--scale 1` for full 1080×1920 output. For quick look‑dev, render stills
 - **Fully flat design loses.** The flat redesign (v2) lost about 0.5 engagement points to the pint-glass original in two blind rounds. The warm, prop-free design (v3) is statistically level with the original, and it is the one shipped in `src/player.html`. Earlier designs are kept as `player_v1.html`, `player_v2.html` and `player_v4.html`.
 
 Render with an older design: `node src/render.cjs --player player_v1.html ...`.
+
+## v3: voices, open answers, Spanish and French, export
+
+- **Voice casting:** the 10 English finals (`data/finals_v3.json`) alternate a British man (Kokoro `bm_george` / `bm_fable`) and an American woman (`af_heart` / `af_bella`).
+- **Open-answer mode:** 5 episodes use a 5-second timer and no options. They are re-picked with the guessing correction `open% ≈ (MC% − 33) / 0.67`.
+- **Localisation:** `data/i18n/es.json` ("La Penúltima", Castilian, Piper `es_ES-sharvard`, CC BY 3.0) and `fr.json` ("Dernière Tournée", Kokoro `ff_siwis`), with UI strings, voice lines and local team names.
+- **Voice selection:** `research/tts_bakeoff/` holds the TTS bake-off (Kokoro vs Piper per language), scored with multilingual Whisper. Spoken-only pronunciation fixes are in `PRON_LANG`.
+- **Build:** `tools/build_v3.py` builds everything. Render at 1080×1920 with `node src/render.cjs --scale 1 --crf 21 out/finals_v3/*`.
+- **Captions:** `data/captions.json` holds the TikTok captions, backup captions, hashtags, pinned answer-key comments and cover text. `export/` is the export page.

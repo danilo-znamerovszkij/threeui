@@ -1,0 +1,342 @@
+{
+ "episodes": {
+  "three-clues": {
+   "title": "Trois indices",
+   "hook_voice": "3 indices. Trouvez la réponse avant la fin du chrono.",
+   "open": true
+  },
+  "world-tour": {
+   "title": "Le Tour du monde",
+   "hook_voice": "Soirée géo. Comptez vos points.",
+   "open": false
+  },
+  "flag-night": {
+   "title": "Soirée drapeaux",
+   "hook_voice": "Manche drapeaux. Aucun choix. Criez la réponse !",
+   "open": true
+  }
+ },
+ "questions": {
+  "hard-clues-007": {
+   "format": "clues",
+   "prompt": "Qui suis-je ?",
+   "voice": "3 indices, un génie électrique. Qui suis-je ?",
+   "options": [
+    "Nikola Tesla",
+    "Guglielmo Marconi",
+    "George Westinghouse"
+   ],
+   "answer_index": 0,
+   "fact": "Le tesla, unité SI de densité de flux magnétique, porte son nom.",
+   "fact_voice": null,
+   "visual_text": {
+    "clues": [
+     "J'ai travaillé pour Thomas Edison",
+     "J'ai défendu le courant alternatif",
+     "J'adorais les pigeons"
+    ]
+   },
+   "answer_spoken": "Nikola Tesla"
+  },
+  "hard-clues-004": {
+   "format": "clues",
+   "prompt": "Qui suis-je ?",
+   "voice": "3 indices, un tsar très, très grand. Qui suis-je ?",
+   "options": [
+    "Pierre le Grand",
+    "Catherine la Grande",
+    "Ivan le Terrible"
+   ],
+   "answer_index": 0,
+   "fact": "Pierre mesurait environ 2 mètres : un géant, quelle que soit l'époque.",
+   "fact_voice": null,
+   "visual_text": {
+    "clues": [
+     "Incognito sur un chantier naval hollandais",
+     "J'ai taxé les barbes",
+     "J'ai bâti une capitale sur la Neva"
+    ]
+   },
+   "answer_spoken": "Pierre le Grand"
+  },
+  "hard-clues-002": {
+   "format": "clues",
+   "prompt": "Qui suis-je ?",
+   "voice": "3 indices, une héroïne de la guerre de Crimée. Qui suis-je ?",
+   "options": [
+    "Edith Cavell",
+    "Mary Seacole",
+    "Florence Nightingale"
+   ],
+   "answer_index": 1,
+   "fact": "Elle a payé elle-même son voyage en Crimée après le refus du ministère de la Guerre.",
+   "fact_voice": null,
+   "visual_text": {
+    "clues": [
+     "Je suis née en Jamaïque",
+     "J'ai tenu le « British Hotel » en Crimée",
+     "J'ai soigné des soldats près du front"
+    ]
+   },
+   "answer_spoken": "Mary Seacole"
+  },
+  "hard-clues-003": {
+   "format": "clues",
+   "prompt": "Qui suis-je ?",
+   "voice": "3 indices, une princesse de légende. Qui suis-je ?",
+   "options": [
+    "Sacagawea",
+    "La Malinche",
+    "Pocahontas"
+   ],
+   "answer_index": 2,
+   "fact": "De son vrai nom Matoaka, elle est morte à Gravesend en 1617, vers 21 ans.",
+   "fact_voice": null,
+   "visual_text": {
+    "clues": [
+     "J'ai épousé un planteur de tabac anglais",
+     "J'ai visité Londres en 1616",
+     "Je repose à Gravesend, dans le Kent"
+    ]
+   },
+   "answer_spoken": "Pocahontas"
+  },
+  "hard-clues-005": {
+   "format": "clues",
+   "prompt": "Qui suis-je ?",
+   "voice": "3 indices, une pirate redoutable. Qui suis-je ?",
+   "options": [
+    "Grace O'Malley",
+    "Ching Shih",
+    "Anne Bonny"
+   ],
+   "answer_index": 1,
+   "fact": "Ching Shih mena la flotte du Pavillon rouge, fut amnistiée et mourut en 1844.",
+   "fact_voice": null,
+   "visual_text": {
+    "clues": [
+     "J'ai commandé une immense flotte pirate",
+     "J'ai régné sur la mer de Chine méridionale",
+     "Retraite dorée, et graciée en prime"
+    ]
+   },
+   "answer_spoken": "Ching Shih"
+  },
+  "hard-classic-006": {
+   "format": "classic",
+   "prompt": "Quelle est la capitale de la Turquie ?",
+   "voice": "La capitale de la Turquie. Et non, ce n'est pas la plus célèbre.",
+   "options": [
+    "Izmir",
+    "Istanbul",
+    "Ankara"
+   ],
+   "answer_index": 2,
+   "fact": "Atatürk fit d'Ankara la capitale en 1923 ; Istanbul reste la plus grande ville.",
+   "fact_voice": null,
+   "visual_text": {},
+   "answer_spoken": "Ankara, tout simplement"
+  },
+  "geo-silhouette-012": {
+   "format": "silhouette",
+   "prompt": "Quel est ce pays enclavé ?",
+   "voice": "Immense, enclavé et coincé entre 2 géants.",
+   "options": [
+    "Bolivie",
+    "Kazakhstan",
+    "Mongolie"
+   ],
+   "answer_index": 2,
+   "fact": "La Mongolie est le pays souverain le moins densément peuplé du monde.",
+   "fact_voice": null,
+   "visual_text": {},
+   "answer_spoken": "La Mongolie"
+  },
+  "hard-higher-008": {
+   "format": "higher",
+   "prompt": "Quelle île est la plus grande ?",
+   "voice": "Les îles principales de 2 pays insulaires, plus Cuba. La plus grande ?",
+   "options": [
+    "Cuba",
+    "Honshu",
+    "Grande-Bretagne"
+   ],
+   "answer_index": 1,
+   "fact": "Honshu devance la Grande-Bretagne : ce sont les 7e et 9e plus grandes îles du monde.",
+   "fact_voice": null,
+   "visual_text": {
+    "unit": "km²"
+   },
+   "answer_spoken": "Honshu, l'île principale du Japon"
+  },
+  "hard-pins-006": {
+   "format": "pins",
+   "prompt": "Quel point est Cracovie ?",
+   "voice": "L'ancienne capitale royale de la Pologne. Trouvez Cracovie.",
+   "options": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answer_index": 2,
+   "fact": "Cracovie fut la capitale de la Pologne jusqu'au départ de la cour pour Varsovie, vers 1596.",
+   "fact_voice": null,
+   "visual_text": {
+    "target": "Cracovie"
+   },
+   "answer_spoken": "Le point C, Cracovie"
+  },
+  "hard-river-006": {
+   "format": "river",
+   "prompt": "Quel est ce fleuve européen ?",
+   "voice": "Il traverse 2 villes polonaises jusqu'à la Baltique. Lequel ?",
+   "options": [
+    "Elbe",
+    "Oder",
+    "Vistule"
+   ],
+   "answer_index": 2,
+   "fact": "La Vistule traverse Cracovie et Varsovie avant de se jeter dans la Baltique.",
+   "fact_voice": null,
+   "visual_text": {},
+   "answer_spoken": "La Vistule"
+  },
+  "hard-flag-009": {
+   "format": "flag",
+   "prompt": "De quel pays est ce drapeau ?",
+   "voice": "Rouge, or, vert et une étoile noire. Quel pays ?",
+   "options": [
+    "Bolivie",
+    "Cameroun",
+    "Ghana"
+   ],
+   "answer_index": 2,
+   "fact": "L'étoile noire du Ghana a donné son surnom à sa sélection de football : les Black Stars.",
+   "fact_voice": null,
+   "visual_text": {},
+   "answer_spoken": "C'est le drapeau du Ghana"
+  },
+  "geo-flag-005": {
+   "format": "flag",
+   "prompt": "De quel pays est ce drapeau ?",
+   "voice": "Ce n'est même pas un rectangle. Quel pays ?",
+   "options": [
+    "Bhoutan",
+    "Sri Lanka",
+    "Népal"
+   ],
+   "answer_index": 2,
+   "fact": "Le drapeau du Népal est le seul drapeau national qui ne soit pas rectangulaire.",
+   "fact_voice": null,
+   "visual_text": {},
+   "answer_spoken": "C'est le drapeau du Népal"
+  },
+  "hard-flag-005": {
+   "format": "flag",
+   "prompt": "De quel pays est ce drapeau ?",
+   "voice": "Une croix rouge bordée de blanc, sur fond bleu. Quel pays ?",
+   "options": [
+    "Norvège",
+    "Islande",
+    "Danemark"
+   ],
+   "answer_index": 1,
+   "fact": "Le drapeau islandais, c'est le norvégien aux couleurs inversées : fond bleu, croix rouge.",
+   "fact_voice": null,
+   "visual_text": {},
+   "answer_spoken": "C'est le drapeau de l'Islande"
+  },
+  "geo-flag-013": {
+   "format": "flag",
+   "prompt": "De quel pays est ce drapeau ?",
+   "voice": "Vert, avec des motifs de tapis. Quel pays ?",
+   "options": [
+    "Ouzbékistan",
+    "Azerbaïdjan",
+    "Turkménistan"
+   ],
+   "answer_index": 2,
+   "fact": "Le drapeau du Turkménistan arbore cinq motifs de tapis traditionnels finement ouvragés.",
+   "fact_voice": null,
+   "visual_text": {},
+   "answer_spoken": "C'est le drapeau du Turkménistan"
+  },
+  "hard-flag-001": {
+   "format": "flag",
+   "prompt": "De quel pays est ce drapeau ?",
+   "voice": "Rouge sur blanc. Quel pays européen ?",
+   "options": [
+    "Monaco",
+    "Pologne",
+    "Autriche"
+   ],
+   "answer_index": 0,
+   "fact": "Le rouge et le blanc de Monaco viennent des armoiries de la famille Grimaldi.",
+   "fact_voice": null,
+   "visual_text": {},
+   "answer_spoken": "C'est le drapeau de Monaco"
+  }
+ },
+ "ui": {
+  "brand": "Dernière Tournée",
+  "tagline": "Soirée quiz",
+  "number": "N° {n} / {total}",
+  "left": "Encore {n}",
+  "worth_knowing": "Le saviez-vous ?",
+  "double": "Points doubles",
+  "final_question": "Dernière question · points doubles",
+  "last_orders_card": "Dernière tournée !",
+  "scoreboard": "Le tableau des scores",
+  "how_did": "Alors, votre table s'en sort comment ?",
+  "your_table": "Votre table",
+  "ranks": [
+   "Capitaine de soirée",
+   "Pilier de comptoir",
+   "Maître du quiz"
+  ],
+  "open_prompt": "Dites-le à voix haute",
+  "answer": "Réponse",
+  "outro_cap": "Le bar va fermer",
+  "outro_title": "Trouvé ? Dites-le à la table.",
+  "outro_sub": "le comptoir, c'est les commentaires",
+  "format_names": {
+   "silhouette": "Manche silhouettes",
+   "zoom": "Manche zoom",
+   "pins": "Manche carte",
+   "borders": "Manche voisins",
+   "flag": "Manche drapeaux",
+   "river": "Manche fleuves",
+   "classic": "Culture générale",
+   "higher": "Plus ou moins",
+   "image": "Manche images",
+   "timeline": "Manche chronologie",
+   "year": "En quelle année ?",
+   "clues": "Trois indices",
+   "quote": "Qui a dit ça ?"
+  },
+  "difficulty_labels": {
+   "1": "Facile",
+   "2": "Échauffement",
+   "3": "Ça se corse",
+   "4": "Difficile",
+   "5": "Diabolique"
+  }
+ },
+ "voice_lines": {
+  "reveal_templates": [
+   "C'est {a}.",
+   "La réponse : {a}.",
+   "{a}, évidemment.",
+   "Bonne réponse : {a}.",
+   "Eh oui : {a}."
+  ],
+  "last_orders": "Dernière tournée ! Points doubles.",
+  "score": "Alors, votre table s'en sort comment ? Vos scores en commentaire.",
+  "open_go": "5 secondes. Dites-le à voix haute.",
+  "pins_answer": "Le point {letter} : {target}"
+ },
+ "teams": [
+  "Quiz sans Frontières",
+  "Les Pintes de Génie"
+ ]
+}

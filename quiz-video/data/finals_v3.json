@@ -1,0 +1,242 @@
+[
+ {
+  "name": "shape-shifters",
+  "title": "Shape Shifters",
+  "theme": "night",
+  "voice": "af_heart",
+  "qids": [
+   "geo-silhouette-002",
+   "geo-silhouette-011",
+   "hard-silhouette-004",
+   "hard-silhouette-005",
+   "hard-silhouette-002"
+  ],
+  "open": true,
+  "hook_voice": "Name the country from its shape. No options. Keep score.",
+  "speed": 1.1,
+  "predicted": [
+   62.5,
+   44.1,
+   32.5,
+   23.2,
+   13.0
+  ],
+  "mode_label": "open answer"
+ },
+ {
+  "name": "portrait-gallery",
+  "title": "The Portrait Gallery",
+  "theme": "paper",
+  "voice": "bm_george",
+  "qids": [
+   "hard-image-004",
+   "hard-image-002",
+   "hist-image-022",
+   "hist-image-011",
+   "hard-image-007"
+  ],
+  "open": false,
+  "hook_voice": "Picture round. Keep score.",
+  "speed": 1.1,
+  "predicted": [
+   57.8,
+   50.4,
+   39.9,
+   27.6,
+   21.5
+  ],
+  "mode_label": "three options"
+ },
+ {
+  "name": "which-came-first",
+  "title": "Which Came First?",
+  "theme": "navy",
+  "voice": "af_heart",
+  "qids": [
+   "hist-timeline-013",
+   "hard-timeline-004",
+   "hist-timeline-015",
+   "hard-timeline-001",
+   "hard-timeline-007"
+  ],
+  "open": false,
+  "hook_voice": "Timeline round. Keep score.",
+  "speed": 1.1,
+  "predicted": [
+   60.3,
+   42.0,
+   40.2,
+   30.3,
+   24.7
+  ],
+  "mode_label": "three options"
+ },
+ {
+  "name": "flag-night",
+  "title": "Flag Night",
+  "theme": "green",
+  "voice": "bm_george",
+  "qids": [
+   "hard-flag-009",
+   "geo-flag-005",
+   "hard-flag-005",
+   "geo-flag-013",
+   "hard-flag-001"
+  ],
+  "open": true,
+  "hook_voice": "Flag round. No options. Shout it out.",
+  "speed": 1.1,
+  "predicted": [
+   54.6,
+   45.0,
+   32.1,
+   26.1,
+   12.4
+  ],
+  "mode_label": "open answer"
+ },
+ {
+  "name": "three-clues",
+  "title": "Three Clues",
+  "theme": "paper",
+  "voice": "af_bella",
+  "qids": [
+   "hard-clues-007",
+   "hard-clues-004",
+   "hard-clues-002",
+   "hard-clues-003",
+   "hard-clues-005"
+  ],
+  "open": true,
+  "hook_voice": "Three clues. Name them before the time runs out.",
+  "speed": 1.1,
+  "predicted": [
+   62.1,
+   51.6,
+   28.5,
+   24.9,
+   12.0
+  ],
+  "mode_label": "open answer"
+ },
+ {
+  "name": "who-said-it",
+  "title": "Who Said It?",
+  "theme": "night",
+  "voice": "bm_fable",
+  "qids": [
+   "hist-quote-003",
+   "hard-quote-008",
+   "hard-quote-007",
+   "hist-quote-012",
+   "hard-quote-004"
+  ],
+  "open": true,
+  "hook_voice": "Quotes round. No options. Keep score.",
+  "speed": 1.1,
+  "predicted": [
+   61.8,
+   44.1,
+   32.4,
+   25.2,
+   13.9
+  ],
+  "mode_label": "open answer"
+ },
+ {
+  "name": "the-year-is",
+  "title": "The Year Is…",
+  "theme": "navy",
+  "voice": "af_heart",
+  "qids": [
+   "hist-year-001",
+   "hist-year-007",
+   "hard-year-009",
+   "hist-year-009",
+   "hard-year-002"
+  ],
+  "open": true,
+  "hook_voice": "Dates round. Closest year wins.",
+  "speed": 1.1,
+  "predicted": [
+   46.2,
+   39.0,
+   31.2,
+   24.3,
+   12.0
+  ],
+  "mode_label": "open answer"
+ },
+ {
+  "name": "world-tour",
+  "title": "The World Tour",
+  "theme": "green",
+  "voice": "bm_fable",
+  "qids": [
+   "hard-classic-006",
+   "geo-silhouette-012",
+   "hard-higher-008",
+   "hard-pins-006",
+   "hard-river-006"
+  ],
+  "open": false,
+  "hook_voice": "Geography night. Keep score.",
+  "speed": 1.1,
+  "predicted": [
+   62.9,
+   51.3,
+   39.0,
+   28.6,
+   18.1
+  ],
+  "mode_label": "three options"
+ },
+ {
+  "name": "history-night",
+  "title": "History Night",
+  "theme": "paper",
+  "voice": "af_bella",
+  "qids": [
+   "hist-quote-007",
+   "hard-classic-016",
+   "hard-image-003",
+   "hard-timeline-005",
+   "hard-year-006"
+  ],
+  "open": false,
+  "hook_voice": "History night. Keep score.",
+  "speed": 1.1,
+  "predicted": [
+   69.3,
+   53.3,
+   39.3,
+   30.8,
+   21.7
+  ],
+  "mode_label": "three options"
+ },
+ {
+  "name": "grand-final",
+  "title": "The Grand Final",
+  "theme": "night",
+  "voice": "bm_george",
+  "qids": [
+   "hist-classic-005",
+   "geo-pins-007",
+   "hard-river-002",
+   "hard-quote-006",
+   "hard-zoom-003"
+  ],
+  "open": false,
+  "hook_voice": "Grand final. Keep score.",
+  "speed": 1.1,
+  "predicted": [
+   67.2,
+   52.5,
+   39.2,
+   27.3,
+   17.8
+  ],
+  "mode_label": "three options"
+ }
+]

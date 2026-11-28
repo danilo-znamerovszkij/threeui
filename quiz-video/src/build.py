@@ -81,14 +81,39 @@ def speakable(s):
     return s
 
 
+CUR = {'lang': 'en', 'i18n': None}
+# spoken-only fixes found with the multilingual Whisper audit (on-screen text unchanged)
+PRON_LANG = {'fr': {'Qui suis-je ?': 'Devinez qui je suis.', 'Qui suis-je?': 'Devinez qui je suis.', 'qui suis-je': 'qui je suis', 'Tesla': 'Tessla'}}
+PIN_WORD = {'en': 'Pin', 'es': 'Pin', 'fr': 'Point'}
+_piper = {}
+
+
+def piper_tts(text, model, speaker, speed):
+    import io, wave
+    from piper import PiperVoice, SynthesisConfig
+    if model not in _piper:
+        _piper[model] = PiperVoice.load(os.path.join(MODELS, 'piper', model + '.onnx'))
+    buf = io.BytesIO()
+    with wave.open(buf, 'wb') as w:
+        _piper[model].synthesize_wav(text, w, syn_config=SynthesisConfig(speaker_id=speaker, length_scale=1.0 / speed))
+    buf.seek(0)
+    return sf.read(buf, dtype='float32')
+
+
 def tts(text, voice, speed=1.0):
-    text = speakable(text)
+    text = speakable(text) if CUR['lang'] == 'en' else text
+    for k, v in PRON_LANG.get(CUR['lang'], {}).items():
+        text = text.replace(k, v)
     os.makedirs(CACHE, exist_ok=True)
     key = hashlib.sha1(f'{voice}|{speed}|{text}'.encode()).hexdigest()[:16]
     p = os.path.join(CACHE, key + '.wav')
     if not os.path.exists(p):
-        lang = 'en-gb' if voice[0] == 'b' else 'en-us'
-        a, sr = kokoro().create(text, voice=voice, speed=speed, lang=lang)
+        if voice.startswith('piper:'):
+            _, model, *spk = voice.split(':')
+            a, sr = piper_tts(text, model, int(spk[0]) if spk else None, speed)
+        else:
+            lang = {'es': 'es', 'fr': 'fr-fr'}.get(CUR['lang']) or ('en-gb' if voice[0] == 'b' else 'en-us')
+            a, sr = kokoro().create(text, voice=voice, speed=speed, lang=lang)
         a = np.asarray(a, dtype=np.float32)
         # trim silence
         idx = np.where(np.abs(a) > 0.01)[0]
@@ -122,7 +147,18 @@ def h(s):
     return int(hashlib.md5(s.encode()).hexdigest(), 16)
 
 
+def loc(path, default):
+    d = CUR['i18n']
+    for k in path.split('.'):
+        if not isinstance(d, dict) or k not in d:
+            return default
+        d = d[k]
+    return d
+
+
 def answer_spoken(q):
+    if q.get('answer_spoken'):
+        return q['answer_spoken']
     a = q['options'][q['answer']]
     if q['format'] == 'pins':
         return f'{a}, {q["visual"]["target"]}'
@@ -134,8 +170,18 @@ def answer_spoken(q):
 def prep_question(q):
     q = json.loads(json.dumps(q))
     v = q.setdefault('visual', {})
+    q['answer_en'] = q['options'][q['answer']]
+    tr = loc('questions.' + q['id'], None) if CUR['i18n'] else None
+    if tr:
+        for k in ('prompt', 'voice', 'fact', 'fact_voice', 'answer_spoken'):
+            if tr.get(k):
+                q[k] = tr[k]
+        if q['format'] != 'pins' and tr.get('options'):
+            q['options'] = tr['options']
+        for k, val in (tr.get('visual_text') or {}).items():
+            v[k] = val
     if q['format'] == 'pins':
-        q['options'] = [f'Pin {o}' for o in q['options']]
+        q['options'] = [f"{PIN_WORD.get(CUR['lang'], 'Pin')} {o}" for o in q['options']]
     if v.get('icon'):
         cps = [f'{ord(c):X}' for c in v['icon'] if ord(c) not in (0xFE0F, 0x200D)]
         v['iconFile'] = '-'.join(cps)
@@ -146,12 +192,15 @@ def prep_question(q):
 def _build_episode(cfg):
     """cfg: name, questions[list], theme, voice, speed, mode ('short'|'long'), outdir, hook, think(s)"""
     voice, speed, mode = cfg['voice'], cfg.get('speed', 1.05), cfg['mode']
-    think_len = cfg.get('think', 3.0)
+    CUR['lang'] = cfg.get('lang', 'en')
+    CUR['i18n'] = json.load(open(os.path.join(ROOT, 'data', 'i18n', CUR['lang'] + '.json'))) if CUR['lang'] != 'en' else None
+    is_open = cfg.get('open', False)
+    think_len = cfg.get('think', 5.0 if is_open else 3.0)
     segs, vev, fev = [], [], []
     t = 0.0
     qs = [prep_question(q) for q in cfg['questions']]
     rnd = np.random.default_rng(h(cfg['name']) % 2**32)
-    teams = cfg.get('teams') or (list(rnd.choice(TEAMS, 2, replace=False)) if mode == 'long' else [rnd.choice(TEAMS)])
+    teams = loc('teams', None) or cfg.get('teams') or (list(rnd.choice(TEAMS, 2, replace=False)) if mode == 'long' else [rnd.choice(TEAMS)])
     team_scores = {tm: 0 for tm in teams}
     total_pts = 0
 
@@ -164,7 +213,7 @@ def _build_episode(cfg):
             bell_seg = {'kind': 'lastorders', 't0': t, 't1': t + 2.4}
             segs.append(bell_seg)
             fev.append((t + 0.05, 'bell', -3))
-            vb = tts('Last orders! Double points.', voice, speed)
+            vb = tts(loc('voice_lines.last_orders', 'Last orders! Double points.'), voice, speed)
             vev.append((t + 0.55, vb))
             t += max(2.4, 0.55 + dur(vb) + 0.3)
             bell_seg['t1'] = t
@@ -183,7 +232,10 @@ def _build_episode(cfg):
         e1 = think_end + (0.1 if L else 0.12)
         e2 = e1 + (0.45 if L else 0.55)
         rv = e2 + (0.5 if L else 0.6)
-        vr = tts(rnd.choice(REVEAL).format(a=answer_spoken(q)), voice, speed)
+        if is_open:
+            e1 = e2 = think_end + 0.05
+            rv = think_end + 0.3
+        vr = tts(rnd.choice(loc('voice_lines.reveal_templates', REVEAL)).format(a=answer_spoken(q)), voice, speed)
         fact_at = rv + max(0.7, dur(vr) + 0.1)
         vf = tts(q.get('fact_voice') or q['fact'], voice, speed)
         fact_v_at = rv + dur(vr) + 0.2
@@ -200,10 +252,11 @@ def _build_episode(cfg):
                 vf = None
                 end = min(budget, max(rv + 3.0, budget))
             end = max(end, budget)
-        seg = {'kind': 'question', 't0': t0, 't1': t0 + end, 'q': q, 'label': cfg.get('label_fn', lambda q, i: f"{FORMAT_NAME.get(q['format'], 'Round')} · {LABELS[q['difficulty']]}")(q, qi),
+        seg = {'kind': 'question', 't0': t0, 't1': t0 + end, 'q': q, 'open': is_open,
+               'label': loc('ui.format_names.' + q['format'], FORMAT_NAME.get(q['format'], 'Round')) + ' · ' + loc('ui.difficulty_labels.' + str(q['difficulty']), LABELS[q['difficulty']]),
                'marks': {'ask': ask_at, 'opts': opts, 'think': think, 'thinkEnd': think_end, 'elim1': e1, 'elim2': e2,
                          'reveal': rv, 'fact': fact_at},
-               'factLabel': 'Double points' if last else cfg.get('fact_label', 'Last orders fact')}
+               'factLabel': loc('ui.double', 'Double points') if last else loc('ui.worth_knowing', cfg.get('fact_label', 'Worth knowing'))}
         if mode == 'long':
             tm = teams[qi % len(teams)]
             p_right = {1: .95, 2: .85, 3: .6, 4: .45, 5: .3}[q['difficulty']]
@@ -228,10 +281,10 @@ def _build_episode(cfg):
         fev.append((t0 + think - 0.05, 'pour', -6)) if cfg.get('style', 'v2') == 'v1' else None
         for k in range(int(think_len)):
             fev.append((t0 + think + k, 'tick' if k < think_len - 1 else 'tock', -6 if cfg.get('style', 'v2') == 'v1' else -13))
-        fev.append((t0 + e1, 'strike', -3 if cfg.get('style', 'v2') == 'v1' else -11))
-        fev.append((t0 + e1 + 0.05, 'thud', -14 if cfg.get('style', 'v2') == 'v1' else -20))
-        fev.append((t0 + e2, 'strike', -3 if cfg.get('style', 'v2') == 'v1' else -11))
-        fev.append((t0 + e2 + 0.05, 'thud', -14 if cfg.get('style', 'v2') == 'v1' else -20))
+        fev.append((t0 + e1, 'strike', -3 if cfg.get('style', 'v2') == 'v1' else -11)) if not is_open else None
+        fev.append((t0 + e1 + 0.05, 'thud', -14 if cfg.get('style', 'v2') == 'v1' else -20)) if not is_open else None
+        fev.append((t0 + e2, 'strike', -3 if cfg.get('style', 'v2') == 'v1' else -11)) if not is_open else None
+        fev.append((t0 + e2 + 0.05, 'thud', -14 if cfg.get('style', 'v2') == 'v1' else -20)) if not is_open else None
         fev.append((t0 + rv, 'ding', -4 if cfg.get('style', 'v2') == 'v1' else -9))
         fev.append((t0 + rv + 0.08, 'clink', -10)) if cfg.get('style', 'v2') == 'v1' else None
         t = t0 + end
@@ -239,9 +292,9 @@ def _build_episode(cfg):
     if mode == 'long':
         sc = {'kind': 'score', 't0': t, 't1': t + 4.0, 'total': total_pts,
               'teams': [{'name': k, 'score': v} for k, v in sorted(team_scores.items(), key=lambda x: -x[1])],
-              'ranks': [[f'0–{total_pts // 3}', 'Designated driver'], [f'{total_pts // 3 + 1}–{2 * total_pts // 3}', 'Pub regular'],
-                        [f'{2 * total_pts // 3 + 1}–{total_pts}', 'Quizmaster']]}
-        vs = tts('How did your table do? Score in the comments.', voice, speed)
+              'ranks': [[f'0–{total_pts // 3}', loc('ui.ranks', ['Designated driver'] * 3)[0]], [f'{total_pts // 3 + 1}–{2 * total_pts // 3}', loc('ui.ranks', ['', 'Pub regular', ''])[1]],
+                        [f'{2 * total_pts // 3 + 1}–{total_pts}', loc('ui.ranks', ['', '', 'Quizmaster'])[2]]]}
+        vs = tts(loc('voice_lines.score', 'How did your table do? Score in the comments.'), voice, speed)
         vev.append((t + 0.4, vs))
         sc['t1'] = t + max(4.0, 0.3 + dur(vs) + 0.9)
         segs.append(sc)
@@ -258,7 +311,7 @@ def _build_episode(cfg):
             outro['t1'] = outro['t0'] + 1.0
             duration = outro['t1']
 
-    ep = {'name': cfg['name'], 'title': cfg.get('title'), 'theme': cfg['theme'], 'voice': voice, 'mode': mode, 'fps': cfg.get('fps', 30),
+    ep = {'lang': CUR['lang'], 'strings': loc('ui', None), 'name': cfg['name'], 'title': cfg.get('title'), 'theme': cfg['theme'], 'voice': voice, 'mode': mode, 'fps': cfg.get('fps', 30),
           'duration': round(duration, 3), 'seed': cfg['name'], 'segments': segs}
     if cfg.get('hook'):
         ep['hook'] = {'text': cfg['hook'], 't0': 0.2, 't1': min(3.2, segs[0]['t0'] + segs[0].get('marks', {}).get('think', 3))}

@@ -1,0 +1,115 @@
+{
+ "_notes": "Written to the research brief: hook in the first ~80 chars, lowercase, dry tone, no dead slang, one specific comment prompt, 3-5 hashtags (broad + niche + series), answer key in a pinned comment. Score is out of 6 because the last question counts double. Check tag volumes in TikTok search before posting.",
+ "01_shape-shifters": {
+  "caption": "name the country from its shape. no options, no googling\n\nq5 is where it gets personal. drop your score /6 👇",
+  "alt": "5 outlines. if you get the last one you're the person who reads maps for fun",
+  "hashtags": ["#geography", "#countryquiz", "#maptok", "#quiz", "#lastorders"],
+  "pinned": "answers: chile, vietnam, philippines, croatia, sri lanka (double points). 0–2 designated driver · 3–4 pub regular · 5–6 quizmaster",
+  "cover": "name the country. no options."
+ },
+ "02_portrait-gallery": {
+  "caption": "picture round. 5 photos, 3 options each, one of them is a trap\n\nwhat did you put for q2 be honest",
+  "alt": "the apollo 11 one gets everyone",
+  "hashtags": ["#history", "#historytok", "#pubquiz", "#trivia", "#lastorders"],
+  "pinned": "answers: neil armstrong, about average, maya, qianlong emperor, about 19 (double points)",
+  "cover": "picture round"
+ },
+ "03_which-came-first": {
+  "caption": "which came first. 5 rounds. your history teacher is watching\n\nq4 broke the table next to us. score /6?",
+  "alt": "timelines are lying to you, part 1",
+  "hashtags": ["#history", "#historytok", "#whichcamefirst", "#quiz", "#lastorders"],
+  "pinned": "answers: columbus sails, indira gandhi becomes pm, south pole reached, brooklyn bridge, ottoman empire (double points)",
+  "cover": "which came first?"
+ },
+ "04_flag-night": {
+  "caption": "flag round but there are no options. just you and your memory\n\nif you got q4 you have to tell us how 👇",
+  "alt": "5 flags. say it out loud before the timer, no peeking at the comments",
+  "hashtags": ["#flags", "#flagquiz", "#geography", "#vexillology", "#lastorders"],
+  "pinned": "answers: ghana, nepal, iceland, turkmenistan, monaco (double points). monaco vs indonesia is the eternal fight",
+  "cover": "flag round. no options."
+ },
+ "05_three-clues": {
+  "caption": "three clues, one famous person. guess before the timer runs out\n\nwho did you get on clue one? flex in the comments",
+  "alt": "the last one is a pirate and honestly she deserves a movie",
+  "hashtags": ["#history", "#historytok", "#guesswho", "#trivia", "#lastorders"],
+  "pinned": "answers: nikola tesla, peter the great, mary seacole, pocahontas, ching shih (double points)",
+  "cover": "who am i? 3 clues"
+ },
+ "06_who-said-it": {
+  "caption": "who said it. no options, 5 seconds each\n\nthe last one everyone gets wrong (it's not who you think). score /6?",
+  "alt": "famous quotes, wrong people. a thread",
+  "hashtags": ["#quotes", "#history", "#historytok", "#quiz", "#lastorders"],
+  "pinned": "answers: jfk, robert burns, thomas edison, sun tzu, jack swigert said it first, not lovell (double points)",
+  "cover": "who said it?"
+ },
+ "07_the-year-is": {
+  "caption": "guess the year. closest wins, like a real pub quiz tiebreak\n\nhow close did you get on q4? 👀",
+  "alt": "5 dates you definitely learned at school and definitely forgot",
+  "hashtags": ["#history", "#historytok", "#guesstheyear", "#pubquiz", "#lastorders"],
+  "pinned": "answers: 1989, 1947, 1994, 1453, 1971 (double points). within 5 years counts, we're not monsters",
+  "cover": "guess the year"
+ },
+ "08_world-tour": {
+  "caption": "geography night. capitals, maps, one river nobody knows\n\nq4 is the one. what did you pick",
+  "alt": "the capital of turkey is not istanbul and i will keep saying it",
+  "hashtags": ["#geography", "#geographyquiz", "#maptok", "#quiz", "#lastorders"],
+  "pinned": "answers: ankara, mongolia, honshu, pin c (kraków), vistula (double points)",
+  "cover": "geography night"
+ },
+ "09_history-night": {
+  "caption": "history night. 5 questions from 'easy' to 'wait, really?'\n\nthe last answer is genuinely unsettling. score /6?",
+  "alt": "france used the guillotine until when??",
+  "hashtags": ["#history", "#historytok", "#historyfacts", "#pubquiz", "#lastorders"],
+  "pinned": "answers: ronald reagan, alcock and brown, 12 seconds, first tv demo, 1977 (double points)",
+  "cover": "history night"
+ },
+ "10_grand-final": {
+  "caption": "grand final. geography and history, last one's double points\n\nif you get 6/6 you're buying the next round, that's the rule",
+  "alt": "the hardest one we've made. comment your score, no lying",
+  "hashtags": ["#pubquiz", "#trivia", "#generalknowledge", "#geography", "#lastorders"],
+  "pinned": "answers: shogun, pin b (edinburgh), ganges, edward bulwer-lytton, bahrain (double points)",
+  "cover": "grand final"
+ },
+ "04_flag-night-es": {
+  "caption": "ronda de banderas sin opciones. solo tú y tu memoria\n\nsi acertaste la 4 explícanos cómo 👇",
+  "alt": "5 banderas, 5 segundos cada una. dilo en voz alta antes de mirar los comentarios",
+  "hashtags": ["#banderas", "#geografia", "#culturageneral", "#quiz", "#lapenultima"],
+  "pinned": "respuestas: ghana, nepal, islandia, turkmenistán, mónaco (puntos dobles). mónaco vs indonesia, el eterno debate",
+  "cover": "banderas. sin opciones."
+ },
+ "05_three-clues-es": {
+  "caption": "tres pistas, un personaje. adivina antes de que se acabe el tiempo\n\n¿a quién sacaste con la primera pista? presume en comentarios",
+  "alt": "la última es una pirata y merece su propia serie",
+  "hashtags": ["#historia", "#culturageneral", "#quiensoy", "#trivial", "#lapenultima"],
+  "pinned": "respuestas: nikola tesla, pedro el grande, mary seacole, pocahontas, ching shih (puntos dobles)",
+  "cover": "¿quién soy? 3 pistas"
+ },
+ "08_world-tour-es": {
+  "caption": "noche de geografía. capitales, mapas y un río que nadie conoce\n\nla 4 es la clave. ¿cuál pusiste?",
+  "alt": "la capital de turquía no es estambul y lo seguiré diciendo",
+  "hashtags": ["#geografia", "#culturageneral", "#mapas", "#quiz", "#lapenultima"],
+  "pinned": "respuestas: ankara, mongolia, honshu, pin c (cracovia), vístula (puntos dobles)",
+  "cover": "noche de geografía"
+ },
+ "04_flag-night-fr": {
+  "caption": "manche drapeaux, sans choix. juste toi et ta mémoire\n\nsi t'as eu la 4 explique-nous comment 👇",
+  "alt": "5 drapeaux, 5 secondes chacun. dis-le à voix haute avant de lire les commentaires",
+  "hashtags": ["#drapeau", "#géographie", "#culturegénérale", "#quiz", "#dernieretournee"],
+  "pinned": "réponses : ghana, népal, islande, turkménistan, monaco (points doublés). monaco vs indonésie, le débat éternel",
+  "cover": "drapeaux. sans choix."
+ },
+ "05_three-clues-fr": {
+  "caption": "trois indices, un personnage. trouve avant la fin du chrono\n\nt'as trouvé qui dès le premier indice ? frime en commentaire",
+  "alt": "la dernière est une pirate et elle mérite sa série",
+  "hashtags": ["#histoire", "#culturegénérale", "#quisuisje", "#quiz", "#dernieretournee"],
+  "pinned": "réponses : nikola tesla, pierre le grand, mary seacole, pocahontas, ching shih (points doublés)",
+  "cover": "qui suis-je ? 3 indices"
+ },
+ "08_world-tour-fr": {
+  "caption": "soirée géo. capitales, cartes et un fleuve que personne ne connaît\n\nla 4 c'est la vraie. t'as mis quoi ?",
+  "alt": "la capitale de la turquie n'est pas istanbul, je le redirai",
+  "hashtags": ["#géographie", "#culturegénérale", "#cartes", "#quiz", "#dernieretournee"],
+  "pinned": "réponses : ankara, mongolie, honshu, point c (cracovie), vistule (points doublés)",
+  "cover": "soirée géo"
+ }
+}

@@ -1,0 +1,342 @@
+{
+ "episodes": {
+  "three-clues": {
+   "title": "Tres pistas",
+   "hook_voice": "3 pistas. Adivínalo antes de que se acabe el tiempo.",
+   "open": true
+  },
+  "world-tour": {
+   "title": "La vuelta al mundo",
+   "hook_voice": "Noche de geografía. Id apuntando los puntos.",
+   "open": false
+  },
+  "flag-night": {
+   "title": "Noche de banderas",
+   "hook_voice": "Ronda de banderas. Sin opciones. ¡Grítalo!",
+   "open": true
+  }
+ },
+ "questions": {
+  "hard-clues-007": {
+   "format": "clues",
+   "prompt": "¿Quién soy?",
+   "voice": "3 pistas, un genio con mucha chispa. ¿Quién soy?",
+   "options": [
+    "Nikola Tesla",
+    "Guglielmo Marconi",
+    "George Westinghouse"
+   ],
+   "answer_index": 0,
+   "fact": "El tesla, unidad del SI de densidad de flujo magnético, lleva su nombre.",
+   "fact_voice": null,
+   "visual_text": {
+    "clues": [
+     "Trabajé para Thomas Edison",
+     "Defendí la corriente alterna",
+     "Adoraba a las palomas"
+    ]
+   },
+   "answer_spoken": "Nikola Tesla"
+  },
+  "hard-clues-004": {
+   "format": "clues",
+   "prompt": "¿Quién soy?",
+   "voice": "3 pistas, un zar altísimo. ¿Quién soy?",
+   "options": [
+    "Pedro el Grande",
+    "Catalina la Grande",
+    "Iván el Terrible"
+   ],
+   "answer_index": 0,
+   "fact": "Pedro medía unos 2 metros: un gigante en cualquier época.",
+   "fact_voice": null,
+   "visual_text": {
+    "clues": [
+     "Trabajé de incógnito en un astillero holandés",
+     "Puse un impuesto a las barbas",
+     "Fundé una nueva capital a orillas del Nevá"
+    ]
+   },
+   "answer_spoken": "Pedro el Grande"
+  },
+  "hard-clues-002": {
+   "format": "clues",
+   "prompt": "¿Quién soy?",
+   "voice": "3 pistas, una heroína de la guerra de Crimea. ¿Quién soy?",
+   "options": [
+    "Edith Cavell",
+    "Mary Seacole",
+    "Florence Nightingale"
+   ],
+   "answer_index": 1,
+   "fact": "Se pagó el viaje a Crimea después de que el Ministerio de Guerra la rechazara.",
+   "fact_voice": null,
+   "visual_text": {
+    "clues": [
+     "Nací en Jamaica",
+     "Llevé el «British Hotel» en Crimea",
+     "Cuidé a soldados cerca del frente"
+    ]
+   },
+   "answer_spoken": "Mary Seacole"
+  },
+  "hard-clues-003": {
+   "format": "clues",
+   "prompt": "¿Quién soy?",
+   "voice": "3 pistas, una princesa de película. ¿Quién soy?",
+   "options": [
+    "Sacagawea",
+    "La Malinche",
+    "Pocahontas"
+   ],
+   "answer_index": 2,
+   "fact": "Su nombre real era Matoaka; murió en Gravesend en 1617, con unos 21 años.",
+   "fact_voice": null,
+   "visual_text": {
+    "clues": [
+     "Me casé con un cultivador de tabaco inglés",
+     "Visité Londres en 1616",
+     "Estoy enterrada en Gravesend, en Kent"
+    ]
+   },
+   "answer_spoken": "Pocahontas"
+  },
+  "hard-clues-005": {
+   "format": "clues",
+   "prompt": "¿Quién soy?",
+   "voice": "3 pistas, una pirata de las que dan miedo. ¿Quién soy?",
+   "options": [
+    "Grace O'Malley",
+    "Ching Shih",
+    "Anne Bonny"
+   ],
+   "answer_index": 1,
+   "fact": "Ching Shih dirigió la Flota de la Bandera Roja, se retiró amnistiada y murió en 1844.",
+   "fact_voice": null,
+   "visual_text": {
+    "clues": [
+     "Comandé una enorme flota pirata",
+     "Dominé el mar de la China Meridional",
+     "Me retiré rica y con un indulto"
+    ]
+   },
+   "answer_spoken": "Ching Shih"
+  },
+  "hard-classic-006": {
+   "format": "classic",
+   "prompt": "¿Cuál es la capital de Turquía?",
+   "voice": "La capital de Turquía. Y no, no es la famosa.",
+   "options": [
+    "Esmirna",
+    "Estambul",
+    "Ankara"
+   ],
+   "answer_index": 2,
+   "fact": "Atatürk hizo de Ankara la capital en 1923; Estambul sigue siendo la mayor ciudad.",
+   "fact_voice": null,
+   "visual_text": {},
+   "answer_spoken": "Ankara, ni más ni menos"
+  },
+  "geo-silhouette-012": {
+   "format": "silhouette",
+   "prompt": "¿Qué país sin salida al mar es este?",
+   "voice": "Enorme, sin mar y encajonado entre 2 gigantes.",
+   "options": [
+    "Bolivia",
+    "Kazajistán",
+    "Mongolia"
+   ],
+   "answer_index": 2,
+   "fact": "Mongolia es el país soberano con menor densidad de población del mundo.",
+   "fact_voice": null,
+   "visual_text": {},
+   "answer_spoken": "Mongolia"
+  },
+  "hard-higher-008": {
+   "format": "higher",
+   "prompt": "¿Qué isla es la más grande?",
+   "voice": "Las islas principales de 2 países isleños, y Cuba. ¿Cuál es la mayor?",
+   "options": [
+    "Cuba",
+    "Honshu",
+    "Gran Bretaña"
+   ],
+   "answer_index": 1,
+   "fact": "Honshu supera a Gran Bretaña: son la 7.ª y la 9.ª islas más grandes del mundo.",
+   "fact_voice": null,
+   "visual_text": {
+    "unit": "km²"
+   },
+   "answer_spoken": "Honshu, la isla principal de Japón"
+  },
+  "hard-pins-006": {
+   "format": "pins",
+   "prompt": "¿Qué pin es Cracovia?",
+   "voice": "La antigua capital real de Polonia. Encuentra Cracovia.",
+   "options": [
+    "A",
+    "B",
+    "C"
+   ],
+   "answer_index": 2,
+   "fact": "Cracovia fue la capital de Polonia hasta que la corte se mudó a Varsovia, hacia 1596.",
+   "fact_voice": null,
+   "visual_text": {
+    "target": "Cracovia"
+   },
+   "answer_spoken": "El pin C, Cracovia"
+  },
+  "hard-river-006": {
+   "format": "river",
+   "prompt": "¿Qué río europeo es este?",
+   "voice": "Cruza 2 ciudades polacas camino del Báltico. ¿Cuál es?",
+   "options": [
+    "Elba",
+    "Óder",
+    "Vístula"
+   ],
+   "answer_index": 2,
+   "fact": "El Vístula pasa por Cracovia y por Varsovia antes de desembocar en el Báltico.",
+   "fact_voice": null,
+   "visual_text": {},
+   "answer_spoken": "El Vístula"
+  },
+  "hard-flag-009": {
+   "format": "flag",
+   "prompt": "¿De qué país es esta bandera?",
+   "voice": "Rojo, oro, verde y una estrella negra. ¿De quién es?",
+   "options": [
+    "Bolivia",
+    "Camerún",
+    "Ghana"
+   ],
+   "answer_index": 2,
+   "fact": "La estrella negra de Ghana da apodo a su selección de fútbol: las Estrellas Negras.",
+   "fact_voice": null,
+   "visual_text": {},
+   "answer_spoken": "Es la bandera de Ghana"
+  },
+  "geo-flag-005": {
+   "format": "flag",
+   "prompt": "¿De qué país es esta bandera?",
+   "voice": "Ni siquiera es un rectángulo. ¿De quién es?",
+   "options": [
+    "Bután",
+    "Sri Lanka",
+    "Nepal"
+   ],
+   "answer_index": 2,
+   "fact": "La de Nepal es la única bandera nacional que no es rectangular.",
+   "fact_voice": null,
+   "visual_text": {},
+   "answer_spoken": "Es la bandera de Nepal"
+  },
+  "hard-flag-005": {
+   "format": "flag",
+   "prompt": "¿De qué país es esta bandera?",
+   "voice": "Una cruz roja ribeteada de blanco, sobre azul. ¿De quién es?",
+   "options": [
+    "Noruega",
+    "Islandia",
+    "Dinamarca"
+   ],
+   "answer_index": 1,
+   "fact": "La bandera islandesa es la noruega con los colores invertidos: fondo azul y cruz roja.",
+   "fact_voice": null,
+   "visual_text": {},
+   "answer_spoken": "Es la bandera de Islandia"
+  },
+  "geo-flag-013": {
+   "format": "flag",
+   "prompt": "¿De qué país es esta bandera?",
+   "voice": "Verde y con dibujos de alfombra. ¿De quién es?",
+   "options": [
+    "Uzbekistán",
+    "Azerbaiyán",
+    "Turkmenistán"
+   ],
+   "answer_index": 2,
+   "fact": "La bandera de Turkmenistán luce cinco intrincados motivos tradicionales de alfombra.",
+   "fact_voice": null,
+   "visual_text": {},
+   "answer_spoken": "Es la bandera de Turkmenistán"
+  },
+  "hard-flag-001": {
+   "format": "flag",
+   "prompt": "¿De qué país es esta bandera?",
+   "voice": "Rojo sobre blanco. ¿Qué país europeo es?",
+   "options": [
+    "Mónaco",
+    "Polonia",
+    "Austria"
+   ],
+   "answer_index": 0,
+   "fact": "El rojo y el blanco de Mónaco vienen del escudo de armas de la familia Grimaldi.",
+   "fact_voice": null,
+   "visual_text": {},
+   "answer_spoken": "Es la bandera de Mónaco"
+  }
+ },
+ "ui": {
+  "brand": "La Penúltima",
+  "tagline": "Noche de trivial",
+  "number": "N.º {n} / {total}",
+  "left": "Quedan {n}",
+  "worth_knowing": "Para presumir",
+  "double": "Puntos dobles",
+  "final_question": "Última pregunta · puntos dobles",
+  "last_orders_card": "Ahora sí, la última.",
+  "scoreboard": "El marcador",
+  "how_did": "¿Qué tal le ha ido a tu mesa?",
+  "your_table": "Tu mesa",
+  "ranks": [
+   "El que conduce",
+   "Fijo de la barra",
+   "Rey del trivial"
+  ],
+  "open_prompt": "Dilo en voz alta",
+  "answer": "Respuesta",
+  "outro_cap": "Cerramos la barra",
+  "outro_title": "¿La sabías? Cuéntaselo a la mesa.",
+  "outro_sub": "la barra está en los comentarios",
+  "format_names": {
+   "silhouette": "Ronda de siluetas",
+   "zoom": "Ronda de zoom",
+   "pins": "Ronda de mapas",
+   "borders": "Ronda de vecinos",
+   "flag": "Ronda de banderas",
+   "river": "Ronda de ríos",
+   "classic": "Cultura general",
+   "higher": "¿Más o menos?",
+   "image": "Ronda de imágenes",
+   "timeline": "Ronda cronológica",
+   "year": "¿En qué año?",
+   "clues": "Tres pistas",
+   "quote": "¿Quién lo dijo?"
+  },
+  "difficulty_labels": {
+   "1": "Fácil",
+   "2": "Calentando",
+   "3": "Se complica",
+   "4": "Difícil",
+   "5": "Diabólica"
+  }
+ },
+ "voice_lines": {
+  "reveal_templates": [
+   "Es {a}.",
+   "La respuesta: {a}.",
+   "{a}, por supuesto.",
+   "Respuesta correcta: {a}.",
+   "Pues sí: {a}."
+  ],
+  "last_orders": "¡Última ronda! Puntos dobles.",
+  "score": "¿Qué tal le ha ido a tu mesa? Deja tu puntuación en los comentarios.",
+  "open_go": "5 segundos. Dilo en voz alta.",
+  "pins_answer": "El pin {letter}, {target}"
+ },
+ "teams": [
+  "Quizás, Quizás, Quizás",
+  "Sabios de Barra"
+ ]
+}

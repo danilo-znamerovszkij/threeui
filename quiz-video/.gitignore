@@ -3,3 +3,5 @@ out/
 assets/_test/
 __pycache__/
 gallery/media/
+export/media/
+export/thumb.jpg

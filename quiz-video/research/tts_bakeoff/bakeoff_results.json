@@ -1,0 +1,58 @@
+{
+ "en|kokoro|bm_george": {
+  "word_recall": 1.0,
+  "sec_per_word": 0.381
+ },
+ "en|kokoro|bm_fable": {
+  "word_recall": 0.962,
+  "sec_per_word": 0.396
+ },
+ "en|kokoro|af_heart": {
+  "word_recall": 0.981,
+  "sec_per_word": 0.33
+ },
+ "en|kokoro|af_bella": {
+  "word_recall": 0.981,
+  "sec_per_word": 0.338
+ },
+ "en|piper|en_GB-alan-medium": {
+  "word_recall": 0.962,
+  "sec_per_word": 0.416
+ },
+ "en|piper|en_GB-northern_english_male-medium": {
+  "word_recall": 0.962,
+  "sec_per_word": 0.379
+ },
+ "es|kokoro|ef_dora": {
+  "word_recall": 0.967,
+  "sec_per_word": 0.321
+ },
+ "es|kokoro|em_alex": {
+  "word_recall": 0.967,
+  "sec_per_word": 0.33
+ },
+ "es|kokoro|em_santa": {
+  "word_recall": 0.917,
+  "sec_per_word": 0.329
+ },
+ "es|piper|es_ES-davefx-medium": {
+  "word_recall": 0.95,
+  "sec_per_word": 0.386
+ },
+ "es|piper|es_ES-sharvard-medium": {
+  "word_recall": 0.967,
+  "sec_per_word": 0.329
+ },
+ "fr|kokoro|ff_siwis": {
+  "word_recall": 0.9,
+  "sec_per_word": 0.312
+ },
+ "fr|piper|fr_FR-siwis-medium": {
+  "word_recall": 0.867,
+  "sec_per_word": 0.366
+ },
+ "fr|piper|fr_FR-tom-medium": {
+  "word_recall": 0.817,
+  "sec_per_word": 0.417
+ }
+}
