@@ -1,4 +1,546 @@
 {
+ "finals2": [
+  {
+   "id": "finals_v2-01_shape-shifters",
+   "label": "01",
+   "src": "media/finals_v2/01_shape-shifters.mp4",
+   "poster": "media/finals_v2/01_shape-shifters.jpg",
+   "theme": "night",
+   "voice": "af_heart",
+   "duration": 59,
+   "format": "mixed",
+   "questions": [
+    {
+     "prompt": "Whose S-shaped outline is this?",
+     "answer": "Vietnam",
+     "difficulty": 3,
+     "id": "geo-silhouette-011",
+     "format": "silhouette",
+     "pred": 62.7
+    },
+    {
+     "prompt": "Name this landlocked country",
+     "answer": "Mongolia",
+     "difficulty": 3,
+     "id": "geo-silhouette-012",
+     "format": "silhouette",
+     "pred": 51.3
+    },
+    {
+     "prompt": "Which country is this?",
+     "answer": "Iran",
+     "difficulty": 3,
+     "id": "hard-silhouette-010",
+     "format": "silhouette",
+     "pred": 38.7
+    },
+    {
+     "prompt": "Which country is this?",
+     "answer": "Paraguay",
+     "difficulty": 5,
+     "id": "geo-silhouette-025",
+     "format": "silhouette",
+     "pred": 20.7
+    },
+    {
+     "prompt": "Which \"-stan\" is this?",
+     "answer": "Kyrgyzstan",
+     "difficulty": 5,
+     "id": "geo-silhouette-021",
+     "format": "silhouette",
+     "pred": 14.2
+    }
+   ],
+   "hook": null,
+   "title": "Shape Shifters"
+  },
+  {
+   "id": "finals_v2-02_portrait-gallery",
+   "label": "02",
+   "src": "media/finals_v2/02_portrait-gallery.mp4",
+   "poster": "media/finals_v2/02_portrait-gallery.jpg",
+   "theme": "paper",
+   "voice": "bf_emma",
+   "duration": 61,
+   "format": "mixed",
+   "questions": [
+    {
+     "prompt": "Who took this photo?",
+     "answer": "Neil Armstrong",
+     "difficulty": 4,
+     "id": "hard-image-004",
+     "format": "image",
+     "pred": 57.8
+    },
+    {
+     "prompt": "How tall was he for his era?",
+     "answer": "About average",
+     "difficulty": 4,
+     "id": "hard-image-002",
+     "format": "image",
+     "pred": 50.4
+    },
+    {
+     "prompt": "Which civilisation built this?",
+     "answer": "Maya",
+     "difficulty": 3,
+     "id": "hist-image-022",
+     "format": "image",
+     "pred": 39.9
+    },
+    {
+     "prompt": "Who is this emperor?",
+     "answer": "Qianlong Emperor",
+     "difficulty": 5,
+     "id": "hist-image-011",
+     "format": "image",
+     "pred": 27.6
+    },
+    {
+     "prompt": "About how old was he when he died?",
+     "answer": "About 19",
+     "difficulty": 3,
+     "id": "hard-image-007",
+     "format": "image",
+     "pred": 21.5
+    }
+   ],
+   "hook": null,
+   "title": "The Portrait Gallery"
+  },
+  {
+   "id": "finals_v2-03_which-came-first",
+   "label": "03",
+   "src": "media/finals_v2/03_which-came-first.mp4",
+   "poster": "media/finals_v2/03_which-came-first.jpg",
+   "theme": "navy",
+   "voice": "bm_george",
+   "duration": 59,
+   "format": "mixed",
+   "questions": [
+    {
+     "prompt": "Which came FIRST?",
+     "answer": "Columbus sails",
+     "difficulty": 1,
+     "id": "hist-timeline-013",
+     "format": "timeline",
+     "pred": 60.3
+    },
+    {
+     "prompt": "Which came FIRST?",
+     "answer": "Indira Gandhi PM",
+     "difficulty": 3,
+     "id": "hard-timeline-004",
+     "format": "timeline",
+     "pred": 42.0
+    },
+    {
+     "prompt": "Which came FIRST?",
+     "answer": "South Pole reached",
+     "difficulty": 2,
+     "id": "hist-timeline-015",
+     "format": "timeline",
+     "pred": 40.2
+    },
+    {
+     "prompt": "Which came FIRST?",
+     "answer": "Brooklyn Bridge",
+     "difficulty": 4,
+     "id": "hard-timeline-001",
+     "format": "timeline",
+     "pred": 30.3
+    },
+    {
+     "prompt": "Which came FIRST?",
+     "answer": "Ottoman Empire",
+     "difficulty": 4,
+     "id": "hard-timeline-007",
+     "format": "timeline",
+     "pred": 24.7
+    }
+   ],
+   "hook": null,
+   "title": "Which Came First?"
+  },
+  {
+   "id": "finals_v2-04_flag-night",
+   "label": "04",
+   "src": "media/finals_v2/04_flag-night.mp4",
+   "poster": "media/finals_v2/04_flag-night.jpg",
+   "theme": "green",
+   "voice": "af_heart",
+   "duration": 59,
+   "format": "mixed",
+   "questions": [
+    {
+     "prompt": "Whose flag is this?",
+     "answer": "Ghana",
+     "difficulty": 3,
+     "id": "hard-flag-009",
+     "format": "flag",
+     "pred": 69.7
+    },
+    {
+     "prompt": "Whose flag is this?",
+     "answer": "Turkmenistan",
+     "difficulty": 5,
+     "id": "geo-flag-013",
+     "format": "flag",
+     "pred": 50.7
+    },
+    {
+     "prompt": "Whose flag is this?",
+     "answer": "Ecuador",
+     "difficulty": 4,
+     "id": "hard-flag-007",
+     "format": "flag",
+     "pred": 40.1
+    },
+    {
+     "prompt": "Whose flag is this?",
+     "answer": "Mali",
+     "difficulty": 5,
+     "id": "hard-flag-004",
+     "format": "flag",
+     "pred": 36.1
+    },
+    {
+     "prompt": "Whose flag is this?",
+     "answer": "Honduras",
+     "difficulty": 4,
+     "id": "hard-flag-008",
+     "format": "flag",
+     "pred": 35.9
+    }
+   ],
+   "hook": null,
+   "title": "Flag Night"
+  },
+  {
+   "id": "finals_v2-05_three-clues",
+   "label": "05",
+   "src": "media/finals_v2/05_three-clues.mp4",
+   "poster": "media/finals_v2/05_three-clues.jpg",
+   "theme": "paper",
+   "voice": "am_michael",
+   "duration": 60,
+   "format": "mixed",
+   "questions": [
+    {
+     "prompt": "Who am I?",
+     "answer": "Peter the Great",
+     "difficulty": 3,
+     "id": "hard-clues-004",
+     "format": "clues",
+     "pred": 67.7
+    },
+    {
+     "prompt": "Who am I?",
+     "answer": "Mary Seacole",
+     "difficulty": 3,
+     "id": "hard-clues-002",
+     "format": "clues",
+     "pred": 52.3
+    },
+    {
+     "prompt": "Who am I?",
+     "answer": "Ibn Battuta",
+     "difficulty": 3,
+     "id": "hist-clues-006",
+     "format": "clues",
+     "pred": 44.4
+    },
+    {
+     "prompt": "Who am I?",
+     "answer": "Ching Shih",
+     "difficulty": 5,
+     "id": "hard-clues-005",
+     "format": "clues",
+     "pred": 41.3
+    },
+    {
+     "prompt": "Who am I?",
+     "answer": "Zheng He",
+     "difficulty": 5,
+     "id": "hist-clues-013",
+     "format": "clues",
+     "pred": 38.1
+    }
+   ],
+   "hook": null,
+   "title": "Three Clues"
+  },
+  {
+   "id": "finals_v2-06_who-said-it",
+   "label": "06",
+   "src": "media/finals_v2/06_who-said-it.mp4",
+   "poster": "media/finals_v2/06_who-said-it.jpg",
+   "theme": "night",
+   "voice": "bf_emma",
+   "duration": 61,
+   "format": "mixed",
+   "questions": [
+    {
+     "prompt": "Who said it?",
+     "answer": "Ronald Reagan",
+     "difficulty": 3,
+     "id": "hist-quote-007",
+     "format": "quote",
+     "pred": 69.3
+    },
+    {
+     "prompt": "Who wrote it?",
+     "answer": "Sun Tzu",
+     "difficulty": 4,
+     "id": "hist-quote-012",
+     "format": "quote",
+     "pred": 50.1
+    },
+    {
+     "prompt": "Who said it FIRST?",
+     "answer": "Jack Swigert",
+     "difficulty": 5,
+     "id": "hard-quote-004",
+     "format": "quote",
+     "pred": 42.6
+    },
+    {
+     "prompt": "Who wrote it?",
+     "answer": "E. Bulwer-Lytton",
+     "difficulty": 5,
+     "id": "hard-quote-006",
+     "format": "quote",
+     "pred": 27.3
+    },
+    {
+     "prompt": "Who wrote it?",
+     "answer": "Luo Guanzhong",
+     "difficulty": 5,
+     "id": "hist-quote-015",
+     "format": "quote",
+     "pred": 22.4
+    }
+   ],
+   "hook": null,
+   "title": "Who Said It?"
+  },
+  {
+   "id": "finals_v2-07_the-year-is",
+   "label": "07",
+   "src": "media/finals_v2/07_the-year-is.mp4",
+   "poster": "media/finals_v2/07_the-year-is.jpg",
+   "theme": "navy",
+   "voice": "bm_george",
+   "duration": 58,
+   "format": "mixed",
+   "questions": [
+    {
+     "prompt": "When did the Berlin Wall fall?",
+     "answer": "1989",
+     "difficulty": 1,
+     "id": "hist-year-001",
+     "format": "year",
+     "pred": 64.1
+    },
+    {
+     "prompt": "When did the Channel Tunnel open?",
+     "answer": "1994",
+     "difficulty": 3,
+     "id": "hard-year-009",
+     "format": "year",
+     "pred": 54.1
+    },
+    {
+     "prompt": "When did Britain go decimal?",
+     "answer": "1971",
+     "difficulty": 3,
+     "id": "hard-year-002",
+     "format": "year",
+     "pred": 41.3
+    },
+    {
+     "prompt": "When was the Ottoman sultanate abolished?",
+     "answer": "1922",
+     "difficulty": 4,
+     "id": "hard-year-004",
+     "format": "year",
+     "pred": 27.3
+    },
+    {
+     "prompt": "When did France last use the guillotine?",
+     "answer": "1977",
+     "difficulty": 5,
+     "id": "hard-year-006",
+     "format": "year",
+     "pred": 21.7
+    }
+   ],
+   "hook": null,
+   "title": "The Year Is…"
+  },
+  {
+   "id": "finals_v2-08_world-tour",
+   "label": "08",
+   "src": "media/finals_v2/08_world-tour.mp4",
+   "poster": "media/finals_v2/08_world-tour.jpg",
+   "theme": "green",
+   "voice": "bf_emma",
+   "duration": 60,
+   "format": "mixed",
+   "questions": [
+    {
+     "prompt": "Whose flag is this?",
+     "answer": "Nepal",
+     "difficulty": 2,
+     "id": "geo-flag-005",
+     "format": "flag",
+     "pred": 63.3
+    },
+    {
+     "prompt": "Where do Panama hats come from?",
+     "answer": "Ecuador",
+     "difficulty": 5,
+     "id": "hard-classic-010",
+     "format": "classic",
+     "pred": 52.2
+    },
+    {
+     "prompt": "Which island is biggest?",
+     "answer": "Honshu",
+     "difficulty": 4,
+     "id": "hard-higher-008",
+     "format": "higher",
+     "pred": 39.0
+    },
+    {
+     "prompt": "Which pin is Kraków?",
+     "answer": "Pin C",
+     "difficulty": 3,
+     "id": "hard-pins-006",
+     "format": "pins",
+     "pred": 28.6
+    },
+    {
+     "prompt": "Name this European river",
+     "answer": "Vistula",
+     "difficulty": 4,
+     "id": "hard-river-006",
+     "format": "river",
+     "pred": 18.1
+    }
+   ],
+   "hook": null,
+   "title": "The World Tour"
+  },
+  {
+   "id": "finals_v2-09_history-night",
+   "label": "09",
+   "src": "media/finals_v2/09_history-night.mp4",
+   "poster": "media/finals_v2/09_history-night.jpg",
+   "theme": "paper",
+   "voice": "af_heart",
+   "duration": 62,
+   "format": "mixed",
+   "questions": [
+    {
+     "prompt": "What was Japan's military ruler called?",
+     "answer": "Shogun",
+     "difficulty": 2,
+     "id": "hist-classic-005",
+     "format": "classic",
+     "pred": 67.2
+    },
+    {
+     "prompt": "Who am I?",
+     "answer": "Pocahontas",
+     "difficulty": 3,
+     "id": "hard-clues-003",
+     "format": "clues",
+     "pred": 49.9
+    },
+    {
+     "prompt": "How long did this first flight last?",
+     "answer": "12 seconds",
+     "difficulty": 3,
+     "id": "hard-image-003",
+     "format": "image",
+     "pred": 39.3
+    },
+    {
+     "prompt": "Which came FIRST?",
+     "answer": "First TV demo",
+     "difficulty": 4,
+     "id": "hard-timeline-005",
+     "format": "timeline",
+     "pred": 30.8
+    },
+    {
+     "prompt": "When did Swiss women get the national vote?",
+     "answer": "1971",
+     "difficulty": 5,
+     "id": "hard-year-007",
+     "format": "year",
+     "pred": 24.5
+    }
+   ],
+   "hook": null,
+   "title": "History Night"
+  },
+  {
+   "id": "finals_v2-10_grand-final",
+   "label": "10",
+   "src": "media/finals_v2/10_grand-final.mp4",
+   "poster": "media/finals_v2/10_grand-final.jpg",
+   "theme": "night",
+   "voice": "bm_george",
+   "duration": 57,
+   "format": "mixed",
+   "questions": [
+    {
+     "prompt": "Who am I?",
+     "answer": "T. Roosevelt",
+     "difficulty": 3,
+     "id": "hard-clues-008",
+     "format": "clues",
+     "pred": 69.5
+    },
+    {
+     "prompt": "Longest mountain range on land?",
+     "answer": "Andes",
+     "difficulty": 3,
+     "id": "hard-classic-007",
+     "format": "classic",
+     "pred": 51.8
+    },
+    {
+     "prompt": "Name this river",
+     "answer": "Ganges",
+     "difficulty": 3,
+     "id": "hard-river-002",
+     "format": "river",
+     "pred": 39.2
+    },
+    {
+     "prompt": "Which country is biggest?",
+     "answer": "Italy",
+     "difficulty": 4,
+     "id": "hard-higher-004",
+     "format": "higher",
+     "pred": 28.5
+    },
+    {
+     "prompt": "Which pin is Yamoussoukro?",
+     "answer": "Pin A",
+     "difficulty": 5,
+     "id": "geo-pins-015",
+     "format": "pins",
+     "pred": 15.2
+    }
+   ],
+   "hook": null,
+   "title": "The Grand Final"
+  }
+ ],
  "finals": [
   {
    "id": "finals-01_shape-shifters",
@@ -15,35 +557,40 @@
      "answer": "Italy",
      "difficulty": 1,
      "id": "geo-silhouette-001",
-     "format": "silhouette"
+     "format": "silhouette",
+     "pred": 77.5
     },
     {
      "prompt": "Name this Nordic outline",
      "answer": "Norway",
      "difficulty": 2,
      "id": "geo-silhouette-007",
-     "format": "silhouette"
+     "format": "silhouette",
+     "pred": 57.3
     },
     {
      "prompt": "Whose S-shaped outline is this?",
      "answer": "Vietnam",
      "difficulty": 3,
      "id": "geo-silhouette-011",
-     "format": "silhouette"
+     "format": "silhouette",
+     "pred": 62.7
     },
     {
      "prompt": "Which country is this?",
      "answer": "Laos",
      "difficulty": 4,
      "id": "geo-silhouette-017",
-     "format": "silhouette"
+     "format": "silhouette",
+     "pred": 34.4
     },
     {
      "prompt": "Which \"-stan\" is this?",
      "answer": "Kyrgyzstan",
      "difficulty": 5,
      "id": "geo-silhouette-021",
-     "format": "silhouette"
+     "format": "silhouette",
+     "pred": 14.2
     }
    ],
    "hook": null,
@@ -64,35 +611,40 @@
      "answer": "Henry VIII",
      "difficulty": 1,
      "id": "hist-image-009",
-     "format": "image"
+     "format": "image",
+     "pred": 52.8
     },
     {
      "prompt": "Who is this?",
      "answer": "Marie Curie",
      "difficulty": 2,
      "id": "hist-image-012",
-     "format": "image"
+     "format": "image",
+     "pred": 40.5
     },
     {
      "prompt": "Who is this?",
      "answer": "Frederick Douglass",
      "difficulty": 3,
      "id": "hist-image-024",
-     "format": "image"
+     "format": "image",
+     "pred": 46.0
     },
     {
      "prompt": "Who is this golden king?",
      "answer": "Mansa Musa",
      "difficulty": 4,
      "id": "hist-image-006",
-     "format": "image"
+     "format": "image",
+     "pred": 40.8
     },
     {
      "prompt": "Who is this?",
      "answer": "T. Louverture",
      "difficulty": 5,
      "id": "hist-image-013",
-     "format": "image"
+     "format": "image",
+     "pred": 19.2
     }
    ],
    "hook": null,
@@ -113,35 +665,40 @@
      "answer": "Columbus sails",
      "difficulty": 1,
      "id": "hist-timeline-013",
-     "format": "timeline"
+     "format": "timeline",
+     "pred": 60.3
     },
     {
      "prompt": "Which came FIRST?",
      "answer": "Oxford University",
      "difficulty": 2,
      "id": "hist-timeline-001",
-     "format": "timeline"
+     "format": "timeline",
+     "pred": 40.3
     },
     {
      "prompt": "Which came FIRST?",
      "answer": "Great Pyramid",
      "difficulty": 3,
      "id": "hist-timeline-002",
-     "format": "timeline"
+     "format": "timeline",
+     "pred": 38.2
     },
     {
      "prompt": "Which came FIRST?",
      "answer": "Harvard founded",
      "difficulty": 4,
      "id": "hist-timeline-004",
-     "format": "timeline"
+     "format": "timeline",
+     "pred": 32.6
     },
     {
      "prompt": "Which came FIRST?",
      "answer": "Al-Qarawiyyin",
      "difficulty": 5,
      "id": "hist-timeline-007",
-     "format": "timeline"
+     "format": "timeline",
+     "pred": 35.6
     }
    ],
    "hook": null,
@@ -162,35 +719,40 @@
      "answer": "Japan",
      "difficulty": 1,
      "id": "geo-flag-001",
-     "format": "flag"
+     "format": "flag",
+     "pred": 80.8
     },
     {
      "prompt": "Whose flag is this?",
      "answer": "Nepal",
      "difficulty": 2,
      "id": "geo-flag-005",
-     "format": "flag"
+     "format": "flag",
+     "pred": 63.3
     },
     {
      "prompt": "Whose flag is this?",
      "answer": "Ivory Coast",
      "difficulty": 3,
      "id": "geo-flag-007",
-     "format": "flag"
+     "format": "flag",
+     "pred": 43.6
     },
     {
      "prompt": "Whose flag is this?",
      "answer": "Chad",
      "difficulty": 4,
      "id": "geo-flag-010",
-     "format": "flag"
+     "format": "flag",
+     "pred": 50.7
     },
     {
      "prompt": "Whose flag is this?",
      "answer": "Turkmenistan",
      "difficulty": 5,
      "id": "geo-flag-013",
-     "format": "flag"
+     "format": "flag",
+     "pred": 50.7
     }
    ],
    "hook": null,
@@ -211,35 +773,40 @@
      "answer": "Pin A",
      "difficulty": 1,
      "id": "geo-pins-001",
-     "format": "pins"
+     "format": "pins",
+     "pred": 56.2
     },
     {
      "prompt": "Which pin is Rio de Janeiro?",
      "answer": "Pin C",
      "difficulty": 2,
      "id": "geo-pins-004",
-     "format": "pins"
+     "format": "pins",
+     "pred": 28.3
     },
     {
      "prompt": "Which pin is Edinburgh?",
      "answer": "Pin B",
      "difficulty": 3,
      "id": "geo-pins-007",
-     "format": "pins"
+     "format": "pins",
+     "pred": 52.5
     },
     {
      "prompt": "Which pin is Astana?",
      "answer": "Pin B",
      "difficulty": 4,
      "id": "geo-pins-010",
-     "format": "pins"
+     "format": "pins",
+     "pred": 27.9
     },
     {
      "prompt": "Which pin is Sucre?",
      "answer": "Pin C",
      "difficulty": 5,
      "id": "geo-pins-013",
-     "format": "pins"
+     "format": "pins",
+     "pred": 13.1
     }
    ],
    "hook": null,
@@ -260,35 +827,40 @@
      "answer": "1989",
      "difficulty": 1,
      "id": "hist-year-001",
-     "format": "year"
+     "format": "year",
+     "pred": 64.1
     },
     {
      "prompt": "When did New Zealand give women the vote?",
      "answer": "1893",
      "difficulty": 2,
      "id": "hist-year-005",
-     "format": "year"
+     "format": "year",
+     "pred": 44.4
     },
     {
      "prompt": "When was Magna Carta sealed?",
      "answer": "1215",
      "difficulty": 3,
      "id": "hist-year-008",
-     "format": "year"
+     "format": "year",
+     "pred": 45.9
     },
     {
      "prompt": "When did Perry's 'black ships' reach Japan?",
      "answer": "1853",
      "difficulty": 4,
      "id": "hist-year-012",
-     "format": "year"
+     "format": "year",
+     "pred": 45.3
     },
     {
      "prompt": "When did Haiti declare independence?",
      "answer": "1804",
      "difficulty": 5,
      "id": "hist-year-014",
-     "format": "year"
+     "format": "year",
+     "pred": 41.5
     }
    ],
    "hook": null,
@@ -309,35 +881,40 @@
      "answer": "Julius Caesar",
      "difficulty": 1,
      "id": "hist-quote-001",
-     "format": "quote"
+     "format": "quote",
+     "pred": 71.5
     },
     {
      "prompt": "Who said it?",
      "answer": "F. D. Roosevelt",
      "difficulty": 2,
      "id": "hist-quote-005",
-     "format": "quote"
+     "format": "quote",
+     "pred": 68.9
     },
     {
      "prompt": "Who said it?",
      "answer": "Ronald Reagan",
      "difficulty": 3,
      "id": "hist-quote-007",
-     "format": "quote"
+     "format": "quote",
+     "pred": 69.3
     },
     {
      "prompt": "Who wrote it?",
      "answer": "Sun Tzu",
      "difficulty": 4,
      "id": "hist-quote-012",
-     "format": "quote"
+     "format": "quote",
+     "pred": 50.1
     },
     {
      "prompt": "Who wrote it?",
      "answer": "St Augustine",
      "difficulty": 5,
      "id": "hist-quote-014",
-     "format": "quote"
+     "format": "quote",
+     "pred": 34.1
     }
    ],
    "hook": null,
@@ -358,35 +935,40 @@
      "answer": "Cleopatra",
      "difficulty": 1,
      "id": "hist-clues-001",
-     "format": "clues"
+     "format": "clues",
+     "pred": 70.1
     },
     {
      "prompt": "Who am I?",
      "answer": "Mahatma Gandhi",
      "difficulty": 2,
      "id": "hist-clues-003",
-     "format": "clues"
+     "format": "clues",
+     "pred": 75.9
     },
     {
      "prompt": "Who am I?",
      "answer": "Ibn Battuta",
      "difficulty": 3,
      "id": "hist-clues-006",
-     "format": "clues"
+     "format": "clues",
+     "pred": 44.4
     },
     {
      "prompt": "Who am I?",
      "answer": "Hatshepsut",
      "difficulty": 4,
      "id": "hist-clues-009",
-     "format": "clues"
+     "format": "clues",
+     "pred": 42.8
     },
     {
      "prompt": "Who am I?",
      "answer": "Zheng He",
      "difficulty": 5,
      "id": "hist-clues-013",
-     "format": "clues"
+     "format": "clues",
+     "pred": 38.1
     }
    ],
    "hook": null,
@@ -407,35 +989,40 @@
      "answer": "Canada",
      "difficulty": 1,
      "id": "geo-flag-002",
-     "format": "flag"
+     "format": "flag",
+     "pred": 86.0
     },
     {
      "prompt": "Which island country is this?",
      "answer": "Madagascar",
      "difficulty": 2,
      "id": "geo-silhouette-008",
-     "format": "silhouette"
+     "format": "silhouette",
+     "pred": 50.9
     },
     {
      "prompt": "Name this river",
      "answer": "Mekong",
      "difficulty": 3,
      "id": "geo-river-005",
-     "format": "river"
+     "format": "river",
+     "pred": 49.3
     },
     {
      "prompt": "Which country borders all three?",
      "answer": "Hungary",
      "difficulty": 4,
      "id": "geo-borders-007",
-     "format": "borders"
+     "format": "borders",
+     "pred": 31.2
     },
     {
      "prompt": "Which microstate is this?",
      "answer": "San Marino",
      "difficulty": 5,
      "id": "geo-zoom-009",
-     "format": "zoom"
+     "format": "zoom",
+     "pred": 34.0
     }
    ],
    "hook": null,
@@ -456,35 +1043,40 @@
      "answer": "Canberra",
      "difficulty": 1,
      "id": "geo-classic-001",
-     "format": "classic"
+     "format": "classic",
+     "pred": 53.0
     },
     {
      "prompt": "Which came FIRST?",
      "answer": "South Pole reached",
      "difficulty": 2,
      "id": "hist-timeline-015",
-     "format": "timeline"
+     "format": "timeline",
+     "pred": 40.2
     },
     {
      "prompt": "Which pin is Hanoi?",
      "answer": "Pin B",
      "difficulty": 3,
      "id": "geo-pins-009",
-     "format": "pins"
+     "format": "pins",
+     "pred": 42.9
     },
     {
      "prompt": "Which empire built this?",
      "answer": "Byzantine",
      "difficulty": 4,
      "id": "hist-image-025",
-     "format": "image"
+     "format": "image",
+     "pred": 41.0
     },
     {
      "prompt": "Which African country is this?",
      "answer": "Eswatini",
      "difficulty": 5,
      "id": "geo-zoom-010",
-     "format": "zoom"
+     "format": "zoom",
+     "pred": 21.9
     }
    ],
    "hook": null,
@@ -547,7 +1139,8 @@
      "answer": "Pin C",
      "difficulty": 4,
      "id": "geo-pins-011",
-     "format": "pins"
+     "format": "pins",
+     "pred": 30.7
     }
    ],
    "hook": "Your nan would know this"
@@ -667,7 +1260,8 @@
      "answer": "Simón Bolívar",
      "difficulty": 3,
      "id": "hist-image-006",
-     "format": "image"
+     "format": "image",
+     "pred": 40.8
     }
    ],
    "hook": "Only regulars get this one"
@@ -747,7 +1341,8 @@
      "answer": "Shogun",
      "difficulty": 2,
      "id": "hist-classic-005",
-     "format": "classic"
+     "format": "classic",
+     "pred": 67.2
     }
    ],
    "hook": "Bet the table next to you gets this"
@@ -867,7 +1462,8 @@
      "answer": "Switzerland",
      "difficulty": 2,
      "id": "geo-flag-004",
-     "format": "flag"
+     "format": "flag",
+     "pred": 76.1
     }
    ],
    "hook": "Your nan would know this"
@@ -907,7 +1503,8 @@
      "answer": "Colombia",
      "difficulty": 4,
      "id": "geo-classic-012",
-     "format": "classic"
+     "format": "classic",
+     "pred": 38.7
     }
    ],
    "hook": "Bet the table next to you gets this"
@@ -1187,7 +1784,8 @@
      "answer": "Russia",
      "difficulty": 2,
      "id": "geo-classic-006",
-     "format": "classic"
+     "format": "classic",
+     "pred": 59.1
     }
    ],
    "hook": "Your nan would know this"
@@ -1267,7 +1865,8 @@
      "answer": "1453",
      "difficulty": 3,
      "id": "hist-year-009",
-     "format": "year"
+     "format": "year",
+     "pred": 49.5
     }
    ],
    "hook": "Easy… or is it?"
@@ -1327,7 +1926,8 @@
      "answer": "René Descartes",
      "difficulty": 2,
      "id": "hist-quote-006",
-     "format": "quote"
+     "format": "quote",
+     "pred": 62.6
     }
    ],
    "hook": "Three seconds. No Googling."
@@ -1367,7 +1967,8 @@
      "answer": "Brunei",
      "difficulty": 4,
      "id": "geo-zoom-008",
-     "format": "zoom"
+     "format": "zoom",
+     "pred": 30.4
     }
    ],
    "hook": "Pub quiz, round one"
@@ -1407,7 +2008,8 @@
      "answer": "Laos",
      "difficulty": 3,
      "id": "geo-borders-005",
-     "format": "borders"
+     "format": "borders",
+     "pred": 33.2
     }
    ],
    "hook": "Get it before the pint fills"

@@ -4,9 +4,17 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 G = os.path.join(ROOT, 'gallery')
 
 
+SCORES = {}
+_sp = os.path.join(ROOT, 'research', 'bank_scores.json')
+if os.path.exists(_sp):
+    SCORES = json.load(open(_sp))['items']
+
+
 def q_info(q):
-    return {'prompt': q['prompt'], 'answer': q['options'][q['answer']], 'difficulty': q['difficulty'], 'id': q['id'],
-            'format': q['format']}
+    d = {'prompt': q['prompt'], 'answer': q['options'][q['answer']], 'difficulty': q['difficulty'], 'id': q['id'], 'format': q['format']}
+    if q['id'] in SCORES:
+        d['pred'] = SCORES[q['id']]['pred_human_pct']
+    return d
 
 
 def collect(kind):
@@ -29,7 +37,7 @@ def collect(kind):
                 'poster': f'media/{kind}/{name}.jpg', 'theme': ep['theme'], 'voice': ep['voice'],
                 'duration': round(ep['duration']), 'format': qs[0]['format'] if len(fmts) == 1 else 'mixed',
                 'questions': [q_info(q) for q in qs], 'hook': (ep.get('hook') or {}).get('text')}
-        if kind == 'finals':
+        if kind.startswith('finals'):
             item['title'] = ep.get('title') or name.split('_', 1)[1].replace('-', ' ').title()
             item['format'] = 'mixed'
         items.append(item)
@@ -37,6 +45,6 @@ def collect(kind):
 
 
 if __name__ == '__main__':
-    data = {'finals': collect('finals'), 'drafts': collect('drafts')}
+    data = {'finals2': collect('finals_v2'), 'finals': collect('finals'), 'drafts': collect('drafts')}
     json.dump(data, open(os.path.join(G, 'videos.json'), 'w'), indent=1, ensure_ascii=False)
-    print(len(data['finals']), 'finals', len(data['drafts']), 'drafts')
+    print({k: len(v) for k, v in data.items()})

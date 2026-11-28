@@ -61,7 +61,14 @@ ROMAN = {'I': 'the First', 'II': 'the Second', 'III': 'the Third', 'IV': 'the Fo
          'VII': 'the Seventh', 'VIII': 'the Eighth', 'XIV': 'the Fourteenth', 'XVI': 'the Sixteenth'}
 
 
+SPOKEN = {'T. Roosevelt': 'Theodore Roosevelt', 'F. D. Roosevelt': 'Franklin D. Roosevelt', 'Indira Gandhi PM': 'Indira Gandhi',
+          'Bldg': 'Building', 'Eq. Guinea': 'Equatorial Guinea', 'J.-J. Rousseau': 'Jean-Jacques Rousseau', 'E. Bulwer-Lytton': 'Edward Bulwer-Lytton',
+          '1.69m': 'one point six nine metres', '5ft 7in': 'five foot seven'}
+
+
 def speakable(s):
+    for k, v in SPOKEN.items():
+        s = s.replace(k, v)
     s = re.sub(r"\b([A-Z][a-z]+) (I{1,3}|IV|VI{0,3}|XIV|XVI)\b", lambda m: m.group(1) + ' ' + ROMAN.get(m.group(2), m.group(2)), s)
     for k, v in PRONOUNCE.items():
         s = re.sub(r'\b' + k + r'\b', v, s)
@@ -215,18 +222,18 @@ def _build_episode(cfg):
         if vf is not None:
             vev.append((t0 + fact_v_at, vf))
         # sfx
-        fev.append((t0 + 0.0, 'whoosh', -8 if qi else -14))
+        fev.append((t0 + 0.0, 'whoosh', -16 if qi else -22)) if cfg.get('style', 'v2') == 'v1' or qi else None
         for i in range(3):
-            fev.append((t0 + opts + i * 0.09, 'pop', -12))
-        fev.append((t0 + think - 0.05, 'pour', -6))
+            fev.append((t0 + opts + i * 0.09, 'pop', -12)) if cfg.get('style', 'v2') == 'v1' else None
+        fev.append((t0 + think - 0.05, 'pour', -6)) if cfg.get('style', 'v2') == 'v1' else None
         for k in range(int(think_len)):
-            fev.append((t0 + think + k, 'tick' if k < think_len - 1 else 'tock', -6))
-        fev.append((t0 + e1, 'strike', -3))
-        fev.append((t0 + e1 + 0.05, 'thud', -14))
-        fev.append((t0 + e2, 'strike', -3))
-        fev.append((t0 + e2 + 0.05, 'thud', -14))
-        fev.append((t0 + rv, 'ding', -4))
-        fev.append((t0 + rv + 0.08, 'clink', -10))
+            fev.append((t0 + think + k, 'tick' if k < think_len - 1 else 'tock', -6 if cfg.get('style', 'v2') == 'v1' else -13))
+        fev.append((t0 + e1, 'strike', -3 if cfg.get('style', 'v2') == 'v1' else -11))
+        fev.append((t0 + e1 + 0.05, 'thud', -14 if cfg.get('style', 'v2') == 'v1' else -20))
+        fev.append((t0 + e2, 'strike', -3 if cfg.get('style', 'v2') == 'v1' else -11))
+        fev.append((t0 + e2 + 0.05, 'thud', -14 if cfg.get('style', 'v2') == 'v1' else -20))
+        fev.append((t0 + rv, 'ding', -4 if cfg.get('style', 'v2') == 'v1' else -9))
+        fev.append((t0 + rv + 0.08, 'clink', -10)) if cfg.get('style', 'v2') == 'v1' else None
         t = t0 + end
 
     if mode == 'long':
@@ -268,7 +275,7 @@ def _build_episode(cfg):
 
 def load_bank():
     qs = []
-    for f in ('questions_geo.json', 'questions_hist.json'):
+    for f in ('questions_geo.json', 'questions_hist.json', 'questions_hard.json'):
         p = os.path.join(ROOT, 'data', f)
         if os.path.exists(p):
             qs += json.load(open(p))

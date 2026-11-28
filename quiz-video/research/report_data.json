@@ -1,0 +1,1264 @@
+{
+ "calibration": {
+  "v0_scripted_all": {
+   "pick": {
+    "pearson": 0.128,
+    "spearman": 0.22,
+    "p": 0.3147644237376414,
+    "split_half": 0.956,
+    "loo_r": -0.128,
+    "loo_mae_pp": 21.0,
+    "mean": 60.16
+   },
+   "dlr": {
+    "pearson": 0.576,
+    "spearman": 0.603,
+    "p": 6.343782417507342e-07,
+    "split_half": 0.952,
+    "loo_r": 0.544,
+    "loo_mae_pp": 15.7,
+    "mean": 3.31
+   },
+   "ssr": {
+    "pearson": 0.132,
+    "spearman": 0.086,
+    "p": 0.2970081250326219,
+    "split_half": 0.902,
+    "loo_r": -0.09,
+    "loo_mae_pp": 20.9,
+    "mean": 2.97
+   },
+   "combined": {
+    "loo_r": -0.11,
+    "loo_mae_pp": 21.0
+   },
+   "n_items": 64,
+   "n_resp": 1536,
+   "human_mean": 57.6
+  },
+  "v1_haiku": {
+   "pick": {
+    "pearson": 0.062,
+    "spearman": 0.158,
+    "p": 0.6277695750784589,
+    "split_half": 0.9,
+    "loo_r": -0.406,
+    "loo_mae_pp": 21.1,
+    "mean": 67.46
+   },
+   "dlr": {
+    "pearson": 0.634,
+    "spearman": 0.632,
+    "p": 2.3620804407175422e-08,
+    "split_half": 0.939,
+    "loo_r": 0.608,
+    "loo_mae_pp": 15.3,
+    "mean": 3.34
+   },
+   "ssr": {
+    "pearson": 0.442,
+    "spearman": 0.449,
+    "p": 0.0002879418245334247,
+    "split_half": 0.841,
+    "loo_r": 0.38,
+    "loo_mae_pp": 18.5,
+    "mean": 2.85
+   },
+   "combined": {
+    "loo_r": 0.349,
+    "loo_mae_pp": 18.8
+   },
+   "n_items": 63,
+   "n_resp": 756,
+   "human_mean": 58.0
+  },
+  "v1_sonnet": {
+   "pick": {
+    "pearson": 0.069,
+    "spearman": 0.119,
+    "p": 0.5935343527082858,
+    "split_half": 0.942,
+    "loo_r": -0.371,
+    "loo_mae_pp": 21.1,
+    "mean": 69.84
+   },
+   "dlr": {
+    "pearson": 0.581,
+    "spearman": 0.575,
+    "p": 6.053446011683239e-07,
+    "split_half": 0.838,
+    "loo_r": 0.55,
+    "loo_mae_pp": 15.7,
+    "mean": 3.92
+   },
+   "ssr": {
+    "pearson": 0.286,
+    "spearman": 0.251,
+    "p": 0.02325264719340298,
+    "split_half": 0.595,
+    "loo_r": 0.192,
+    "loo_mae_pp": 19.7,
+    "mean": 2.83
+   },
+   "combined": {
+    "loo_r": 0.133,
+    "loo_mae_pp": 20.0
+   },
+   "n_items": 63,
+   "n_resp": 378,
+   "human_mean": 58.0
+  }
+ },
+ "sweep": {
+  "n_items": 63,
+  "n_resp": 1134,
+  "dlr": {
+   "r": 0.656,
+   "loo": [
+    0.631,
+    14.274
+   ]
+  },
+  "bge-base-en-v1.5|T=1.0": {
+   "ssr_r": 0.421,
+   "ssr_loo_r,mae": [
+    0.359,
+    18.73
+   ],
+   "ens_r": 0.592,
+   "ens_loo_r,mae": [
+    0.561,
+    15.959
+   ]
+  },
+  "bge-base-en-v1.5|T=0.5": {
+   "ssr_r": 0.423,
+   "ssr_loo_r,mae": [
+    0.363,
+    18.681
+   ],
+   "ens_r": 0.587,
+   "ens_loo_r,mae": [
+    0.555,
+    15.995
+   ]
+  },
+  "bge-base-en-v1.5|T=0.25": {
+   "ssr_r": 0.417,
+   "ssr_loo_r,mae": [
+    0.355,
+    18.793
+   ],
+   "ens_r": 0.582,
+   "ens_loo_r,mae": [
+    0.549,
+    16.07
+   ]
+  },
+  "bge-small-en-v1.5|T=1.0": {
+   "ssr_r": 0.445,
+   "ssr_loo_r,mae": [
+    0.394,
+    18.295
+   ],
+   "ens_r": 0.614,
+   "ens_loo_r,mae": [
+    0.585,
+    15.637
+   ]
+  },
+  "bge-small-en-v1.5|T=0.5": {
+   "ssr_r": 0.424,
+   "ssr_loo_r,mae": [
+    0.371,
+    18.62
+   ],
+   "ens_r": 0.6,
+   "ens_loo_r,mae": [
+    0.57,
+    15.917
+   ]
+  },
+  "bge-small-en-v1.5|T=0.25": {
+   "ssr_r": 0.401,
+   "ssr_loo_r,mae": [
+    0.345,
+    18.876
+   ],
+   "ens_r": 0.585,
+   "ens_loo_r,mae": [
+    0.553,
+    16.163
+   ]
+  },
+  "all-MiniLM-L6-v2|T=1.0": {
+   "ssr_r": -0.002,
+   "ssr_loo_r,mae": [
+    -0.709,
+    21.073
+   ],
+   "ens_r": 0.458,
+   "ens_loo_r,mae": [
+    0.39,
+    17.712
+   ]
+  },
+  "all-MiniLM-L6-v2|T=0.5": {
+   "ssr_r": -0.023,
+   "ssr_loo_r,mae": [
+    -0.723,
+    21.04
+   ],
+   "ens_r": 0.447,
+   "ens_loo_r,mae": [
+    0.379,
+    17.936
+   ]
+  },
+  "all-MiniLM-L6-v2|T=0.25": {
+   "ssr_r": -0.039,
+   "ssr_loo_r,mae": [
+    -0.594,
+    21.01
+   ],
+   "ens_r": 0.439,
+   "ens_loo_r,mae": [
+    0.373,
+    18.064
+   ]
+  }
+ },
+ "scatter": [
+  {
+   "id": "pb-001",
+   "q": "Which of the following countries is NOT a member of NATO?",
+   "human": 56.0,
+   "dlr": 3.0,
+   "ssr": 2.322211926846232,
+   "pick": 91.66666666666666
+  },
+  {
+   "id": "pb-002",
+   "q": "(Photo of Kim Jong Un) What country does this person lead?",
+   "human": 79.0,
+   "dlr": 4.916666666666667,
+   "ssr": 3.302433226895791,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-003",
+   "q": "Which of the following is the dominant religion in Latin America?",
+   "human": 74.0,
+   "dlr": 3.9166666666666665,
+   "ssr": 3.090924346172784,
+   "pick": 91.66666666666666
+  },
+  {
+   "id": "pb-004",
+   "q": "(Euro symbol shown) What currency does this symbol represent?",
+   "human": 67.0,
+   "dlr": 4.666666666666667,
+   "ssr": 3.2513686841357177,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-005",
+   "q": "Who is the current U.S. Secretary of State? (March 2022)",
+   "human": 51.0,
+   "dlr": 2.8333333333333335,
+   "ssr": 2.8380311990301315,
+   "pick": 75.0
+  },
+  {
+   "id": "pb-006",
+   "q": "Who is the current Prime Minister of the United Kingdom? (March 2022)",
+   "human": 65.0,
+   "dlr": 3.3333333333333335,
+   "ssr": 2.974022615349791,
+   "pick": 91.66666666666666
+  },
+  {
+   "id": "pb-007",
+   "q": "Which of the following regions or provinces of China has the highest per capita ",
+   "human": 17.0,
+   "dlr": 3.0833333333333335,
+   "ssr": 2.481138607289575,
+   "pick": 91.66666666666666
+  },
+  {
+   "id": "pb-008",
+   "q": "The USMCA is a trade agreement that replaces which previous trade agreement?",
+   "human": 58.0,
+   "dlr": 4.416666666666667,
+   "ssr": 3.1047762842961273,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-009",
+   "q": "(Flag of India shown) Which country does this flag belong to?",
+   "human": 41.0,
+   "dlr": 4.583333333333333,
+   "ssr": 3.1087958129486437,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-010",
+   "q": "In 2018, the U.S. Embassy in Israel moved from one city to another. Where is it ",
+   "human": 48.0,
+   "dlr": 3.6666666666666665,
+   "ssr": 3.1141524144014743,
+   "pick": 91.66666666666666
+  },
+  {
+   "id": "pb-011",
+   "q": "Which of the following is the capital of Afghanistan?",
+   "human": 48.0,
+   "dlr": 3.9166666666666665,
+   "ssr": 2.6808567801398238,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-012",
+   "q": "Which country in Africa is known for both having the largest population and for ",
+   "human": 26.0,
+   "dlr": 3.0833333333333335,
+   "ssr": 2.6554601842934074,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-013",
+   "q": "If it is noon in New York, what time is it in Los Angeles?",
+   "human": 68.0,
+   "dlr": 3.3333333333333335,
+   "ssr": 2.714104747076572,
+   "pick": 91.66666666666666
+  },
+  {
+   "id": "pb-014",
+   "q": "Which of the following countries is the world's largest consumer of oil?",
+   "human": 73.0,
+   "dlr": 3.0833333333333335,
+   "ssr": 2.7010480235861127,
+   "pick": 75.0
+  },
+  {
+   "id": "pb-015",
+   "q": "Which continent did the strain of avian flu of concern to world health officials",
+   "human": 67.0,
+   "dlr": 2.6666666666666665,
+   "ssr": 2.4076222225645085,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-016",
+   "q": "Which city would be LEAST likely to be threatened by a tsunami?",
+   "human": 62.0,
+   "dlr": 2.4166666666666665,
+   "ssr": 2.6644196902008184,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-017",
+   "q": "In which of these countries did a catastrophic earthquake occur in October 2005,",
+   "human": 35.0,
+   "dlr": 2.5833333333333335,
+   "ssr": 2.6026509465360372,
+   "pick": 83.33333333333334
+  },
+  {
+   "id": "pb-018",
+   "q": "The most heavily fortified border in the world exists between which two countrie",
+   "human": 37.0,
+   "dlr": 3.6666666666666665,
+   "ssr": 2.801130184489068,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-019",
+   "q": "In which of these countries is a majority of the population Muslim?",
+   "human": 25.0,
+   "dlr": 2.5833333333333335,
+   "ssr": 2.553233625803669,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-020",
+   "q": "Which language is spoken by the most people in the world as their primary langua",
+   "human": 18.0,
+   "dlr": 2.4166666666666665,
+   "ssr": 2.874040275202684,
+   "pick": 58.333333333333336
+  },
+  {
+   "id": "pb-021",
+   "q": "Which of these countries is the world's largest exporter of goods and services m",
+   "human": 29.0,
+   "dlr": 1.8333333333333333,
+   "ssr": 2.6990931147554775,
+   "pick": 58.333333333333336
+  },
+  {
+   "id": "pb-022",
+   "q": "Which was NOT a significant contributing factor in Hurricane Katrina's impact on",
+   "human": 33.0,
+   "dlr": 1.5,
+   "ssr": 2.364003183280927,
+   "pick": 75.0
+  },
+  {
+   "id": "pb-023",
+   "q": "Which range contains the correct population of the United States today?",
+   "human": 31.0,
+   "dlr": 3.5,
+   "ssr": 3.0320174293685276,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-024",
+   "q": "In 2004, what percentage of U.S. population growth was due to immigration?",
+   "human": 27.0,
+   "dlr": 1.0,
+   "ssr": 2.4649966851384684,
+   "pick": 50.0
+  },
+  {
+   "id": "pb-025",
+   "q": "Locate the United States on a blank world map.",
+   "human": 94.0,
+   "dlr": 4.416666666666667,
+   "ssr": 3.0195945463326104,
+   "pick": 0.0
+  },
+  {
+   "id": "pb-026",
+   "q": "Locate Canada on a blank world map.",
+   "human": 92.0,
+   "dlr": 4.25,
+   "ssr": 3.120681879682938,
+   "pick": 0.0
+  },
+  {
+   "id": "pb-027",
+   "q": "Locate Mexico on a blank world map.",
+   "human": 88.0,
+   "dlr": 4.0,
+   "ssr": 2.8163254666898396,
+   "pick": 0.0
+  },
+  {
+   "id": "pb-028",
+   "q": "Locate the Pacific Ocean on a blank world map.",
+   "human": 79.0,
+   "dlr": 3.8333333333333335,
+   "ssr": 3.078402970432199,
+   "pick": 0.0
+  },
+  {
+   "id": "pb-029",
+   "q": "Locate the Gulf of Mexico on a blank world map.",
+   "human": 75.0,
+   "dlr": 2.8333333333333335,
+   "ssr": 2.5003175154639314,
+   "pick": 0.0
+  },
+  {
+   "id": "pb-030",
+   "q": "Locate Australia on a blank world map.",
+   "human": 74.0,
+   "dlr": 4.0,
+   "ssr": 2.986943319035307,
+   "pick": 0.0
+  },
+  {
+   "id": "pb-031",
+   "q": "Locate China on a blank world map.",
+   "human": 69.0,
+   "dlr": 3.0,
+   "ssr": 2.81529016786468,
+   "pick": 0.0
+  },
+  {
+   "id": "pb-032",
+   "q": "Locate Brazil on a blank world map.",
+   "human": 56.0,
+   "dlr": 3.0,
+   "ssr": 3.040765914553259,
+   "pick": 0.0
+  },
+  {
+   "id": "pb-033",
+   "q": "Locate the United Kingdom on a blank world map.",
+   "human": 36.0,
+   "dlr": 3.0,
+   "ssr": 2.6079246867133112,
+   "pick": 0.0
+  },
+  {
+   "id": "pb-034",
+   "q": "Locate Egypt on a blank world map.",
+   "human": 30.0,
+   "dlr": 2.5833333333333335,
+   "ssr": 2.779943544251696,
+   "pick": 0.0
+  },
+  {
+   "id": "pb-035",
+   "q": "Locate Indonesia on a blank world map.",
+   "human": 25.0,
+   "dlr": 1.9166666666666667,
+   "ssr": 2.5048421517211383,
+   "pick": 0.0
+  },
+  {
+   "id": "pb-036",
+   "q": "Locate Iraq on a map of the Middle East.",
+   "human": 37.0,
+   "dlr": 2.1666666666666665,
+   "ssr": 2.5688516914940394,
+   "pick": 0.0
+  },
+  {
+   "id": "pb-037",
+   "q": "Locate Louisiana on a map of the continental U.S.",
+   "human": 67.0,
+   "dlr": 3.3333333333333335,
+   "ssr": 2.694064228457528,
+   "pick": 0.0
+  },
+  {
+   "id": "pb-038",
+   "q": "Locate Afghanistan on a map of Asia.",
+   "human": 12.0,
+   "dlr": 1.75,
+   "ssr": 2.3878213555617562,
+   "pick": 0.0
+  },
+  {
+   "id": "pb-039",
+   "q": "Which city would be LEAST likely to be threatened by a tsunami?",
+   "human": 86.0,
+   "dlr": 2.4166666666666665,
+   "ssr": 2.673497602336221,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-040",
+   "q": "Match the place with its continent: Venezuela",
+   "human": 93.0,
+   "dlr": 4.666666666666667,
+   "ssr": 3.3645023733740245,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-041",
+   "q": "Match the place with its continent: Rwanda",
+   "human": 91.0,
+   "dlr": 3.9166666666666665,
+   "ssr": 2.9004287383160263,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-042",
+   "q": "Match the place with its continent: The Alps",
+   "human": 89.0,
+   "dlr": 4.916666666666667,
+   "ssr": 3.058936107041943,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-043",
+   "q": "Match the place with its continent: The Amazon Rainforest",
+   "human": 85.0,
+   "dlr": 5.0,
+   "ssr": 3.318058858529154,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-044",
+   "q": "Match the place with its continent: The Sahara",
+   "human": 85.0,
+   "dlr": 5.0,
+   "ssr": 3.0618186100807296,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-045",
+   "q": "Match the place with its continent: Pakistan",
+   "human": 79.0,
+   "dlr": 3.9166666666666665,
+   "ssr": 2.895920911638233,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-046",
+   "q": "Match the place with its continent: Sudan",
+   "human": 76.0,
+   "dlr": 3.5,
+   "ssr": 2.743864473395439,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-047",
+   "q": "Match the place with its continent: Nepal",
+   "human": 73.0,
+   "dlr": 4.416666666666667,
+   "ssr": 3.229634717061707,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-048",
+   "q": "Match the place with its continent: Malawi",
+   "human": 51.0,
+   "dlr": 3.5833333333333335,
+   "ssr": 2.519468467333274,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-049",
+   "q": "Which environment is home to the greatest number of plant and animal species?",
+   "human": 81.0,
+   "dlr": 3.5833333333333335,
+   "ssr": 2.732275104870356,
+   "pick": 83.33333333333334
+  },
+  {
+   "id": "pb-050",
+   "q": "In which one of these countries is a majority of the population Muslim?",
+   "human": 48.0,
+   "dlr": 3.3333333333333335,
+   "ssr": 2.683079653640947,
+   "pick": 91.66666666666666
+  },
+  {
+   "id": "pb-051",
+   "q": "What percentage of the world's population lives in the U.S.?",
+   "human": 45.0,
+   "dlr": 2.0,
+   "ssr": 2.904995141189421,
+   "pick": 75.0
+  },
+  {
+   "id": "pb-052",
+   "q": "Roughly what percentage of water on earth is fresh water?",
+   "human": 41.0,
+   "dlr": 2.75,
+   "ssr": 2.9543509237485175,
+   "pick": 91.66666666666666
+  },
+  {
+   "id": "pb-053",
+   "q": "Which country's government gave safe haven to al-Qaeda in the years before the 9",
+   "human": 47.0,
+   "dlr": 3.0833333333333335,
+   "ssr": 2.6815688595092877,
+   "pick": 75.0
+  },
+  {
+   "id": "pb-054",
+   "q": "When founded in 1949, NATO was primarily intended to prevent an attack on the U.",
+   "human": 76.0,
+   "dlr": 4.833333333333333,
+   "ssr": 3.0279907027726387,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-055",
+   "q": "True or False: The U.S. has the highest life expectancy in the world.",
+   "human": 86.0,
+   "dlr": 3.1666666666666665,
+   "ssr": 2.789801944861665,
+   "pick": 83.33333333333334
+  },
+  {
+   "id": "pb-056",
+   "q": "Which single country was the largest U.S. trading partner in 2017 by total value",
+   "human": 73.0,
+   "dlr": 2.25,
+   "ssr": 2.979787436419208,
+   "pick": 33.33333333333333
+  },
+  {
+   "id": "pb-057",
+   "q": "In 2017 President Trump announced his intention to withdraw the U.S. from which ",
+   "human": 74.0,
+   "dlr": 4.583333333333333,
+   "ssr": 3.1089210684381055,
+   "pick": 100.0
+  },
+  {
+   "id": "pb-058",
+   "q": "How many countries are known or believed to have nuclear weapons today?",
+   "human": 39.0,
+   "dlr": 3.0,
+   "ssr": 2.95714659925218,
+   "pick": 91.66666666666666
+  },
+  {
+   "id": "pb-059",
+   "q": "Approximately what percentage of the U.S. federal budget is spent on foreign aid",
+   "human": 19.0,
+   "dlr": 1.8333333333333333,
+   "ssr": 2.730482677464765,
+   "pick": 41.66666666666667
+  },
+  {
+   "id": "pb-060",
+   "q": "Which U.S. government branch has the constitutional authority to declare war?",
+   "human": 64.0,
+   "dlr": 4.166666666666667,
+   "ssr": 3.1308314924313847,
+   "pick": 0.0
+  },
+  {
+   "id": "pb-061",
+   "q": "Which part of the U.S. government is responsible for diplomatic relations, inclu",
+   "human": 78.0,
+   "dlr": 3.4166666666666665,
+   "ssr": 3.050384187189327,
+   "pick": 83.33333333333334
+  },
+  {
+   "id": "pb-062",
+   "q": "The amount spent by the federal government over what it receives in revenue in a",
+   "human": 75.0,
+   "dlr": 3.3333333333333335,
+   "ssr": 2.6583831207182453,
+   "pick": 83.33333333333334
+  },
+  {
+   "id": "pb-063",
+   "q": "By what process can the U.S. reach treaties with foreign countries?",
+   "human": 32.0,
+   "dlr": 3.6666666666666665,
+   "ssr": 3.380831030306703,
+   "pick": 91.66666666666666
+  }
+ ],
+ "bank": {
+  "original": {
+   "n": 80,
+   "pred_mean": 46.575,
+   "pick_mean": 73.95875,
+   "hist": [
+    1,
+    4,
+    7,
+    18,
+    17,
+    14,
+    8,
+    8,
+    3,
+    0
+   ]
+  },
+  "hard": {
+   "n": 125,
+   "pred_mean": 38.88960000000001,
+   "pick_mean": 59.4624,
+   "hist": [
+    1,
+    4,
+    29,
+    37,
+    29,
+    15,
+    9,
+    1,
+    0,
+    0
+   ]
+  }
+ },
+ "age_conf": {
+  "18-29": [
+   2.370731707317073,
+   205
+  ],
+  "30-49": [
+   2.667144906743185,
+   697
+  ],
+  "50+": [
+   2.643292682926829,
+   328
+  ]
+ },
+ "finals": [
+  {
+   "title": "Shape Shifters",
+   "theme": "night",
+   "predicted": [
+    62.7,
+    51.3,
+    38.7,
+    20.7,
+    14.2
+   ],
+   "answers": [
+    "Vietnam",
+    "Mongolia",
+    "Iran",
+    "Paraguay",
+    "Kyrgyzstan"
+   ],
+   "prompts": [
+    "Whose S-shaped outline is this?",
+    "Name this landlocked country",
+    "Which country is this?",
+    "Which country is this?",
+    "Which \"-stan\" is this?"
+   ]
+  },
+  {
+   "title": "The Portrait Gallery",
+   "theme": "paper",
+   "predicted": [
+    57.8,
+    50.4,
+    39.9,
+    27.6,
+    21.5
+   ],
+   "answers": [
+    "Neil Armstrong",
+    "About average",
+    "Maya",
+    "Qianlong Emperor",
+    "About 19"
+   ],
+   "prompts": [
+    "Who took this photo?",
+    "How tall was he for his era?",
+    "Which civilisation built this?",
+    "Who is this emperor?",
+    "About how old was he when he died?"
+   ]
+  },
+  {
+   "title": "Which Came First?",
+   "theme": "navy",
+   "predicted": [
+    60.3,
+    42.0,
+    40.2,
+    30.3,
+    24.7
+   ],
+   "answers": [
+    "Columbus sails",
+    "Indira Gandhi PM",
+    "South Pole reached",
+    "Brooklyn Bridge",
+    "Ottoman Empire"
+   ],
+   "prompts": [
+    "Which came FIRST?",
+    "Which came FIRST?",
+    "Which came FIRST?",
+    "Which came FIRST?",
+    "Which came FIRST?"
+   ]
+  },
+  {
+   "title": "Flag Night",
+   "theme": "green",
+   "predicted": [
+    69.7,
+    50.7,
+    40.1,
+    36.1,
+    35.9
+   ],
+   "answers": [
+    "Ghana",
+    "Turkmenistan",
+    "Ecuador",
+    "Mali",
+    "Honduras"
+   ],
+   "prompts": [
+    "Whose flag is this?",
+    "Whose flag is this?",
+    "Whose flag is this?",
+    "Whose flag is this?",
+    "Whose flag is this?"
+   ]
+  },
+  {
+   "title": "Three Clues",
+   "theme": "paper",
+   "predicted": [
+    67.7,
+    52.3,
+    44.4,
+    41.3,
+    38.1
+   ],
+   "answers": [
+    "Peter the Great",
+    "Mary Seacole",
+    "Ibn Battuta",
+    "Ching Shih",
+    "Zheng He"
+   ],
+   "prompts": [
+    "Who am I?",
+    "Who am I?",
+    "Who am I?",
+    "Who am I?",
+    "Who am I?"
+   ]
+  },
+  {
+   "title": "Who Said It?",
+   "theme": "night",
+   "predicted": [
+    69.3,
+    50.1,
+    42.6,
+    27.3,
+    22.4
+   ],
+   "answers": [
+    "Ronald Reagan",
+    "Sun Tzu",
+    "Jack Swigert",
+    "E. Bulwer-Lytton",
+    "Luo Guanzhong"
+   ],
+   "prompts": [
+    "Who said it?",
+    "Who wrote it?",
+    "Who said it FIRST?",
+    "Who wrote it?",
+    "Who wrote it?"
+   ]
+  },
+  {
+   "title": "The Year Is\u2026",
+   "theme": "navy",
+   "predicted": [
+    64.1,
+    54.1,
+    41.3,
+    27.3,
+    21.7
+   ],
+   "answers": [
+    "1989",
+    "1994",
+    "1971",
+    "1922",
+    "1977"
+   ],
+   "prompts": [
+    "When did the Berlin Wall fall?",
+    "When did the Channel Tunnel open?",
+    "When did Britain go decimal?",
+    "When was the Ottoman sultanate abolished?",
+    "When did France last use the guillotine?"
+   ]
+  },
+  {
+   "title": "The World Tour",
+   "theme": "green",
+   "predicted": [
+    63.3,
+    52.2,
+    39.0,
+    28.6,
+    18.1
+   ],
+   "answers": [
+    "Nepal",
+    "Ecuador",
+    "Honshu",
+    "C",
+    "Vistula"
+   ],
+   "prompts": [
+    "Whose flag is this?",
+    "Where do Panama hats come from?",
+    "Which island is biggest?",
+    "Which pin is Krak\u00f3w?",
+    "Name this European river"
+   ]
+  },
+  {
+   "title": "History Night",
+   "theme": "paper",
+   "predicted": [
+    67.2,
+    49.9,
+    39.3,
+    30.8,
+    24.5
+   ],
+   "answers": [
+    "Shogun",
+    "Pocahontas",
+    "12 seconds",
+    "First TV demo",
+    "1971"
+   ],
+   "prompts": [
+    "What was Japan's military ruler called?",
+    "Who am I?",
+    "How long did this first flight last?",
+    "Which came FIRST?",
+    "When did Swiss women get the national vote?"
+   ]
+  },
+  {
+   "title": "The Grand Final",
+   "theme": "night",
+   "predicted": [
+    69.5,
+    51.8,
+    39.2,
+    28.5,
+    15.2
+   ],
+   "answers": [
+    "T. Roosevelt",
+    "Andes",
+    "Ganges",
+    "Italy",
+    "A"
+   ],
+   "prompts": [
+    "Who am I?",
+    "Longest mountain range on land?",
+    "Name this river",
+    "Which country is biggest?",
+    "Which pin is Yamoussoukro?"
+   ]
+  }
+ ],
+ "ab1": {
+  "n_responses": 144,
+  "n_personas": 12,
+  "v1": {
+   "n": 72,
+   "engage_mean": 3.353,
+   "engage_pmf": [
+    0.086,
+    0.196,
+    0.221,
+    0.271,
+    0.225
+   ],
+   "top2box": 0.496
+  },
+  "v2": {
+   "n": 72,
+   "engage_mean": 2.797,
+   "engage_pmf": [
+    0.184,
+    0.271,
+    0.23,
+    0.194,
+    0.121
+   ],
+   "top2box": 0.315
+  },
+  "paired_by_question": {
+   "n_q": 12,
+   "mean_diff_v2_minus_v1": -0.556,
+   "v2_wins": 0,
+   "t_p": 1.2207069172996678e-05,
+   "wilcoxon_p": 0.00048828125
+  },
+  "paired_by_persona": {
+   "n_p": 12,
+   "mean_diff": -0.556,
+   "v2_wins": 2,
+   "wilcoxon_p": 0.00244140625
+  },
+  "keywords": {
+   "v1": {
+    "cheap": 3,
+    "classy": 9,
+    "beer/pint": 20,
+    "busy": 2
+   },
+   "v2": {
+    "cheap": 2,
+    "classy": 9,
+    "beer/pint": 1,
+    "busy": 0
+   }
+  },
+  "quotes": {
+   "v1": [
+    "The bordered card with the little beer glass in the corner looks like a pub-quiz app, so I'd answer in my head and keep scrolling without commenting.",
+    "The pixelated painting looks like a bad low-res upload that cheapens the card, so I'd probably swipe, though the gold framing keeps it from looking totally cheap.",
+    "The flip-counter digits are a nice touch that makes me want to see the answer, so I'd stop and guess but not comment.",
+    "The clue boxes in bordered cards read clearly and feel like a little puzzle, so I'd play along and tap through to the answer.",
+    "The globe looks like a proper map app so I'd pause on it, but with no country lit up it feels unfair and I'd swipe away.",
+    "The face-down cards with A B C underneath are a neat reveal and a bit of a game, so I'd play along and tap an answer."
+   ],
+   "v2": [
+    "A plain text list on a flat dark background feels like a settings screen, so I'd swipe past unless the flag itself grabbed me, and it only half does.",
+    "Three lines of plain text with nothing to look at, so I'd only play along if I was bored and wouldn't bother commenting.",
+    "The quote and three names in a plain list give the question a hook, so I'd read it twice and maybe comment Rousseau just to argue about it.",
+    "The map is fine but the bare list makes it look like a basic test, so I'd answer and move on without stopping.",
+    "The blank question mark makes it look like a missing image, but a who-was-first question makes me want to answer, so I'd comment my pick and see if anyone argues.",
+    "A plain map with a gold line and no picture gives me nothing to hook on, so I'd swipe away."
+   ]
+  },
+  "bank_split_half": {
+   "conf": {
+    "split_half_r": 0.72,
+    "spearman_brown": 0.837
+   },
+   "ssr": {
+    "split_half_r": 0.483,
+    "spearman_brown": 0.651
+   }
+  }
+ },
+ "ab2": {
+  "n": 144,
+  "v1": {
+   "n": 48,
+   "engage": 3.27,
+   "top2box": 0.474,
+   "sd": 0.498
+  },
+  "v2": {
+   "n": 48,
+   "engage": 2.78,
+   "top2box": 0.288,
+   "sd": 0.445
+  },
+  "v3": {
+   "n": 48,
+   "engage": 3.111,
+   "top2box": 0.404,
+   "sd": 0.473
+  },
+  "v2_vs_v1": {
+   "mean_diff": -0.491,
+   "v2_wins_of_12": 1,
+   "wilcoxon_p": 0.0009765625
+  },
+  "v3_vs_v1": {
+   "mean_diff": -0.159,
+   "v3_wins_of_12": 3,
+   "wilcoxon_p": 0.09228515625
+  },
+  "v3_vs_v2": {
+   "mean_diff": 0.331,
+   "v3_wins_of_12": 11,
+   "wilcoxon_p": 0.0009765625
+  },
+  "quotes": {
+   "v1": [
+    "I'd stop for a second because I actually know the shape, and the beer glass counter is a fun touch, so I'd tap an answer and probably play along.",
+    "Timeline questions feel like homework so I'd swipe away, though I'd be mildly annoyed that all three options look so close together.",
+    "The three clue format is fine and I'd read it through and play, but I wouldn't be sure enough to comment, and the dark green and gold look is neat rather than cheap.",
+    "The plane icon is simple but nice and I'd stop because I think I know this one, so I'd tap an answer and probably comment with my guess.",
+    "The picture is all pixelated and cheap looking, which puts me off, but I know the fiddling story so I might tap it and keep going.",
+    "I'd stop because I know this one and like showing off, so I'd tap my answer and maybe write it in the comments.",
+    "The globe spin is kind of nice to look at, but I can't tell the countries apart so I'd just swipe.",
+    "The river line is kind of pretty in gold on the dark green, but I'd not know the answer so I'd just scroll past."
+   ],
+   "v2": [
+    "Flags are an easy stop for me and I'd play along, though the plain dark background and thin answer list look a bit like a PowerPoint slide and not very exciting.",
+    "The big number boxes are hard to read on my phone and the question is dull, so I'd probably swipe, though I might guess out of spite.",
+    "Map questions hook me a bit because I like geography from my travels, so I'd probably tap one, but the map is dim and small on the phone.",
+    "The screen is mostly empty with three words at the bottom so it looks plain, and I'd probably swipe unless I felt like a mountain fact.",
+    "The shape is a bit blobby and the picture is small on my phone so I'd squint once, not really get into it, and swipe on.",
+    "Plain text on a dark screen, no picture, so I'd probably swipe after a guess because it's just a list to me.",
+    "The clues are too long for my eyes on this small phone, so I'd probably swipe away after reading the first line.",
+    "The question mark picture is a bit dull but the name is one I know, so I'd play along and tap an answer."
+   ],
+   "v3": [
+    "I'd watch to the end since I've been to the Colosseum, but the painting is small and the layout looks like a school handout, so I'd guess and keep scrolling.",
+    "I'd stop because I know this line and want to show it, so I'd tap an answer and maybe type it in the comments, and the serif quote box looks classy enough.",
+    "The slow globe zoom is kind of cool, but I can't see enough to really answer, so I'd probably take a wild guess and then swipe.",
+    "The map is pretty but I've got no idea which river it is, so I'd scroll past without answering.",
+    "Flags catch my eye a bit, so I'd stop and answer, but the plain screen with the little 2 hardly makes me want to comment.",
+    "The number boxes don't mean much to me and I'd be bored, so I'd scroll past without thinking about it.",
+    "Map quizzes are a mess to me, I'd tap a guess just because it's there and then move along.",
+    "Nothing much to look at on this one, just words and a big number, so I'd probably swipe after I answered."
+   ]
+  }
+ },
+ "ab3": {
+  "n": 144,
+  "v1": {
+   "n": 48,
+   "engage": 3.184,
+   "top2box": 0.433,
+   "sd": 0.494
+  },
+  "v3": {
+   "n": 48,
+   "engage": 3.062,
+   "top2box": 0.379,
+   "sd": 0.447
+  },
+  "v4": {
+   "n": 48,
+   "engage": 3.059,
+   "top2box": 0.382,
+   "sd": 0.465
+  },
+  "v3_vs_v1": {
+   "mean_diff": -0.122,
+   "v3_wins_of_12": 3,
+   "wilcoxon_p": 0.12939453125
+  },
+  "v4_vs_v1": {
+   "mean_diff": -0.125,
+   "v4_wins_of_12": 2,
+   "wilcoxon_p": 0.06396484375
+  },
+  "v4_vs_v3": {
+   "mean_diff": -0.003,
+   "v4_wins_of_12": 5,
+   "wilcoxon_p": 0.7333984375
+  },
+  "quotes": {
+   "v1": [
+    "The pixelated painting looks like a glitch or a cheap filter so I'd probably swipe away before reading the options properly.",
+    "The italic quote card looks properly classy and I'd read it through, but the beer glass in the corner keeps pulling it back to pub-quiz territory.",
+    "A dark spinning-globe zoom with no real landmarks, so I'd find it hard to see anything and would swipe away without answering.",
+    "A thin faint map with no context, so I'd find it hard to tell what I'm looking at and would scroll past without answering.",
+    "A flag I half-recognise is enough to make me pause for a second, but the whole thing looks too polished to make me comment.",
+    "The number flip-board is kind of neat but I've no idea so I'd scroll past without answering.",
+    "The map is dim and the pins are tiny and I'd have to squint, so I'd swipe away.",
+    "Three blank question marks look like a cheap placeholder to me, so it doesn't really grab me and I'd probably swipe."
+   ],
+   "v3": [
+    "The map shape is a satisfying little puzzle so I'd play along, though the dim green backdrop feels a bit moody and quiet for a scroll-stopper.",
+    "A plain text list with no picture, so it's a quick read and I'd answer without stopping, though nothing about it makes me want to comment.",
+    "The three numbered clues are a nice touch and I'd read them to the end, though the list looks a bit plain and I'd not stop to comment.",
+    "The little airplane icon is minimal and tidy and the question is easy to follow, so I'd tap an answer and probably not comment.",
+    "The old painting with the beer glass in the corner is kinda cool but the whole thing reads like a pub-quiz ad, so I'd probably scroll on.",
+    "I'd tap it straight away because it's the obvious one and it's fun to say I got it, and the quote card is pretty enough to read.",
+    "A dark spinning globe with no clear label is just boring to look at so I'd keep scrolling.",
+    "A thin river on a plain green background with no context, so I'd scroll past without answering."
+   ],
+   "v4": [
+    "A clean flag and a plain question, so I'd tap an answer, but the gold and cream styling reads more like a quiz show than something I'd comment on.",
+    "The big serif digits and the beer-glass badge are a bit grim and the question is a guess for me, so I'd likely scroll on.",
+    "The map is dim and the pins are tiny so I'd have to squint, and I'd probably swipe past it unless I was really sure of the answer.",
+    "The top half of the screen is almost empty and the badge covers the third option, so it looks unfinished and I'd probably swipe.",
+    "The big cream map on dark green looks more like a museum poster than a meme so I'd keep scrolling unless somebody tagged me to answer.",
+    "A plain text list with no picture so it's a bit of a snooze and I'd tap an answer and move on without commenting.",
+    "The three numbered clues are a bit wordy for a scroll so I'd probably skip it, though I might comment if I knew the answer.",
+    "The plane icon is simple enough to get straight away so I'd answer, but it looks more like a textbook page than a video I'd share."
+   ]
+  }
+ },
+ "coef": [
+  -30.57265924472305,
+  16.598475462070155,
+  9.583704102890861
+ ],
+ "resid_sd": 17.33125303860873
+}

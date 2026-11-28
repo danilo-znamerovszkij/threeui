@@ -1,0 +1,167 @@
+{
+ "task": "ab3_3",
+ "personas": [
+  {
+   "id": "tiktok-10",
+   "bio": "74-year-old woman living in United Kingdom; education: some college / associate degree; works as: retired; plays pub quizzes now and then, listens to podcasts.",
+   "items": [
+    {
+     "item": "v3|hard-silhouette-004",
+     "image": "/home/user/threeui/quiz-video/out/ab3/v3_hard-silhouette-004/still_4.00.jpg"
+    },
+    {
+     "item": "v4|hard-flag-005",
+     "image": "/home/user/threeui/quiz-video/out/ab4/v4_hard-flag-005/still_4.00.jpg"
+    },
+    {
+     "item": "v1|hard-image-009",
+     "image": "/home/user/threeui/quiz-video/out/ab/v1_hard-image-009/still_4.00.jpg"
+    },
+    {
+     "item": "v3|hard-timeline-005",
+     "image": "/home/user/threeui/quiz-video/out/ab3/v3_hard-timeline-005/still_4.00.jpg"
+    },
+    {
+     "item": "v4|hard-year-006",
+     "image": "/home/user/threeui/quiz-video/out/ab4/v4_hard-year-006/still_4.00.jpg"
+    },
+    {
+     "item": "v1|hard-quote-001",
+     "image": "/home/user/threeui/quiz-video/out/ab/v1_hard-quote-001/still_4.00.jpg"
+    },
+    {
+     "item": "v3|hard-clues-006",
+     "image": "/home/user/threeui/quiz-video/out/ab3/v3_hard-clues-006/still_4.00.jpg"
+    },
+    {
+     "item": "v4|hard-pins-007",
+     "image": "/home/user/threeui/quiz-video/out/ab4/v4_hard-pins-007/still_4.00.jpg"
+    },
+    {
+     "item": "v1|hard-zoom-005",
+     "image": "/home/user/threeui/quiz-video/out/ab/v1_hard-zoom-005/still_4.00.jpg"
+    },
+    {
+     "item": "v3|hard-classic-016",
+     "image": "/home/user/threeui/quiz-video/out/ab3/v3_hard-classic-016/still_4.00.jpg"
+    },
+    {
+     "item": "v4|hard-higher-002",
+     "image": "/home/user/threeui/quiz-video/out/ab4/v4_hard-higher-002/still_4.00.jpg"
+    },
+    {
+     "item": "v1|hard-river-004",
+     "image": "/home/user/threeui/quiz-video/out/ab/v1_hard-river-004/still_4.00.jpg"
+    }
+   ]
+  },
+  {
+   "id": "tiktok-11",
+   "bio": "25-year-old woman living in United Kingdom; education: some college / associate degree; works as: call-centre agent; reads the news most days, has never left the country.",
+   "items": [
+    {
+     "item": "v4|hard-silhouette-004",
+     "image": "/home/user/threeui/quiz-video/out/ab4/v4_hard-silhouette-004/still_4.00.jpg"
+    },
+    {
+     "item": "v1|hard-flag-005",
+     "image": "/home/user/threeui/quiz-video/out/ab/v1_hard-flag-005/still_4.00.jpg"
+    },
+    {
+     "item": "v3|hard-image-009",
+     "image": "/home/user/threeui/quiz-video/out/ab3/v3_hard-image-009/still_4.00.jpg"
+    },
+    {
+     "item": "v4|hard-timeline-005",
+     "image": "/home/user/threeui/quiz-video/out/ab4/v4_hard-timeline-005/still_4.00.jpg"
+    },
+    {
+     "item": "v1|hard-year-006",
+     "image": "/home/user/threeui/quiz-video/out/ab/v1_hard-year-006/still_4.00.jpg"
+    },
+    {
+     "item": "v3|hard-quote-001",
+     "image": "/home/user/threeui/quiz-video/out/ab3/v3_hard-quote-001/still_4.00.jpg"
+    },
+    {
+     "item": "v4|hard-clues-006",
+     "image": "/home/user/threeui/quiz-video/out/ab4/v4_hard-clues-006/still_4.00.jpg"
+    },
+    {
+     "item": "v1|hard-pins-007",
+     "image": "/home/user/threeui/quiz-video/out/ab/v1_hard-pins-007/still_4.00.jpg"
+    },
+    {
+     "item": "v3|hard-zoom-005",
+     "image": "/home/user/threeui/quiz-video/out/ab3/v3_hard-zoom-005/still_4.00.jpg"
+    },
+    {
+     "item": "v4|hard-classic-016",
+     "image": "/home/user/threeui/quiz-video/out/ab4/v4_hard-classic-016/still_4.00.jpg"
+    },
+    {
+     "item": "v1|hard-higher-002",
+     "image": "/home/user/threeui/quiz-video/out/ab/v1_hard-higher-002/still_4.00.jpg"
+    },
+    {
+     "item": "v3|hard-river-004",
+     "image": "/home/user/threeui/quiz-video/out/ab3/v3_hard-river-004/still_4.00.jpg"
+    }
+   ]
+  },
+  {
+   "id": "tiktok-12",
+   "bio": "32-year-old man living in United States; education: high school or less; works as: civil servant; loves trivia apps, reads the news most days.",
+   "items": [
+    {
+     "item": "v1|hard-silhouette-004",
+     "image": "/home/user/threeui/quiz-video/out/ab/v1_hard-silhouette-004/still_4.00.jpg"
+    },
+    {
+     "item": "v3|hard-flag-005",
+     "image": "/home/user/threeui/quiz-video/out/ab3/v3_hard-flag-005/still_4.00.jpg"
+    },
+    {
+     "item": "v4|hard-image-009",
+     "image": "/home/user/threeui/quiz-video/out/ab4/v4_hard-image-009/still_4.00.jpg"
+    },
+    {
+     "item": "v1|hard-timeline-005",
+     "image": "/home/user/threeui/quiz-video/out/ab/v1_hard-timeline-005/still_4.00.jpg"
+    },
+    {
+     "item": "v3|hard-year-006",
+     "image": "/home/user/threeui/quiz-video/out/ab3/v3_hard-year-006/still_4.00.jpg"
+    },
+    {
+     "item": "v4|hard-quote-001",
+     "image": "/home/user/threeui/quiz-video/out/ab4/v4_hard-quote-001/still_4.00.jpg"
+    },
+    {
+     "item": "v1|hard-clues-006",
+     "image": "/home/user/threeui/quiz-video/out/ab/v1_hard-clues-006/still_4.00.jpg"
+    },
+    {
+     "item": "v3|hard-pins-007",
+     "image": "/home/user/threeui/quiz-video/out/ab3/v3_hard-pins-007/still_4.00.jpg"
+    },
+    {
+     "item": "v4|hard-zoom-005",
+     "image": "/home/user/threeui/quiz-video/out/ab4/v4_hard-zoom-005/still_4.00.jpg"
+    },
+    {
+     "item": "v1|hard-classic-016",
+     "image": "/home/user/threeui/quiz-video/out/ab/v1_hard-classic-016/still_4.00.jpg"
+    },
+    {
+     "item": "v3|hard-higher-002",
+     "image": "/home/user/threeui/quiz-video/out/ab3/v3_hard-higher-002/still_4.00.jpg"
+    },
+    {
+     "item": "v4|hard-river-004",
+     "image": "/home/user/threeui/quiz-video/out/ab4/v4_hard-river-004/still_4.00.jpg"
+    }
+   ]
+  }
+ ]
+}

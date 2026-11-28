@@ -1,0 +1,68 @@
+{
+ "n": 144,
+ "v1": {
+  "n": 48,
+  "engage": 3.184,
+  "top2box": 0.433,
+  "sd": 0.494
+ },
+ "v3": {
+  "n": 48,
+  "engage": 3.062,
+  "top2box": 0.379,
+  "sd": 0.447
+ },
+ "v4": {
+  "n": 48,
+  "engage": 3.059,
+  "top2box": 0.382,
+  "sd": 0.465
+ },
+ "v3_vs_v1": {
+  "mean_diff": -0.122,
+  "v3_wins_of_12": 3,
+  "wilcoxon_p": 0.12939453125
+ },
+ "v4_vs_v1": {
+  "mean_diff": -0.125,
+  "v4_wins_of_12": 2,
+  "wilcoxon_p": 0.06396484375
+ },
+ "v4_vs_v3": {
+  "mean_diff": -0.003,
+  "v4_wins_of_12": 5,
+  "wilcoxon_p": 0.7333984375
+ },
+ "quotes": {
+  "v1": [
+   "The pixelated painting looks like a glitch or a cheap filter so I'd probably swipe away before reading the options properly.",
+   "The italic quote card looks properly classy and I'd read it through, but the beer glass in the corner keeps pulling it back to pub-quiz territory.",
+   "A dark spinning-globe zoom with no real landmarks, so I'd find it hard to see anything and would swipe away without answering.",
+   "A thin faint map with no context, so I'd find it hard to tell what I'm looking at and would scroll past without answering.",
+   "A flag I half-recognise is enough to make me pause for a second, but the whole thing looks too polished to make me comment.",
+   "The number flip-board is kind of neat but I've no idea so I'd scroll past without answering.",
+   "The map is dim and the pins are tiny and I'd have to squint, so I'd swipe away.",
+   "Three blank question marks look like a cheap placeholder to me, so it doesn't really grab me and I'd probably swipe."
+  ],
+  "v3": [
+   "The map shape is a satisfying little puzzle so I'd play along, though the dim green backdrop feels a bit moody and quiet for a scroll-stopper.",
+   "A plain text list with no picture, so it's a quick read and I'd answer without stopping, though nothing about it makes me want to comment.",
+   "The three numbered clues are a nice touch and I'd read them to the end, though the list looks a bit plain and I'd not stop to comment.",
+   "The little airplane icon is minimal and tidy and the question is easy to follow, so I'd tap an answer and probably not comment.",
+   "The old painting with the beer glass in the corner is kinda cool but the whole thing reads like a pub-quiz ad, so I'd probably scroll on.",
+   "I'd tap it straight away because it's the obvious one and it's fun to say I got it, and the quote card is pretty enough to read.",
+   "A dark spinning globe with no clear label is just boring to look at so I'd keep scrolling.",
+   "A thin river on a plain green background with no context, so I'd scroll past without answering."
+  ],
+  "v4": [
+   "A clean flag and a plain question, so I'd tap an answer, but the gold and cream styling reads more like a quiz show than something I'd comment on.",
+   "The big serif digits and the beer-glass badge are a bit grim and the question is a guess for me, so I'd likely scroll on.",
+   "The map is dim and the pins are tiny so I'd have to squint, and I'd probably swipe past it unless I was really sure of the answer.",
+   "The top half of the screen is almost empty and the badge covers the third option, so it looks unfinished and I'd probably swipe.",
+   "The big cream map on dark green looks more like a museum poster than a meme so I'd keep scrolling unless somebody tagged me to answer.",
+   "A plain text list with no picture so it's a bit of a snooze and I'd tap an answer and move on without commenting.",
+   "The three numbered clues are a bit wordy for a scroll so I'd probably skip it, though I might comment if I knew the answer.",
+   "The plane icon is simple enough to get straight away so I'd answer, but it looks more like a textbook page than a video I'd share."
+  ]
+ }
+}

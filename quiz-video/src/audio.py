@@ -319,3 +319,5 @@ def mix(duration, voice_events, sfx_events, theme='brass', music_gain_db=-25.0, 
     peak = np.max(np.abs(out)) or 1
     out = out / peak * 0.89
     return out.astype(np.float32)
+
+PROGS.update(night=PROGS['chalk'], green=PROGS['brass'], navy=PROGS['ink'])

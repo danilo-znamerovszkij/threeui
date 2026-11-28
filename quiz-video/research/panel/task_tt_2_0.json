@@ -1,0 +1,183 @@
+{
+ "task": "tt_2_0",
+ "personas": [
+  {
+   "id": "tiktok-13",
+   "bio": "40-year-old man living in United States; education: some college / associate degree; works as: plumber; has travelled abroad a lot, into video games."
+  },
+  {
+   "id": "tiktok-14",
+   "bio": "69-year-old man living in United States; education: high school or less; works as: retired; into video games, rarely follows the news."
+  },
+  {
+   "id": "tiktok-15",
+   "bio": "69-year-old man living in United States; education: some college / associate degree; works as: retired; rarely follows the news, has never left the country."
+  }
+ ],
+ "items": [
+  {
+   "item": "geo-silhouette-011",
+   "image": "/home/user/threeui/quiz-video/out/qstills/geo-silhouette-011/still_4.00.jpg"
+  },
+  {
+   "item": "hist-image-024",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hist-image-024/still_4.00.jpg"
+  },
+  {
+   "item": "hist-timeline-002",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hist-timeline-002/still_4.00.jpg"
+  },
+  {
+   "item": "geo-flag-007",
+   "image": "/home/user/threeui/quiz-video/out/qstills/geo-flag-007/still_4.00.jpg"
+  },
+  {
+   "item": "geo-pins-007",
+   "image": "/home/user/threeui/quiz-video/out/qstills/geo-pins-007/still_4.00.jpg"
+  },
+  {
+   "item": "hist-year-008",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hist-year-008/still_4.00.jpg"
+  },
+  {
+   "item": "hist-quote-007",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hist-quote-007/still_4.00.jpg"
+  },
+  {
+   "item": "hist-clues-006",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hist-clues-006/still_4.00.jpg"
+  },
+  {
+   "item": "geo-river-005",
+   "image": "/home/user/threeui/quiz-video/out/qstills/geo-river-005/still_4.00.jpg"
+  },
+  {
+   "item": "geo-pins-009",
+   "image": "/home/user/threeui/quiz-video/out/qstills/geo-pins-009/still_4.00.jpg"
+  },
+  {
+   "item": "hist-image-005",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hist-image-005/still_4.00.jpg"
+  },
+  {
+   "item": "geo-silhouette-019",
+   "image": "/home/user/threeui/quiz-video/out/qstills/geo-silhouette-019/still_4.00.jpg"
+  },
+  {
+   "item": "hist-quote-006",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hist-quote-006/still_4.00.jpg"
+  },
+  {
+   "item": "geo-silhouette-005",
+   "image": "/home/user/threeui/quiz-video/out/qstills/geo-silhouette-005/still_4.00.jpg"
+  },
+  {
+   "item": "hist-image-017",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hist-image-017/still_4.00.jpg"
+  },
+  {
+   "item": "geo-pins-011",
+   "image": "/home/user/threeui/quiz-video/out/qstills/geo-pins-011/still_4.00.jpg"
+  },
+  {
+   "item": "hard-silhouette-003",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-silhouette-003/still_4.00.jpg"
+  },
+  {
+   "item": "hard-silhouette-008",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-silhouette-008/still_4.00.jpg"
+  },
+  {
+   "item": "hard-zoom-003",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-zoom-003/still_4.00.jpg"
+  },
+  {
+   "item": "hard-pins-001",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-pins-001/still_4.00.jpg"
+  },
+  {
+   "item": "hard-pins-006",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-pins-006/still_4.00.jpg"
+  },
+  {
+   "item": "hard-borders-001",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-borders-001/still_4.00.jpg"
+  },
+  {
+   "item": "hard-borders-006",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-borders-006/still_4.00.jpg"
+  },
+  {
+   "item": "hard-flag-003",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-flag-003/still_4.00.jpg"
+  },
+  {
+   "item": "hard-flag-008",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-flag-008/still_4.00.jpg"
+  },
+  {
+   "item": "hard-river-003",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-river-003/still_4.00.jpg"
+  },
+  {
+   "item": "hard-river-008",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-river-008/still_4.00.jpg"
+  },
+  {
+   "item": "hard-classic-005",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-classic-005/still_4.00.jpg"
+  },
+  {
+   "item": "hard-classic-010",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-classic-010/still_4.00.jpg"
+  },
+  {
+   "item": "hard-classic-015",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-classic-015/still_4.00.jpg"
+  },
+  {
+   "item": "hard-higher-003",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-higher-003/still_4.00.jpg"
+  },
+  {
+   "item": "hard-higher-008",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-higher-008/still_4.00.jpg"
+  },
+  {
+   "item": "hard-image-003",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-image-003/still_4.00.jpg"
+  },
+  {
+   "item": "hard-image-008",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-image-008/still_4.00.jpg"
+  },
+  {
+   "item": "hard-timeline-004",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-timeline-004/still_4.00.jpg"
+  },
+  {
+   "item": "hard-timeline-009",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-timeline-009/still_4.00.jpg"
+  },
+  {
+   "item": "hard-year-005",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-year-005/still_4.00.jpg"
+  },
+  {
+   "item": "hard-year-010",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-year-010/still_4.00.jpg"
+  },
+  {
+   "item": "hard-clues-005",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-clues-005/still_4.00.jpg"
+  },
+  {
+   "item": "hard-quote-002",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-quote-002/still_4.00.jpg"
+  },
+  {
+   "item": "hard-quote-007",
+   "image": "/home/user/threeui/quiz-video/out/qstills/hard-quote-007/still_4.00.jpg"
+  }
+ ]
+}

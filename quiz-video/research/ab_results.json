@@ -1,0 +1,83 @@
+{
+ "n_responses": 144,
+ "n_personas": 12,
+ "v1": {
+  "n": 72,
+  "engage_mean": 3.353,
+  "engage_pmf": [
+   0.086,
+   0.196,
+   0.221,
+   0.271,
+   0.225
+  ],
+  "top2box": 0.496
+ },
+ "v2": {
+  "n": 72,
+  "engage_mean": 2.797,
+  "engage_pmf": [
+   0.184,
+   0.271,
+   0.23,
+   0.194,
+   0.121
+  ],
+  "top2box": 0.315
+ },
+ "paired_by_question": {
+  "n_q": 12,
+  "mean_diff_v2_minus_v1": -0.556,
+  "v2_wins": 0,
+  "t_p": 1.2207069172996678e-05,
+  "wilcoxon_p": 0.00048828125
+ },
+ "paired_by_persona": {
+  "n_p": 12,
+  "mean_diff": -0.556,
+  "v2_wins": 2,
+  "wilcoxon_p": 0.00244140625
+ },
+ "keywords": {
+  "v1": {
+   "cheap": 3,
+   "classy": 9,
+   "beer/pint": 20,
+   "busy": 2
+  },
+  "v2": {
+   "cheap": 2,
+   "classy": 9,
+   "beer/pint": 1,
+   "busy": 0
+  }
+ },
+ "quotes": {
+  "v1": [
+   "The bordered card with the little beer glass in the corner looks like a pub-quiz app, so I'd answer in my head and keep scrolling without commenting.",
+   "The pixelated painting looks like a bad low-res upload that cheapens the card, so I'd probably swipe, though the gold framing keeps it from looking totally cheap.",
+   "The flip-counter digits are a nice touch that makes me want to see the answer, so I'd stop and guess but not comment.",
+   "The clue boxes in bordered cards read clearly and feel like a little puzzle, so I'd play along and tap through to the answer.",
+   "The globe looks like a proper map app so I'd pause on it, but with no country lit up it feels unfair and I'd swipe away.",
+   "The face-down cards with A B C underneath are a neat reveal and a bit of a game, so I'd play along and tap an answer."
+  ],
+  "v2": [
+   "A plain text list on a flat dark background feels like a settings screen, so I'd swipe past unless the flag itself grabbed me, and it only half does.",
+   "Three lines of plain text with nothing to look at, so I'd only play along if I was bored and wouldn't bother commenting.",
+   "The quote and three names in a plain list give the question a hook, so I'd read it twice and maybe comment Rousseau just to argue about it.",
+   "The map is fine but the bare list makes it look like a basic test, so I'd answer and move on without stopping.",
+   "The blank question mark makes it look like a missing image, but a who-was-first question makes me want to answer, so I'd comment my pick and see if anyone argues.",
+   "A plain map with a gold line and no picture gives me nothing to hook on, so I'd swipe away."
+  ]
+ },
+ "bank_split_half": {
+  "conf": {
+   "split_half_r": 0.72,
+   "spearman_brown": 0.837
+  },
+  "ssr": {
+   "split_half_r": 0.483,
+   "spearman_brown": 0.651
+  }
+ }
+}

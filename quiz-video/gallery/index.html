@@ -63,12 +63,13 @@ footer{margin-top:48px;padding-top:18px;border-top:1.5px solid var(--line);font-
     <div>
       <div class="eyebrow">Last Orders · quiz night</div>
       <h1>The review <em>reel</em></h1>
-      <p class="lede">Ten 60-second episodes that escalate from easy to fiendish, and the fifty 15-second drafts they were picked from. Rate each one from one to three pints and leave a note. Your ratings are saved for the next round of edits.</p>
+      <p class="lede">Version 2 is the redesigned look with no pint glass. Its questions were picked on a difficulty ladder measured by a synthetic-respondent panel that was calibrated on real survey data, so each one shows the predicted share of people who get it right. Version 1 and the fifty 15-second drafts are kept for comparison. Rate each video from one to three pints and leave a note. <a href="https://claude.ai/artifact/5HmAWxQrukoxew8CuouuNY" target="_blank" rel="noopener">Read the research report</a>.</p>
     </div>
     <div class="tally" id="tally"></div>
   </header>
   <nav class="tabs" role="tablist">
-    <button class="tab" role="tab" id="tab-finals" aria-selected="true" data-tab="finals">60s finals</button>
+    <button class="tab" role="tab" id="tab-finals2" aria-selected="true" data-tab="finals2">60s finals · v2 calibrated</button>
+    <button class="tab" role="tab" id="tab-finals" aria-selected="false" data-tab="finals">60s finals · v1</button>
     <button class="tab" role="tab" id="tab-drafts" aria-selected="false" data-tab="drafts">15s drafts</button>
   </nav>
   <div class="filters" id="filters">
@@ -85,10 +86,10 @@ footer{margin-top:48px;padding-top:18px;border-top:1.5px solid var(--line);font-
 </div>
 
 <script>
-const THEME_COL={brass:'#D2AE5F',ink:'#F2A541',chalk:'#EBCB6B',paper:'#B83A26',neon:'#FF6B93'};
+const THEME_COL={brass:'#D2AE5F',ink:'#F2A541',chalk:'#EBCB6B',paper:'#B83A26',neon:'#FF6B93',night:'#D4A645',green:'#CFAE6A',navy:'#E0A84F'};
 const VOICE_NAME={af_heart:'Heart (US)',af_bella:'Bella (US)',am_michael:'Michael (US)',am_fenrir:'Fenrir (US)',bf_emma:'Emma (UK)',bm_george:'George (UK)',bm_fable:'Fable (UK)',bm_lewis:'Lewis (UK)'};
 const FMT={silhouette:'Silhouette',zoom:'Zoom out',pins:'Map pins',borders:'Neighbours',flag:'Flag',river:'River',classic:'General',higher:'Higher or lower',image:'Picture',timeline:'Timeline',year:'What year?',clues:'Three clues',quote:'Who said it?',mixed:'Mixed'};
-let DATA={drafts:[],finals:[]}, TAB='finals', RATINGS={}, db=null;
+let DATA={drafts:[],finals:[],finals2:[]}, TAB='finals2', RATINGS={}, db=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pintSVG='<svg viewBox="0 0 24 28" aria-hidden="true"><path d="M4 2h16l-1.2 10.5c1 .8 1 3-.2 4L17 26H7L5.4 16.5c-1.2-1-1.2-3.2-.2-4Z" fill="currentColor"/></svg>';
@@ -97,20 +98,19 @@ try{const t=localStorage.getItem('lo-tab');if(t)TAB=t}catch(e){}
 
 async function load(){
   try{DATA=await (await fetch('videos.json')).json()}catch(e){$('#status').textContent='Could not load the video list.';return}
-  if(!DATA.finals.length)TAB='drafts';
-  document.getElementById('tab-finals').textContent=DATA.finals.length?'60s finals':'60s finals (rendering)';
+  DATA.finals2=DATA.finals2||[];if(!DATA[TAB]||!DATA[TAB].length)TAB='finals2';
   fillFilters();render();
   setStatus();
   connectDb();
 }
 function setStatus(){
-  const n=DATA.finals.length+DATA.drafts.length;
+  const n=DATA.finals.length+DATA.drafts.length+DATA.finals2.length;
   $('#status').textContent=db?`${n} videos. Ratings are saved and shared.`:`${n} videos. Ratings stay in this browser only (sign in to claude.ai to save them).`;
   const rated=Object.values(RATINGS).filter(r=>r&&r.stars).length;
-  $('#tally').innerHTML=`<div><b>${DATA.finals.length}</b><span>Finals</span></div><div><b>${DATA.drafts.length}</b><span>Drafts</span></div><div><b>${rated}</b><span>Rated</span></div>`;
+  $('#tally').innerHTML=`<div><b>${DATA.finals2.length+DATA.finals.length}</b><span>Finals</span></div><div><b>${DATA.drafts.length}</b><span>Drafts</span></div><div><b>${rated}</b><span>Rated</span></div>`;
 }
 function fillFilters(){
-  const all=[...DATA.drafts,...DATA.finals];
+  const all=[...DATA.drafts,...DATA.finals,...DATA.finals2];
   const add=(id,vals,lab)=>{const s=$(id);[...new Set(vals)].sort().forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=lab?lab(v):v;s.appendChild(o)})};
   add('#f-theme',all.map(v=>v.theme),v=>v[0].toUpperCase()+v.slice(1));
   add('#f-format',all.map(v=>v.format),v=>FMT[v]||v);
@@ -125,7 +125,7 @@ function card(v){
   <div class="meta">
     <div class="row"><span class="fmt">${esc(FMT[v.format]||v.format)}</span><span class="num">${esc(v.label)}</span></div>
     ${qs.length===1?`<p class="q">${esc(qs[0].prompt)}</p><div class="a">Answer: <b>${esc(qs[0].answer)}</b> · difficulty ${qs[0].difficulty}/5</div>`
-      :`<p class="q">${esc(v.title||'')}</p><ol class="qs">${qs.map(q=>`<li>${esc(q.prompt)} <b style="color:var(--good)">${esc(q.answer)}</b></li>`).join('')}</ol>`}
+      :`<p class="q">${esc(v.title||'')}</p><ol class="qs">${qs.map(q=>`<li>${esc(q.prompt)} <b style="color:var(--good)">${esc(q.answer)}</b>${q.pred!=null?` <span class="num">· ~${Math.round(q.pred)}% get it</span>`:''}</li>`).join('')}</ol>`}
     <div class="chips"><span class="chip th"><i style="background:${THEME_COL[v.theme]||'#999'}"></i>${esc(v.theme)}</span><span class="chip">${esc(VOICE_NAME[v.voice]||v.voice)}</span><span class="chip">${esc(v.duration)}s</span>${v.hook?`<span class="chip">“${esc(v.hook)}”</span>`:''}</div>
     <div class="rate" role="group" aria-label="Rating">${[1,2,3].map(k=>`<button class="pint ${r.stars>=k?'on':''}" data-k="${k}" aria-label="${k} pint${k>1?'s':''}" aria-pressed="${r.stars>=k}">${pintSVG}</button>`).join('')}<small>${r.stars?['','Meh','Good','Make more like this'][r.stars]:'Rate it'}</small></div>
     <textarea id="note-${esc(v.id)}" placeholder="Note for the next edit…">${esc(r.note||'')}</textarea>
@@ -137,7 +137,7 @@ function card(v){
 }
 function render(){
   document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.tab===TAB));
-  const g=$('#grid');g.className='grid'+(TAB==='finals'?' finals':'');g.innerHTML='';
+  const g=$('#grid');g.className='grid'+(TAB!=='drafts'?' finals':'');g.innerHTML='';
   const th=$('#f-theme').value,fm=$('#f-format').value,vo=$('#f-voice').value,ra=$('#f-rating').value;
   const list=DATA[TAB].filter(v=>(!th||v.theme===th)&&(!fm||v.format===fm)&&(!vo||v.voice===vo)&&
     (!ra||(ra==='rated'&&RATINGS[v.id]?.stars)||(ra==='unrated'&&!RATINGS[v.id]?.stars)||(ra==='3'&&RATINGS[v.id]?.stars===3)));
@@ -159,7 +159,7 @@ async function save(id,patch){
   if(db){try{await db.doc('ratings/'+id).set(Object.assign({stars:0,note:''},RATINGS[id],{updatedAt:Date.now()}))}catch(e){$('#status').textContent='Could not save that rating. It is kept in this browser.'}}
 }
 async function connectDb(){
-  try{const l=JSON.parse(localStorage.getItem('lo-ratings')||'{}');RATINGS=Object.assign(l,RATINGS);DATA.finals.concat(DATA.drafts).forEach(v=>refreshCard(v.id))}catch(e){}
+  try{const l=JSON.parse(localStorage.getItem('lo-ratings')||'{}');RATINGS=Object.assign(l,RATINGS);DATA.finals.concat(DATA.drafts,DATA.finals2).forEach(v=>refreshCard(v.id))}catch(e){}
   if(!window.claude||!window.claude.use){setStatus();return}
   try{db=await window.claude.use('db')}catch(e){db=null}
   if(!db){setStatus();return}

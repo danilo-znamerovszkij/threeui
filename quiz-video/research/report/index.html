@@ -1,0 +1,223 @@
+<title>Last Orders Panel Report</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a single-column research memo on quiz-sheet paper; figures break out to a wider measure. */
+:root{
+  --bg:#F6F2EA; --surface:#FBF8F2; --ink:#1A1916; --muted:#6B655C; --hair:rgba(26,25,22,.14);
+  --accent:#A8322A; --series2:#2F6FA8; --grid:rgba(26,25,22,.08);
+  --serif:'Newsreader',Georgia,serif; --sans:'Inter Tight',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#151412;--surface:#1C1B18;--ink:#EDE8DE;--muted:#9C958A;--hair:rgba(237,232,222,.14);--accent:#C98A36;--series2:#5B9BD8;--grid:rgba(237,232,222,.08);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#151412;--surface:#1C1B18;--ink:#EDE8DE;--muted:#9C958A;--hair:rgba(237,232,222,.14);--accent:#C98A36;--series2:#5B9BD8;--grid:rgba(237,232,222,.08);color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans)}
+.wrap{max-width:980px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 80px}
+.prose{max-width:68ch}
+.eyebrow{font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+h1{font:500 clamp(38px,6vw,64px)/1 var(--serif);letter-spacing:-.02em;margin:10px 0 14px;text-wrap:balance}
+h2{font:500 30px/1.1 var(--serif);margin:56px 0 10px;letter-spacing:-.01em;text-wrap:balance;padding-top:18px;border-top:3px solid var(--ink)}
+h3{font:600 15px var(--sans);margin:28px 0 6px}
+p{margin:0 0 14px}
+.lede{font:400 20px/1.45 var(--serif);color:var(--ink)}
+.muted{color:var(--muted)}
+.mono{font-family:var(--mono)}
+a{color:var(--accent)}
+.findings{display:grid;gap:0;margin:28px 0;border-top:1.5px solid var(--hair)}
+.finding{display:grid;grid-template-columns:120px 1fr;gap:18px;padding:16px 0;border-bottom:1.5px solid var(--hair)}
+.finding b{font:500 34px/1 var(--serif);color:var(--accent);font-variant-numeric:tabular-nums}
+.finding span{min-width:0}
+@media (max-width:560px){.finding{grid-template-columns:1fr;gap:4px}}
+figure{margin:26px 0 8px;background:var(--surface);border:1.5px solid var(--hair);padding:18px 18px 12px;min-width:0}
+figcaption{font-size:13.5px;color:var(--muted);margin-top:8px;max-width:72ch}
+.fig-title{font:600 14px var(--sans);margin-bottom:2px}
+.fig-sub{font-size:13px;color:var(--muted);margin-bottom:10px}
+svg text{fill:var(--muted);font:12px var(--sans)}
+svg .lbl{fill:var(--ink);font-weight:500}
+.tbl{overflow-x:auto;margin:16px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--hair);white-space:nowrap}
+th{font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+td.num,th.num{text-align:right}
+tr.hl td{font-weight:600}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:700px){.grid2{grid-template-columns:1fr}}
+.quote{font:italic 17px/1.4 var(--serif);border-left:3px solid var(--accent);padding:2px 0 2px 14px;margin:10px 0}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font:13px/1.35 var(--sans);padding:8px 10px;max-width:280px;opacity:0;transition:opacity .1s;z-index:5}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chip{font:12px var(--mono);border:1px solid var(--hair);padding:3px 8px}
+.ladder td.p{font-family:var(--mono)}
+footer{margin-top:60px;font-size:13px;color:var(--muted);border-top:1.5px solid var(--hair);padding-top:16px}
+</style>
+
+<div class="wrap">
+  <div class="eyebrow">Last Orders · research memo · 28 Nov 2026</div>
+  <h1>Testing a bar quiz on synthetic people</h1>
+  <p class="lede prose">We rebuilt the Colgate / PyMC Labs method, Semantic Similarity Rating (SSR, Maier et al. 2025, arXiv:2510.08338), for quiz videos, then checked it against real published survey data. We used it to measure how hard our questions are and to test three redesigns of the video. Below are the numbers, including the ones that did not go our way.</p>
+
+  <div class="findings" id="findings"></div>
+
+  <h2>1. How the panel works</h2>
+  <div class="prose">
+    <p>Each synthetic respondent is an LLM given a demographic persona. Personas are sampled from public statistics: US Census age, education and region shares, plus Pew Research 2024 TikTok use by age (18–29: 62%, 30–49: 39%, 50–64: 24%, 65+: 10%). The respondent sees the question (for our own quiz, the actual video frame as an image) and thinks out loud in a sentence or two. It then gives a pick and a 1–5 confidence.</p>
+    <p>Following the paper, the free text is turned into a 1–5 rating without asking for a number. We embed the text and compare it with five anchor statements, from <span class="mono">"I have absolutely no idea"</span> to <span class="mono">"I know this for certain"</span>:</p>
+    <p class="mono" style="font-size:14px">p(r) ∝ cos(v, a<sub>r</sub>) − min<sub>l</sub> cos(v, a<sub>l</sub>), averaged over 6 anchor sets</p>
+    <p>Engagement uses a second anchor scale, from <span class="mono">"I'd scroll straight past"</span> to <span class="mono">"I'd watch, play along and comment"</span>, applied to each respondent's reaction sentence. All embeddings are open source (BAAI bge, all-MiniLM) and run locally. The respondents are Claude Haiku and Claude Sonnet sub-agents, which gives us a model comparison like the paper's GPT-4o vs Gemini.</p>
+    <p class="muted">The first panel run is excluded from the results. Several agents produced answers from scripts with made-up "ability" parameters instead of answering in character. When we rebuilt the protocol so every response had to be written individually in character, the item-level signals changed, so the scripted run is reported only as a cautionary baseline.</p>
+  </div>
+
+  <h2>2. Does it match real people?</h2>
+  <div class="prose"><p>The test set is 63 geography and world-affairs questions with published human % correct:</p>
+  <ul>
+    <li>Pew Research 2022 (US adults, n = 3,581)</li>
+    <li>National Geographic–Roper 2006 (US 18–24, n = 510)</li>
+    <li>NatGeo/CFR/Gallup 2018 (US adults, n = 2,486)</li>
+  </ul>
+  <p>Personas were matched to each survey's population, and every item was answered by 12 Haiku and 6 Sonnet respondents. The score is leave-one-out: a linear map is fitted on 62 items and used to predict the 63rd.</p></div>
+  <figure>
+    <div class="fig-title">Correlation with real % correct, by signal (Haiku panel)</div>
+    <div class="fig-sub">Leave-one-out Pearson r. Higher is better; 1.0 would be perfect.</div>
+    <svg id="c-signal" width="100%" height="230" role="img" aria-label="Bar chart of leave-one-out correlation by signal"></svg>
+    <figcaption>The respondents' stated confidence (the paper's "direct Likert rating") tracks real difficulty best. SSR adds real signal but less, which reverses the paper's ranking. Whether the respondent picked the right answer is the weakest signal, because the model knows the answers.</figcaption>
+  </figure>
+  <figure>
+    <div class="fig-title">Real % correct vs panel prediction, 63 public items</div>
+    <div class="fig-sub">Prediction = calibrated stated confidence + SSR. Hover a dot for the question.</div>
+    <svg id="c-scatter" width="100%" height="380" role="img" aria-label="Scatter plot of real versus predicted percent correct"></svg>
+    <figcaption>The dashed line is a perfect prediction. Typical error is ±14–16 percentage points, which is good enough to rank questions into difficulty bands but not to quote a precise percentage.</figcaption>
+  </figure>
+  <div class="tbl"><table id="t-cal"></table></div>
+
+  <h2>3. Were the questions too easy?</h2>
+  <div class="prose"><p>Yes. 24 synthetic TikTok viewers (6 per question) looked at real frames from 205 questions: 80 from the original banks and 125 from a new hard bank. Their answers were converted to predicted real-human % correct using the calibration above.</p></div>
+  <div class="grid2">
+    <figure><div class="fig-title">Original bank, 80 questions</div><div class="fig-sub">Predicted % of people who get it right</div><svg id="c-h1" width="100%" height="190"></svg></figure>
+    <figure><div class="fig-title">New hard bank, 125 questions</div><div class="fig-sub">Predicted % of people who get it right</div><svg id="c-h2" width="100%" height="190"></svg></figure>
+  </div>
+  <div class="prose">
+    <p>The panel's raw "picked the right answer" rate is far above the calibrated estimate: 74% vs 47% on the original bank and 60% vs 39% on the hard bank. The model knows too much, and that is why LLM-written quizzes feel easy. Any generator that judges difficulty by asking a model "would people get this?" will skew easy unless it is calibrated against real data.</p>
+    <p>Engagement differed by round type. Clue and quote rounds scored highest (3.3–3.4 out of 5). Map pins, zoom and neighbours scored lowest (2.8–3.0), mostly because dark maps are hard to read on a phone. The finals now fold those formats into mixed episodes instead of running them as standalone rounds.</p>
+  </div>
+
+  <h2>4. The redesign: three blind A/B rounds</h2>
+  <div class="prose"><p>Viewers saw the same 12 questions rendered in different designs, counterbalanced so no one saw the same question twice. They were not told a test was running.</p>
+  <ul>
+    <li>v1: the original, with the pint-glass timer, bokeh and rounded cards</li>
+    <li>v2: flat editorial</li>
+    <li>v3: warm editorial, with no props</li>
+    <li>v4: v3 with a beer-mat countdown</li>
+  </ul></div>
+  <figure>
+    <div class="fig-title">Engagement by design, 3 rounds</div>
+    <div class="fig-sub">Mean SSR engagement on a 1–5 scale. 12 personas per round, 144 reactions per round.</div>
+    <svg id="c-ab" width="100%" height="300" role="img" aria-label="Dot plot of engagement by design across rounds"></svg>
+    <figcaption>Removing everything (v2) cost about 0.5 points and lost on 11 of 12 questions, a result that replicated. Restoring warmth without the prop (v3) is statistically level with the original (p = 0.09 and p = 0.13). The beer mat (v4) added nothing measurable, so the shipped design is v3, plus larger maps and a monogram.</figcaption>
+  </figure>
+  <div class="grid2">
+    <div><h3>What viewers said about v2</h3><div class="quote">"Plain and a bit dull, I'd swipe on quickly."</div><div class="quote">"Empty blank space looks unfinished."</div></div>
+    <div><h3>…and about the pint glass</h3><div class="quote">"The pub-style look with the pint is fun and I'd stop for it."</div><div class="quote">"The beer glass in the corner looks like one of those ads, so I'd swipe on."</div></div>
+  </div>
+  <p class="prose">The pixelated portrait reveal was called "cheap" and "glitchy" in every design, so it was replaced with a slow zoom-out.</p>
+
+  <h2>5. The 10 finals: a calibrated difficulty ladder</h2>
+  <div class="prose"><p>Each 60-second episode targets predicted real-human success of 68% → 52% → 40% → 28% → 15%, with the last question being "Last orders" at double points. Within a difficulty band, questions with higher engagement scores are preferred. Two pools run out of very hard items (flags and clues), so those episodes plateau around 36–38%.</p></div>
+  <div class="tbl"><table class="ladder" id="t-ladder"></table></div>
+
+  <h2>6. Limits</h2>
+  <div class="prose">
+    <ul>
+      <li>The calibration set is US-heavy and mostly 2006–2022 surveys about world affairs. Our quiz audience and formats are different, so transfer is assumed, not proven.</li>
+      <li>On knowledge questions, SSR did not beat simply asking for confidence. The paper's case is attitudes (purchase intent), where the free text carries the signal. Our anchors are also untuned, and the paper notes that theirs were tuned on its 57 surveys.</li>
+      <li>Engagement has no human ground truth here. The A/B results are relative comparisons from synthetic viewers. Use them to rank options, then confirm with a real post-level test (watch time, comment rate).</li>
+      <li>The panel's own test–retest (two independent persona halves per question) is r = 0.72 for stated confidence and 0.48 for SSR. Spearman–Brown corrects these to 0.84 and 0.65.</li>
+      <li>Demographics show a weak, plausible pattern: 18–29 personas are least confident (2.37 vs 2.65 for older bands). Treat this as directional.</li>
+    </ul>
+  </div>
+  <footer>
+    Code, data and every panel response are in the <span class="mono">research/</span> folder of the project repository. Benchmarks: Pew Research Center (2022), National Geographic–Roper (2006), NatGeo/CFR/Gallup (2018), Ipsos (2025). Method: Maier et al. (2025); follow-up on temperature and spread from Heath & Alexander (2026). Synthetic respondents are not people. Treat every number here as a planning estimate.
+  </footer>
+</div>
+<div class="tip" id="tip"></div>
+
+<script>
+const $=s=>document.querySelector(s);
+const NS='http://www.w3.org/2000/svg';
+const sv=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e};
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tip=$('#tip');
+function showTip(e,html){tip.innerHTML=html;tip.style.opacity=1;const x=Math.min(e.clientX+14,innerWidth-300);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'}
+function hideTip(){tip.style.opacity=0}
+let D=null;
+
+function W(svg){return svg.getBoundingClientRect().width||600}
+function barH(svg,rows,max,fmt){svg.innerHTML='';const w=W(svg),lw=Math.min(210,w*.38),bh=26,gap=14,x0=lw+8,x1=w-56;
+  sv('line',{x1:x0,x2:x0,y1:4,y2:rows.length*(bh+gap),stroke:css('--muted'),'stroke-width':1},svg);
+  rows.forEach((r,i)=>{const y=8+i*(bh+gap);const t=sv('text',{x:lw,y:y+bh/2+4,'text-anchor':'end'},svg);t.textContent=r.label;if(r.hl)t.setAttribute('class','lbl');
+    const len=Math.max(0,(x1-x0)*r.v/max);const b=sv('rect',{x:x0,y,width:Math.max(len,1),height:bh,rx:4,fill:r.hl?css('--accent'):css('--series2')},svg);
+    const v=sv('text',{x:x0+len+6,y:y+bh/2+4},svg);v.textContent=fmt(r.v);v.setAttribute('class','lbl');
+    const hit=sv('rect',{x:0,y:y-4,width:w,height:bh+8,fill:'transparent'},svg);hit.addEventListener('mousemove',e=>showTip(e,esc(r.tip)));hit.addEventListener('mouseleave',hideTip)});
+  svg.setAttribute('height',rows.length*(bh+gap)+10)}
+
+function signal(){const c=D.calibration.v1_haiku,sw=D.sweep['bge-small-en-v1.5|T=1.0'];
+  const rows=[{label:'Stated confidence (DLR)',v:c.dlr.loo_r,hl:true,tip:`Stated 1–5 confidence. LOO r ${c.dlr.loo_r}, error ±${c.dlr.loo_mae_pp} pp`},
+    {label:'Confidence + SSR ensemble',v:sw['ens_loo_r,mae'][0],tip:`Average of z-scored DLR and SSR (bge-small, both models). LOO r ${sw['ens_loo_r,mae'][0].toFixed(3)}, error ±${sw['ens_loo_r,mae'][1].toFixed(1)} pp`},
+    {label:'SSR from free text',v:sw['ssr_loo_r,mae'][0],tip:`SSR knowledge score, bge-small embeddings, T = 1. LOO r ${sw['ssr_loo_r,mae'][0].toFixed(3)}`},
+    {label:'Picked the right answer',v:Math.max(0,c.pick.loo_r),tip:`Share of personas picking the correct option. LOO r ${c.pick.loo_r} (clipped at 0 for display)`}];
+  barH($('#c-signal'),rows,1,v=>v.toFixed(2))}
+
+function scatter(){const svg=$('#c-scatter');svg.innerHTML='';const w=W(svg),h=380,m={l:44,r:14,t:10,b:36};
+  const [a,b1,b2]=D.coef;const pts=D.scatter.map(p=>({...p,pred:Math.max(0,Math.min(100,a+b1*p.dlr+b2*p.ssr))}));
+  const X=v=>m.l+(w-m.l-m.r)*v/100,Y=v=>h-m.b-(h-m.t-m.b)*v/100;
+  for(const v of [0,25,50,75,100]){sv('line',{x1:X(0),x2:X(100),y1:Y(v),y2:Y(v),stroke:css('--grid')},svg);const t=sv('text',{x:m.l-8,y:Y(v)+4,'text-anchor':'end'},svg);t.textContent=v;
+    const tx=sv('text',{x:X(v),y:h-m.b+18,'text-anchor':'middle'},svg);tx.textContent=v}
+  sv('line',{x1:X(0),y1:Y(0),x2:X(100),y2:Y(100),stroke:css('--muted'),'stroke-dasharray':'4 5'},svg);
+  const xl=sv('text',{x:X(50),y:h-4,'text-anchor':'middle'},svg);xl.textContent='Panel prediction (% correct)';
+  const yl=sv('text',{x:12,y:Y(50),'text-anchor':'middle',transform:`rotate(-90 12 ${Y(50)})`},svg);yl.textContent='Real % correct';
+  pts.forEach(p=>{const c=sv('circle',{cx:X(p.pred),cy:Y(p.human),r:5.5,fill:css('--accent'),stroke:css('--surface'),'stroke-width':2},svg);
+    const hit=sv('circle',{cx:X(p.pred),cy:Y(p.human),r:12,fill:'transparent'},svg);
+    hit.addEventListener('mousemove',e=>showTip(e,`<b>${esc(p.q)}</b><br>Real ${p.human.toFixed(0)}% · panel ${p.pred.toFixed(0)}%`));hit.addEventListener('mouseleave',hideTip)})}
+
+function hist(id,arr,col){const svg=$(id);svg.innerHTML='';const w=W(svg),h=190,m={l:30,r:8,t:16,b:30};const mx=Math.max(...arr);const bw=(w-m.l-m.r)/arr.length;
+  arr.forEach((n,i)=>{const bh=(h-m.t-m.b)*n/mx;const x=m.l+i*bw+1;const r=sv('rect',{x,y:h-m.b-bh,width:bw-2,height:bh,rx:3,fill:col},svg);
+    if(n){const t=sv('text',{x:x+bw/2-1,y:h-m.b-bh-4,'text-anchor':'middle'},svg);t.textContent=n;t.setAttribute('class','lbl')}
+    const hit=sv('rect',{x,y:m.t,width:bw,height:h-m.t-m.b,fill:'transparent'},svg);hit.addEventListener('mousemove',e=>showTip(e,`${i*10}–${i*10+10}% predicted: ${n} questions`));hit.addEventListener('mouseleave',hideTip)});
+  sv('line',{x1:m.l,x2:w-m.r,y1:h-m.b,y2:h-m.b,stroke:css('--muted')},svg);
+  for(const v of [0,50,100]){const t=sv('text',{x:m.l+(w-m.l-m.r)*v/100,y:h-10,'text-anchor':'middle'},svg);t.textContent=v+'%'}}
+
+function ab(){const svg=$('#c-ab');svg.innerHTML='';const w=W(svg),m={l:120,r:20,t:24,b:34};const rows=[['Round 1',D.ab1.v1.engage_mean,D.ab1.v2.engage_mean,null,null],['Round 2',D.ab2.v1.engage,D.ab2.v2.engage,D.ab2.v3.engage,null],['Round 3',D.ab3.v1.engage,null,D.ab3.v3.engage,D.ab3.v4.engage]];
+  const h=m.t+rows.length*70+m.b;svg.setAttribute('height',h);const lo=2.6,hi=3.5;const X=v=>m.l+(w-m.l-m.r)*(v-lo)/(hi-lo);
+  for(const v of [2.6,2.8,3.0,3.2,3.4]){sv('line',{x1:X(v),x2:X(v),y1:m.t-6,y2:h-m.b,stroke:css('--grid')},svg);const t=sv('text',{x:X(v),y:h-m.b+18,'text-anchor':'middle'},svg);t.textContent=v.toFixed(1)}
+  const names=['v1 pint glass','v2 flat','v3 warm','v4 beer mat'];const shapes=['circle','rect','circle','diamond'];
+  rows.forEach((r,i)=>{const y=m.t+i*70+24;const t=sv('text',{x:m.l-14,y:y+4,'text-anchor':'end'},svg);t.textContent=r[0];t.setAttribute('class','lbl');
+    sv('line',{x1:X(lo),x2:X(hi),y1:y,y2:y,stroke:css('--hair')},svg);
+    r.slice(1).forEach((v,k)=>{if(v==null)return;const col=k===2?css('--accent'):css('--series2');const cx=X(v);let mk;
+      if(k===1)mk=sv('rect',{x:cx-6,y:y-6,width:12,height:12,fill:col,stroke:css('--surface'),'stroke-width':2},svg);
+      else if(k===3)mk=sv('rect',{x:cx-6,y:y-6,width:12,height:12,fill:'none',stroke:col,'stroke-width':2.5,transform:`rotate(45 ${cx} ${y})`},svg);
+      else mk=sv('circle',{cx,cy:y,r:7,fill:k===0?'none':col,stroke:col,'stroke-width':2.5},svg);
+      const lb=sv('text',{x:cx,y:k===3?y+24:y-14,'text-anchor':'middle'},svg);lb.textContent=names[k].split(' ')[0];lb.setAttribute('class','lbl');
+      const hit=sv('circle',{cx,cy:y,r:14,fill:'transparent'},svg);hit.addEventListener('mousemove',e=>showTip(e,`${r[0]} · ${names[k]}: ${v.toFixed(2)}`));hit.addEventListener('mouseleave',hideTip)})});
+  const xl=sv('text',{x:X(3.05),y:h-2,'text-anchor':'middle'},svg);xl.textContent='Mean SSR engagement (1 = scroll past, 5 = watch and comment). Hollow circle = v1, square = v2, filled = v3, diamond = v4'}
+
+function tables(){const c=D.calibration;const rows=[['v1_haiku','Haiku panel'],['v1_sonnet','Sonnet panel'],['v0_scripted_all','Scripted run (discarded)']];
+  let h='<tr><th>Panel</th><th class="num">Responses</th><th class="num">Picked right r</th><th class="num">Stated conf. r</th><th class="num">SSR r</th><th class="num">Split-half (conf.)</th></tr>';
+  rows.forEach(([k,n])=>{const v=c[k];h+=`<tr${k==='v1_haiku'?' class="hl"':''}><td>${n}</td><td class="num">${v.n_resp}</td><td class="num">${v.pick.pearson.toFixed(2)}</td><td class="num">${v.dlr.pearson.toFixed(2)}</td><td class="num">${v.ssr.pearson.toFixed(2)}</td><td class="num">${v.dlr.split_half.toFixed(2)}</td></tr>`});
+  $('#t-cal').innerHTML=h;
+  let L='<tr><th>Episode</th><th>Theme</th><th class="num">Q1</th><th class="num">Q2</th><th class="num">Q3</th><th class="num">Q4</th><th class="num">Last orders</th></tr>';
+  D.finals.forEach(f=>{L+=`<tr><td>${esc(f.title)}</td><td class="mono">${esc(f.theme)}</td>${f.predicted.map((p,i)=>`<td class="num p" title="${esc(f.prompts[i])} → ${esc(f.answers[i])}">${Math.round(p)}%</td>`).join('')}</tr>`});
+  $('#t-ladder').innerHTML=L}
+
+function findings(){const c=D.calibration.v1_haiku;const F=[
+  [`r ${c.dlr.pearson.toFixed(2)}`,`Synthetic people's stated confidence tracks real published % correct on 63 survey questions (Pew, NatGeo-Roper, Gallup). SSR on free text reaches r ${c.ssr.pearson.toFixed(2)}.`],
+  ['+27 pp','Synthetic people "know" too much. They pick the right answer 74% of the time on our original questions, while calibrated humans would get 47%. That is why LLM-written quizzes feel easy.'],
+  ['47→39%','The new hard bank lowers predicted human success by 8 points. The finals follow a measured ladder from 68% down to 15%.'],
+  ['−0.5','Stripping the design bare (v2) cost half a point of engagement and lost on 11 of 12 questions. The prop-free warm redesign (v3) recovered most of it.'],
+  ['±15 pp','Typical error on a held-out question. Good enough to rank questions into difficulty bands, not to quote exact rates.']];
+  $('#findings').innerHTML=F.map(([b,t])=>`<div class="finding"><b>${b}</b><span>${t}</span></div>`).join('')}
+
+function draw(){if(!D)return;signal();scatter();hist('#c-h1',D.bank.original.hist,css('--series2'));hist('#c-h2',D.bank.hard.hist,css('--accent'));ab()}
+fetch('report_data.json').then(r=>r.json()).then(d=>{D=d;findings();tables();draw()}).catch(()=>{$('#findings').textContent='Could not load report data.'});
+addEventListener('resize',()=>{clearTimeout(window._r);window._r=setTimeout(draw,120)});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);
+new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+</script>

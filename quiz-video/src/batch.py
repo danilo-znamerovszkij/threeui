@@ -58,7 +58,7 @@ def build_finals(spec_path):
     """spec: list of {name, theme, voice, qids:[5 ids easy->hard], hook_voice?}"""
     bank = {q['id']: q for q in load_bank()}
     specs = json.load(open(spec_path))
-    out = os.path.join(ROOT, 'out', 'finals')
+    out = os.path.join(ROOT, 'out', os.environ.get('FINALS_DIR', 'finals'))
     for i, s in enumerate(specs):
         name = f"{i + 1:02d}_{s['name']}"
         ep = build_episode(dict(name=name, questions=[bank[x] for x in s['qids']], theme=s['theme'], voice=s['voice'],

@@ -1,0 +1,68 @@
+{
+ "n": 144,
+ "v1": {
+  "n": 48,
+  "engage": 3.27,
+  "top2box": 0.474,
+  "sd": 0.498
+ },
+ "v2": {
+  "n": 48,
+  "engage": 2.78,
+  "top2box": 0.288,
+  "sd": 0.445
+ },
+ "v3": {
+  "n": 48,
+  "engage": 3.111,
+  "top2box": 0.404,
+  "sd": 0.473
+ },
+ "v2_vs_v1": {
+  "mean_diff": -0.491,
+  "v2_wins_of_12": 1,
+  "wilcoxon_p": 0.0009765625
+ },
+ "v3_vs_v1": {
+  "mean_diff": -0.159,
+  "v3_wins_of_12": 3,
+  "wilcoxon_p": 0.09228515625
+ },
+ "v3_vs_v2": {
+  "mean_diff": 0.331,
+  "v3_wins_of_12": 11,
+  "wilcoxon_p": 0.0009765625
+ },
+ "quotes": {
+  "v1": [
+   "I'd stop for a second because I actually know the shape, and the beer glass counter is a fun touch, so I'd tap an answer and probably play along.",
+   "Timeline questions feel like homework so I'd swipe away, though I'd be mildly annoyed that all three options look so close together.",
+   "The three clue format is fine and I'd read it through and play, but I wouldn't be sure enough to comment, and the dark green and gold look is neat rather than cheap.",
+   "The plane icon is simple but nice and I'd stop because I think I know this one, so I'd tap an answer and probably comment with my guess.",
+   "The picture is all pixelated and cheap looking, which puts me off, but I know the fiddling story so I might tap it and keep going.",
+   "I'd stop because I know this one and like showing off, so I'd tap my answer and maybe write it in the comments.",
+   "The globe spin is kind of nice to look at, but I can't tell the countries apart so I'd just swipe.",
+   "The river line is kind of pretty in gold on the dark green, but I'd not know the answer so I'd just scroll past."
+  ],
+  "v2": [
+   "Flags are an easy stop for me and I'd play along, though the plain dark background and thin answer list look a bit like a PowerPoint slide and not very exciting.",
+   "The big number boxes are hard to read on my phone and the question is dull, so I'd probably swipe, though I might guess out of spite.",
+   "Map questions hook me a bit because I like geography from my travels, so I'd probably tap one, but the map is dim and small on the phone.",
+   "The screen is mostly empty with three words at the bottom so it looks plain, and I'd probably swipe unless I felt like a mountain fact.",
+   "The shape is a bit blobby and the picture is small on my phone so I'd squint once, not really get into it, and swipe on.",
+   "Plain text on a dark screen, no picture, so I'd probably swipe after a guess because it's just a list to me.",
+   "The clues are too long for my eyes on this small phone, so I'd probably swipe away after reading the first line.",
+   "The question mark picture is a bit dull but the name is one I know, so I'd play along and tap an answer."
+  ],
+  "v3": [
+   "I'd watch to the end since I've been to the Colosseum, but the painting is small and the layout looks like a school handout, so I'd guess and keep scrolling.",
+   "I'd stop because I know this line and want to show it, so I'd tap an answer and maybe type it in the comments, and the serif quote box looks classy enough.",
+   "The slow globe zoom is kind of cool, but I can't see enough to really answer, so I'd probably take a wild guess and then swipe.",
+   "The map is pretty but I've got no idea which river it is, so I'd scroll past without answering.",
+   "Flags catch my eye a bit, so I'd stop and answer, but the plain screen with the little 2 hardly makes me want to comment.",
+   "The number boxes don't mean much to me and I'd be bored, so I'd scroll past without thinking about it.",
+   "Map quizzes are a mess to me, I'd tap a guess just because it's there and then move along.",
+   "Nothing much to look at on this one, just words and a big number, so I'd probably swipe after I answered."
+  ]
+ }
+}

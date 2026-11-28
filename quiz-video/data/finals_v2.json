@@ -1,0 +1,222 @@
+[
+ {
+  "name": "shape-shifters",
+  "title": "Shape Shifters",
+  "theme": "night",
+  "voice": "af_heart",
+  "qids": [
+   "geo-silhouette-011",
+   "geo-silhouette-012",
+   "hard-silhouette-010",
+   "geo-silhouette-025",
+   "geo-silhouette-021"
+  ],
+  "hook_voice": "Silhouette round. Keep score.",
+  "speed": 1.12,
+  "predicted": [
+   62.7,
+   51.3,
+   38.7,
+   20.7,
+   14.2
+  ]
+ },
+ {
+  "name": "portrait-gallery",
+  "title": "The Portrait Gallery",
+  "theme": "paper",
+  "voice": "bf_emma",
+  "qids": [
+   "hard-image-004",
+   "hard-image-002",
+   "hist-image-022",
+   "hist-image-011",
+   "hard-image-007"
+  ],
+  "hook_voice": "Picture round. Keep score.",
+  "speed": 1.12,
+  "predicted": [
+   57.8,
+   50.4,
+   39.9,
+   27.6,
+   21.5
+  ]
+ },
+ {
+  "name": "which-came-first",
+  "title": "Which Came First?",
+  "theme": "navy",
+  "voice": "bm_george",
+  "qids": [
+   "hist-timeline-013",
+   "hard-timeline-004",
+   "hist-timeline-015",
+   "hard-timeline-001",
+   "hard-timeline-007"
+  ],
+  "hook_voice": "Timeline round. Keep score.",
+  "speed": 1.12,
+  "predicted": [
+   60.3,
+   42.0,
+   40.2,
+   30.3,
+   24.7
+  ]
+ },
+ {
+  "name": "flag-night",
+  "title": "Flag Night",
+  "theme": "green",
+  "voice": "af_heart",
+  "qids": [
+   "hard-flag-009",
+   "geo-flag-013",
+   "hard-flag-007",
+   "hard-flag-004",
+   "hard-flag-008"
+  ],
+  "hook_voice": "Flag round. Keep score.",
+  "speed": 1.12,
+  "predicted": [
+   69.7,
+   50.7,
+   40.1,
+   36.1,
+   35.9
+  ]
+ },
+ {
+  "name": "three-clues",
+  "title": "Three Clues",
+  "theme": "paper",
+  "voice": "am_michael",
+  "qids": [
+   "hard-clues-004",
+   "hard-clues-002",
+   "hist-clues-006",
+   "hard-clues-005",
+   "hist-clues-013"
+  ],
+  "hook_voice": "Three clues. Keep score.",
+  "speed": 1.12,
+  "predicted": [
+   67.7,
+   52.3,
+   44.4,
+   41.3,
+   38.1
+  ]
+ },
+ {
+  "name": "who-said-it",
+  "title": "Who Said It?",
+  "theme": "night",
+  "voice": "bf_emma",
+  "qids": [
+   "hist-quote-007",
+   "hist-quote-012",
+   "hard-quote-004",
+   "hard-quote-006",
+   "hist-quote-015"
+  ],
+  "hook_voice": "Quotes round. Keep score.",
+  "speed": 1.12,
+  "predicted": [
+   69.3,
+   50.1,
+   42.6,
+   27.3,
+   22.4
+  ]
+ },
+ {
+  "name": "the-year-is",
+  "title": "The Year Is\u2026",
+  "theme": "navy",
+  "voice": "bm_george",
+  "qids": [
+   "hist-year-001",
+   "hard-year-009",
+   "hard-year-002",
+   "hard-year-004",
+   "hard-year-006"
+  ],
+  "hook_voice": "Dates round. Keep score.",
+  "speed": 1.12,
+  "predicted": [
+   64.1,
+   54.1,
+   41.3,
+   27.3,
+   21.7
+  ]
+ },
+ {
+  "name": "world-tour",
+  "title": "The World Tour",
+  "theme": "green",
+  "voice": "bf_emma",
+  "qids": [
+   "geo-flag-005",
+   "hard-classic-010",
+   "hard-higher-008",
+   "hard-pins-006",
+   "hard-river-006"
+  ],
+  "hook_voice": "Geography night. Keep score.",
+  "speed": 1.12,
+  "predicted": [
+   63.3,
+   52.2,
+   39.0,
+   28.6,
+   18.1
+  ]
+ },
+ {
+  "name": "history-night",
+  "title": "History Night",
+  "theme": "paper",
+  "voice": "af_heart",
+  "qids": [
+   "hist-classic-005",
+   "hard-clues-003",
+   "hard-image-003",
+   "hard-timeline-005",
+   "hard-year-007"
+  ],
+  "hook_voice": "History night. Keep score.",
+  "speed": 1.12,
+  "predicted": [
+   67.2,
+   49.9,
+   39.3,
+   30.8,
+   24.5
+  ]
+ },
+ {
+  "name": "grand-final",
+  "title": "The Grand Final",
+  "theme": "night",
+  "voice": "bm_george",
+  "qids": [
+   "hard-clues-008",
+   "hard-classic-007",
+   "hard-river-002",
+   "hard-higher-004",
+   "geo-pins-015"
+  ],
+  "hook_voice": "Grand final. Keep score.",
+  "speed": 1.12,
+  "predicted": [
+   69.5,
+   51.8,
+   39.2,
+   28.5,
+   15.2
+  ]
+ }
+]

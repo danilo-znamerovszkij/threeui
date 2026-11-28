@@ -8,6 +8,7 @@ const { spawn } = require('child_process');
 
 const ROOT = path.resolve(__dirname, '..');
 const args = process.argv.slice(2);
+let PLAYER = 'player.html';
 let scale = 1, jobs = 3, stills = null, crf = 20;
 const dirs = [];
 for (let i = 0; i < args.length; i++) {
@@ -15,6 +16,7 @@ for (let i = 0; i < args.length; i++) {
   else if (args[i] === '--jobs') jobs = parseInt(args[++i]);
   else if (args[i] === '--stills') stills = args[++i].split(',').map(Number);
   else if (args[i] === '--crf') crf = parseInt(args[++i]);
+  else if (args[i] === '--player') PLAYER = args[++i];
   else dirs.push(path.resolve(args[i]));
 }
 
@@ -37,7 +39,7 @@ async function renderOne(browser, port, dir) {
   const page = await ctx.newPage();
   page.on('pageerror', e => console.error('[pageerror]', dir, e.message));
   page.on('console', m => { if (m.type() === 'error') console.error('[console]', dir, m.text()); });
-  await page.goto(`http://localhost:${port}/src/player.html`);
+  await page.goto(`http://localhost:${port}/src/${PLAYER}`);
   await page.evaluate(ep => window.setup(ep), ep);
   const cdp = await ctx.newCDPSession(page);
   const shot = async () => Buffer.from((await cdp.send('Page.captureScreenshot', { format: 'jpeg', quality: 92, optimizeForSpeed: true, clip: { x: 0, y: 0, width: 1080, height: 1920, scale } })).data, 'base64');
