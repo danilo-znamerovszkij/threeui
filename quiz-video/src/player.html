@@ -605,7 +605,7 @@ function updQuestion(S,t){
   S.left.innerHTML=`<span>${left===1?'Final answer':'Answers left'}</span><b>${left}</b>`;
   S.left.style.opacity=showLeft;
   if(S.rival){const rs=seg.rival;const ra=eo(P(lt,m.reveal+.8,.4));
-    S.rival.innerHTML=`${rs.team} said <b>${'ABC'[rs.pick]}</b> ${rs.pick===q.answer?'— spot on':'— oh dear'}`;S.rival.style.opacity=ra;S.rival.style.transform=`translateY(${(1-ra)*12}px)`}
+    S.rival.innerHTML='';S.rival.append(rs.team+' said ');const rb=document.createElement('b');rb.textContent=q.options[rs.pick];S.rival.append(rb,rs.pick===q.answer?' — spot on':' — oh dear');S.rival.style.opacity=ra;S.rival.style.transform=`translateY(${(1-ra)*12}px)`}
 }
 
 /* ---------- other scenes ---------- */
