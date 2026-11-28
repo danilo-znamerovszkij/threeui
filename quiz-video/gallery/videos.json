@@ -1,0 +1,1005 @@
+{
+ "finals": [],
+ "drafts": [
+  {
+   "id": "drafts-01_brass_silhouette",
+   "label": "01",
+   "src": "media/drafts/01_brass_silhouette.mp4",
+   "poster": "media/drafts/01_brass_silhouette.jpg",
+   "theme": "brass",
+   "voice": "af_heart",
+   "duration": 15,
+   "format": "silhouette",
+   "questions": [
+    {
+     "prompt": "Which country is this?",
+     "answer": "Peru",
+     "difficulty": 3,
+     "id": "geo-silhouette-013",
+     "format": "silhouette"
+    }
+   ],
+   "hook": "Only regulars get this one"
+  },
+  {
+   "id": "drafts-02_ink_zoom",
+   "label": "02",
+   "src": "media/drafts/02_ink_zoom.mp4",
+   "poster": "media/drafts/02_ink_zoom.jpg",
+   "theme": "ink",
+   "voice": "bf_emma",
+   "duration": 15,
+   "format": "zoom",
+   "questions": [
+    {
+     "prompt": "Which microstate is this?",
+     "answer": "Liechtenstein",
+     "difficulty": 4,
+     "id": "geo-zoom-007",
+     "format": "zoom"
+    }
+   ],
+   "hook": "Three seconds. No Googling."
+  },
+  {
+   "id": "drafts-03_chalk_pins",
+   "label": "03",
+   "src": "media/drafts/03_chalk_pins.mp4",
+   "poster": "media/drafts/03_chalk_pins.jpg",
+   "theme": "chalk",
+   "voice": "bm_george",
+   "duration": 15,
+   "format": "pins",
+   "questions": [
+    {
+     "prompt": "Which pin is Bern?",
+     "answer": "Pin C",
+     "difficulty": 4,
+     "id": "geo-pins-011",
+     "format": "pins"
+    }
+   ],
+   "hook": "Your nan would know this"
+  },
+  {
+   "id": "drafts-04_paper_borders",
+   "label": "04",
+   "src": "media/drafts/04_paper_borders.mp4",
+   "poster": "media/drafts/04_paper_borders.jpg",
+   "theme": "paper",
+   "voice": "am_michael",
+   "duration": 15,
+   "format": "borders",
+   "questions": [
+    {
+     "prompt": "Which country borders all three?",
+     "answer": "Sudan",
+     "difficulty": 3,
+     "id": "geo-borders-006",
+     "format": "borders"
+    }
+   ],
+   "hook": "Pub quiz, round one"
+  },
+  {
+   "id": "drafts-05_neon_flag",
+   "label": "05",
+   "src": "media/drafts/05_neon_flag.mp4",
+   "poster": "media/drafts/05_neon_flag.jpg",
+   "theme": "neon",
+   "voice": "bm_fable",
+   "duration": 15,
+   "format": "flag",
+   "questions": [
+    {
+     "prompt": "Whose flag is this?",
+     "answer": "Mauritius",
+     "difficulty": 4,
+     "id": "geo-flag-012",
+     "format": "flag"
+    }
+   ],
+   "hook": "Bet the table next to you gets this"
+  },
+  {
+   "id": "drafts-06_brass_river",
+   "label": "06",
+   "src": "media/drafts/06_brass_river.mp4",
+   "poster": "media/drafts/06_brass_river.jpg",
+   "theme": "brass",
+   "voice": "af_heart",
+   "duration": 15,
+   "format": "river",
+   "questions": [
+    {
+     "prompt": "Name this river",
+     "answer": "Orinoco",
+     "difficulty": 4,
+     "id": "geo-river-007",
+     "format": "river"
+    }
+   ],
+   "hook": "Get it before the pint fills"
+  },
+  {
+   "id": "drafts-07_ink_classic",
+   "label": "07",
+   "src": "media/drafts/07_ink_classic.mp4",
+   "poster": "media/drafts/07_ink_classic.jpg",
+   "theme": "ink",
+   "voice": "bf_emma",
+   "duration": 15,
+   "format": "classic",
+   "questions": [
+    {
+     "prompt": "Which country has the most time zones?",
+     "answer": "France",
+     "difficulty": 3,
+     "id": "geo-classic-007",
+     "format": "classic"
+    }
+   ],
+   "hook": "Easy… or is it?"
+  },
+  {
+   "id": "drafts-08_chalk_higher",
+   "label": "08",
+   "src": "media/drafts/08_chalk_higher.mp4",
+   "poster": "media/drafts/08_chalk_higher.jpg",
+   "theme": "chalk",
+   "voice": "bm_george",
+   "duration": 15,
+   "format": "higher",
+   "questions": [
+    {
+     "prompt": "Which river is longest?",
+     "answer": "Yangtze",
+     "difficulty": 2,
+     "id": "geo-higher-004",
+     "format": "higher"
+    }
+   ],
+   "hook": "One for the know-it-all"
+  },
+  {
+   "id": "drafts-09_paper_image",
+   "label": "09",
+   "src": "media/drafts/09_paper_image.mp4",
+   "poster": "media/drafts/09_paper_image.jpg",
+   "theme": "paper",
+   "voice": "am_michael",
+   "duration": 15,
+   "format": "image",
+   "questions": [
+    {
+     "prompt": "Who is this?",
+     "answer": "Simón Bolívar",
+     "difficulty": 3,
+     "id": "hist-image-006",
+     "format": "image"
+    }
+   ],
+   "hook": "Only regulars get this one"
+  },
+  {
+   "id": "drafts-10_neon_timeline",
+   "label": "10",
+   "src": "media/drafts/10_neon_timeline.mp4",
+   "poster": "media/drafts/10_neon_timeline.jpg",
+   "theme": "neon",
+   "voice": "bm_fable",
+   "duration": 15,
+   "format": "timeline",
+   "questions": [
+    {
+     "prompt": "Which came FIRST?",
+     "answer": "Vikings in America",
+     "difficulty": 2,
+     "id": "hist-timeline-011",
+     "format": "timeline"
+    }
+   ],
+   "hook": "Three seconds. No Googling."
+  },
+  {
+   "id": "drafts-11_brass_year",
+   "label": "11",
+   "src": "media/drafts/11_brass_year.mp4",
+   "poster": "media/drafts/11_brass_year.jpg",
+   "theme": "brass",
+   "voice": "af_heart",
+   "duration": 15,
+   "format": "year",
+   "questions": [
+    {
+     "prompt": "When was the Rosetta Stone found?",
+     "answer": "1799",
+     "difficulty": 4,
+     "id": "hist-year-013",
+     "format": "year"
+    }
+   ],
+   "hook": "Your nan would know this"
+  },
+  {
+   "id": "drafts-12_ink_clues",
+   "label": "12",
+   "src": "media/drafts/12_ink_clues.mp4",
+   "poster": "media/drafts/12_ink_clues.jpg",
+   "theme": "ink",
+   "voice": "bf_emma",
+   "duration": 15,
+   "format": "clues",
+   "questions": [
+    {
+     "prompt": "Who am I?",
+     "answer": "Joan of Arc",
+     "difficulty": 2,
+     "id": "hist-clues-005",
+     "format": "clues"
+    }
+   ],
+   "hook": "Pub quiz, round one"
+  },
+  {
+   "id": "drafts-13_chalk_classic",
+   "label": "13",
+   "src": "media/drafts/13_chalk_classic.mp4",
+   "poster": "media/drafts/13_chalk_classic.jpg",
+   "theme": "chalk",
+   "voice": "bm_george",
+   "duration": 15,
+   "format": "classic",
+   "questions": [
+    {
+     "prompt": "What was Japan's military ruler called?",
+     "answer": "Shogun",
+     "difficulty": 2,
+     "id": "hist-classic-005",
+     "format": "classic"
+    }
+   ],
+   "hook": "Bet the table next to you gets this"
+  },
+  {
+   "id": "drafts-14_paper_quote",
+   "label": "14",
+   "src": "media/drafts/14_paper_quote.mp4",
+   "poster": "media/drafts/14_paper_quote.jpg",
+   "theme": "paper",
+   "voice": "am_michael",
+   "duration": 15,
+   "format": "quote",
+   "questions": [
+    {
+     "prompt": "Who wrote it?",
+     "answer": "Laozi",
+     "difficulty": 4,
+     "id": "hist-quote-011",
+     "format": "quote"
+    }
+   ],
+   "hook": "Get it before the pint fills"
+  },
+  {
+   "id": "drafts-15_neon_silhouette",
+   "label": "15",
+   "src": "media/drafts/15_neon_silhouette.mp4",
+   "poster": "media/drafts/15_neon_silhouette.jpg",
+   "theme": "neon",
+   "voice": "bm_fable",
+   "duration": 15,
+   "format": "silhouette",
+   "questions": [
+    {
+     "prompt": "Which country is this?",
+     "answer": "New Zealand",
+     "difficulty": 2,
+     "id": "geo-silhouette-010",
+     "format": "silhouette"
+    }
+   ],
+   "hook": "Easy… or is it?"
+  },
+  {
+   "id": "drafts-16_brass_zoom",
+   "label": "16",
+   "src": "media/drafts/16_brass_zoom.mp4",
+   "poster": "media/drafts/16_brass_zoom.jpg",
+   "theme": "brass",
+   "voice": "af_heart",
+   "duration": 15,
+   "format": "zoom",
+   "questions": [
+    {
+     "prompt": "Which island nation is this?",
+     "answer": "Malta",
+     "difficulty": 2,
+     "id": "geo-zoom-004",
+     "format": "zoom"
+    }
+   ],
+   "hook": "One for the know-it-all"
+  },
+  {
+   "id": "drafts-17_ink_pins",
+   "label": "17",
+   "src": "media/drafts/17_ink_pins.mp4",
+   "poster": "media/drafts/17_ink_pins.jpg",
+   "theme": "ink",
+   "voice": "bf_emma",
+   "duration": 15,
+   "format": "pins",
+   "questions": [
+    {
+     "prompt": "Which pin is Hamburg?",
+     "answer": "Pin C",
+     "difficulty": 2,
+     "id": "geo-pins-005",
+     "format": "pins"
+    }
+   ],
+   "hook": "Only regulars get this one"
+  },
+  {
+   "id": "drafts-18_chalk_borders",
+   "label": "18",
+   "src": "media/drafts/18_chalk_borders.mp4",
+   "poster": "media/drafts/18_chalk_borders.jpg",
+   "theme": "chalk",
+   "voice": "bm_george",
+   "duration": 15,
+   "format": "borders",
+   "questions": [
+    {
+     "prompt": "Which country borders all three?",
+     "answer": "Mali",
+     "difficulty": 4,
+     "id": "geo-borders-008",
+     "format": "borders"
+    }
+   ],
+   "hook": "Three seconds. No Googling."
+  },
+  {
+   "id": "drafts-19_paper_flag",
+   "label": "19",
+   "src": "media/drafts/19_paper_flag.mp4",
+   "poster": "media/drafts/19_paper_flag.jpg",
+   "theme": "paper",
+   "voice": "am_michael",
+   "duration": 15,
+   "format": "flag",
+   "questions": [
+    {
+     "prompt": "Whose square flag is this?",
+     "answer": "Switzerland",
+     "difficulty": 2,
+     "id": "geo-flag-004",
+     "format": "flag"
+    }
+   ],
+   "hook": "Your nan would know this"
+  },
+  {
+   "id": "drafts-20_neon_river",
+   "label": "20",
+   "src": "media/drafts/20_neon_river.mp4",
+   "poster": "media/drafts/20_neon_river.jpg",
+   "theme": "neon",
+   "voice": "bm_fable",
+   "duration": 15,
+   "format": "river",
+   "questions": [
+    {
+     "prompt": "Name this river",
+     "answer": "Zambezi",
+     "difficulty": 3,
+     "id": "geo-river-006",
+     "format": "river"
+    }
+   ],
+   "hook": "Pub quiz, round one"
+  },
+  {
+   "id": "drafts-21_brass_classic",
+   "label": "21",
+   "src": "media/drafts/21_brass_classic.mp4",
+   "poster": "media/drafts/21_brass_classic.jpg",
+   "theme": "brass",
+   "voice": "af_heart",
+   "duration": 15,
+   "format": "classic",
+   "questions": [
+    {
+     "prompt": "The Darién Gap links Panama and…?",
+     "answer": "Colombia",
+     "difficulty": 4,
+     "id": "geo-classic-012",
+     "format": "classic"
+    }
+   ],
+   "hook": "Bet the table next to you gets this"
+  },
+  {
+   "id": "drafts-22_ink_higher",
+   "label": "22",
+   "src": "media/drafts/22_ink_higher.mp4",
+   "poster": "media/drafts/22_ink_higher.jpg",
+   "theme": "ink",
+   "voice": "bf_emma",
+   "duration": 15,
+   "format": "higher",
+   "questions": [
+    {
+     "prompt": "Which mountain is tallest?",
+     "answer": "Aconcagua",
+     "difficulty": 4,
+     "id": "geo-higher-009",
+     "format": "higher"
+    }
+   ],
+   "hook": "Get it before the pint fills"
+  },
+  {
+   "id": "drafts-23_chalk_image",
+   "label": "23",
+   "src": "media/drafts/23_chalk_image.mp4",
+   "poster": "media/drafts/23_chalk_image.jpg",
+   "theme": "chalk",
+   "voice": "bm_george",
+   "duration": 15,
+   "format": "image",
+   "questions": [
+    {
+     "prompt": "Who is this sultan?",
+     "answer": "Suleiman I",
+     "difficulty": 4,
+     "id": "hist-image-007",
+     "format": "image"
+    }
+   ],
+   "hook": "Easy… or is it?"
+  },
+  {
+   "id": "drafts-24_paper_timeline",
+   "label": "24",
+   "src": "media/drafts/24_paper_timeline.mp4",
+   "poster": "media/drafts/24_paper_timeline.jpg",
+   "theme": "paper",
+   "voice": "am_michael",
+   "duration": 15,
+   "format": "timeline",
+   "questions": [
+    {
+     "prompt": "Which came FIRST?",
+     "answer": "Nintendo founded",
+     "difficulty": 3,
+     "id": "hist-timeline-003",
+     "format": "timeline"
+    }
+   ],
+   "hook": "One for the know-it-all"
+  },
+  {
+   "id": "drafts-25_neon_year",
+   "label": "25",
+   "src": "media/drafts/25_neon_year.mp4",
+   "poster": "media/drafts/25_neon_year.jpg",
+   "theme": "neon",
+   "voice": "bm_fable",
+   "duration": 15,
+   "format": "year",
+   "questions": [
+    {
+     "prompt": "When did the Titanic sink?",
+     "answer": "1912",
+     "difficulty": 2,
+     "id": "hist-year-004",
+     "format": "year"
+    }
+   ],
+   "hook": "Only regulars get this one"
+  },
+  {
+   "id": "drafts-26_brass_clues",
+   "label": "26",
+   "src": "media/drafts/26_brass_clues.mp4",
+   "poster": "media/drafts/26_brass_clues.jpg",
+   "theme": "brass",
+   "voice": "af_heart",
+   "duration": 15,
+   "format": "clues",
+   "questions": [
+    {
+     "prompt": "What year?",
+     "answer": "1815",
+     "difficulty": 4,
+     "id": "hist-clues-012",
+     "format": "clues"
+    }
+   ],
+   "hook": "Three seconds. No Googling."
+  },
+  {
+   "id": "drafts-27_ink_classic",
+   "label": "27",
+   "src": "media/drafts/27_ink_classic.mp4",
+   "poster": "media/drafts/27_ink_classic.jpg",
+   "theme": "ink",
+   "voice": "bf_emma",
+   "duration": 15,
+   "format": "classic",
+   "questions": [
+    {
+     "prompt": "Ancient Byzantium is today which city?",
+     "answer": "Istanbul",
+     "difficulty": 2,
+     "id": "hist-classic-006",
+     "format": "classic"
+    }
+   ],
+   "hook": "Your nan would know this"
+  },
+  {
+   "id": "drafts-28_chalk_quote",
+   "label": "28",
+   "src": "media/drafts/28_chalk_quote.mp4",
+   "poster": "media/drafts/28_chalk_quote.jpg",
+   "theme": "chalk",
+   "voice": "bm_george",
+   "duration": 15,
+   "format": "quote",
+   "questions": [
+    {
+     "prompt": "Who said it?",
+     "answer": "Winston Churchill",
+     "difficulty": 2,
+     "id": "hist-quote-004",
+     "format": "quote"
+    }
+   ],
+   "hook": "Pub quiz, round one"
+  },
+  {
+   "id": "drafts-29_paper_silhouette",
+   "label": "29",
+   "src": "media/drafts/29_paper_silhouette.mp4",
+   "poster": "media/drafts/29_paper_silhouette.jpg",
+   "theme": "paper",
+   "voice": "am_michael",
+   "duration": 15,
+   "format": "silhouette",
+   "questions": [
+    {
+     "prompt": "Which country is this?",
+     "answer": "Mexico",
+     "difficulty": 2,
+     "id": "geo-silhouette-006",
+     "format": "silhouette"
+    }
+   ],
+   "hook": "Bet the table next to you gets this"
+  },
+  {
+   "id": "drafts-30_neon_zoom",
+   "label": "30",
+   "src": "media/drafts/30_neon_zoom.mp4",
+   "poster": "media/drafts/30_neon_zoom.jpg",
+   "theme": "neon",
+   "voice": "bm_fable",
+   "duration": 15,
+   "format": "zoom",
+   "questions": [
+    {
+     "prompt": "Which mountain microstate is this?",
+     "answer": "Andorra",
+     "difficulty": 3,
+     "id": "geo-zoom-005",
+     "format": "zoom"
+    }
+   ],
+   "hook": "Get it before the pint fills"
+  },
+  {
+   "id": "drafts-31_brass_pins",
+   "label": "31",
+   "src": "media/drafts/31_brass_pins.mp4",
+   "poster": "media/drafts/31_brass_pins.jpg",
+   "theme": "brass",
+   "voice": "af_heart",
+   "duration": 15,
+   "format": "pins",
+   "questions": [
+    {
+     "prompt": "Which pin is Wellington?",
+     "answer": "Pin A",
+     "difficulty": 2,
+     "id": "geo-pins-006",
+     "format": "pins"
+    }
+   ],
+   "hook": "Easy… or is it?"
+  },
+  {
+   "id": "drafts-32_ink_borders",
+   "label": "32",
+   "src": "media/drafts/32_ink_borders.mp4",
+   "poster": "media/drafts/32_ink_borders.jpg",
+   "theme": "ink",
+   "voice": "bf_emma",
+   "duration": 15,
+   "format": "borders",
+   "questions": [
+    {
+     "prompt": "Which country borders all three?",
+     "answer": "Paraguay",
+     "difficulty": 2,
+     "id": "geo-borders-003",
+     "format": "borders"
+    }
+   ],
+   "hook": "One for the know-it-all"
+  },
+  {
+   "id": "drafts-33_chalk_flag",
+   "label": "33",
+   "src": "media/drafts/33_chalk_flag.mp4",
+   "poster": "media/drafts/33_chalk_flag.jpg",
+   "theme": "chalk",
+   "voice": "bm_george",
+   "duration": 15,
+   "format": "flag",
+   "questions": [
+    {
+     "prompt": "Whose flag is this?",
+     "answer": "Liberia",
+     "difficulty": 4,
+     "id": "geo-flag-011",
+     "format": "flag"
+    }
+   ],
+   "hook": "Only regulars get this one"
+  },
+  {
+   "id": "drafts-34_paper_river",
+   "label": "34",
+   "src": "media/drafts/34_paper_river.mp4",
+   "poster": "media/drafts/34_paper_river.jpg",
+   "theme": "paper",
+   "voice": "am_michael",
+   "duration": 15,
+   "format": "river",
+   "questions": [
+    {
+     "prompt": "Name this river",
+     "answer": "Volga",
+     "difficulty": 2,
+     "id": "geo-river-004",
+     "format": "river"
+    }
+   ],
+   "hook": "Three seconds. No Googling."
+  },
+  {
+   "id": "drafts-35_neon_classic",
+   "label": "35",
+   "src": "media/drafts/35_neon_classic.mp4",
+   "poster": "media/drafts/35_neon_classic.jpg",
+   "theme": "neon",
+   "voice": "bm_fable",
+   "duration": 15,
+   "format": "classic",
+   "questions": [
+    {
+     "prompt": "Lake Baikal is in which country?",
+     "answer": "Russia",
+     "difficulty": 2,
+     "id": "geo-classic-006",
+     "format": "classic"
+    }
+   ],
+   "hook": "Your nan would know this"
+  },
+  {
+   "id": "drafts-36_brass_higher",
+   "label": "36",
+   "src": "media/drafts/36_brass_higher.mp4",
+   "poster": "media/drafts/36_brass_higher.jpg",
+   "theme": "brass",
+   "voice": "af_heart",
+   "duration": 15,
+   "format": "higher",
+   "questions": [
+    {
+     "prompt": "Which island is biggest?",
+     "answer": "New Guinea",
+     "difficulty": 4,
+     "id": "geo-higher-007",
+     "format": "higher"
+    }
+   ],
+   "hook": "Pub quiz, round one"
+  },
+  {
+   "id": "drafts-37_ink_image",
+   "label": "37",
+   "src": "media/drafts/37_ink_image.mp4",
+   "poster": "media/drafts/37_ink_image.jpg",
+   "theme": "ink",
+   "voice": "bf_emma",
+   "duration": 15,
+   "format": "image",
+   "questions": [
+    {
+     "prompt": "Who is this?",
+     "answer": "Genghis Khan",
+     "difficulty": 3,
+     "id": "hist-image-003",
+     "format": "image"
+    }
+   ],
+   "hook": "Bet the table next to you gets this"
+  },
+  {
+   "id": "drafts-38_chalk_timeline",
+   "label": "38",
+   "src": "media/drafts/38_chalk_timeline.mp4",
+   "poster": "media/drafts/38_chalk_timeline.jpg",
+   "theme": "chalk",
+   "voice": "bm_george",
+   "duration": 15,
+   "format": "timeline",
+   "questions": [
+    {
+     "prompt": "Which came FIRST?",
+     "answer": "Fax machine",
+     "difficulty": 4,
+     "id": "hist-timeline-005",
+     "format": "timeline"
+    }
+   ],
+   "hook": "Get it before the pint fills"
+  },
+  {
+   "id": "drafts-39_paper_year",
+   "label": "39",
+   "src": "media/drafts/39_paper_year.mp4",
+   "poster": "media/drafts/39_paper_year.jpg",
+   "theme": "paper",
+   "voice": "am_michael",
+   "duration": 15,
+   "format": "year",
+   "questions": [
+    {
+     "prompt": "When did the Ottomans take Constantinople?",
+     "answer": "1453",
+     "difficulty": 3,
+     "id": "hist-year-009",
+     "format": "year"
+    }
+   ],
+   "hook": "Easy… or is it?"
+  },
+  {
+   "id": "drafts-40_neon_clues",
+   "label": "40",
+   "src": "media/drafts/40_neon_clues.mp4",
+   "poster": "media/drafts/40_neon_clues.jpg",
+   "theme": "neon",
+   "voice": "bm_fable",
+   "duration": 15,
+   "format": "clues",
+   "questions": [
+    {
+     "prompt": "Who am I?",
+     "answer": "Saladin",
+     "difficulty": 4,
+     "id": "hist-clues-011",
+     "format": "clues"
+    }
+   ],
+   "hook": "One for the know-it-all"
+  },
+  {
+   "id": "drafts-41_brass_classic",
+   "label": "41",
+   "src": "media/drafts/41_brass_classic.mp4",
+   "poster": "media/drafts/41_brass_classic.jpg",
+   "theme": "brass",
+   "voice": "af_heart",
+   "duration": 15,
+   "format": "classic",
+   "questions": [
+    {
+     "prompt": "Which city held the Great Library?",
+     "answer": "Alexandria",
+     "difficulty": 2,
+     "id": "hist-classic-004",
+     "format": "classic"
+    }
+   ],
+   "hook": "Only regulars get this one"
+  },
+  {
+   "id": "drafts-42_ink_quote",
+   "label": "42",
+   "src": "media/drafts/42_ink_quote.mp4",
+   "poster": "media/drafts/42_ink_quote.jpg",
+   "theme": "ink",
+   "voice": "bf_emma",
+   "duration": 15,
+   "format": "quote",
+   "questions": [
+    {
+     "prompt": "Who said it?",
+     "answer": "René Descartes",
+     "difficulty": 2,
+     "id": "hist-quote-006",
+     "format": "quote"
+    }
+   ],
+   "hook": "Three seconds. No Googling."
+  },
+  {
+   "id": "drafts-43_chalk_silhouette",
+   "label": "43",
+   "src": "media/drafts/43_chalk_silhouette.mp4",
+   "poster": "media/drafts/43_chalk_silhouette.jpg",
+   "theme": "chalk",
+   "voice": "bm_george",
+   "duration": 15,
+   "format": "silhouette",
+   "questions": [
+    {
+     "prompt": "Name this landlocked country",
+     "answer": "Bolivia",
+     "difficulty": 4,
+     "id": "geo-silhouette-016",
+     "format": "silhouette"
+    }
+   ],
+   "hook": "Your nan would know this"
+  },
+  {
+   "id": "drafts-44_paper_zoom",
+   "label": "44",
+   "src": "media/drafts/44_paper_zoom.mp4",
+   "poster": "media/drafts/44_paper_zoom.jpg",
+   "theme": "paper",
+   "voice": "am_michael",
+   "duration": 15,
+   "format": "zoom",
+   "questions": [
+    {
+     "prompt": "Which country is this?",
+     "answer": "Brunei",
+     "difficulty": 4,
+     "id": "geo-zoom-008",
+     "format": "zoom"
+    }
+   ],
+   "hook": "Pub quiz, round one"
+  },
+  {
+   "id": "drafts-45_neon_pins",
+   "label": "45",
+   "src": "media/drafts/45_neon_pins.mp4",
+   "poster": "media/drafts/45_neon_pins.jpg",
+   "theme": "neon",
+   "voice": "bm_fable",
+   "duration": 15,
+   "format": "pins",
+   "questions": [
+    {
+     "prompt": "Which pin is Lagos?",
+     "answer": "Pin B",
+     "difficulty": 3,
+     "id": "geo-pins-008",
+     "format": "pins"
+    }
+   ],
+   "hook": "Bet the table next to you gets this"
+  },
+  {
+   "id": "drafts-46_brass_borders",
+   "label": "46",
+   "src": "media/drafts/46_brass_borders.mp4",
+   "poster": "media/drafts/46_brass_borders.jpg",
+   "theme": "brass",
+   "voice": "af_heart",
+   "duration": 15,
+   "format": "borders",
+   "questions": [
+    {
+     "prompt": "Which country borders all three?",
+     "answer": "Laos",
+     "difficulty": 3,
+     "id": "geo-borders-005",
+     "format": "borders"
+    }
+   ],
+   "hook": "Get it before the pint fills"
+  },
+  {
+   "id": "drafts-47_ink_flag",
+   "label": "47",
+   "src": "media/drafts/47_ink_flag.mp4",
+   "poster": "media/drafts/47_ink_flag.jpg",
+   "theme": "ink",
+   "voice": "bf_emma",
+   "duration": 15,
+   "format": "flag",
+   "questions": [
+    {
+     "prompt": "Whose flag is this?",
+     "answer": "Mozambique",
+     "difficulty": 3,
+     "id": "geo-flag-009",
+     "format": "flag"
+    }
+   ],
+   "hook": "Easy… or is it?"
+  },
+  {
+   "id": "drafts-48_chalk_river",
+   "label": "48",
+   "src": "media/drafts/48_chalk_river.mp4",
+   "poster": "media/drafts/48_chalk_river.jpg",
+   "theme": "chalk",
+   "voice": "bm_george",
+   "duration": 15,
+   "format": "river",
+   "questions": [
+    {
+     "prompt": "Name this river",
+     "answer": "Danube",
+     "difficulty": 2,
+     "id": "geo-river-003",
+     "format": "river"
+    }
+   ],
+   "hook": "One for the know-it-all"
+  },
+  {
+   "id": "drafts-49_paper_classic",
+   "label": "49",
+   "src": "media/drafts/49_paper_classic.mp4",
+   "poster": "media/drafts/49_paper_classic.jpg",
+   "theme": "paper",
+   "voice": "am_michael",
+   "duration": 15,
+   "format": "classic",
+   "questions": [
+    {
+     "prompt": "Ouagadougou is the capital of…?",
+     "answer": "Burkina Faso",
+     "difficulty": 4,
+     "id": "geo-classic-011",
+     "format": "classic"
+    }
+   ],
+   "hook": "Only regulars get this one"
+  },
+  {
+   "id": "drafts-50_neon_higher",
+   "label": "50",
+   "src": "media/drafts/50_neon_higher.mp4",
+   "poster": "media/drafts/50_neon_higher.jpg",
+   "theme": "neon",
+   "voice": "bm_fable",
+   "duration": 15,
+   "format": "higher",
+   "questions": [
+    {
+     "prompt": "Which country is biggest?",
+     "answer": "Brazil",
+     "difficulty": 3,
+     "id": "geo-higher-006",
+     "format": "higher"
+    }
+   ],
+   "hook": "Three seconds. No Googling."
+  }
+ ]
+}

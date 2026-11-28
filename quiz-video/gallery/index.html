@@ -1,0 +1,173 @@
+<title>Last Orders Review Reel</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: a bar-tab ledger — sticky header, filter rail, responsive grid of 9:16 video cards. */
+:root{
+  --bg:#F3EEE3; --surface:#FBF8F1; --ink:#1C231F; --muted:#5E665F; --line:#D9D1C0; --accent:#9A6F1E; --accentInk:#FFFFFF; --good:#2F6B4A;
+  --display:'Fraunces', Georgia, serif; --sans:'Inter', system-ui, sans-serif; --mono:'JetBrains Mono', ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0C1A15;--surface:#12241D;--ink:#EFE8DA;--muted:#9FA89F;--line:#26392F;--accent:#D2AE5F;--accentInk:#14231C;--good:#7BC59A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0C1A15;--surface:#12241D;--ink:#EFE8DA;--muted:#9FA89F;--line:#26392F;--accent:#D2AE5F;--accentInk:#14231C;--good:#7BC59A;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.45;margin:0}
+.wrap{max-width:1360px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 64px}
+header.top{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:flex-end;justify-content:space-between;padding-bottom:22px;border-bottom:1.5px solid var(--line)}
+.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1{font-family:var(--display);font-weight:560;font-size:clamp(34px,5vw,56px);line-height:1;margin:8px 0 0;letter-spacing:-.01em;text-wrap:balance}
+h1 em{color:var(--accent)}
+.lede{max-width:62ch;color:var(--muted);margin:12px 0 0}
+.tally{display:flex;gap:22px;font-variant-numeric:tabular-nums}
+.tally div{display:flex;flex-direction:column}
+.tally b{font-family:var(--display);font-size:32px;font-weight:600;line-height:1}
+.tally span{font-size:12px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+nav.tabs{display:flex;gap:6px;margin:22px 0 14px;flex-wrap:wrap}
+.tab{border:1.5px solid var(--line);background:transparent;color:var(--ink);padding:9px 16px;border-radius:999px;font:600 14px var(--sans);cursor:pointer}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filters{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-bottom:22px}
+.filters label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;display:flex;gap:8px;align-items:center}
+select{font:500 14px var(--sans);background:var(--surface);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:7px 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.grid.finals{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.card{background:var(--surface);border:1.5px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.card video{display:block;width:100%;aspect-ratio:9/16;background:#000;max-width:100%}
+.meta{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.row{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.num{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.fmt{font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.q{font-family:var(--display);font-size:17px;line-height:1.25;margin:0}
+.a{font-size:13px;color:var(--muted)}
+.a b{color:var(--good);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:11.5px;border:1px solid var(--line);border-radius:999px;padding:2px 8px;color:var(--muted);white-space:nowrap}
+.chip.th{display:inline-flex;align-items:center;gap:6px}
+.chip.th i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.rate{display:flex;align-items:center;gap:4px;margin-top:2px}
+.pint{border:none;background:none;padding:2px;cursor:pointer;color:var(--line);line-height:0;border-radius:6px}
+.pint svg{width:24px;height:28px}
+.pint.on{color:var(--accent)}
+.pint:focus-visible,.tab:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.rate small{margin-left:6px;color:var(--muted);font-size:12px}
+textarea{width:100%;min-height:38px;resize:vertical;font:13px var(--sans);background:transparent;color:var(--ink);border:1px dashed var(--line);border-radius:8px;padding:6px 8px}
+.status{font-size:12px;color:var(--muted);margin:-8px 0 18px}
+.qs{margin:0;padding-left:18px;font-size:13px;color:var(--muted)}
+.qs li{margin:2px 0}
+.empty{padding:40px;border:1.5px dashed var(--line);border-radius:16px;color:var(--muted);text-align:center}
+footer{margin-top:48px;padding-top:18px;border-top:1.5px solid var(--line);font-size:12.5px;color:var(--muted);max-width:90ch}
+@media (prefers-reduced-motion: reduce){*{scroll-behavior:auto}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400&display=swap">
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <div class="eyebrow">Last Orders · quiz night</div>
+      <h1>The review <em>reel</em></h1>
+      <p class="lede">Ten 60-second episodes that escalate from easy to fiendish, and the fifty 15-second drafts they were picked from. Rate each one from one to three pints and leave a note. Your ratings are saved for the next round of edits.</p>
+    </div>
+    <div class="tally" id="tally"></div>
+  </header>
+  <nav class="tabs" role="tablist">
+    <button class="tab" role="tab" id="tab-finals" aria-selected="true" data-tab="finals">60s finals</button>
+    <button class="tab" role="tab" id="tab-drafts" aria-selected="false" data-tab="drafts">15s drafts</button>
+  </nav>
+  <div class="filters" id="filters">
+    <label>Theme <select id="f-theme"><option value="">All</option></select></label>
+    <label>Round <select id="f-format"><option value="">All</option></select></label>
+    <label>Voice <select id="f-voice"><option value="">All</option></select></label>
+    <label>Rating <select id="f-rating"><option value="">All</option><option value="rated">Rated</option><option value="unrated">Not rated</option><option value="3">Three pints</option></select></label>
+  </div>
+  <p class="status" id="status">Loading videos…</p>
+  <div id="grid" class="grid"></div>
+  <footer id="credits">
+    Everything is open source or generated. Voice: Kokoro-82M TTS (Apache-2.0). Maps: Natural Earth via world-atlas (public domain). Flags: flag-icons (MIT). Icons: OpenMoji (CC BY-SA 4.0). Fonts: Fraunces, Inter, Instrument Serif, Caveat, Space Grotesk, JetBrains Mono, Monoton (SIL OFL). Music and sound effects are synthesised in code. Historical images are public domain, from Wikimedia Commons. The rival teams are fictional.
+  </footer>
+</div>
+
+<script>
+const THEME_COL={brass:'#D2AE5F',ink:'#F2A541',chalk:'#EBCB6B',paper:'#B83A26',neon:'#FF6B93'};
+const VOICE_NAME={af_heart:'Heart (US)',af_bella:'Bella (US)',am_michael:'Michael (US)',am_fenrir:'Fenrir (US)',bf_emma:'Emma (UK)',bm_george:'George (UK)',bm_fable:'Fable (UK)',bm_lewis:'Lewis (UK)'};
+const FMT={silhouette:'Silhouette',zoom:'Zoom out',pins:'Map pins',borders:'Neighbours',flag:'Flag',river:'River',classic:'General',higher:'Higher or lower',image:'Picture',timeline:'Timeline',year:'What year?',clues:'Three clues',quote:'Who said it?',mixed:'Mixed'};
+let DATA={drafts:[],finals:[]}, TAB='finals', RATINGS={}, db=null;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pintSVG='<svg viewBox="0 0 24 28" aria-hidden="true"><path d="M4 2h16l-1.2 10.5c1 .8 1 3-.2 4L17 26H7L5.4 16.5c-1.2-1-1.2-3.2-.2-4Z" fill="currentColor"/></svg>';
+
+try{const t=localStorage.getItem('lo-tab');if(t)TAB=t}catch(e){}
+
+async function load(){
+  try{DATA=await (await fetch('videos.json')).json()}catch(e){$('#status').textContent='Could not load the video list.';return}
+  if(!DATA.finals.length)TAB='drafts';
+  document.getElementById('tab-finals').textContent=DATA.finals.length?'60s finals':'60s finals (rendering)';
+  fillFilters();render();
+  setStatus();
+  connectDb();
+}
+function setStatus(){
+  const n=DATA.finals.length+DATA.drafts.length;
+  $('#status').textContent=db?`${n} videos. Ratings are saved and shared.`:`${n} videos. Ratings stay in this browser only (sign in to claude.ai to save them).`;
+  const rated=Object.values(RATINGS).filter(r=>r&&r.stars).length;
+  $('#tally').innerHTML=`<div><b>${DATA.finals.length}</b><span>Finals</span></div><div><b>${DATA.drafts.length}</b><span>Drafts</span></div><div><b>${rated}</b><span>Rated</span></div>`;
+}
+function fillFilters(){
+  const all=[...DATA.drafts,...DATA.finals];
+  const add=(id,vals,lab)=>{const s=$(id);[...new Set(vals)].sort().forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=lab?lab(v):v;s.appendChild(o)})};
+  add('#f-theme',all.map(v=>v.theme),v=>v[0].toUpperCase()+v.slice(1));
+  add('#f-format',all.map(v=>v.format),v=>FMT[v]||v);
+  add('#f-voice',all.map(v=>v.voice),v=>VOICE_NAME[v]||v);
+  ['#f-theme','#f-format','#f-voice','#f-rating'].forEach(s=>$(s).addEventListener('change',render));
+}
+function card(v){
+  const r=RATINGS[v.id]||{};
+  const el=document.createElement('article');el.className='card';
+  const qs=v.questions||[];
+  el.innerHTML=`<video controls playsinline preload="none" poster="${esc(v.poster)}" src="${esc(v.src)}"></video>
+  <div class="meta">
+    <div class="row"><span class="fmt">${esc(FMT[v.format]||v.format)}</span><span class="num">${esc(v.label)}</span></div>
+    ${qs.length===1?`<p class="q">${esc(qs[0].prompt)}</p><div class="a">Answer: <b>${esc(qs[0].answer)}</b> · difficulty ${qs[0].difficulty}/5</div>`
+      :`<p class="q">${esc(v.title||'')}</p><ol class="qs">${qs.map(q=>`<li>${esc(q.prompt)} <b style="color:var(--good)">${esc(q.answer)}</b></li>`).join('')}</ol>`}
+    <div class="chips"><span class="chip th"><i style="background:${THEME_COL[v.theme]||'#999'}"></i>${esc(v.theme)}</span><span class="chip">${esc(VOICE_NAME[v.voice]||v.voice)}</span><span class="chip">${esc(v.duration)}s</span>${v.hook?`<span class="chip">“${esc(v.hook)}”</span>`:''}</div>
+    <div class="rate" role="group" aria-label="Rating">${[1,2,3].map(k=>`<button class="pint ${r.stars>=k?'on':''}" data-k="${k}" aria-label="${k} pint${k>1?'s':''}" aria-pressed="${r.stars>=k}">${pintSVG}</button>`).join('')}<small>${r.stars?['','Meh','Good','Make more like this'][r.stars]:'Rate it'}</small></div>
+    <textarea id="note-${esc(v.id)}" placeholder="Note for the next edit…">${esc(r.note||'')}</textarea>
+  </div>`;
+  el.querySelectorAll('.pint').forEach(b=>b.addEventListener('click',()=>{const k=+b.dataset.k;const cur=(RATINGS[v.id]||{}).stars||0;save(v.id,{stars:cur===k?0:k});}));
+  const ta=el.querySelector('textarea');let tm;ta.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(()=>save(v.id,{note:ta.value.slice(0,600)}),700)});
+  el.querySelector('video').addEventListener('play',e=>{document.querySelectorAll('video').forEach(o=>{if(o!==e.target)o.pause()})});
+  return el;
+}
+function render(){
+  document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.tab===TAB));
+  const g=$('#grid');g.className='grid'+(TAB==='finals'?' finals':'');g.innerHTML='';
+  const th=$('#f-theme').value,fm=$('#f-format').value,vo=$('#f-voice').value,ra=$('#f-rating').value;
+  const list=DATA[TAB].filter(v=>(!th||v.theme===th)&&(!fm||v.format===fm)&&(!vo||v.voice===vo)&&
+    (!ra||(ra==='rated'&&RATINGS[v.id]?.stars)||(ra==='unrated'&&!RATINGS[v.id]?.stars)||(ra==='3'&&RATINGS[v.id]?.stars===3)));
+  if(!list.length){g.innerHTML='<div class="empty">No videos match these filters.</div>';return}
+  list.forEach(v=>g.appendChild(card(v)));
+}
+function refreshCard(id){
+  const r=RATINGS[id]||{};
+  document.querySelectorAll('.card').forEach(c=>{
+    const ta=c.querySelector('textarea');if(!ta||ta.id!=='note-'+id)return;
+    c.querySelectorAll('.pint').forEach(b=>{const on=(r.stars||0)>=+b.dataset.k;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+    c.querySelector('.rate small').textContent=r.stars?['','Meh','Good','Make more like this'][r.stars]:'Rate it';
+    if(document.activeElement!==ta&&typeof r.note==='string')ta.value=r.note;
+  });
+}
+async function save(id,patch){
+  RATINGS[id]=Object.assign({},RATINGS[id],patch);refreshCard(id);setStatus();
+  try{const all=JSON.parse(localStorage.getItem('lo-ratings')||'{}');all[id]=RATINGS[id];localStorage.setItem('lo-ratings',JSON.stringify(all))}catch(e){}
+  if(db){try{await db.doc('ratings/'+id).set(Object.assign({stars:0,note:''},RATINGS[id],{updatedAt:Date.now()}))}catch(e){$('#status').textContent='Could not save that rating. It is kept in this browser.'}}
+}
+async function connectDb(){
+  try{const l=JSON.parse(localStorage.getItem('lo-ratings')||'{}');RATINGS=Object.assign(l,RATINGS);DATA.finals.concat(DATA.drafts).forEach(v=>refreshCard(v.id))}catch(e){}
+  if(!window.claude||!window.claude.use){setStatus();return}
+  try{db=await window.claude.use('db')}catch(e){db=null}
+  if(!db){setStatus();return}
+  const timer=setTimeout(()=>{setStatus()},10000);
+  db.collection('ratings').onSnapshot(snap=>{clearTimeout(timer);
+    (snap.docs||[]).forEach(d=>{const data=typeof d.data==='function'?d.data():d.data;RATINGS[d.id]=data;refreshCard(d.id)});setStatus()},
+    ()=>{clearTimeout(timer);setStatus()});
+  setStatus();
+}
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{TAB=t.dataset.tab;try{localStorage.setItem('lo-tab',TAB)}catch(e){}render()}));
+load();
+</script>

@@ -63,7 +63,8 @@ def build_finals(spec_path):
         name = f"{i + 1:02d}_{s['name']}"
         ep = build_episode(dict(name=name, questions=[bank[x] for x in s['qids']], theme=s['theme'], voice=s['voice'],
                                 mode='long', outdir=os.path.join(out, name), speed=s.get('speed', 1.08),
-                                hook_voice=s.get('hook_voice', 'Five questions, easy to fiendish. Keep score.')))
+                                hook_voice=s.get('hook_voice', 'Five questions, easy to fiendish. Keep score.'),
+                                title=s.get('title'), teams=['Les Quizerables', 'Quizteama Aguilera']))
         print(name, ep['duration'])
 
 

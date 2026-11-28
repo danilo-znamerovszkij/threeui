@@ -1,0 +1,2410 @@
+[
+  {
+    "id": "hist-image-001",
+    "category": "history",
+    "format": "image",
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "voice": "Hand in the waistcoat, sword at his hip. Who's this?",
+    "options": [
+      "Napoleon",
+      "Louis XVI",
+      "Wellington"
+    ],
+    "answer": 0,
+    "eliminate": [
+      2,
+      1
+    ],
+    "fact": "The clock reads 4:13 a.m. and the candles are low: he's pulled an all-nighter on his laws.",
+    "visual": {
+      "file": "history/napoleon.jpg",
+      "credit": "Jacques-Louis David, 1812"
+    }
+  },
+  {
+    "id": "hist-image-002",
+    "category": "history",
+    "format": "image",
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "voice": "The beard, the bow tie, the gaze. Who is this?",
+    "options": [
+      "Ulysses S. Grant",
+      "Abraham Lincoln",
+      "Andrew Johnson"
+    ],
+    "answer": 1,
+    "eliminate": [
+      0,
+      2
+    ],
+    "fact": "Lincoln is the only US president to hold a patent: a device to lift boats over shoals.",
+    "visual": {
+      "file": "history/lincoln.jpg",
+      "credit": "Alexander Gardner, 1863"
+    }
+  },
+  {
+    "id": "hist-image-003",
+    "category": "history",
+    "format": "image",
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "voice": "Pearls, a ruff and a lot of attitude. Who is she?",
+    "options": [
+      "Mary I",
+      "Anne Boleyn",
+      "Elizabeth I"
+    ],
+    "answer": 2,
+    "eliminate": [
+      1,
+      0
+    ],
+    "fact": "Her hand rests on the globe right over the Americas: a not-so-subtle hint of empire.",
+    "visual": {
+      "file": "history/elizabeth1.jpg",
+      "credit": "Armada Portrait, c. 1588"
+    }
+  },
+  {
+    "id": "hist-image-004",
+    "category": "history",
+    "format": "image",
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "voice": "History's most feared horseman, looking rather serene. Who?",
+    "options": [
+      "Genghis Khan",
+      "Tamerlane",
+      "Kublai Khan"
+    ],
+    "answer": 0,
+    "eliminate": [
+      1,
+      2
+    ],
+    "fact": "Painted around 1278, about fifty years after he died. No portrait from his lifetime survives.",
+    "fact_voice": "Painted about fifty years after he died. No lifetime portrait survives.",
+    "visual": {
+      "file": "history/genghis_khan.jpg",
+      "credit": "Yuan dynasty album, c. 1278"
+    }
+  },
+  {
+    "id": "hist-image-005",
+    "category": "history",
+    "format": "image",
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "voice": "An empress of all the Russias. Which one?",
+    "options": [
+      "Empress Elizabeth",
+      "Catherine II",
+      "Maria Theresa"
+    ],
+    "answer": 1,
+    "eliminate": [
+      2,
+      0
+    ],
+    "fact": "Russia's greatest empress wasn't Russian at all: she was born a German princess in Stettin.",
+    "visual": {
+      "file": "history/catherine_great.jpg",
+      "credit": "After Alexander Roslin"
+    }
+  },
+  {
+    "id": "hist-image-006",
+    "category": "history",
+    "format": "image",
+    "difficulty": 4,
+    "prompt": "Who is this golden king?",
+    "voice": "A king on a fourteenth-century map, holding gold. Who is he?",
+    "options": [
+      "Prester John",
+      "Sundiata Keita",
+      "Mansa Musa"
+    ],
+    "answer": 2,
+    "eliminate": [
+      0,
+      1
+    ],
+    "fact": "On his 1324 pilgrimage he spent so much gold in Cairo that its value there slumped for years.",
+    "fact_voice": "He spent so much gold in Cairo that its value slumped for years.",
+    "visual": {
+      "file": "history/mansa_musa.jpg",
+      "credit": "Catalan Atlas, 1375"
+    }
+  },
+  {
+    "id": "hist-image-007",
+    "category": "history",
+    "format": "image",
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "voice": "South America's great liberator. Name him.",
+    "options": [
+      "Simón Bolívar",
+      "José de San Martín",
+      "Bernardo O'Higgins"
+    ],
+    "answer": 0,
+    "eliminate": [
+      2,
+      1
+    ],
+    "fact": "Bolivia is named after him, and Venezuela's currency is the bolívar.",
+    "visual": {
+      "file": "history/bolivar.jpg",
+      "credit": "José Gil de Castro"
+    }
+  },
+  {
+    "id": "hist-image-008",
+    "category": "history",
+    "format": "image",
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "voice": "She never lost a passenger. Who is she?",
+    "options": [
+      "Rosa Parks",
+      "Harriet Tubman",
+      "Sojourner Truth"
+    ],
+    "answer": 1,
+    "eliminate": [
+      0,
+      2
+    ],
+    "fact": "In 1863 she helped lead the Combahee River Raid, freeing more than 700 enslaved people.",
+    "fact_voice": "During the Civil War she helped lead a raid that freed over seven hundred people.",
+    "visual": {
+      "file": "history/tubman.jpg",
+      "credit": "Harvey B. Lindsley, c. 1871"
+    }
+  },
+  {
+    "id": "hist-image-009",
+    "category": "history",
+    "format": "image",
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "voice": "Six wives, one very wide doublet. Who's this?",
+    "options": [
+      "Henry VII",
+      "Edward VI",
+      "Henry VIII"
+    ],
+    "answer": 2,
+    "eliminate": [
+      1,
+      0
+    ],
+    "fact": "He really did compose music, like 'Pastime with Good Company', but not 'Greensleeves'.",
+    "visual": {
+      "file": "history/henry8.jpg",
+      "credit": "Hans Holbein the Younger, c. 1537"
+    }
+  },
+  {
+    "id": "hist-image-010",
+    "category": "history",
+    "format": "image",
+    "difficulty": 4,
+    "prompt": "Who is this sultan?",
+    "voice": "Turban, ermine and a very big empire. Which sultan?",
+    "options": [
+      "Suleiman I",
+      "Mehmed II",
+      "Selim I"
+    ],
+    "answer": 0,
+    "eliminate": [
+      1,
+      2
+    ],
+    "fact": "In Turkey he's not 'the Magnificent' but 'Kanuni': the Lawgiver.",
+    "visual": {
+      "file": "history/suleiman.jpg",
+      "credit": "Circle of Titian, c. 1530"
+    }
+  },
+  {
+    "id": "hist-image-011",
+    "category": "history",
+    "format": "image",
+    "difficulty": 5,
+    "prompt": "Who is this emperor?",
+    "voice": "Dragon robes, painted by an Italian. Which Chinese emperor?",
+    "options": [
+      "Kangxi Emperor",
+      "Qianlong Emperor",
+      "Puyi"
+    ],
+    "answer": 1,
+    "eliminate": [
+      2,
+      0
+    ],
+    "fact": "He abdicated after 60 years so he wouldn't out-reign his grandfather, the Kangxi Emperor.",
+    "fact_voice": "He stepped down after sixty years, out of respect for his grandfather.",
+    "visual": {
+      "file": "history/qianlong.jpg",
+      "credit": "Giuseppe Castiglione"
+    }
+  },
+  {
+    "id": "hist-image-012",
+    "category": "history",
+    "format": "image",
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "voice": "Two Nobel Prizes, two different sciences. Who is she?",
+    "options": [
+      "Ada Lovelace",
+      "Lise Meitner",
+      "Marie Curie"
+    ],
+    "answer": 2,
+    "eliminate": [
+      0,
+      1
+    ],
+    "fact": "Her notebooks from the 1890s are still radioactive and are kept in lead-lined boxes.",
+    "visual": {
+      "file": "history/curie.jpg",
+      "credit": "Henri Manuel, c. 1920"
+    }
+  },
+  {
+    "id": "hist-image-013",
+    "category": "history",
+    "format": "image",
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "voice": "Haiti's revolutionary general. Who is he?",
+    "options": [
+      "T. Louverture",
+      "J.-J. Dessalines",
+      "Henri Christophe"
+    ],
+    "answer": 0,
+    "eliminate": [
+      2,
+      1
+    ],
+    "fact": "Born enslaved, he led the Haitian Revolution, but died in a French prison in 1803.",
+    "fact_voice": "Born enslaved, he led the Haitian Revolution, then died in a French prison.",
+    "visual": {
+      "file": "history/toussaint.jpg",
+      "credit": "François-Séraphin Delpech"
+    }
+  },
+  {
+    "id": "hist-image-014",
+    "category": "history",
+    "format": "image",
+    "difficulty": 2,
+    "prompt": "Which empire built this?",
+    "voice": "A citadel in the clouds. Which empire built it?",
+    "options": [
+      "Maya",
+      "Inca",
+      "Aztec"
+    ],
+    "answer": 1,
+    "eliminate": [
+      0,
+      2
+    ],
+    "fact": "The Spanish conquistadors never found it. It only became world-famous after 1911.",
+    "visual": {
+      "file": "history/machu_picchu.jpg",
+      "credit": "Hiram Bingham, 1912"
+    }
+  },
+  {
+    "id": "hist-image-015",
+    "category": "history",
+    "format": "image",
+    "difficulty": 2,
+    "prompt": "What is this?",
+    "voice": "Nine hundred years old and very long. What is it?",
+    "options": [
+      "Book of Kells",
+      "Domesday Book",
+      "Bayeux Tapestry"
+    ],
+    "answer": 2,
+    "eliminate": [
+      1,
+      0
+    ],
+    "fact": "It isn't actually a tapestry. It's embroidery, and it's nearly 70 metres long.",
+    "visual": {
+      "file": "history/bayeux.jpg",
+      "credit": "Bayeux Tapestry, 11th century"
+    }
+  },
+  {
+    "id": "hist-image-016",
+    "category": "history",
+    "format": "image",
+    "difficulty": 1,
+    "prompt": "Which civilisation built this?",
+    "voice": "Lion body, human head. Which civilisation carved it?",
+    "options": [
+      "Ancient Egypt",
+      "Babylon",
+      "Persia"
+    ],
+    "answer": 0,
+    "eliminate": [
+      1,
+      2
+    ],
+    "fact": "It wasn't built from blocks: it was carved straight out of the limestone bedrock.",
+    "visual": {
+      "file": "history/sphinx.jpg",
+      "credit": "Félix Bonfils, c. 1888"
+    }
+  },
+  {
+    "id": "hist-image-017",
+    "category": "history",
+    "format": "image",
+    "difficulty": 3,
+    "prompt": "Who is flying this plane?",
+    "voice": "December 1903, twelve seconds of history. Who's the pilot?",
+    "options": [
+      "Wilbur Wright",
+      "Orville Wright",
+      "Glenn Curtiss"
+    ],
+    "answer": 1,
+    "eliminate": [
+      2,
+      0
+    ],
+    "fact": "That's Wilbur running alongside. The flight lasted 12 seconds and covered 120 feet.",
+    "visual": {
+      "file": "history/wright_flyer.jpg",
+      "credit": "John T. Daniels, 1903"
+    }
+  },
+  {
+    "id": "hist-image-018",
+    "category": "history",
+    "format": "image",
+    "difficulty": 3,
+    "prompt": "Who is in this spacesuit?",
+    "voice": "July 1969, on the Moon. Who's inside the suit?",
+    "options": [
+      "Michael Collins",
+      "Neil Armstrong",
+      "Buzz Aldrin"
+    ],
+    "answer": 2,
+    "eliminate": [
+      0,
+      1
+    ],
+    "fact": "Neil Armstrong took this photo. You can see him reflected in Buzz's visor.",
+    "visual": {
+      "file": "history/aldrin.jpg",
+      "credit": "NASA / Neil Armstrong, 1969"
+    }
+  },
+  {
+    "id": "hist-image-019",
+    "category": "history",
+    "format": "image",
+    "difficulty": 3,
+    "prompt": "What is being built here?",
+    "voice": "A Paris workshop, a giant copper hand. What is it?",
+    "options": [
+      "Statue of Liberty",
+      "Colossus of Rhodes",
+      "Christ Redeemer"
+    ],
+    "answer": 0,
+    "eliminate": [
+      2,
+      1
+    ],
+    "fact": "It was built in Paris, and Gustave Eiffel engineered its iron skeleton.",
+    "visual": {
+      "file": "history/liberty_workshop.jpg",
+      "credit": "Albert Fernique, c. 1882"
+    }
+  },
+  {
+    "id": "hist-image-020",
+    "category": "history",
+    "format": "image",
+    "difficulty": 2,
+    "prompt": "Which emperor built this?",
+    "voice": "The world's most famous tomb. Which emperor built it?",
+    "options": [
+      "Akbar",
+      "Shah Jahan",
+      "Aurangzeb"
+    ],
+    "answer": 1,
+    "eliminate": [
+      0,
+      2
+    ],
+    "fact": "He spent his last years under house arrest, imprisoned by his own son, Aurangzeb.",
+    "visual": {
+      "file": "history/taj_mahal.jpg",
+      "credit": "Rijksmuseum, CC0"
+    }
+  },
+  {
+    "id": "hist-image-021",
+    "category": "history",
+    "format": "image",
+    "difficulty": 1,
+    "prompt": "Which empire built this?",
+    "voice": "Fifty thousand spectators, zero health and safety. Who built it?",
+    "options": [
+      "Greek",
+      "Ottoman",
+      "Roman"
+    ],
+    "answer": 2,
+    "eliminate": [
+      1,
+      0
+    ],
+    "fact": "Its real name is the Flavian Amphitheatre. 'Colosseum' likely comes from a giant Nero statue.",
+    "visual": {
+      "file": "history/colosseum.jpg",
+      "credit": "19th-century painting"
+    }
+  },
+  {
+    "id": "hist-image-022",
+    "category": "history",
+    "format": "image",
+    "difficulty": 3,
+    "prompt": "Which civilisation built this?",
+    "voice": "A stepped pyramid in Yucatán. Who built it?",
+    "options": [
+      "Maya",
+      "Olmec",
+      "Aztec"
+    ],
+    "answer": 0,
+    "eliminate": [
+      1,
+      2
+    ],
+    "fact": "At the equinoxes, shadows form a serpent that seems to slither down the stairs.",
+    "visual": {
+      "file": "history/chichen_itza.jpg",
+      "credit": "Frederick Catherwood, 1843"
+    }
+  },
+  {
+    "id": "hist-image-023",
+    "category": "history",
+    "format": "image",
+    "difficulty": 1,
+    "prompt": "Whose mask is this?",
+    "voice": "Ten kilos of solid gold. Whose face is this?",
+    "options": [
+      "Akhenaten",
+      "Tutankhamun",
+      "Ramesses II"
+    ],
+    "answer": 1,
+    "eliminate": [
+      2,
+      0
+    ],
+    "fact": "It holds over 10 kg of gold, and in 2014 its beard was clumsily glued back on with epoxy.",
+    "fact_voice": "Over ten kilos of gold, and its beard was once glued back on with epoxy.",
+    "visual": {
+      "file": "history/tutankhamun_mask.jpg",
+      "credit": "Archival photograph, 1920s"
+    }
+  },
+  {
+    "id": "hist-image-024",
+    "category": "history",
+    "format": "image",
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "voice": "Escaped slavery, then out-argued a nation. Who is he?",
+    "options": [
+      "John Brown",
+      "W. E. B. Du Bois",
+      "Frederick Douglass"
+    ],
+    "answer": 2,
+    "eliminate": [
+      0,
+      1
+    ],
+    "fact": "He was the most photographed American of the 19th century, sitting for 160+ portraits.",
+    "fact_voice": "He was the most photographed American of the nineteenth century.",
+    "visual": {
+      "file": "history/douglass.jpg",
+      "credit": "George K. Warren, c. 1879"
+    }
+  },
+  {
+    "id": "hist-image-025",
+    "category": "history",
+    "format": "image",
+    "difficulty": 4,
+    "prompt": "Which empire built this?",
+    "voice": "A dome that awed the world for centuries. Who built it?",
+    "options": [
+      "Byzantine",
+      "Ottoman",
+      "Persian"
+    ],
+    "answer": 0,
+    "eliminate": [
+      2,
+      1
+    ],
+    "fact": "For nearly a thousand years it was the largest cathedral in the world.",
+    "visual": {
+      "file": "history/hagia_sophia.jpg",
+      "credit": "Gaspare Fossati, 1852"
+    }
+  },
+  {
+    "id": "hist-timeline-001",
+    "category": "history",
+    "format": "timeline",
+    "difficulty": 2,
+    "prompt": "Which came FIRST?",
+    "voice": "Dreaming spires, Aztec temples, Inca peaks. Which came first?",
+    "options": [
+      "Aztec capital",
+      "Oxford University",
+      "Machu Picchu"
+    ],
+    "answer": 1,
+    "eliminate": [
+      2,
+      0
+    ],
+    "fact": "Oxford was teaching by 1096, over 200 years before the Aztecs founded Tenochtitlan in 1325.",
+    "fact_voice": "Oxford was teaching more than two centuries before the Aztecs built their capital.",
+    "visual": {
+      "years": [
+        1325,
+        1096,
+        1450
+      ]
+    }
+  },
+  {
+    "id": "hist-timeline-002",
+    "category": "history",
+    "format": "timeline",
+    "difficulty": 3,
+    "prompt": "Which came FIRST?",
+    "voice": "Pyramids, mammoths and Cleopatra. Which came first?",
+    "options": [
+      "Cleopatra's reign",
+      "Last mammoths die",
+      "Great Pyramid"
+    ],
+    "answer": 2,
+    "eliminate": [
+      0,
+      1
+    ],
+    "fact": "Woolly mammoths survived on Wrangel Island until about 4,000 years ago, after the Pyramid.",
+    "fact_voice": "Woolly mammoths were still alive when the Great Pyramid was built.",
+    "visual": {
+      "years": [
+        -51,
+        -2000,
+        -2560
+      ]
+    }
+  },
+  {
+    "id": "hist-timeline-003",
+    "category": "history",
+    "format": "timeline",
+    "difficulty": 3,
+    "prompt": "Which came FIRST?",
+    "voice": "A games company, a revolution and an empire's end. Which first?",
+    "options": [
+      "Nintendo founded",
+      "Russian Revolution",
+      "End of Ottomans"
+    ],
+    "answer": 0,
+    "eliminate": [
+      2,
+      1
+    ],
+    "fact": "Nintendo was founded in Kyoto in 1889, making hanafuda playing cards.",
+    "fact_voice": "Nintendo began in eighteen eighty-nine, making playing cards.",
+    "visual": {
+      "years": [
+        1889,
+        1917,
+        1922
+      ]
+    }
+  },
+  {
+    "id": "hist-timeline-004",
+    "category": "history",
+    "format": "timeline",
+    "difficulty": 4,
+    "prompt": "Which came FIRST?",
+    "voice": "Harvard, the Ming collapse, the last dodo. Which came first?",
+    "options": [
+      "Last dodo sighting",
+      "Harvard founded",
+      "Ming dynasty falls"
+    ],
+    "answer": 1,
+    "eliminate": [
+      0,
+      2
+    ],
+    "fact": "Harvard was founded in 1636, eight years before China's Ming dynasty fell.",
+    "fact_voice": "Harvard is older than the fall of China's Ming dynasty.",
+    "visual": {
+      "years": [
+        1662,
+        1636,
+        1644
+      ]
+    }
+  },
+  {
+    "id": "hist-timeline-005",
+    "category": "history",
+    "format": "timeline",
+    "difficulty": 4,
+    "prompt": "Which came FIRST?",
+    "voice": "Fax, telephone or the American Civil War. Which came first?",
+    "options": [
+      "US Civil War",
+      "Telephone",
+      "Fax machine"
+    ],
+    "answer": 2,
+    "eliminate": [
+      1,
+      0
+    ],
+    "fact": "Alexander Bain patented a fax-style device in 1843, decades before the telephone.",
+    "fact_voice": "The fax machine's ancestor was patented in eighteen forty-three.",
+    "visual": {
+      "years": [
+        1861,
+        1876,
+        1843
+      ]
+    }
+  },
+  {
+    "id": "hist-timeline-006",
+    "category": "history",
+    "format": "timeline",
+    "difficulty": 4,
+    "prompt": "Which came FIRST?",
+    "voice": "Bread, a kingdom and a board game. Which came first?",
+    "options": [
+      "Sliced bread",
+      "Monopoly",
+      "Saudi Arabia"
+    ],
+    "answer": 0,
+    "eliminate": [
+      1,
+      2
+    ],
+    "fact": "Sliced bread went on sale in Missouri in 1928, four years before Saudi Arabia was founded.",
+    "fact_voice": "Sliced bread is older than the Kingdom of Saudi Arabia.",
+    "visual": {
+      "years": [
+        1928,
+        1935,
+        1932
+      ]
+    }
+  },
+  {
+    "id": "hist-timeline-007",
+    "category": "history",
+    "format": "timeline",
+    "difficulty": 5,
+    "prompt": "Which came FIRST?",
+    "voice": "Three ancient landmarks of learning and faith. Which came first?",
+    "options": [
+      "Oxford University",
+      "Al-Qarawiyyin",
+      "Angkor Wat"
+    ],
+    "answer": 1,
+    "eliminate": [
+      2,
+      0
+    ],
+    "fact": "Founded in Fez in 859 by Fatima al-Fihri, it's often cited as the world's oldest university.",
+    "fact_voice": "Founded by a woman, Fatima al-Fihri, it's often called the oldest university.",
+    "visual": {
+      "years": [
+        1096,
+        859,
+        1150
+      ]
+    }
+  },
+  {
+    "id": "hist-timeline-008",
+    "category": "history",
+    "format": "timeline",
+    "difficulty": 5,
+    "prompt": "Which came FIRST?",
+    "voice": "Lighters, matches or Morse code. Which came first?",
+    "options": [
+      "Morse code",
+      "Friction match",
+      "Cigarette lighter"
+    ],
+    "answer": 2,
+    "eliminate": [
+      0,
+      1
+    ],
+    "fact": "Döbereiner's lighter of 1823 beat John Walker's friction match by about three years.",
+    "fact_voice": "The lighter was invented before the match.",
+    "visual": {
+      "years": [
+        1838,
+        1826,
+        1823
+      ]
+    }
+  },
+  {
+    "id": "hist-timeline-009",
+    "category": "history",
+    "format": "timeline",
+    "difficulty": 5,
+    "prompt": "Which came FIRST?",
+    "voice": "A pirate, a scientist and an emperor all died. Who went first?",
+    "options": [
+      "Blackbeard dies",
+      "Kangxi dies",
+      "Isaac Newton dies"
+    ],
+    "answer": 0,
+    "eliminate": [
+      2,
+      1
+    ],
+    "fact": "Blackbeard was killed in 1718. Isaac Newton outlived the famous pirate by nine years.",
+    "fact_voice": "Isaac Newton outlived Blackbeard by nine years.",
+    "visual": {
+      "years": [
+        1718,
+        1722,
+        1727
+      ]
+    }
+  },
+  {
+    "id": "hist-timeline-010",
+    "category": "history",
+    "format": "timeline",
+    "difficulty": 3,
+    "prompt": "Which came FIRST?",
+    "voice": "A playwright, a ship and a mausoleum. Which came first?",
+    "options": [
+      "Taj Mahal begun",
+      "Shakespeare dies",
+      "Mayflower sails"
+    ],
+    "answer": 1,
+    "eliminate": [
+      0,
+      2
+    ],
+    "fact": "Shakespeare and Cervantes died within days of each other in April 1616.",
+    "fact_voice": "Shakespeare and Cervantes died within days of each other.",
+    "visual": {
+      "years": [
+        1632,
+        1616,
+        1620
+      ]
+    }
+  },
+  {
+    "id": "hist-timeline-011",
+    "category": "history",
+    "format": "timeline",
+    "difficulty": 2,
+    "prompt": "Which came FIRST?",
+    "voice": "Vikings, Oxford dons or Genghis Khan. Which came first?",
+    "options": [
+      "Oxford teaching",
+      "Genghis Khan born",
+      "Vikings in America"
+    ],
+    "answer": 2,
+    "eliminate": [
+      1,
+      0
+    ],
+    "fact": "Tree rings prove Vikings were cutting wood in Newfoundland in 1021, 471 years before Columbus.",
+    "fact_voice": "Tree rings prove Vikings were in Newfoundland in ten twenty-one.",
+    "visual": {
+      "years": [
+        1096,
+        1162,
+        1021
+      ]
+    }
+  },
+  {
+    "id": "hist-timeline-012",
+    "category": "history",
+    "format": "timeline",
+    "difficulty": 4,
+    "prompt": "Which came FIRST?",
+    "voice": "Athletes, Romans or Persian kings. Which came first?",
+    "options": [
+      "First Olympics",
+      "Persepolis built",
+      "Rome founded"
+    ],
+    "answer": 0,
+    "eliminate": [
+      1,
+      2
+    ],
+    "fact": "By tradition, the first Olympics (776 BC) came 23 years before Rome's founding (753 BC).",
+    "fact_voice": "By tradition, the first Olympics came twenty-three years before Rome was founded.",
+    "visual": {
+      "years": [
+        -776,
+        -518,
+        -753
+      ]
+    }
+  },
+  {
+    "id": "hist-timeline-013",
+    "category": "history",
+    "format": "timeline",
+    "difficulty": 1,
+    "prompt": "Which came FIRST?",
+    "voice": "Explorers, revolutionaries and astronauts. Which came first?",
+    "options": [
+      "French Revolution",
+      "Columbus sails",
+      "Moon landing"
+    ],
+    "answer": 1,
+    "eliminate": [
+      2,
+      0
+    ],
+    "fact": "Columbus died believing he'd reached Asia, and never set foot on mainland North America.",
+    "visual": {
+      "years": [
+        1789,
+        1492,
+        1969
+      ]
+    }
+  },
+  {
+    "id": "hist-timeline-014",
+    "category": "history",
+    "format": "timeline",
+    "difficulty": 1,
+    "prompt": "Which came FIRST?",
+    "voice": "Print, steam or phone. Which came first?",
+    "options": [
+      "Telephone",
+      "Steam engine",
+      "Printing press"
+    ],
+    "answer": 2,
+    "eliminate": [
+      0,
+      1
+    ],
+    "fact": "China printed with movable type around 1040, four centuries before Gutenberg.",
+    "fact_voice": "China printed with movable type four centuries before Gutenberg.",
+    "visual": {
+      "years": [
+        1876,
+        1712,
+        1440
+      ]
+    }
+  },
+  {
+    "id": "hist-timeline-015",
+    "category": "history",
+    "format": "timeline",
+    "difficulty": 2,
+    "prompt": "Which came FIRST?",
+    "voice": "An icy triumph, a sinking and a war. Which came first?",
+    "options": [
+      "South Pole reached",
+      "Titanic sinks",
+      "WWI begins"
+    ],
+    "answer": 0,
+    "eliminate": [
+      2,
+      1
+    ],
+    "fact": "Amundsen reached the South Pole in December 1911, four months before Titanic sank.",
+    "fact_voice": "Amundsen reached the South Pole just four months before Titanic sank.",
+    "visual": {
+      "years": [
+        1911,
+        1912,
+        1914
+      ]
+    }
+  },
+  {
+    "id": "hist-year-001",
+    "category": "history",
+    "format": "year",
+    "difficulty": 1,
+    "prompt": "When did the Berlin Wall fall?",
+    "voice": "Hammers, champagne and a wall coming down. What year?",
+    "options": [
+      "1985",
+      "1991",
+      "1989"
+    ],
+    "answer": 2,
+    "eliminate": [
+      1,
+      0
+    ],
+    "fact": "It opened partly by accident: a spokesman wrongly said the border was open 'immediately'.",
+    "visual": {
+      "icon": "🧱"
+    }
+  },
+  {
+    "id": "hist-year-002",
+    "category": "history",
+    "format": "year",
+    "difficulty": 1,
+    "prompt": "When did Columbus first reach the Americas?",
+    "voice": "Three ships, one big wrong turn. What year?",
+    "options": [
+      "1492",
+      "1488",
+      "1498"
+    ],
+    "answer": 0,
+    "eliminate": [
+      1,
+      2
+    ],
+    "fact": "He landed in the Bahamas, convinced he'd reached the edge of Asia.",
+    "visual": {
+      "icon": "⛵"
+    }
+  },
+  {
+    "id": "hist-year-003",
+    "category": "history",
+    "format": "year",
+    "difficulty": 1,
+    "prompt": "When did humans first land on the Moon?",
+    "voice": "One small step. What year?",
+    "options": [
+      "1972",
+      "1969",
+      "1965"
+    ],
+    "answer": 1,
+    "eliminate": [
+      2,
+      0
+    ],
+    "fact": "The Apollo guidance computer had roughly 4 kilobytes of RAM.",
+    "visual": {
+      "icon": "🌕"
+    }
+  },
+  {
+    "id": "hist-year-004",
+    "category": "history",
+    "format": "year",
+    "difficulty": 2,
+    "prompt": "When did the Titanic sink?",
+    "voice": "Unsinkable, apparently. What year did she go down?",
+    "options": [
+      "1908",
+      "1915",
+      "1912"
+    ],
+    "answer": 2,
+    "eliminate": [
+      0,
+      1
+    ],
+    "fact": "The wreck wasn't found until 1985, more than 70 years later.",
+    "fact_voice": "The wreck wasn't found for more than seventy years.",
+    "visual": {
+      "icon": "🚢"
+    }
+  },
+  {
+    "id": "hist-year-005",
+    "category": "history",
+    "format": "year",
+    "difficulty": 2,
+    "prompt": "When did New Zealand give women the vote?",
+    "voice": "The first self-governing country to let women vote. When?",
+    "options": [
+      "1893",
+      "1918",
+      "1920"
+    ],
+    "answer": 0,
+    "eliminate": [
+      2,
+      1
+    ],
+    "fact": "New Zealand was the first self-governing country where women could vote in national elections.",
+    "visual": {
+      "icon": "🗳️"
+    }
+  },
+  {
+    "id": "hist-year-006",
+    "category": "history",
+    "format": "year",
+    "difficulty": 2,
+    "prompt": "When was Nelson Mandela freed from prison?",
+    "voice": "After twenty-seven years, he walked free. What year?",
+    "options": [
+      "1986",
+      "1990",
+      "1994"
+    ],
+    "answer": 1,
+    "eliminate": [
+      0,
+      2
+    ],
+    "fact": "He spent 27 years in prison, 18 of them on Robben Island.",
+    "visual": {
+      "icon": "✊"
+    }
+  },
+  {
+    "id": "hist-year-007",
+    "category": "history",
+    "format": "year",
+    "difficulty": 2,
+    "prompt": "When did India gain independence?",
+    "voice": "At the stroke of midnight, a nation awoke. What year?",
+    "options": [
+      "1950",
+      "1945",
+      "1947"
+    ],
+    "answer": 2,
+    "eliminate": [
+      1,
+      0
+    ],
+    "fact": "Nehru gave his 'Tryst with Destiny' speech as the clock struck midnight.",
+    "visual": {
+      "icon": "🇮🇳"
+    }
+  },
+  {
+    "id": "hist-year-008",
+    "category": "history",
+    "format": "year",
+    "difficulty": 3,
+    "prompt": "When was Magna Carta sealed?",
+    "voice": "King John, a meadow and some angry barons. What year?",
+    "options": [
+      "1215",
+      "1066",
+      "1314"
+    ],
+    "answer": 0,
+    "eliminate": [
+      1,
+      2
+    ],
+    "fact": "Pope Innocent III annulled it within ten weeks of its sealing.",
+    "visual": {
+      "icon": "📜"
+    }
+  },
+  {
+    "id": "hist-year-009",
+    "category": "history",
+    "format": "year",
+    "difficulty": 3,
+    "prompt": "When did the Ottomans take Constantinople?",
+    "voice": "Big cannons, bigger walls. What year did they fall?",
+    "options": [
+      "1389",
+      "1453",
+      "1492"
+    ],
+    "answer": 1,
+    "eliminate": [
+      2,
+      0
+    ],
+    "fact": "Sultan Mehmed II was just 21 when he captured the city.",
+    "visual": {
+      "icon": "🏰"
+    }
+  },
+  {
+    "id": "hist-year-010",
+    "category": "history",
+    "format": "year",
+    "difficulty": 3,
+    "prompt": "When was the Great Fire of London?",
+    "voice": "A bakery on Pudding Lane has a very bad night. What year?",
+    "options": [
+      "1606",
+      "1688",
+      "1666"
+    ],
+    "answer": 2,
+    "eliminate": [
+      0,
+      1
+    ],
+    "fact": "Only six deaths were officially recorded, though the true toll is unknown.",
+    "visual": {
+      "icon": "🔥"
+    }
+  },
+  {
+    "id": "hist-year-011",
+    "category": "history",
+    "format": "year",
+    "difficulty": 3,
+    "prompt": "When did the Soviet Union dissolve?",
+    "voice": "The hammer and sickle comes down. What year?",
+    "options": [
+      "1991",
+      "1989",
+      "1993"
+    ],
+    "answer": 0,
+    "eliminate": [
+      2,
+      1
+    ],
+    "fact": "Gorbachev resigned on Christmas Day, and the Soviet flag came down over the Kremlin that night.",
+    "fact_voice": "Gorbachev resigned on Christmas Day, and the flag came down that night.",
+    "visual": {
+      "icon": "☭"
+    }
+  },
+  {
+    "id": "hist-year-012",
+    "category": "history",
+    "format": "year",
+    "difficulty": 4,
+    "prompt": "When did Perry's 'black ships' reach Japan?",
+    "voice": "American warships steam into Edo Bay. What year?",
+    "options": [
+      "1839",
+      "1853",
+      "1868"
+    ],
+    "answer": 1,
+    "eliminate": [
+      0,
+      2
+    ],
+    "fact": "On his return he brought Japan a miniature steam train that ran on a circular track.",
+    "visual": {
+      "icon": "⚓"
+    }
+  },
+  {
+    "id": "hist-year-013",
+    "category": "history",
+    "format": "year",
+    "difficulty": 4,
+    "prompt": "When was the Rosetta Stone found?",
+    "voice": "French soldiers dig up the key to hieroglyphs. What year?",
+    "options": [
+      "1822",
+      "1756",
+      "1799"
+    ],
+    "answer": 2,
+    "eliminate": [
+      1,
+      0
+    ],
+    "fact": "French soldiers found it; Champollion used it to crack hieroglyphs in 1822.",
+    "fact_voice": "Champollion used it to crack hieroglyphs twenty-three years later.",
+    "visual": {
+      "icon": "🪨"
+    }
+  },
+  {
+    "id": "hist-year-014",
+    "category": "history",
+    "format": "year",
+    "difficulty": 5,
+    "prompt": "When did Haiti declare independence?",
+    "voice": "The world's first Black-led republic is born. What year?",
+    "options": [
+      "1804",
+      "1825",
+      "1791"
+    ],
+    "answer": 0,
+    "eliminate": [
+      1,
+      2
+    ],
+    "fact": "Haiti was the first independent nation in Latin America and the Caribbean.",
+    "visual": {
+      "icon": "🇭🇹"
+    }
+  },
+  {
+    "id": "hist-year-015",
+    "category": "history",
+    "format": "year",
+    "difficulty": 5,
+    "prompt": "When was the Treaty of Tordesillas signed?",
+    "voice": "Spain and Portugal split the world in two. What year?",
+    "options": [
+      "1455",
+      "1494",
+      "1519"
+    ],
+    "answer": 1,
+    "eliminate": [
+      2,
+      0
+    ],
+    "fact": "It split new lands between Spain and Portugal, which is why Brazil speaks Portuguese.",
+    "visual": {
+      "icon": "🗺️"
+    }
+  },
+  {
+    "id": "hist-clues-001",
+    "category": "history",
+    "format": "clues",
+    "difficulty": 1,
+    "prompt": "Who am I?",
+    "voice": "Three clues, one famous queen. Who am I?",
+    "options": [
+      "Cleopatra",
+      "Nefertiti",
+      "Hatshepsut"
+    ],
+    "answer": 0,
+    "eliminate": [
+      2,
+      1
+    ],
+    "fact": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
+    "fact_voice": "She lived closer to the Moon landing than to the Great Pyramid.",
+    "visual": {
+      "clues": [
+        "I spoke many languages",
+        "I was the last of the Ptolemies",
+        "Caesar and Mark Antony loved me"
+      ]
+    }
+  },
+  {
+    "id": "hist-clues-002",
+    "category": "history",
+    "format": "clues",
+    "difficulty": 1,
+    "prompt": "What year?",
+    "voice": "Peace, love and a lunar landing. What year?",
+    "options": [
+      "1971",
+      "1969",
+      "1967"
+    ],
+    "answer": 1,
+    "eliminate": [
+      0,
+      2
+    ],
+    "fact": "ARPANET, the internet's ancestor, sent its first message in 1969. It crashed after 'lo'.",
+    "fact_voice": "The internet's ancestor sent its first message that year. It crashed after two letters.",
+    "visual": {
+      "clues": [
+        "Woodstock rocked a dairy farm",
+        "Concorde flew for the first time",
+        "Humans walked on the Moon"
+      ]
+    }
+  },
+  {
+    "id": "hist-clues-003",
+    "category": "history",
+    "format": "clues",
+    "difficulty": 2,
+    "prompt": "Who am I?",
+    "voice": "A lawyer, a marcher and a nation's father. Who am I?",
+    "options": [
+      "Jawaharlal Nehru",
+      "B. R. Ambedkar",
+      "Mahatma Gandhi"
+    ],
+    "answer": 2,
+    "eliminate": [
+      1,
+      0
+    ],
+    "fact": "He was nominated for the Nobel Peace Prize five times but never won.",
+    "visual": {
+      "clues": [
+        "I trained as a lawyer in London",
+        "I spent 21 years in South Africa",
+        "I marched to the sea to make salt"
+      ]
+    }
+  },
+  {
+    "id": "hist-clues-004",
+    "category": "history",
+    "format": "clues",
+    "difficulty": 2,
+    "prompt": "What year?",
+    "voice": "A comet, three kings and an arrow. What year?",
+    "options": [
+      "1066",
+      "1215",
+      "1086"
+    ],
+    "answer": 0,
+    "eliminate": [
+      1,
+      2
+    ],
+    "fact": "Halley's Comet appears in the Bayeux Tapestry. It was seen in April 1066.",
+    "fact_voice": "Halley's Comet appears in the Bayeux Tapestry.",
+    "visual": {
+      "clues": [
+        "A comet blazed over England",
+        "England had three kings in a year",
+        "A battle was fought near Hastings"
+      ]
+    }
+  },
+  {
+    "id": "hist-clues-005",
+    "category": "history",
+    "format": "clues",
+    "difficulty": 2,
+    "prompt": "Who am I?",
+    "voice": "A teenage visionary turned military commander. Who am I?",
+    "options": [
+      "Boudica",
+      "Joan of Arc",
+      "Marie Antoinette"
+    ],
+    "answer": 1,
+    "eliminate": [
+      2,
+      0
+    ],
+    "fact": "She was only 19 when she died, and was declared a saint in 1920.",
+    "fact_voice": "She was nineteen when she died, and became a saint in nineteen twenty.",
+    "visual": {
+      "clues": [
+        "I heard voices as a teenager",
+        "I lifted the siege of Orléans",
+        "I'm the Maid of Orléans"
+      ]
+    }
+  },
+  {
+    "id": "hist-clues-006",
+    "category": "history",
+    "format": "clues",
+    "difficulty": 3,
+    "prompt": "Who am I?",
+    "voice": "The greatest traveller of the Middle Ages. Who am I?",
+    "options": [
+      "Zheng He",
+      "Marco Polo",
+      "Ibn Battuta"
+    ],
+    "answer": 2,
+    "eliminate": [
+      0,
+      1
+    ],
+    "fact": "He spent about 30 years on the road, from West Africa to China.",
+    "visual": {
+      "clues": [
+        "I left Tangier in 1325",
+        "I travelled further than Marco Polo",
+        "My travel book is the Rihla"
+      ]
+    }
+  },
+  {
+    "id": "hist-clues-007",
+    "category": "history",
+    "format": "clues",
+    "difficulty": 3,
+    "prompt": "Who am I?",
+    "voice": "A poet's daughter and a computing pioneer. Who am I?",
+    "options": [
+      "Ada Lovelace",
+      "Mary Shelley",
+      "Grace Hopper"
+    ],
+    "answer": 0,
+    "eliminate": [
+      2,
+      1
+    ],
+    "fact": "Her father was Lord Byron. He left when she was a month old and she never knew him.",
+    "visual": {
+      "clues": [
+        "My father was a famous poet",
+        "I worked with Charles Babbage",
+        "I'm hailed as the first programmer"
+      ]
+    }
+  },
+  {
+    "id": "hist-clues-008",
+    "category": "history",
+    "format": "clues",
+    "difficulty": 3,
+    "prompt": "What year?",
+    "voice": "Mutiny at sea, revolution in Paris. What year?",
+    "options": [
+      "1799",
+      "1789",
+      "1776"
+    ],
+    "answer": 1,
+    "eliminate": [
+      0,
+      2
+    ],
+    "fact": "The mutiny on the Bounty and the storming of the Bastille happened just 11 weeks apart.",
+    "fact_voice": "The Bounty mutiny and the Bastille were just eleven weeks apart.",
+    "visual": {
+      "clues": [
+        "Washington became president",
+        "Mutiny broke out on the Bounty",
+        "The Bastille was stormed"
+      ]
+    }
+  },
+  {
+    "id": "hist-clues-009",
+    "category": "history",
+    "format": "clues",
+    "difficulty": 4,
+    "prompt": "Who am I?",
+    "voice": "A woman who ruled as king. Who am I?",
+    "options": [
+      "Nefertiti",
+      "Cleopatra",
+      "Hatshepsut"
+    ],
+    "answer": 2,
+    "eliminate": [
+      1,
+      0
+    ],
+    "fact": "After her death, many of her statues and images were deliberately defaced.",
+    "visual": {
+      "clues": [
+        "I ruled Egypt as pharaoh",
+        "I'm often shown with a false beard",
+        "My temple is at Deir el-Bahari"
+      ]
+    }
+  },
+  {
+    "id": "hist-clues-010",
+    "category": "history",
+    "format": "clues",
+    "difficulty": 4,
+    "prompt": "Who am I?",
+    "voice": "A doctor turned revolutionary. Who am I?",
+    "options": [
+      "Sun Yat-sen",
+      "Mao Zedong",
+      "Chiang Kai-shek"
+    ],
+    "answer": 0,
+    "eliminate": [
+      1,
+      2
+    ],
+    "fact": "He is honoured as a founding father in both mainland China and Taiwan.",
+    "visual": {
+      "clues": [
+        "I trained as a doctor in Hong Kong",
+        "I helped end China's last dynasty",
+        "I'm called the Father of the Nation"
+      ]
+    }
+  },
+  {
+    "id": "hist-clues-011",
+    "category": "history",
+    "format": "clues",
+    "difficulty": 4,
+    "prompt": "Who am I?",
+    "voice": "A sultan famed for chivalry. Who am I?",
+    "options": [
+      "Baibars",
+      "Saladin",
+      "Suleiman I"
+    ],
+    "answer": 1,
+    "eliminate": [
+      2,
+      0
+    ],
+    "fact": "He gave away so much of his wealth that he died almost penniless.",
+    "visual": {
+      "clues": [
+        "I was born in Tikrit",
+        "I founded the Ayyubid dynasty",
+        "I retook Jerusalem in 1187"
+      ]
+    }
+  },
+  {
+    "id": "hist-clues-012",
+    "category": "history",
+    "format": "clues",
+    "difficulty": 4,
+    "prompt": "What year?",
+    "voice": "Napoleon's last stand and a volcano. What year?",
+    "options": [
+      "1820",
+      "1812",
+      "1815"
+    ],
+    "answer": 2,
+    "eliminate": [
+      0,
+      1
+    ],
+    "fact": "Tambora's eruption caused 1816's 'Year Without a Summer' across the Northern Hemisphere.",
+    "fact_voice": "That volcano caused the following 'Year Without a Summer'.",
+    "visual": {
+      "clues": [
+        "Mount Tambora erupted",
+        "The Congress of Vienna ended",
+        "Waterloo was fought"
+      ]
+    }
+  },
+  {
+    "id": "hist-clues-013",
+    "category": "history",
+    "format": "clues",
+    "difficulty": 5,
+    "prompt": "Who am I?",
+    "voice": "An admiral with a fleet of giants. Who am I?",
+    "options": [
+      "Zheng He",
+      "Kublai Khan",
+      "Ibn Battuta"
+    ],
+    "answer": 0,
+    "eliminate": [
+      2,
+      1
+    ],
+    "fact": "His voyages brought a giraffe to the Ming court in 1414, hailed as a mythical qilin.",
+    "fact_voice": "His voyages brought a giraffe to China, hailed as a mythical beast.",
+    "visual": {
+      "clues": [
+        "I was a Muslim Ming admiral",
+        "My treasure fleets reached East Africa",
+        "I led seven great voyages"
+      ]
+    }
+  },
+  {
+    "id": "hist-clues-014",
+    "category": "history",
+    "format": "clues",
+    "difficulty": 5,
+    "prompt": "Who am I?",
+    "voice": "An Andean emperor-builder. Who am I?",
+    "options": [
+      "Moctezuma II",
+      "Pachacuti",
+      "Atahualpa"
+    ],
+    "answer": 1,
+    "eliminate": [
+      0,
+      2
+    ],
+    "fact": "Many historians think Machu Picchu was built as his royal estate.",
+    "visual": {
+      "clues": [
+        "I turned a kingdom into an empire",
+        "My name means 'world-turner'",
+        "Machu Picchu may have been mine"
+      ]
+    }
+  },
+  {
+    "id": "hist-clues-015",
+    "category": "history",
+    "format": "clues",
+    "difficulty": 5,
+    "prompt": "Who am I?",
+    "voice": "A warrior queen of Central Africa. Who am I?",
+    "options": [
+      "Yaa Asantewaa",
+      "Queen Amina",
+      "Queen Nzinga"
+    ],
+    "answer": 2,
+    "eliminate": [
+      1,
+      0
+    ],
+    "fact": "She ruled for nearly 40 years, resisting Portuguese expansion.",
+    "visual": {
+      "clues": [
+        "I ruled in what's now Angola",
+        "I outwitted Portuguese envoys",
+        "I was Queen of Ndongo and Matamba"
+      ]
+    }
+  },
+  {
+    "id": "hist-classic-001",
+    "category": "history",
+    "format": "classic",
+    "difficulty": 1,
+    "prompt": "Which ancient wonder still stands?",
+    "voice": "Seven wonders, one survivor. Which is it?",
+    "options": [
+      "Hanging Gardens",
+      "Great Pyramid",
+      "Colossus of Rhodes"
+    ],
+    "answer": 1,
+    "eliminate": [
+      2,
+      0
+    ],
+    "fact": "It was the tallest human-made structure on Earth for about 3,800 years.",
+    "fact_voice": "It was the world's tallest structure for about three thousand eight hundred years.",
+    "visual": {
+      "icon": "🔺"
+    }
+  },
+  {
+    "id": "hist-classic-002",
+    "category": "history",
+    "format": "classic",
+    "difficulty": 1,
+    "prompt": "Who was Rome's first emperor?",
+    "voice": "Not who you might think. Rome's first emperor?",
+    "options": [
+      "Nero",
+      "Julius Caesar",
+      "Augustus"
+    ],
+    "answer": 2,
+    "eliminate": [
+      0,
+      1
+    ],
+    "fact": "Julius Caesar was never emperor. The month of August is named after Augustus.",
+    "visual": {
+      "icon": "🏛️"
+    }
+  },
+  {
+    "id": "hist-classic-003",
+    "category": "history",
+    "format": "classic",
+    "difficulty": 1,
+    "prompt": "Who was the first human in space?",
+    "voice": "Who was the first person to leave planet Earth?",
+    "options": [
+      "Yuri Gagarin",
+      "Alan Shepard",
+      "Neil Armstrong"
+    ],
+    "answer": 0,
+    "eliminate": [
+      2,
+      1
+    ],
+    "fact": "His flight lasted 108 minutes, and he ejected and parachuted down separately from his capsule.",
+    "fact_voice": "His flight lasted a hundred and eight minutes. He parachuted down separately.",
+    "visual": {
+      "icon": "🚀"
+    }
+  },
+  {
+    "id": "hist-classic-004",
+    "category": "history",
+    "format": "classic",
+    "difficulty": 2,
+    "prompt": "Which city held the Great Library?",
+    "voice": "The ancient world's greatest library. Which city?",
+    "options": [
+      "Babylon",
+      "Alexandria",
+      "Athens"
+    ],
+    "answer": 1,
+    "eliminate": [
+      0,
+      2
+    ],
+    "fact": "Ships docking there reportedly had their books seized and copied for the library.",
+    "visual": {
+      "icon": "📚"
+    }
+  },
+  {
+    "id": "hist-classic-005",
+    "category": "history",
+    "format": "classic",
+    "difficulty": 2,
+    "prompt": "What was Japan's military ruler called?",
+    "voice": "Japan's top warlord, ruling in the emperor's name. Called what?",
+    "options": [
+      "Samurai",
+      "Daimyo",
+      "Shogun"
+    ],
+    "answer": 2,
+    "eliminate": [
+      1,
+      0
+    ],
+    "fact": "The full title, sei-i taishōgun, means 'great general who subdues barbarians'.",
+    "visual": {
+      "icon": "⚔️"
+    }
+  },
+  {
+    "id": "hist-classic-006",
+    "category": "history",
+    "format": "classic",
+    "difficulty": 2,
+    "prompt": "Ancient Byzantium is today which city?",
+    "voice": "Byzantium, then Constantinople. What's it called today?",
+    "options": [
+      "Istanbul",
+      "Alexandria",
+      "Athens"
+    ],
+    "answer": 0,
+    "eliminate": [
+      1,
+      2
+    ],
+    "fact": "Its Theodosian Walls kept invaders out for about a thousand years.",
+    "visual": {
+      "icon": "🕌"
+    }
+  },
+  {
+    "id": "hist-classic-007",
+    "category": "history",
+    "format": "classic",
+    "difficulty": 3,
+    "prompt": "Which was the largest empire ever?",
+    "voice": "Biggest empire by total land area. Which one?",
+    "options": [
+      "Roman Empire",
+      "British Empire",
+      "Mongol Empire"
+    ],
+    "answer": 1,
+    "eliminate": [
+      2,
+      0
+    ],
+    "fact": "The Mongols hold a different record: the largest contiguous land empire in history.",
+    "visual": {
+      "icon": "🌍"
+    }
+  },
+  {
+    "id": "hist-classic-008",
+    "category": "history",
+    "format": "classic",
+    "difficulty": 3,
+    "prompt": "Which war actually lasted 116 years?",
+    "voice": "Which war lasted a hundred and sixteen years?",
+    "options": [
+      "Eighty Years' War",
+      "Thirty Years' War",
+      "Hundred Years' War"
+    ],
+    "answer": 2,
+    "eliminate": [
+      0,
+      1
+    ],
+    "fact": "The Hundred Years' War ran from 1337 to 1453, with long truces along the way.",
+    "fact_voice": "It ran from thirteen thirty-seven to fourteen fifty-three.",
+    "visual": {
+      "icon": "🛡️"
+    }
+  },
+  {
+    "id": "hist-classic-009",
+    "category": "history",
+    "format": "classic",
+    "difficulty": 3,
+    "prompt": "Which dynasty built the Forbidden City?",
+    "voice": "Beijing's Forbidden City. Which dynasty built it?",
+    "options": [
+      "Ming",
+      "Tang",
+      "Qing"
+    ],
+    "answer": 0,
+    "eliminate": [
+      2,
+      1
+    ],
+    "fact": "Built for the Ming from 1406 to 1420, it housed 24 emperors over nearly 500 years.",
+    "fact_voice": "It housed twenty-four emperors over nearly five hundred years.",
+    "visual": {
+      "icon": "🏯"
+    }
+  },
+  {
+    "id": "hist-classic-010",
+    "category": "history",
+    "format": "classic",
+    "difficulty": 4,
+    "prompt": "What did the Aztecs use as money?",
+    "voice": "In Tenochtitlan's markets, what did you pay with?",
+    "options": [
+      "Jade beads",
+      "Cacao beans",
+      "Gold coins"
+    ],
+    "answer": 1,
+    "eliminate": [
+      0,
+      2
+    ],
+    "fact": "A 1545 price list says a turkey hen cost about 100 cacao beans.",
+    "fact_voice": "A turkey hen cost about a hundred cacao beans.",
+    "visual": {
+      "icon": "🍫"
+    }
+  },
+  {
+    "id": "hist-classic-011",
+    "category": "history",
+    "format": "classic",
+    "difficulty": 4,
+    "prompt": "Which was history's shortest war?",
+    "voice": "History's shortest war lasted under an hour. Which?",
+    "options": [
+      "Pastry War",
+      "Football War",
+      "Anglo-Zanzibar War"
+    ],
+    "answer": 2,
+    "eliminate": [
+      1,
+      0
+    ],
+    "fact": "The 1896 Anglo-Zanzibar War lasted somewhere between 38 and 45 minutes.",
+    "fact_voice": "It lasted somewhere between thirty-eight and forty-five minutes.",
+    "visual": {
+      "icon": "⏱️"
+    }
+  },
+  {
+    "id": "hist-classic-012",
+    "category": "history",
+    "format": "classic",
+    "difficulty": 4,
+    "prompt": "What were Inca knotted cords called?",
+    "voice": "The Inca kept records on knotted strings. Called what?",
+    "options": [
+      "Quipu",
+      "Abacus",
+      "Codex"
+    ],
+    "answer": 0,
+    "eliminate": [
+      1,
+      2
+    ],
+    "fact": "The Inca ran a vast empire without any known writing system, recording data on quipu.",
+    "visual": {
+      "icon": "🧶"
+    }
+  },
+  {
+    "id": "hist-classic-013",
+    "category": "history",
+    "format": "classic",
+    "difficulty": 5,
+    "prompt": "Who founded the Mughal Empire?",
+    "voice": "Who founded India's Mughal Empire?",
+    "options": [
+      "Humayun",
+      "Babur",
+      "Akbar"
+    ],
+    "answer": 1,
+    "eliminate": [
+      2,
+      0
+    ],
+    "fact": "Babur was descended from both Genghis Khan and Timur.",
+    "visual": {
+      "icon": "🐘"
+    }
+  },
+  {
+    "id": "hist-classic-014",
+    "category": "history",
+    "format": "classic",
+    "difficulty": 5,
+    "prompt": "Who was Delhi's only female sultan?",
+    "voice": "The only woman to rule the Delhi Sultanate. Who?",
+    "options": [
+      "Rani of Jhansi",
+      "Nur Jahan",
+      "Razia Sultana"
+    ],
+    "answer": 2,
+    "eliminate": [
+      0,
+      1
+    ],
+    "fact": "She ruled the Delhi Sultanate from 1236 to 1240, its only female monarch.",
+    "fact_voice": "She ruled for four years in the twelve-thirties.",
+    "visual": {
+      "icon": "👑"
+    }
+  },
+  {
+    "id": "hist-classic-015",
+    "category": "history",
+    "format": "classic",
+    "difficulty": 5,
+    "prompt": "Who led the first round-the-world voyage home?",
+    "voice": "Who finished the first voyage around the world?",
+    "options": [
+      "Elcano",
+      "Magellan",
+      "Francis Drake"
+    ],
+    "answer": 0,
+    "eliminate": [
+      2,
+      1
+    ],
+    "fact": "Magellan was killed in the Philippines. Elcano brought 18 survivors home in 1522.",
+    "fact_voice": "Magellan died halfway. Elcano brought eighteen survivors home.",
+    "visual": {
+      "icon": "🌐"
+    }
+  },
+  {
+    "id": "hist-quote-001",
+    "category": "history",
+    "format": "quote",
+    "difficulty": 1,
+    "prompt": "Who said it?",
+    "voice": "Three words, one very quick war. Who said it?",
+    "options": [
+      "Alexander",
+      "Napoleon",
+      "Julius Caesar"
+    ],
+    "answer": 2,
+    "eliminate": [
+      1,
+      0
+    ],
+    "fact": "Caesar sent it to Rome after crushing King Pharnaces at Zela in 47 BC.",
+    "fact_voice": "Caesar wrote it after a lightning victory in forty-seven BC.",
+    "visual": {
+      "quote": "I came, I saw, I conquered.",
+      "icon": "🏛️"
+    }
+  },
+  {
+    "id": "hist-quote-002",
+    "category": "history",
+    "format": "quote",
+    "difficulty": 1,
+    "prompt": "Who said it?",
+    "voice": "The most famous words ever spoken off-planet. Who said them?",
+    "options": [
+      "Neil Armstrong",
+      "Yuri Gagarin",
+      "Buzz Aldrin"
+    ],
+    "answer": 0,
+    "eliminate": [
+      1,
+      2
+    ],
+    "fact": "He meant to say 'one small step for a man'. The 'a' is famously missing on tape.",
+    "visual": {
+      "quote": "That's one small step for man, one giant leap for mankind.",
+      "icon": "🌕"
+    }
+  },
+  {
+    "id": "hist-quote-003",
+    "category": "history",
+    "format": "quote",
+    "difficulty": 1,
+    "prompt": "Who said it?",
+    "voice": "An inaugural line for the ages. Who said it?",
+    "options": [
+      "Abraham Lincoln",
+      "John F. Kennedy",
+      "Franklin Roosevelt"
+    ],
+    "answer": 1,
+    "eliminate": [
+      2,
+      0
+    ],
+    "fact": "He said it in his inaugural address on a freezing January day in 1961.",
+    "fact_voice": "He said it in his inaugural address on a freezing January day.",
+    "visual": {
+      "quote": "Ask not what your country can do for you; ask what you can do for your country.",
+      "icon": "🎙️"
+    }
+  },
+  {
+    "id": "hist-quote-004",
+    "category": "history",
+    "format": "quote",
+    "difficulty": 2,
+    "prompt": "Who said it?",
+    "voice": "A wartime speech of pure defiance. Who said it?",
+    "options": [
+      "N. Chamberlain",
+      "Charles de Gaulle",
+      "Winston Churchill"
+    ],
+    "answer": 2,
+    "eliminate": [
+      0,
+      1
+    ],
+    "fact": "He gave it in Parliament in 1940. The famous recording wasn't made until 1949.",
+    "fact_voice": "The famous recording wasn't made until nine years later.",
+    "visual": {
+      "quote": "We shall fight on the beaches… we shall never surrender.",
+      "icon": "🎙️"
+    }
+  },
+  {
+    "id": "hist-quote-005",
+    "category": "history",
+    "format": "quote",
+    "difficulty": 2,
+    "prompt": "Who said it?",
+    "voice": "Depression-era reassurance. Who said it?",
+    "options": [
+      "F. D. Roosevelt",
+      "Herbert Hoover",
+      "Winston Churchill"
+    ],
+    "answer": 0,
+    "eliminate": [
+      2,
+      1
+    ],
+    "fact": "He said it in his first inaugural address in 1933, deep in the Great Depression.",
+    "fact_voice": "He said it at his first inauguration, deep in the Great Depression.",
+    "visual": {
+      "quote": "The only thing we have to fear is fear itself.",
+      "icon": "📻"
+    }
+  },
+  {
+    "id": "hist-quote-006",
+    "category": "history",
+    "format": "quote",
+    "difficulty": 2,
+    "prompt": "Who said it?",
+    "voice": "Philosophy's most famous one-liner. Who wrote it?",
+    "options": [
+      "Plato",
+      "René Descartes",
+      "Immanuel Kant"
+    ],
+    "answer": 1,
+    "eliminate": [
+      0,
+      2
+    ],
+    "fact": "He first published it in French, 'Je pense, donc je suis', in 1637.",
+    "fact_voice": "He first published it in French: je pense, donc je suis.",
+    "visual": {
+      "quote": "I think, therefore I am.",
+      "icon": "🤔"
+    }
+  },
+  {
+    "id": "hist-quote-007",
+    "category": "history",
+    "format": "quote",
+    "difficulty": 3,
+    "prompt": "Who said it?",
+    "voice": "Berlin, 1987, at the Brandenburg Gate. Who said it?",
+    "options": [
+      "John F. Kennedy",
+      "Margaret Thatcher",
+      "Ronald Reagan"
+    ],
+    "answer": 2,
+    "eliminate": [
+      1,
+      0
+    ],
+    "fact": "Advisers tried to cut the line from the speech several times before he delivered it.",
+    "visual": {
+      "quote": "Mr. Gorbachev, tear down this wall!",
+      "icon": "🧱"
+    }
+  },
+  {
+    "id": "hist-quote-008",
+    "category": "history",
+    "format": "quote",
+    "difficulty": 3,
+    "prompt": "Who wrote it?",
+    "voice": "Written from a jail cell. Who wrote it?",
+    "options": [
+      "Martin Luther King",
+      "Nelson Mandela",
+      "Malcolm X"
+    ],
+    "answer": 0,
+    "eliminate": [
+      1,
+      2
+    ],
+    "fact": "He wrote it in 1963 in a Birmingham jail, starting in the margins of a newspaper.",
+    "fact_voice": "He started writing it in the margins of a newspaper, in jail.",
+    "visual": {
+      "quote": "Injustice anywhere is a threat to justice everywhere.",
+      "icon": "✊"
+    }
+  },
+  {
+    "id": "hist-quote-009",
+    "category": "history",
+    "format": "quote",
+    "difficulty": 3,
+    "prompt": "Who wrote it?",
+    "voice": "A modest genius in a letter to a rival. Who wrote it?",
+    "options": [
+      "Galileo Galilei",
+      "Isaac Newton",
+      "Albert Einstein"
+    ],
+    "answer": 1,
+    "eliminate": [
+      2,
+      0
+    ],
+    "fact": "The phrase is far older: Bernard of Chartres used the idea back in the 1100s.",
+    "fact_voice": "The idea is far older; a medieval scholar used it five centuries earlier.",
+    "visual": {
+      "quote": "If I have seen further it is by standing on the shoulders of giants.",
+      "icon": "🍎"
+    }
+  },
+  {
+    "id": "hist-quote-010",
+    "category": "history",
+    "format": "quote",
+    "difficulty": 3,
+    "prompt": "Who wrote it?",
+    "voice": "Ruthless advice for rulers. Who wrote it?",
+    "options": [
+      "Napoleon",
+      "Cardinal Richelieu",
+      "Machiavelli"
+    ],
+    "answer": 2,
+    "eliminate": [
+      0,
+      1
+    ],
+    "fact": "The Prince was published in 1532, five years after Machiavelli died.",
+    "fact_voice": "The Prince was only published five years after its author died.",
+    "visual": {
+      "quote": "It is much safer to be feared than loved.",
+      "icon": "🗡️"
+    }
+  },
+  {
+    "id": "hist-quote-011",
+    "category": "history",
+    "format": "quote",
+    "difficulty": 4,
+    "prompt": "Who wrote it?",
+    "voice": "Ancient advice for the long road. Who wrote it?",
+    "options": [
+      "Laozi",
+      "Confucius",
+      "Sun Tzu"
+    ],
+    "answer": 0,
+    "eliminate": [
+      2,
+      1
+    ],
+    "fact": "It's from the Tao Te Ching. A closer translation is 'begins beneath one's feet'.",
+    "visual": {
+      "quote": "A journey of a thousand miles begins with a single step.",
+      "icon": "🥾"
+    }
+  },
+  {
+    "id": "hist-quote-012",
+    "category": "history",
+    "format": "quote",
+    "difficulty": 4,
+    "prompt": "Who wrote it?",
+    "voice": "Strategy, two and a half thousand years old. Who wrote it?",
+    "options": [
+      "Genghis Khan",
+      "Sun Tzu",
+      "Machiavelli"
+    ],
+    "answer": 1,
+    "eliminate": [
+      0,
+      2
+    ],
+    "fact": "The Art of War is around 2,500 years old and is still taught at business schools.",
+    "visual": {
+      "quote": "All warfare is based on deception.",
+      "icon": "♟️"
+    }
+  },
+  {
+    "id": "hist-quote-013",
+    "category": "history",
+    "format": "quote",
+    "difficulty": 4,
+    "prompt": "Who wrote it?",
+    "voice": "A letter to a future president. Who wrote it?",
+    "options": [
+      "Martha Washington",
+      "Dolley Madison",
+      "Abigail Adams"
+    ],
+    "answer": 2,
+    "eliminate": [
+      1,
+      0
+    ],
+    "fact": "She wrote it in 1776 to her husband John, who later became the second US president.",
+    "fact_voice": "She wrote it to her husband, the future second president.",
+    "visual": {
+      "quote": "Remember the ladies, and be more generous and favourable to them than your ancestors.",
+      "icon": "✒️"
+    }
+  },
+  {
+    "id": "hist-quote-014",
+    "category": "history",
+    "format": "quote",
+    "difficulty": 5,
+    "prompt": "Who wrote it?",
+    "voice": "A saint with a very honest prayer. Who wrote it?",
+    "options": [
+      "St Augustine",
+      "Martin Luther",
+      "Thomas Aquinas"
+    ],
+    "answer": 0,
+    "eliminate": [
+      1,
+      2
+    ],
+    "fact": "It's from his Confessions, written around 400 AD in what is now Algeria.",
+    "visual": {
+      "quote": "Grant me chastity and continence, but not yet.",
+      "icon": "🙏"
+    }
+  },
+  {
+    "id": "hist-quote-015",
+    "category": "history",
+    "format": "quote",
+    "difficulty": 5,
+    "prompt": "Who wrote it?",
+    "voice": "The opening line of a Chinese epic. Who wrote it?",
+    "options": [
+      "Confucius",
+      "Luo Guanzhong",
+      "Sun Tzu"
+    ],
+    "answer": 1,
+    "eliminate": [
+      2,
+      0
+    ],
+    "fact": "It opens 'Romance of the Three Kingdoms', one of China's Four Great Classical Novels.",
+    "visual": {
+      "quote": "The empire, long divided, must unite; long united, must divide.",
+      "icon": "🐉"
+    }
+  }
+]

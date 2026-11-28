@@ -1,0 +1,152 @@
+[
+ {
+  "name": "shape-shifters",
+  "title": "Shape Shifters",
+  "theme": "brass",
+  "voice": "af_heart",
+  "qids": [
+   "geo-silhouette-001",
+   "geo-silhouette-007",
+   "geo-silhouette-011",
+   "geo-silhouette-017",
+   "geo-silhouette-021"
+  ],
+  "hook_voice": "Silhouette round. Keep score.",
+  "speed": 1.12
+ },
+ {
+  "name": "portrait-gallery",
+  "title": "The Portrait Gallery",
+  "theme": "paper",
+  "voice": "bf_emma",
+  "qids": [
+   "hist-image-009",
+   "hist-image-012",
+   "hist-image-024",
+   "hist-image-006",
+   "hist-image-013"
+  ],
+  "hook_voice": "Picture round. Keep score.",
+  "speed": 1.12
+ },
+ {
+  "name": "which-came-first",
+  "title": "Which Came First?",
+  "theme": "ink",
+  "voice": "bm_george",
+  "qids": [
+   "hist-timeline-013",
+   "hist-timeline-001",
+   "hist-timeline-002",
+   "hist-timeline-004",
+   "hist-timeline-007"
+  ],
+  "hook_voice": "Timeline round. Keep score.",
+  "speed": 1.12
+ },
+ {
+  "name": "flag-night",
+  "title": "Flag Night",
+  "theme": "neon",
+  "voice": "af_heart",
+  "qids": [
+   "geo-flag-001",
+   "geo-flag-005",
+   "geo-flag-007",
+   "geo-flag-010",
+   "geo-flag-013"
+  ],
+  "hook_voice": "Flag round. Keep score.",
+  "speed": 1.12
+ },
+ {
+  "name": "drop-a-pin",
+  "title": "Drop a Pin",
+  "theme": "chalk",
+  "voice": "am_michael",
+  "qids": [
+   "geo-pins-001",
+   "geo-pins-004",
+   "geo-pins-007",
+   "geo-pins-010",
+   "geo-pins-013"
+  ],
+  "hook_voice": "Map round. Keep score.",
+  "speed": 1.12
+ },
+ {
+  "name": "split-flap-years",
+  "title": "Split-Flap Years",
+  "theme": "paper",
+  "voice": "bm_george",
+  "qids": [
+   "hist-year-001",
+   "hist-year-005",
+   "hist-year-008",
+   "hist-year-012",
+   "hist-year-014"
+  ],
+  "hook_voice": "Dates round. Keep score.",
+  "speed": 1.12
+ },
+ {
+  "name": "who-said-it",
+  "title": "Who Said It?",
+  "theme": "ink",
+  "voice": "bf_emma",
+  "qids": [
+   "hist-quote-001",
+   "hist-quote-005",
+   "hist-quote-007",
+   "hist-quote-012",
+   "hist-quote-014"
+  ],
+  "hook_voice": "Quotes round. Keep score.",
+  "speed": 1.12
+ },
+ {
+  "name": "three-clues",
+  "title": "Three Clues",
+  "theme": "chalk",
+  "voice": "af_heart",
+  "qids": [
+   "hist-clues-001",
+   "hist-clues-003",
+   "hist-clues-006",
+   "hist-clues-009",
+   "hist-clues-013"
+  ],
+  "hook_voice": "Three clues. Keep score.",
+  "speed": 1.12
+ },
+ {
+  "name": "world-tour",
+  "title": "The World Tour",
+  "theme": "brass",
+  "voice": "bf_emma",
+  "qids": [
+   "geo-flag-002",
+   "geo-silhouette-008",
+   "geo-river-005",
+   "geo-borders-007",
+   "geo-zoom-009"
+  ],
+  "hook_voice": "Geography night. Keep score.",
+  "speed": 1.12
+ },
+ {
+  "name": "grand-final",
+  "title": "The Grand Final",
+  "theme": "neon",
+  "voice": "bm_george",
+  "qids": [
+   "geo-classic-001",
+   "hist-timeline-015",
+   "geo-pins-009",
+   "hist-image-025",
+   "geo-zoom-010"
+  ],
+  "hook_voice": "Grand final. Keep score.",
+  "speed": 1.12
+ }
+]

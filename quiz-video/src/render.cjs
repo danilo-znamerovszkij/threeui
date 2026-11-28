@@ -33,14 +33,14 @@ function serve() {
 
 async function renderOne(browser, port, dir) {
   const ep = JSON.parse(fs.readFileSync(path.join(dir, 'episode.json'), 'utf8'));
-  const ctx = await browser.newContext({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: scale });
+  const ctx = await browser.newContext({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
   const page = await ctx.newPage();
   page.on('pageerror', e => console.error('[pageerror]', dir, e.message));
   page.on('console', m => { if (m.type() === 'error') console.error('[console]', dir, m.text()); });
   await page.goto(`http://localhost:${port}/src/player.html`);
   await page.evaluate(ep => window.setup(ep), ep);
   const cdp = await ctx.newCDPSession(page);
-  const shot = async () => Buffer.from((await cdp.send('Page.captureScreenshot', { format: 'jpeg', quality: 92, optimizeForSpeed: true })).data, 'base64');
+  const shot = async () => Buffer.from((await cdp.send('Page.captureScreenshot', { format: 'jpeg', quality: 92, optimizeForSpeed: true, clip: { x: 0, y: 0, width: 1080, height: 1920, scale } })).data, 'base64');
   if (stills) {
     for (const t of stills) {
       await page.evaluate(t => window.renderAt(t), t);

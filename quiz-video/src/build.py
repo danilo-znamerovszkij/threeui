@@ -55,7 +55,16 @@ def year_words(y):
     return f'{two(a)} {two(b)}'
 
 
+PRONOUNCE = {'Laozi': 'Lao Tzu', 'Suleiman': 'Soo-lay-mahn', 'Mauritius': 'Mor-ish-us', 'Brasília': 'Brazeelia',
+             'Nisshōki': 'Nee-show-kee', 'Tenochtitlan': 'Tenotch-titlan', 'Xi': 'Shee', 'Qin': 'Chin'}
+ROMAN = {'I': 'the First', 'II': 'the Second', 'III': 'the Third', 'IV': 'the Fourth', 'V': 'the Fifth', 'VI': 'the Sixth',
+         'VII': 'the Seventh', 'VIII': 'the Eighth', 'XIV': 'the Fourteenth', 'XVI': 'the Sixteenth'}
+
+
 def speakable(s):
+    s = re.sub(r"\b([A-Z][a-z]+) (I{1,3}|IV|VI{0,3}|XIV|XVI)\b", lambda m: m.group(1) + ' ' + ROMAN.get(m.group(2), m.group(2)), s)
+    for k, v in PRONOUNCE.items():
+        s = re.sub(r'\b' + k + r'\b', v, s)
     s = s.replace('—', ', ').replace('–', ' to ').replace('&', 'and')
     s = re.sub(r'\b(\d{1,4})\s?BC\b', lambda m: year_words(m.group(1)) + ' B C', s)
     s = re.sub(r'\bAD\s?(\d{1,4})\b', lambda m: 'A D ' + year_words(m.group(1)), s)
@@ -135,7 +144,7 @@ def _build_episode(cfg):
     t = 0.0
     qs = [prep_question(q) for q in cfg['questions']]
     rnd = np.random.default_rng(h(cfg['name']) % 2**32)
-    teams = list(rnd.choice(TEAMS, 2, replace=False)) if mode == 'long' else [rnd.choice(TEAMS)]
+    teams = cfg.get('teams') or (list(rnd.choice(TEAMS, 2, replace=False)) if mode == 'long' else [rnd.choice(TEAMS)])
     team_scores = {tm: 0 for tm in teams}
     total_pts = 0
 
@@ -161,11 +170,12 @@ def _build_episode(cfg):
             vev.append((t0 + 0.05, vh))
             ask_at = 0.05 + dur(vh) + 0.25
         opts = 0.3 if qi == 0 else max(0.55, ask_at + 0.45)
-        think = max(ask_at + dur(va) + 0.15, opts + 1.0)
+        L = mode == 'long'
+        think = max(ask_at + dur(va) + (-0.4 if L else 0.15), opts + 1.0)
         think_end = think + think_len
-        e1 = think_end + 0.12
-        e2 = e1 + 0.55
-        rv = e2 + 0.6
+        e1 = think_end + (0.1 if L else 0.12)
+        e2 = e1 + (0.45 if L else 0.55)
+        rv = e2 + (0.5 if L else 0.6)
         vr = tts(rnd.choice(REVEAL).format(a=answer_spoken(q)), voice, speed)
         fact_at = rv + max(0.7, dur(vr) + 0.1)
         vf = tts(q.get('fact_voice') or q['fact'], voice, speed)
@@ -173,9 +183,9 @@ def _build_episode(cfg):
         end = max(fact_v_at + dur(vf) + 0.55, rv + 3.2)
         if qi in cfg.get('mute_facts', ()):
             vf = None
-            fact_at = rv + 0.6
-            read = 1.1 + 0.19 * len(q['fact'].split())
-            end = max(rv + dur(vr) + 0.5, fact_at + read)
+            fact_at = rv + 0.5
+            read = 0.6 + 0.14 * len(q['fact'].split())
+            end = max(rv + dur(vr) + 0.35, fact_at + read)
         if mode == 'short':
             budget = cfg.get('duration', 15.0) - cfg.get('outro', 1.7) - t0
             if end > budget:
@@ -220,13 +230,13 @@ def _build_episode(cfg):
         t = t0 + end
 
     if mode == 'long':
-        sc = {'kind': 'score', 't0': t, 't1': t + 4.2, 'total': total_pts,
+        sc = {'kind': 'score', 't0': t, 't1': t + 4.0, 'total': total_pts,
               'teams': [{'name': k, 'score': v} for k, v in sorted(team_scores.items(), key=lambda x: -x[1])],
               'ranks': [[f'0–{total_pts // 3}', 'Designated driver'], [f'{total_pts // 3 + 1}–{2 * total_pts // 3}', 'Pub regular'],
                         [f'{2 * total_pts // 3 + 1}–{total_pts}', 'Quizmaster']]}
-        vs = tts('How did your table do? Tell us your score in the comments.', voice, speed)
+        vs = tts('How did your table do? Score in the comments.', voice, speed)
         vev.append((t + 0.4, vs))
-        sc['t1'] = t + max(4.2, 0.4 + dur(vs) + 1.4)
+        sc['t1'] = t + max(4.0, 0.3 + dur(vs) + 0.9)
         segs.append(sc)
         fev.append((t, 'whoosh', -10))
         t = sc['t1']
@@ -241,7 +251,7 @@ def _build_episode(cfg):
             outro['t1'] = outro['t0'] + 1.0
             duration = outro['t1']
 
-    ep = {'name': cfg['name'], 'theme': cfg['theme'], 'voice': voice, 'mode': mode, 'fps': cfg.get('fps', 30),
+    ep = {'name': cfg['name'], 'title': cfg.get('title'), 'theme': cfg['theme'], 'voice': voice, 'mode': mode, 'fps': cfg.get('fps', 30),
           'duration': round(duration, 3), 'seed': cfg['name'], 'segments': segs}
     if cfg.get('hook'):
         ep['hook'] = {'text': cfg['hook'], 't0': 0.2, 't1': min(3.2, segs[0]['t0'] + segs[0].get('marks', {}).get('think', 3))}
@@ -269,7 +279,7 @@ def build_episode(cfg):
     """Long mode: drop spoken facts (easiest first) until duration <= target."""
     if cfg['mode'] != 'long':
         return _build_episode(cfg)
-    target = cfg.get('target', 64.0)
+    target = cfg.get('target', 62.0)
     order = sorted(range(len(cfg['questions'])), key=lambda i: cfg['questions'][i]['difficulty'])
     muted = []
     while True:
