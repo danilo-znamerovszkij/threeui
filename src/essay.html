@@ -47,32 +47,55 @@
   <figure class="instrument" id="stretchy">
     <figcaption class="inst-head">
       <span class="inst-label">Instrument</span>
-      <span class="inst-title">The stretchy hour</span>
-      <span class="inst-note">Before the 14th century most people counted twelve hours of daylight whatever the season. Move through the year to see how long one of those hours lasted.</span>
+      <span class="inst-title">The stretchy hour and the real noon</span>
+      <span class="inst-note">Before the fourteenth century most people counted twelve hours of daylight whatever the season, and noon was when the sun stood highest over their own roof. Pick a day and a place to see how long one of those hours lasted, and how far today’s clock has drifted from the sun.</span>
     </figcaption>
-    <div class="inst-body">
+    <div class="inst-grid">
       <div class="inst-controls">
-        <div class="row-head"><label for="doy">Day of the year</label><output id="doy-out" for="doy">21 June</output></div>
+        <div class="row-head"><label for="doy">Day</label><output id="doy-out" for="doy">21 June</output></div>
         <div class="range" id="doy-range"><input type="range" id="doy" min="1" max="365" value="172" step="1"></div>
         <div class="months" aria-hidden="true"><span>J</span><span>F</span><span>M</span><span>A</span><span>M</span><span>J</span><span>J</span><span>A</span><span>S</span><span>O</span><span>N</span><span>D</span></div>
-        <div class="row-head"><span id="lat-label">Place</span><output id="lat-out">51.5° N</output></div>
-        <div class="seg" id="lat" role="group" aria-labelledby="lat-label">
-          <span class="thumb" aria-hidden="true"></span>
-          <button type="button" data-lat="25.7" aria-pressed="false">Thebes</button>
-          <button type="button" data-lat="32.5" aria-pressed="false">Babylon</button>
-          <button type="button" data-lat="41.9" aria-pressed="false">Rome</button>
-          <button type="button" data-lat="51.5" aria-pressed="true">London</button>
-          <button type="button" data-lat="59.9" aria-pressed="false">Uppsala</button>
+        <div class="inst-actions">
+          <button class="btn" type="button" id="doy-today">Today</button>
+          <button class="btn" type="button" id="doy-play" aria-pressed="false"><svg viewBox="0 0 12 12" id="doy-play-ico"><path d="M2 1l9 5-9 5z"/></svg><span>Play the year</span></button>
         </div>
-        <div class="inst-actions"><button class="btn" type="button" id="doy-play" aria-pressed="false"><svg viewBox="0 0 12 12" id="doy-play-ico"><path d="M2 1l9 5-9 5z"/></svg><span>Play the year</span></button></div>
+        <div class="row-head place-head"><span id="lat-label">Place</span><output id="lat-out">51.5° N · 0.1° W</output></div>
+        <div class="chips" id="places" role="group" aria-labelledby="lat-label">
+          <button type="button" data-i="0" aria-pressed="false">Thebes</button>
+          <button type="button" data-i="1" aria-pressed="false">Babylon</button>
+          <button type="button" data-i="2" aria-pressed="false">Rome</button>
+          <button type="button" data-i="3" aria-pressed="true">London</button>
+          <button type="button" data-i="4" aria-pressed="false">Uppsala</button>
+          <button type="button" data-i="5" aria-pressed="false">Madrid</button>
+          <button type="button" data-i="6" aria-pressed="false">Ürümqi</button>
+          <button type="button" id="geo-btn" class="geo" aria-pressed="false"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><path d="M6 0v2.5M6 9.5V12M0 6h2.5M9.5 6H12"/></svg>My location</button>
+        </div>
+        <p class="geo-msg" id="geo-msg" aria-live="polite"></p>
+        <div class="lonstrip" id="lonstrip">
+          <div class="row-head"><span>Longitude</span><output id="lon-out">0.1° W</output></div>
+          <div class="ls-track" id="ls-track" role="slider" tabindex="0" aria-label="Longitude" aria-valuemin="-180" aria-valuemax="180" aria-valuenow="0">
+            <svg id="ls-svg" viewBox="0 0 360 44" preserveAspectRatio="none" aria-hidden="true"></svg>
+            <span class="ls-zone" id="ls-zone"></span>
+            <span class="ls-pin" id="ls-pin"></span>
+          </div>
+          <div class="ls-scale" aria-hidden="true"><span>180° W</span><span>90° W</span><span>0°</span><span>90° E</span><span>180° E</span></div>
+        </div>
       </div>
       <div class="inst-readout">
-        <div class="hour-bar"><span class="hb-day" id="hb-day"></span><span class="hb-night" id="hb-night"></span></div>
+        <div class="daystrip" id="daystrip" aria-hidden="true">
+          <div class="ds-bar"><span class="ds-day" id="ds-day"></span><span class="ds-noon" id="ds-noon"></span><span class="ds-sun" id="ds-sun"></span><span class="ds-now" id="ds-now"></span></div>
+          <div class="ds-scale"><span>0</span><span>6</span><span>12</span><span>18</span><span>24</span></div>
+          <div class="ds-key"><span><i class="k-day"></i>Daylight, cut into 12 hours</span><span><i class="k-noon"></i>Clock noon</span><span><i class="k-sun"></i>Sun noon</span></div>
+        </div>
         <dl class="readings">
           <div><dt>One hour of daylight</dt><dd id="r-day">—</dd></div>
           <div><dt>One hour of night</dt><dd id="r-night">—</dd></div>
           <div><dt>Your hour</dt><dd>60 min, always</dd></div>
+          <div><dt>Sun highest at</dt><dd id="r-noon">—</dd></div>
+          <div><dt>Clock vs sun</dt><dd id="r-diff">—</dd></div>
+          <div><dt id="r-sunnow-l">Sun’s time now</dt><dd id="r-sunnow">—</dd></div>
         </dl>
+        <p class="inst-say" id="inst-say"></p>
       </div>
     </div>
   </figure>
@@ -328,6 +351,7 @@
   </div>
   {{FIG:one-noon}}
   <div class="prose">
+    <p>The arithmetic underneath all this is simple. The Earth turns 360 degrees in twenty-four hours, so the sun’s noon moves west by fifteen degrees every hour, or four minutes for every degree. A zone an hour wide ought to span fifteen degrees. Politics stretched them. In 1940 Spain moved its clocks to Central European Time to match Germany and never moved them back, so in Madrid, which lies west of Greenwich, the sun in summer stands highest at about a quarter past two in the afternoon, and dinner at ten is not as late as it sounds. China, about as wide as five zones, has kept one since 1949. Europe from Galicia to the Polish border shares an hour. The instrument in the first chapter lets you drag yourself across the planet and watch the sun’s noon slide away from the clock’s.</p>
     <p>For decades, in London, a woman named Ruth Belville sold time door to door. Each week she took her chronometer, a watch made in 1794 that she called Arnold, to the Royal Observatory, set it by the official clock, and then travelled round to her subscribers, mostly watchmakers, so they could set their clocks by hers. She carried the time in her handbag.</p>
     <p>In 1894 a young anarchist named Martial Bourdin blew himself up in Greenwich Park, near the Observatory. No one knows what he intended. Joseph Conrad turned it into the plot of <i>The Secret Agent</i>, in which a foreign diplomat explains why the bomb must go there: an attack on art or on a king would be understood, but an attack on Greenwich, on the zero line of time, would be absurd, and the absurd is what terrifies. “The whole civilised world has heard of Greenwich,” he says. Conrad understood that the most fundamental fact about the new time was that people had stopped seeing it as an invention.</p>
     <p>Today China, a country about as wide as the continental United States, keeps one single time zone. In the far west, in Xinjiang, the sun can rise in winter well after what the clocks call nine. Many offices there keep an unofficial local time two hours behind. Two nows again, in one country, a hundred and seventy years after Bristol.</p>

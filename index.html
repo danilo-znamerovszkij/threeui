@@ -23,6 +23,8 @@
   --verdigris: #2c6658;    /* copper gone green: the alchemist's accent */
   --gilt: #94702a;
   --mat: transparent;      /* plates print straight onto the page in light mode */
+  --sky-day: #f4f1e8;
+  --sky-night: #1d2230;
   --mat-pad: 0px;
   --ease: cubic-bezier(.2, .8, .2, 1);
   --fast: 160ms;
@@ -45,14 +47,14 @@
   :root:not([data-theme="light"]) {
     --paper: #0e1219; --paper-2: #151b26; --ink: #e2dccd; --ink-2: #a39d90; --rule: #2c3443;
     --verdigris: #7fc0ae; --gilt: #d1ad5d;
-    --mat: #e2ddd0; --mat-pad: clamp(10px, 1.6vw, 18px);
+    --mat: #e2ddd0; --mat-pad: clamp(10px, 1.6vw, 18px); --sky-day: #d9d3c2; --sky-night: #05070b;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --paper: #0e1219; --paper-2: #151b26; --ink: #e2dccd; --ink-2: #a39d90; --rule: #2c3443;
   --verdigris: #7fc0ae; --gilt: #d1ad5d;
-  --mat: #e2ddd0; --mat-pad: clamp(10px, 1.6vw, 18px);
+  --mat: #e2ddd0; --mat-pad: clamp(10px, 1.6vw, 18px); --sky-day: #d9d3c2; --sky-night: #05070b;
   color-scheme: dark;
 }
 
@@ -265,12 +267,51 @@ main { padding-bottom: 6rem; }
 .btn:active { transform: scale(.97); }
 .btn svg { width: 12px; height: 12px; fill: currentColor; }
 .inst-actions { display: flex; gap: 0.6rem; margin-top: 1rem; flex-wrap: wrap; }
+#stretchy { max-width: 54rem; }
+.inst-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(1.2rem, 3vw, 2.2rem); align-items: start; }
+@media (max-width: 46rem) { .inst-grid { grid-template-columns: minmax(0, 1fr); } }
+.place-head { margin-top: 1.2rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.45rem; }
+.chips button { appearance: none; border: 1px solid var(--rule); background: var(--paper); color: var(--ink); font: inherit; font-family: var(--f-body); font-size: 0.86rem; min-height: 36px; padding: 0.2rem 0.7rem; border-radius: 18px; cursor: pointer; display: inline-flex; align-items: center; gap: 0.35rem; transition: background var(--fast) var(--ease), color var(--fast) var(--ease), border-color var(--fast) var(--ease), transform var(--fast) var(--ease); -webkit-tap-highlight-color: transparent; }
+.chips button:hover { border-color: var(--ink); }
+.chips button:active { transform: scale(.96); }
+.chips button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.chips button.geo { border-style: dashed; border-color: var(--verdigris); color: var(--verdigris); }
+.chips button.geo[aria-pressed="true"] { background: var(--verdigris); color: var(--paper); border-style: solid; }
+.chips button.geo svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 1.4; }
+.geo-msg { margin: 0.4rem 0 0; min-height: 1.2em; font-size: 0.78rem; color: var(--ink-2); line-height: 1.4; }
+.lonstrip { margin-top: 0.6rem; }
+.ls-track { position: relative; height: 44px; margin-top: 0.35rem; border: 1px solid var(--ink); background: var(--paper); cursor: ew-resize; touch-action: none; user-select: none; -webkit-user-select: none; }
+.ls-track svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ls-track .mer { stroke: var(--rule); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.ls-track .gw { stroke: var(--ink-2); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.ls-zone { position: absolute; top: 0; bottom: 0; width: calc(100% / 24); background: color-mix(in srgb, var(--verdigris) 16%, transparent); border-inline: 1px solid color-mix(in srgb, var(--verdigris) 55%, transparent); transition: left 260ms var(--ease); pointer-events: none; }
+.ls-pin { position: absolute; top: -6px; bottom: -6px; width: 2px; margin-left: -1px; background: var(--verdigris); pointer-events: none; transition: left 120ms var(--ease); }
+.ls-pin::after { content: ""; position: absolute; left: 50%; top: 50%; width: 16px; height: 16px; margin: -8px 0 0 -8px; border-radius: 50%; background: var(--paper); border: 2px solid var(--verdigris); box-shadow: 0 1px 2px rgba(0,0,0,.2); transition: transform var(--fast) var(--ease); }
+.ls-track:hover .ls-pin::after { transform: scale(1.12); }
+.ls-track.drag .ls-pin { transition: none; }
+.ls-track.drag .ls-pin::after { transform: scale(1.25); }
+.ls-scale { display: flex; justify-content: space-between; font-family: var(--f-sc); font-size: 0.64rem; letter-spacing: 0.04em; color: var(--ink-2); margin-top: 0.25rem; }
+.daystrip { margin-top: 0.2rem; }
+.ds-bar { position: relative; height: 46px; border: 1px solid var(--rule); background: var(--sky-night); overflow: hidden; }
+.ds-day { position: absolute; top: 0; bottom: 0; background: repeating-linear-gradient(90deg, var(--sky-day) 0 calc(100% / 12 - 1px), #b7b09c calc(100% / 12 - 1px) calc(100% / 12)); transition: left 220ms var(--ease), width 220ms var(--ease); }
+.ds-noon { position: absolute; top: 0; bottom: 0; width: 0; border-left: 1px dashed #6d685c; z-index: 1; }
+.ds-sun { position: absolute; top: 50%; width: 16px; height: 16px; margin: -8px 0 0 -8px; border-radius: 50%; background: var(--gilt); box-shadow: 0 0 0 4px color-mix(in srgb, var(--gilt) 30%, transparent); z-index: 2; transition: left 220ms var(--ease); }
+.ds-now { position: absolute; top: 0; bottom: 0; width: 2px; margin-left: -1px; background: var(--verdigris); z-index: 2; }
+.ds-scale { display: flex; justify-content: space-between; font-family: var(--f-mono); font-size: 0.66rem; color: var(--ink-2); margin-top: 0.2rem; }
+.ds-key { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; font-size: 0.74rem; color: var(--ink-2); margin-top: 0.45rem; }
+.ds-key span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.ds-key i { display: inline-block; width: 12px; height: 12px; }
+.ds-key .k-day { border: 1px solid var(--rule); background: var(--sky-day); }
+.ds-key .k-noon { width: 0; height: 12px; border-left: 1px dashed var(--ink-2); }
+.ds-key .k-sun { border-radius: 50%; background: var(--gilt); }
+.inst-say { margin: 1rem 0 0; font-size: 0.92rem; line-height: 1.5; }
 .hour-bar { display: flex; height: 2.2rem; border: 1px solid var(--ink); }
 .hour-bar span { display: block; height: 100%; transition: flex-basis 220ms var(--ease); }
 .hour-bar.live span { transition: none; }
 .hb-day { background: repeating-linear-gradient(90deg, var(--paper) 0 calc(100% / 12 - 1px), var(--ink) calc(100% / 12 - 1px) calc(100% / 12)); }
 .hb-night { background: repeating-linear-gradient(90deg, var(--ink) 0 calc(100% / 12 - 1px), var(--paper-2) calc(100% / 12 - 1px) calc(100% / 12)); }
-.readings { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.8rem; margin: 1rem 0 0; }
+.readings { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.9rem 0.8rem; margin: 1rem 0 0; }
 .readings dt { font-size: 0.75rem; color: var(--ink-2); line-height: 1.3; }
 .readings dd { margin: 0.25rem 0 0; font-family: var(--f-mono); font-size: 1.05rem; font-variant-numeric: tabular-nums; font-size: clamp(0.92rem, 3.4vw, 1.05rem); overflow-wrap: anywhere; }
 .heptagram-wrap { background: transparent; border: 0; padding: 0; max-width: 26rem; }
@@ -502,32 +543,55 @@ main { padding-bottom: 6rem; }
   <figure class="instrument" id="stretchy">
     <figcaption class="inst-head">
       <span class="inst-label">Instrument</span>
-      <span class="inst-title">The stretchy hour</span>
-      <span class="inst-note">Before the 14th century most people counted twelve hours of daylight whatever the season. Move through the year to see how long one of those hours lasted.</span>
+      <span class="inst-title">The stretchy hour and the real noon</span>
+      <span class="inst-note">Before the fourteenth century most people counted twelve hours of daylight whatever the season, and noon was when the sun stood highest over their own roof. Pick a day and a place to see how long one of those hours lasted, and how far today’s clock has drifted from the sun.</span>
     </figcaption>
-    <div class="inst-body">
+    <div class="inst-grid">
       <div class="inst-controls">
-        <div class="row-head"><label for="doy">Day of the year</label><output id="doy-out" for="doy">21 June</output></div>
+        <div class="row-head"><label for="doy">Day</label><output id="doy-out" for="doy">21 June</output></div>
         <div class="range" id="doy-range"><input type="range" id="doy" min="1" max="365" value="172" step="1"></div>
         <div class="months" aria-hidden="true"><span>J</span><span>F</span><span>M</span><span>A</span><span>M</span><span>J</span><span>J</span><span>A</span><span>S</span><span>O</span><span>N</span><span>D</span></div>
-        <div class="row-head"><span id="lat-label">Place</span><output id="lat-out">51.5° N</output></div>
-        <div class="seg" id="lat" role="group" aria-labelledby="lat-label">
-          <span class="thumb" aria-hidden="true"></span>
-          <button type="button" data-lat="25.7" aria-pressed="false">Thebes</button>
-          <button type="button" data-lat="32.5" aria-pressed="false">Babylon</button>
-          <button type="button" data-lat="41.9" aria-pressed="false">Rome</button>
-          <button type="button" data-lat="51.5" aria-pressed="true">London</button>
-          <button type="button" data-lat="59.9" aria-pressed="false">Uppsala</button>
+        <div class="inst-actions">
+          <button class="btn" type="button" id="doy-today">Today</button>
+          <button class="btn" type="button" id="doy-play" aria-pressed="false"><svg viewBox="0 0 12 12" id="doy-play-ico"><path d="M2 1l9 5-9 5z"/></svg><span>Play the year</span></button>
         </div>
-        <div class="inst-actions"><button class="btn" type="button" id="doy-play" aria-pressed="false"><svg viewBox="0 0 12 12" id="doy-play-ico"><path d="M2 1l9 5-9 5z"/></svg><span>Play the year</span></button></div>
+        <div class="row-head place-head"><span id="lat-label">Place</span><output id="lat-out">51.5° N · 0.1° W</output></div>
+        <div class="chips" id="places" role="group" aria-labelledby="lat-label">
+          <button type="button" data-i="0" aria-pressed="false">Thebes</button>
+          <button type="button" data-i="1" aria-pressed="false">Babylon</button>
+          <button type="button" data-i="2" aria-pressed="false">Rome</button>
+          <button type="button" data-i="3" aria-pressed="true">London</button>
+          <button type="button" data-i="4" aria-pressed="false">Uppsala</button>
+          <button type="button" data-i="5" aria-pressed="false">Madrid</button>
+          <button type="button" data-i="6" aria-pressed="false">Ürümqi</button>
+          <button type="button" id="geo-btn" class="geo" aria-pressed="false"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><path d="M6 0v2.5M6 9.5V12M0 6h2.5M9.5 6H12"/></svg>My location</button>
+        </div>
+        <p class="geo-msg" id="geo-msg" aria-live="polite"></p>
+        <div class="lonstrip" id="lonstrip">
+          <div class="row-head"><span>Longitude</span><output id="lon-out">0.1° W</output></div>
+          <div class="ls-track" id="ls-track" role="slider" tabindex="0" aria-label="Longitude" aria-valuemin="-180" aria-valuemax="180" aria-valuenow="0">
+            <svg id="ls-svg" viewBox="0 0 360 44" preserveAspectRatio="none" aria-hidden="true"></svg>
+            <span class="ls-zone" id="ls-zone"></span>
+            <span class="ls-pin" id="ls-pin"></span>
+          </div>
+          <div class="ls-scale" aria-hidden="true"><span>180° W</span><span>90° W</span><span>0°</span><span>90° E</span><span>180° E</span></div>
+        </div>
       </div>
       <div class="inst-readout">
-        <div class="hour-bar"><span class="hb-day" id="hb-day"></span><span class="hb-night" id="hb-night"></span></div>
+        <div class="daystrip" id="daystrip" aria-hidden="true">
+          <div class="ds-bar"><span class="ds-day" id="ds-day"></span><span class="ds-noon" id="ds-noon"></span><span class="ds-sun" id="ds-sun"></span><span class="ds-now" id="ds-now"></span></div>
+          <div class="ds-scale"><span>0</span><span>6</span><span>12</span><span>18</span><span>24</span></div>
+          <div class="ds-key"><span><i class="k-day"></i>Daylight, cut into 12 hours</span><span><i class="k-noon"></i>Clock noon</span><span><i class="k-sun"></i>Sun noon</span></div>
+        </div>
         <dl class="readings">
           <div><dt>One hour of daylight</dt><dd id="r-day">—</dd></div>
           <div><dt>One hour of night</dt><dd id="r-night">—</dd></div>
           <div><dt>Your hour</dt><dd>60 min, always</dd></div>
+          <div><dt>Sun highest at</dt><dd id="r-noon">—</dd></div>
+          <div><dt>Clock vs sun</dt><dd id="r-diff">—</dd></div>
+          <div><dt id="r-sunnow-l">Sun’s time now</dt><dd id="r-sunnow">—</dd></div>
         </dl>
+        <p class="inst-say" id="inst-say"></p>
       </div>
     </div>
   </figure>
@@ -784,6 +848,7 @@ main { padding-bottom: 6rem; }
   </div>
   <div class="plates two"><figure class="plate" style="--ar:1150/827"><div class="frame"><span class="ph" style="background-image:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/wAALCAAOABQBAREA/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/9oACAEBAAA/ALM81vZBHkt22hxvz2U8A/nWjHfWkUzRxpldqsCMc5q0s0TDJhkB/CsNJ47y5+zFpJE3fN5gXtn61FOr3GoxR2pVZFQpJuGAR+Fbem2ctnaLCbpyQSSQAf51/9k=)"><img data-src="images/daumier-railway-too-late.jpg" width="1150" height="827" decoding="async" alt="A family runs desperately across the platform as their train steams off without them."><noscript><img src="images/daumier-railway-too-late.jpg" width="1150" height="827" alt="A family runs desperately across the platform as their train steams off without them."></noscript></span></div><figcaption><span class="pl">Pl. XXX</span><span>Honoré Daumier, <i>Too Late</i>, 1862. The train leaves on time; the family does not.<span class="src"><a href="https://clevelandart.org/art/1921.1495" target="_blank" rel="noopener">Cleveland Museum of Art</a></span></span></figcaption></figure><figure class="plate" style="--ar:831/1450"><div class="frame"><span class="ph" style="background-image:url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/wAALCAAUAAsBAREA/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/9oACAEBAAA/ANnUrtIXWJJNsg5br0/L9K0IWhniWSMgowyDXO6juXUZJRlwxxt65xx+VSW03kQLH5rrjPCsMDJz3Fat3p8MzF8ujnqVPWo10Wxx88PmN3d2JJr/2Q==)"><img data-src="images/universal-sundial.jpg" width="831" height="1450" decoding="async" alt="A universal dial with a terrestrial globe on a pillar above a compass, showing hours across the world."><noscript><img src="images/universal-sundial.jpg" width="831" height="1450" alt="A universal dial with a terrestrial globe on a pillar above a compass, showing hours across the world."></noscript></span></div><figcaption><span class="pl">Pl. XXXI</span><span>A universal dial: a globe on a pillar above a compass, meant to show the hour everywhere on Earth at once.<span class="src"><a href="https://wellcomecollection.org/works/cpyrw6ej" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure></div>
   <div class="prose">
+    <p>The arithmetic underneath all this is simple. The Earth turns 360 degrees in twenty-four hours, so the sun’s noon moves west by fifteen degrees every hour, or four minutes for every degree. A zone an hour wide ought to span fifteen degrees. Politics stretched them. In 1940 Spain moved its clocks to Central European Time to match Germany and never moved them back, so in Madrid, which lies west of Greenwich, the sun in summer stands highest at about a quarter past two in the afternoon, and dinner at ten is not as late as it sounds. China, about as wide as five zones, has kept one since 1949. Europe from Galicia to the Polish border shares an hour. The instrument in the first chapter lets you drag yourself across the planet and watch the sun’s noon slide away from the clock’s.</p>
     <p>For decades, in London, a woman named Ruth Belville sold time door to door. Each week she took her chronometer, a watch made in 1794 that she called Arnold, to the Royal Observatory, set it by the official clock, and then travelled round to her subscribers, mostly watchmakers, so they could set their clocks by hers. She carried the time in her handbag.</p>
     <p>In 1894 a young anarchist named Martial Bourdin blew himself up in Greenwich Park, near the Observatory. No one knows what he intended. Joseph Conrad turned it into the plot of <i>The Secret Agent</i>, in which a foreign diplomat explains why the bomb must go there: an attack on art or on a king would be understood, but an attack on Greenwich, on the zero line of time, would be absurd, and the absurd is what terrifies. “The whole civilised world has heard of Greenwich,” he says. Conrad understood that the most fundamental fact about the new time was that people had stopped seeing it as an invention.</p>
     <p>Today China, a country about as wide as the continental United States, keeps one single time zone. In the far west, in Xinjiang, the sun can rise in winter well after what the clocks call nine. Many offices there keep an unofficial local time two hours behind. Two nows again, in one country, a hundred and seventy years after Bristol.</p>
@@ -1506,53 +1571,137 @@ const context = {
   sweep();
   if (reduce) setInterval(sweep, 1000);
 
-  /* ---- The stretchy hour ---- */
+  /* ---- The stretchy hour and the real noon ---- */
   const doy = document.getElementById("doy");
   if (doy) {
-    const wrap = document.getElementById("doy-range");
-    const out = document.getElementById("doy-out");
-    const seg = document.getElementById("lat");
-    const segBtns = [...seg.querySelectorAll("button")];
-    const segThumb = seg.querySelector(".thumb");
-    const latOut = document.getElementById("lat-out");
-    const bar = document.querySelector(".hour-bar");
-    const hbDay = document.getElementById("hb-day"), hbNight = document.getElementById("hb-night");
-    const rDay = document.getElementById("r-day"), rNight = document.getElementById("r-night");
-    const playBtn = document.getElementById("doy-play");
-    const playIco = document.querySelector("#doy-play-ico path");
-    let lat = 51.5, raf = 0, playing = false, last = 0, pos = +doy.value;
+    const $ = (id) => document.getElementById(id);
+    const wrap = $("doy-range"), out = $("doy-out");
+    const PLACES = [
+      { name: "Thebes", lat: 25.7, lon: 32.6, tz: "Africa/Cairo" },
+      { name: "Babylon", lat: 32.5, lon: 44.4, tz: "Asia/Baghdad" },
+      { name: "Rome", lat: 41.9, lon: 12.5, tz: "Europe/Rome" },
+      { name: "London", lat: 51.5, lon: -0.13, tz: "Europe/London" },
+      { name: "Uppsala", lat: 59.9, lon: 17.6, tz: "Europe/Stockholm" },
+      { name: "Madrid", lat: 40.4, lon: -3.7, tz: "Europe/Madrid" },
+      { name: "Ürümqi", lat: 43.8, lon: 87.6, tz: "Asia/Shanghai" },
+    ];
+    const myTz = (Intl.DateTimeFormat().resolvedOptions().timeZone) || null;
+    const chips = [...document.querySelectorAll("#places button")];
+    const geoBtn = $("geo-btn"), geoMsg = $("geo-msg");
+    const track = $("ls-track"), pin = $("ls-pin"), zoneBand = $("ls-zone"), lonOut = $("lon-out");
+    const dsDay = $("ds-day"), dsNoon = $("ds-noon"), dsSun = $("ds-sun"), dsNow = $("ds-now");
+    const playBtn = $("doy-play"), playIco = document.querySelector("#doy-play-ico path");
+    let place = { ...PLACES[3] }, raf = 0, playing = false, last = 0, pos = +doy.value;
+
+    // longitude strip: meridians every 15° (one hour of sun), Greenwich bolder
+    const svg = $("ls-svg");
+    for (let l = -180; l <= 180; l += 15) {
+      const x = l + 180, ln = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      ln.setAttribute("x1", x); ln.setAttribute("x2", x); ln.setAttribute("y1", l === 0 ? 0 : 10); ln.setAttribute("y2", l === 0 ? 44 : 34);
+      ln.setAttribute("class", l === 0 ? "gw" : "mer"); svg.append(ln);
+    }
+
+    const dayOfYear = (d) => Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(d.getFullYear(), 0, 0)) / 864e5);
+    const dateFor = (n) => new Date(new Date().getFullYear(), 0, n, 12);
+    function zoneOffsetHours(tz, date) {
+      if (!tz) return -date.getTimezoneOffset() / 60;
+      try {
+        const p = new Intl.DateTimeFormat("en-US", { timeZone: tz, timeZoneName: "shortOffset" }).formatToParts(date).find((x) => x.type === "timeZoneName");
+        const m = p && p.value.match(/GMT([+-]\d{1,2})(?::(\d{2}))?/);
+        if (!p || p.value === "GMT") return 0;
+        if (m) return +m[1] + (m[2] ? Math.sign(+m[1] || 1) * +m[2] / 60 : 0);
+      } catch (e) {}
+      return -date.getTimezoneOffset() / 60;
+    }
+    const eot = (n) => { const B = 2 * Math.PI * (n - 81) / 364; return 9.87 * Math.sin(2 * B) - 7.53 * Math.cos(B) - 1.5 * Math.sin(B); }; // minutes, sun fast(+)
+    const hm = (h) => { h = ((h % 24) + 24) % 24; let H = Math.floor(h), M = Math.round((h - H) * 60); if (M === 60) { H = (H + 1) % 24; M = 0; } return `${String(H).padStart(2, "0")}:${String(M).padStart(2, "0")}`; };
+    const dur = (min) => { min = Math.round(Math.abs(min)); const h = Math.floor(min / 60), m = min % 60; return h ? `${h} h ${String(m).padStart(2, "0")} min` : `${m} min`; };
     const fmtMin = (m) => { const h = Math.floor(m / 60), mm = Math.round(m % 60); return h ? `${h} h ${String(mm).padStart(2, "0")} min` : `${mm} min`; };
+    const lonTxt = (l) => `${Math.abs(l).toFixed(1)}° ${l < 0 ? "W" : "E"}`;
 
     function render() {
       raf = 0;
-      const n = +doy.value;
+      const n = +doy.value, date = dateFor(n);
       wrap.style.setProperty("--p", ((n - 1) / 364 * 100).toFixed(2) + "%");
-      out.textContent = new Date(2026, 0, n).toLocaleDateString("en-GB", { day: "numeric", month: "long" });
-      const r = unequalHour(n, lat);
-      rDay.textContent = fmtMin(r.dayHour);
-      rNight.textContent = fmtMin(r.nightHour);
-      hbDay.style.flexBasis = (r.dayHours / 24 * 100).toFixed(2) + "%";
-      hbNight.style.flexBasis = ((24 - r.dayHours) / 24 * 100).toFixed(2) + "%";
+      out.textContent = date.toLocaleDateString("en-GB", { day: "numeric", month: "long" }) + (n === dayOfYear(new Date()) ? " · today" : "");
+      const r = unequalHour(n, place.lat);
+      $("r-day").textContent = fmtMin(r.dayHour);
+      $("r-night").textContent = fmtMin(r.nightHour);
+      const zone = zoneOffsetHours(place.tz, date);
+      // clock time of the sun's noon: 12h − (sun's offset from UTC − zone offset) − equation of time
+      const solarNoon = 12 - (place.lon / 15 - zone) - eot(n) / 60;
+      const diffMin = (place.lon / 15 - zone) * 60 + eot(n); // + : sun ahead of the clock
+      $("r-noon").textContent = hm(solarNoon);
+      $("r-diff").textContent = Math.abs(diffMin) < 1 ? "in step" : `clock ${diffMin < 0 ? "ahead" : "behind"} ${dur(diffMin)}`;
+      const isToday = n === dayOfYear(new Date());
+      if (isToday) {
+        const now = new Date();
+        const utcH = now.getUTCHours() + now.getUTCMinutes() / 60 + now.getUTCSeconds() / 3600;
+        $("r-sunnow").textContent = hm(utcH + place.lon / 15 + eot(n) / 60);
+        $("r-sunnow-l").textContent = "Sun’s time now";
+        const clockNow = utcH + zone;
+        dsNow.style.opacity = "1"; dsNow.style.left = (((clockNow % 24) + 24) % 24 / 24 * 100) + "%";
+      } else { $("r-sunnow").textContent = "—"; $("r-sunnow-l").textContent = "Sun’s time now (today only)"; dsNow.style.opacity = "0"; }
+      const rise = solarNoon - r.dayHours / 2;
+      dsDay.style.left = (rise / 24 * 100) + "%"; dsDay.style.width = (r.dayHours / 24 * 100) + "%";
+      dsSun.style.left = (((solarNoon % 24) + 24) % 24 / 24 * 100) + "%";
+      dsNoon.style.left = "50%";
+      // longitude strip
+      const x = (place.lon + 180) / 360 * 100;
+      pin.style.left = x + "%"; track.setAttribute("aria-valuenow", place.lon.toFixed(1)); track.setAttribute("aria-valuetext", lonTxt(place.lon));
+      zoneBand.style.left = ((zone * 15 - 7.5 + 180) / 360 * 100) + "%";
+      lonOut.textContent = lonTxt(place.lon);
+      $("lat-out").textContent = `${Math.abs(place.lat).toFixed(1)}° ${place.lat < 0 ? "S" : "N"} · ${lonTxt(place.lon)}`;
+      const zoneMer = zone * 15, off = place.lon - zoneMer;
+      $("inst-say").textContent = `${place.name}: the clock keeps the time of the ${Math.abs(zoneMer)}° ${zoneMer < 0 ? "W" : zoneMer > 0 ? "E" : ""} meridian${zone ? ` (UTC${zone > 0 ? "+" : "−"}${Math.abs(zone)})` : " (UTC)"}, ${Math.abs(off).toFixed(1)}° ${off < 0 ? "east" : "west"} of here. At four minutes a degree that is ${dur(off * 4)}${Math.abs(eot(n)) >= 1 ? `, and on this day the sun itself runs ${dur(eot(n))} ${eot(n) > 0 ? "fast" : "slow"}` : ""}. The sun stands highest at ${hm(solarNoon)} on the clock.`;
     }
     const schedule = () => { if (!raf) raf = requestAnimationFrame(render); };
-    doy.addEventListener("input", () => { bar.classList.add("live"); if (playing) stop(); pos = +doy.value; schedule(); });
-    doy.addEventListener("change", () => bar.classList.remove("live"));
+    doy.addEventListener("input", () => { if (playing) stop(); pos = +doy.value; schedule(); });
+    $("doy-today").addEventListener("click", () => { if (playing) stop(); doy.value = pos = dayOfYear(new Date()); render(); });
 
-    function placeThumb() {
-      const i = segBtns.findIndex((b) => b.getAttribute("aria-pressed") === "true");
-      segThumb.style.transform = `translateX(${i * 100}%)`;
+    function choose(p, btn) {
+      place = p; chips.forEach((c) => c.setAttribute("aria-pressed", String(c === btn))); schedule();
     }
-    segBtns.forEach((b) => b.addEventListener("click", () => {
-      segBtns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-      lat = +b.dataset.lat;
-      latOut.textContent = lat.toFixed(1) + "° N";
-      placeThumb(); bar.classList.remove("live"); schedule();
-    }));
-    seg.addEventListener("keydown", (e) => {
-      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
-      const i = segBtns.indexOf(document.activeElement); if (i < 0) return;
-      const j = (i + (e.key === "ArrowRight" ? 1 : -1) + segBtns.length) % segBtns.length;
-      segBtns[j].focus(); segBtns[j].click(); e.preventDefault();
+    chips.forEach((b) => { if (b !== geoBtn) b.addEventListener("click", () => { geoMsg.textContent = ""; choose({ ...PLACES[+b.dataset.i] }, b); }); });
+
+    // My location: ask the browser; where that isn't allowed (inside the artifact viewer), fall back to the strip.
+    geoBtn.addEventListener("click", () => {
+      const fallback = (why) => {
+        geoMsg.textContent = why + " Drag the marker on the longitude strip to where you are; your own clock’s zone is used.";
+        choose({ name: "Your place", lat: place.lat, lon: place.lon, tz: myTz }, geoBtn);
+        track.focus({ preventScroll: true });
+      };
+      if (!navigator.geolocation) return fallback("Location isn’t available in this browser.");
+      geoMsg.textContent = "Asking for your location…";
+      let done = false;
+      const t = setTimeout(() => { if (!done) { done = true; fallback("Location didn’t arrive."); } }, 8000);
+      try {
+        navigator.geolocation.getCurrentPosition((p) => {
+          if (done) return; done = true; clearTimeout(t);
+          geoMsg.textContent = "Using your location, rounded to a tenth of a degree.";
+          choose({ name: "Where you are", lat: Math.round(p.coords.latitude * 10) / 10, lon: Math.round(p.coords.longitude * 10) / 10, tz: myTz }, geoBtn);
+        }, () => { if (done) return; done = true; clearTimeout(t); fallback("Location isn’t allowed here."); }, { timeout: 7000, maximumAge: 3600000 });
+      } catch (e) { done = true; clearTimeout(t); fallback("Location isn’t allowed here."); }
+    });
+
+    // dragging along the longitude strip
+    function setLonFromX(clientX) {
+      const r = track.getBoundingClientRect();
+      const lon = Math.max(-180, Math.min(180, ((clientX - r.left) / r.width) * 360 - 180));
+      if (place.name !== "Your place" && place.name !== "Where you are") choose({ name: "This longitude", lat: place.lat, lon, tz: place.tz }, null);
+      place.lon = Math.round(lon * 10) / 10; schedule();
+    }
+    let dragging = false;
+    track.addEventListener("pointerdown", (e) => { dragging = true; track.setPointerCapture(e.pointerId); track.classList.add("drag"); setLonFromX(e.clientX); });
+    track.addEventListener("pointermove", (e) => { if (dragging) setLonFromX(e.clientX); });
+    const end = () => { dragging = false; track.classList.remove("drag"); };
+    track.addEventListener("pointerup", end); track.addEventListener("pointercancel", end);
+    track.addEventListener("keydown", (e) => {
+      const step = e.shiftKey ? 15 : 1;
+      if (e.key === "ArrowRight" || e.key === "ArrowUp") place.lon = Math.min(180, place.lon + step);
+      else if (e.key === "ArrowLeft" || e.key === "ArrowDown") place.lon = Math.max(-180, place.lon - step);
+      else return;
+      e.preventDefault(); schedule();
     });
 
     // Play the year: 365 days in about nine seconds, looping.
@@ -1560,14 +1709,15 @@ const context = {
       if (!playing) return;
       const dt = last ? Math.min(64, t - last) : 16; last = t;
       pos += dt * 0.04; if (pos > 365) pos -= 364;
-      doy.value = Math.round(pos);
-      render();
+      doy.value = Math.round(pos); render();
       requestAnimationFrame(frame);
     }
-    function start() { playing = true; last = 0; bar.classList.add("live"); playBtn.setAttribute("aria-pressed", "true"); playBtn.lastElementChild.textContent = "Pause"; playIco.setAttribute("d", PAUSE); requestAnimationFrame(frame); }
-    function stop() { playing = false; bar.classList.remove("live"); playBtn.setAttribute("aria-pressed", "false"); playBtn.lastElementChild.textContent = "Play the year"; playIco.setAttribute("d", PLAY); }
+    function start() { playing = true; last = 0; playBtn.setAttribute("aria-pressed", "true"); playBtn.lastElementChild.textContent = "Pause"; playIco.setAttribute("d", PAUSE); requestAnimationFrame(frame); }
+    function stop() { playing = false; playBtn.setAttribute("aria-pressed", "false"); playBtn.lastElementChild.textContent = "Play the year"; playIco.setAttribute("d", PLAY); }
     playBtn.addEventListener("click", () => (playing ? stop() : start()));
-    placeThumb(); render();
+    doy.value = pos = dayOfYear(new Date());
+    render();
+    setInterval(() => { if (!playing && +doy.value === dayOfYear(new Date())) render(); }, 15000);
   }
 
   /* ---- Heptagram of the planetary week ---- */

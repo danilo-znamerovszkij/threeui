@@ -24,53 +24,137 @@
   sweep();
   if (reduce) setInterval(sweep, 1000);
 
-  /* ---- The stretchy hour ---- */
+  /* ---- The stretchy hour and the real noon ---- */
   const doy = document.getElementById("doy");
   if (doy) {
-    const wrap = document.getElementById("doy-range");
-    const out = document.getElementById("doy-out");
-    const seg = document.getElementById("lat");
-    const segBtns = [...seg.querySelectorAll("button")];
-    const segThumb = seg.querySelector(".thumb");
-    const latOut = document.getElementById("lat-out");
-    const bar = document.querySelector(".hour-bar");
-    const hbDay = document.getElementById("hb-day"), hbNight = document.getElementById("hb-night");
-    const rDay = document.getElementById("r-day"), rNight = document.getElementById("r-night");
-    const playBtn = document.getElementById("doy-play");
-    const playIco = document.querySelector("#doy-play-ico path");
-    let lat = 51.5, raf = 0, playing = false, last = 0, pos = +doy.value;
+    const $ = (id) => document.getElementById(id);
+    const wrap = $("doy-range"), out = $("doy-out");
+    const PLACES = [
+      { name: "Thebes", lat: 25.7, lon: 32.6, tz: "Africa/Cairo" },
+      { name: "Babylon", lat: 32.5, lon: 44.4, tz: "Asia/Baghdad" },
+      { name: "Rome", lat: 41.9, lon: 12.5, tz: "Europe/Rome" },
+      { name: "London", lat: 51.5, lon: -0.13, tz: "Europe/London" },
+      { name: "Uppsala", lat: 59.9, lon: 17.6, tz: "Europe/Stockholm" },
+      { name: "Madrid", lat: 40.4, lon: -3.7, tz: "Europe/Madrid" },
+      { name: "Ürümqi", lat: 43.8, lon: 87.6, tz: "Asia/Shanghai" },
+    ];
+    const myTz = (Intl.DateTimeFormat().resolvedOptions().timeZone) || null;
+    const chips = [...document.querySelectorAll("#places button")];
+    const geoBtn = $("geo-btn"), geoMsg = $("geo-msg");
+    const track = $("ls-track"), pin = $("ls-pin"), zoneBand = $("ls-zone"), lonOut = $("lon-out");
+    const dsDay = $("ds-day"), dsNoon = $("ds-noon"), dsSun = $("ds-sun"), dsNow = $("ds-now");
+    const playBtn = $("doy-play"), playIco = document.querySelector("#doy-play-ico path");
+    let place = { ...PLACES[3] }, raf = 0, playing = false, last = 0, pos = +doy.value;
+
+    // longitude strip: meridians every 15° (one hour of sun), Greenwich bolder
+    const svg = $("ls-svg");
+    for (let l = -180; l <= 180; l += 15) {
+      const x = l + 180, ln = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      ln.setAttribute("x1", x); ln.setAttribute("x2", x); ln.setAttribute("y1", l === 0 ? 0 : 10); ln.setAttribute("y2", l === 0 ? 44 : 34);
+      ln.setAttribute("class", l === 0 ? "gw" : "mer"); svg.append(ln);
+    }
+
+    const dayOfYear = (d) => Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(d.getFullYear(), 0, 0)) / 864e5);
+    const dateFor = (n) => new Date(new Date().getFullYear(), 0, n, 12);
+    function zoneOffsetHours(tz, date) {
+      if (!tz) return -date.getTimezoneOffset() / 60;
+      try {
+        const p = new Intl.DateTimeFormat("en-US", { timeZone: tz, timeZoneName: "shortOffset" }).formatToParts(date).find((x) => x.type === "timeZoneName");
+        const m = p && p.value.match(/GMT([+-]\d{1,2})(?::(\d{2}))?/);
+        if (!p || p.value === "GMT") return 0;
+        if (m) return +m[1] + (m[2] ? Math.sign(+m[1] || 1) * +m[2] / 60 : 0);
+      } catch (e) {}
+      return -date.getTimezoneOffset() / 60;
+    }
+    const eot = (n) => { const B = 2 * Math.PI * (n - 81) / 364; return 9.87 * Math.sin(2 * B) - 7.53 * Math.cos(B) - 1.5 * Math.sin(B); }; // minutes, sun fast(+)
+    const hm = (h) => { h = ((h % 24) + 24) % 24; let H = Math.floor(h), M = Math.round((h - H) * 60); if (M === 60) { H = (H + 1) % 24; M = 0; } return `${String(H).padStart(2, "0")}:${String(M).padStart(2, "0")}`; };
+    const dur = (min) => { min = Math.round(Math.abs(min)); const h = Math.floor(min / 60), m = min % 60; return h ? `${h} h ${String(m).padStart(2, "0")} min` : `${m} min`; };
     const fmtMin = (m) => { const h = Math.floor(m / 60), mm = Math.round(m % 60); return h ? `${h} h ${String(mm).padStart(2, "0")} min` : `${mm} min`; };
+    const lonTxt = (l) => `${Math.abs(l).toFixed(1)}° ${l < 0 ? "W" : "E"}`;
 
     function render() {
       raf = 0;
-      const n = +doy.value;
+      const n = +doy.value, date = dateFor(n);
       wrap.style.setProperty("--p", ((n - 1) / 364 * 100).toFixed(2) + "%");
-      out.textContent = new Date(2026, 0, n).toLocaleDateString("en-GB", { day: "numeric", month: "long" });
-      const r = unequalHour(n, lat);
-      rDay.textContent = fmtMin(r.dayHour);
-      rNight.textContent = fmtMin(r.nightHour);
-      hbDay.style.flexBasis = (r.dayHours / 24 * 100).toFixed(2) + "%";
-      hbNight.style.flexBasis = ((24 - r.dayHours) / 24 * 100).toFixed(2) + "%";
+      out.textContent = date.toLocaleDateString("en-GB", { day: "numeric", month: "long" }) + (n === dayOfYear(new Date()) ? " · today" : "");
+      const r = unequalHour(n, place.lat);
+      $("r-day").textContent = fmtMin(r.dayHour);
+      $("r-night").textContent = fmtMin(r.nightHour);
+      const zone = zoneOffsetHours(place.tz, date);
+      // clock time of the sun's noon: 12h − (sun's offset from UTC − zone offset) − equation of time
+      const solarNoon = 12 - (place.lon / 15 - zone) - eot(n) / 60;
+      const diffMin = (place.lon / 15 - zone) * 60 + eot(n); // + : sun ahead of the clock
+      $("r-noon").textContent = hm(solarNoon);
+      $("r-diff").textContent = Math.abs(diffMin) < 1 ? "in step" : `clock ${diffMin < 0 ? "ahead" : "behind"} ${dur(diffMin)}`;
+      const isToday = n === dayOfYear(new Date());
+      if (isToday) {
+        const now = new Date();
+        const utcH = now.getUTCHours() + now.getUTCMinutes() / 60 + now.getUTCSeconds() / 3600;
+        $("r-sunnow").textContent = hm(utcH + place.lon / 15 + eot(n) / 60);
+        $("r-sunnow-l").textContent = "Sun’s time now";
+        const clockNow = utcH + zone;
+        dsNow.style.opacity = "1"; dsNow.style.left = (((clockNow % 24) + 24) % 24 / 24 * 100) + "%";
+      } else { $("r-sunnow").textContent = "—"; $("r-sunnow-l").textContent = "Sun’s time now (today only)"; dsNow.style.opacity = "0"; }
+      const rise = solarNoon - r.dayHours / 2;
+      dsDay.style.left = (rise / 24 * 100) + "%"; dsDay.style.width = (r.dayHours / 24 * 100) + "%";
+      dsSun.style.left = (((solarNoon % 24) + 24) % 24 / 24 * 100) + "%";
+      dsNoon.style.left = "50%";
+      // longitude strip
+      const x = (place.lon + 180) / 360 * 100;
+      pin.style.left = x + "%"; track.setAttribute("aria-valuenow", place.lon.toFixed(1)); track.setAttribute("aria-valuetext", lonTxt(place.lon));
+      zoneBand.style.left = ((zone * 15 - 7.5 + 180) / 360 * 100) + "%";
+      lonOut.textContent = lonTxt(place.lon);
+      $("lat-out").textContent = `${Math.abs(place.lat).toFixed(1)}° ${place.lat < 0 ? "S" : "N"} · ${lonTxt(place.lon)}`;
+      const zoneMer = zone * 15, off = place.lon - zoneMer;
+      $("inst-say").textContent = `${place.name}: the clock keeps the time of the ${Math.abs(zoneMer)}° ${zoneMer < 0 ? "W" : zoneMer > 0 ? "E" : ""} meridian${zone ? ` (UTC${zone > 0 ? "+" : "−"}${Math.abs(zone)})` : " (UTC)"}, ${Math.abs(off).toFixed(1)}° ${off < 0 ? "east" : "west"} of here. At four minutes a degree that is ${dur(off * 4)}${Math.abs(eot(n)) >= 1 ? `, and on this day the sun itself runs ${dur(eot(n))} ${eot(n) > 0 ? "fast" : "slow"}` : ""}. The sun stands highest at ${hm(solarNoon)} on the clock.`;
     }
     const schedule = () => { if (!raf) raf = requestAnimationFrame(render); };
-    doy.addEventListener("input", () => { bar.classList.add("live"); if (playing) stop(); pos = +doy.value; schedule(); });
-    doy.addEventListener("change", () => bar.classList.remove("live"));
+    doy.addEventListener("input", () => { if (playing) stop(); pos = +doy.value; schedule(); });
+    $("doy-today").addEventListener("click", () => { if (playing) stop(); doy.value = pos = dayOfYear(new Date()); render(); });
 
-    function placeThumb() {
-      const i = segBtns.findIndex((b) => b.getAttribute("aria-pressed") === "true");
-      segThumb.style.transform = `translateX(${i * 100}%)`;
+    function choose(p, btn) {
+      place = p; chips.forEach((c) => c.setAttribute("aria-pressed", String(c === btn))); schedule();
     }
-    segBtns.forEach((b) => b.addEventListener("click", () => {
-      segBtns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-      lat = +b.dataset.lat;
-      latOut.textContent = lat.toFixed(1) + "° N";
-      placeThumb(); bar.classList.remove("live"); schedule();
-    }));
-    seg.addEventListener("keydown", (e) => {
-      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
-      const i = segBtns.indexOf(document.activeElement); if (i < 0) return;
-      const j = (i + (e.key === "ArrowRight" ? 1 : -1) + segBtns.length) % segBtns.length;
-      segBtns[j].focus(); segBtns[j].click(); e.preventDefault();
+    chips.forEach((b) => { if (b !== geoBtn) b.addEventListener("click", () => { geoMsg.textContent = ""; choose({ ...PLACES[+b.dataset.i] }, b); }); });
+
+    // My location: ask the browser; where that isn't allowed (inside the artifact viewer), fall back to the strip.
+    geoBtn.addEventListener("click", () => {
+      const fallback = (why) => {
+        geoMsg.textContent = why + " Drag the marker on the longitude strip to where you are; your own clock’s zone is used.";
+        choose({ name: "Your place", lat: place.lat, lon: place.lon, tz: myTz }, geoBtn);
+        track.focus({ preventScroll: true });
+      };
+      if (!navigator.geolocation) return fallback("Location isn’t available in this browser.");
+      geoMsg.textContent = "Asking for your location…";
+      let done = false;
+      const t = setTimeout(() => { if (!done) { done = true; fallback("Location didn’t arrive."); } }, 8000);
+      try {
+        navigator.geolocation.getCurrentPosition((p) => {
+          if (done) return; done = true; clearTimeout(t);
+          geoMsg.textContent = "Using your location, rounded to a tenth of a degree.";
+          choose({ name: "Where you are", lat: Math.round(p.coords.latitude * 10) / 10, lon: Math.round(p.coords.longitude * 10) / 10, tz: myTz }, geoBtn);
+        }, () => { if (done) return; done = true; clearTimeout(t); fallback("Location isn’t allowed here."); }, { timeout: 7000, maximumAge: 3600000 });
+      } catch (e) { done = true; clearTimeout(t); fallback("Location isn’t allowed here."); }
+    });
+
+    // dragging along the longitude strip
+    function setLonFromX(clientX) {
+      const r = track.getBoundingClientRect();
+      const lon = Math.max(-180, Math.min(180, ((clientX - r.left) / r.width) * 360 - 180));
+      if (place.name !== "Your place" && place.name !== "Where you are") choose({ name: "This longitude", lat: place.lat, lon, tz: place.tz }, null);
+      place.lon = Math.round(lon * 10) / 10; schedule();
+    }
+    let dragging = false;
+    track.addEventListener("pointerdown", (e) => { dragging = true; track.setPointerCapture(e.pointerId); track.classList.add("drag"); setLonFromX(e.clientX); });
+    track.addEventListener("pointermove", (e) => { if (dragging) setLonFromX(e.clientX); });
+    const end = () => { dragging = false; track.classList.remove("drag"); };
+    track.addEventListener("pointerup", end); track.addEventListener("pointercancel", end);
+    track.addEventListener("keydown", (e) => {
+      const step = e.shiftKey ? 15 : 1;
+      if (e.key === "ArrowRight" || e.key === "ArrowUp") place.lon = Math.min(180, place.lon + step);
+      else if (e.key === "ArrowLeft" || e.key === "ArrowDown") place.lon = Math.max(-180, place.lon - step);
+      else return;
+      e.preventDefault(); schedule();
     });
 
     // Play the year: 365 days in about nine seconds, looping.
@@ -78,14 +162,15 @@
       if (!playing) return;
       const dt = last ? Math.min(64, t - last) : 16; last = t;
       pos += dt * 0.04; if (pos > 365) pos -= 364;
-      doy.value = Math.round(pos);
-      render();
+      doy.value = Math.round(pos); render();
       requestAnimationFrame(frame);
     }
-    function start() { playing = true; last = 0; bar.classList.add("live"); playBtn.setAttribute("aria-pressed", "true"); playBtn.lastElementChild.textContent = "Pause"; playIco.setAttribute("d", PAUSE); requestAnimationFrame(frame); }
-    function stop() { playing = false; bar.classList.remove("live"); playBtn.setAttribute("aria-pressed", "false"); playBtn.lastElementChild.textContent = "Play the year"; playIco.setAttribute("d", PLAY); }
+    function start() { playing = true; last = 0; playBtn.setAttribute("aria-pressed", "true"); playBtn.lastElementChild.textContent = "Pause"; playIco.setAttribute("d", PAUSE); requestAnimationFrame(frame); }
+    function stop() { playing = false; playBtn.setAttribute("aria-pressed", "false"); playBtn.lastElementChild.textContent = "Play the year"; playIco.setAttribute("d", PLAY); }
     playBtn.addEventListener("click", () => (playing ? stop() : start()));
-    placeThumb(); render();
+    doy.value = pos = dayOfYear(new Date());
+    render();
+    setInterval(() => { if (!playing && +doy.value === dayOfYear(new Date())) render(); }, 15000);
   }
 
   /* ---- Heptagram of the planetary week ---- */
