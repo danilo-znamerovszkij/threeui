@@ -1,0 +1,2857 @@
+[
+ {
+  "id": "geo-silhouette-001",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 1,
+  "prompt": "Name this boot-shaped country",
+  "voice": "Easy one to warm up. Whose boot is this?",
+  "options": [
+   "Greece",
+   "Italy",
+   "Croatia"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Italy completely surrounds two other countries: San Marino and Vatican City.",
+  "visual": {
+   "iso": "380",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-002",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 1,
+  "prompt": "Whose noodle-thin outline is this?",
+  "voice": "Long, thin and full of wine. Which country?",
+  "options": [
+   "Norway",
+   "Peru",
+   "Chile"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Chile is over 4,000 km long but averages under 180 km wide.",
+  "visual": {
+   "iso": "152",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-003",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 1,
+  "prompt": "Which country is this?",
+  "voice": "Rain, tea and queues. Name the shape.",
+  "options": [
+   "United Kingdom",
+   "Iceland",
+   "Ireland"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Nowhere in the UK is more than about 113 km (70 miles) from the sea.",
+  "visual": {
+   "iso": "826",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-004",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 1,
+  "prompt": "Name this island nation",
+  "voice": "A curved chain of islands. Which country?",
+  "options": [
+   "Japan",
+   "Philippines",
+   "New Zealand"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Japan is made up of over 14,000 islands, according to a 2023 recount.",
+  "visual": {
+   "iso": "392",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-005",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 1,
+  "prompt": "Which giant is this?",
+  "voice": "The biggest shape on the continent. Who is it?",
+  "options": [
+   "Argentina",
+   "Colombia",
+   "Brazil"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Brazil borders every South American country except Chile and Ecuador.",
+  "visual": {
+   "iso": "076",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-006",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 2,
+  "prompt": "Which country is this?",
+  "voice": "Tacos on the line. Name this country.",
+  "options": [
+   "Turkey",
+   "Peru",
+   "Mexico"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Mexico has more native Spanish speakers than any other country, Spain included.",
+  "visual": {
+   "iso": "484",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-007",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 2,
+  "prompt": "Name this Nordic outline",
+  "voice": "A ragged northern coastline. Which Nordic country?",
+  "options": [
+   "Sweden",
+   "Norway",
+   "Finland"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Counting fjords and islands, Norway's coastline is over 100,000 km long.",
+  "visual": {
+   "iso": "578",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-008",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 2,
+  "prompt": "Which island country is this?",
+  "voice": "A big island off a big continent. Which one?",
+  "options": [
+   "Sri Lanka",
+   "Madagascar",
+   "Cuba"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "About 90% of Madagascar's wildlife is found nowhere else on Earth.",
+  "visual": {
+   "iso": "450",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-009",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 2,
+  "prompt": "Name this European country",
+  "voice": "Sun, siestas, and a very square peninsula. Who is it?",
+  "options": [
+   "Portugal",
+   "Spain",
+   "France"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Spain has a town, Llívia, completely surrounded by France.",
+  "visual": {
+   "iso": "724",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-010",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 2,
+  "prompt": "Which country is this?",
+  "voice": "Two big islands, lots of sheep. Name it.",
+  "options": [
+   "New Zealand",
+   "Japan",
+   "Philippines"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "In 1893 New Zealand became the first self-governing country to give women the vote.",
+  "visual": {
+   "iso": "554",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-011",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 3,
+  "prompt": "Whose S-shaped outline is this?",
+  "voice": "A long letter S hugging the coast. Which country?",
+  "options": [
+   "Laos",
+   "Malaysia",
+   "Vietnam"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "At its narrowest point Vietnam is only about 50 km wide.",
+  "visual": {
+   "iso": "704",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-012",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 3,
+  "prompt": "Name this landlocked country",
+  "voice": "Big, landlocked, and wedged between two giants.",
+  "options": [
+   "Bolivia",
+   "Kazakhstan",
+   "Mongolia"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Mongolia is the most sparsely populated sovereign country in the world.",
+  "visual": {
+   "iso": "496",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-013",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 3,
+  "prompt": "Which country is this?",
+  "voice": "Llamas, ceviche and this outline. Who is it?",
+  "options": [
+   "Peru",
+   "Ecuador",
+   "Bolivia"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "About 60% of Peru is covered by Amazon rainforest.",
+  "visual": {
+   "iso": "604",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-014",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 3,
+  "prompt": "Name this northern outline",
+  "voice": "Saunas and a waving arm on top. Which country?",
+  "options": [
+   "Sweden",
+   "Finland",
+   "Norway"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Finland has around 188,000 lakes.",
+  "visual": {
+   "iso": "246",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-015",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 3,
+  "prompt": "Which country is this?",
+  "voice": "A skinny S joining two continents. Name it.",
+  "options": [
+   "Costa Rica",
+   "Panama",
+   "Cuba"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Thanks to its S-shape, in Panama you can watch the sun rise over the Pacific.",
+  "visual": {
+   "iso": "591",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-016",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 4,
+  "prompt": "Name this landlocked country",
+  "voice": "No coast at all. Which country is this?",
+  "options": [
+   "Bolivia",
+   "Paraguay",
+   "Zambia"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Landlocked Bolivia still has a navy, which patrols its rivers and Lake Titicaca.",
+  "visual": {
+   "iso": "068",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-017",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 4,
+  "prompt": "Which country is this?",
+  "voice": "A jagged, landlocked shape. Who could it be?",
+  "options": [
+   "Laos",
+   "Nepal",
+   "Cambodia"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Laos is the most heavily bombed country per person in history.",
+  "visual": {
+   "iso": "418",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-018",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 4,
+  "prompt": "Name this slim African country",
+  "voice": "Long, thin, and mostly lake on one side. Who?",
+  "options": [
+   "Uganda",
+   "Malawi",
+   "Togo"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Lake Malawi has more fish species than any other lake on Earth.",
+  "visual": {
+   "iso": "454",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-019",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 4,
+  "prompt": "Whose tiny sliver is this?",
+  "voice": "A sliver of a country. Which one?",
+  "options": [
+   "Belize",
+   "Lebanon",
+   "Gambia"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "The Gambia is surrounded by Senegal on every side except its short coast.",
+  "visual": {
+   "iso": "270",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-020",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 4,
+  "prompt": "Which country is this?",
+  "voice": "Small, South American and football mad. Name it.",
+  "options": [
+   "Uruguay",
+   "Suriname",
+   "Paraguay"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Uruguay hosted and won the first ever FIFA World Cup, in 1930.",
+  "visual": {
+   "iso": "858",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-021",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 5,
+  "prompt": "Which \"-stan\" is this?",
+  "voice": "One of the stans. But which one?",
+  "options": [
+   "Kyrgyzstan",
+   "Tajikistan",
+   "Turkmenistan"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Around 90% of Kyrgyzstan is covered by mountains.",
+  "visual": {
+   "iso": "417",
+   "rotate": 90
+  }
+ },
+ {
+  "id": "geo-silhouette-022",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 5,
+  "prompt": "Name this Red Sea country",
+  "voice": "A wedge on the Red Sea. Only experts know this.",
+  "options": [
+   "Djibouti",
+   "Oman",
+   "Eritrea"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Eritrea's capital, Asmara, is a UNESCO World Heritage Site for its modernist buildings.",
+  "visual": {
+   "iso": "232",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-023",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 5,
+  "prompt": "Which West African country is this?",
+  "voice": "A narrow West African strip. Which one?",
+  "options": [
+   "Ghana",
+   "Togo",
+   "Benin"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Benin has a national Vodun (Voodoo) public holiday every 10 January.",
+  "visual": {
+   "iso": "204",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "geo-silhouette-024",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 5,
+  "prompt": "Name this Himalayan kingdom",
+  "voice": "A kingdom in the clouds. Name the shape.",
+  "options": [
+   "Bhutan",
+   "Nepal",
+   "Bangladesh"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Bhutan is carbon negative, absorbing more CO2 than it emits.",
+  "visual": {
+   "iso": "064",
+   "rotate": 180
+  }
+ },
+ {
+  "id": "geo-silhouette-025",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 5,
+  "prompt": "Which country is this?",
+  "voice": "Tilted to make it nasty. Which country?",
+  "options": [
+   "Bolivia",
+   "Paraguay",
+   "Uruguay"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Paraguay's flag has different emblems on its front and back.",
+  "visual": {
+   "iso": "600",
+   "rotate": 90
+  }
+ },
+ {
+  "id": "geo-zoom-001",
+  "category": "geography",
+  "format": "zoom",
+  "difficulty": 1,
+  "prompt": "Which tiny nation is this?",
+  "voice": "Tiny island city-state. Watch it zoom out.",
+  "options": [
+   "Brunei",
+   "Bahrain",
+   "Singapore"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Land reclamation has grown Singapore by around 25% since 1965.",
+  "visual": {
+   "iso": "702",
+   "start_zoom": 20
+  }
+ },
+ {
+  "id": "geo-zoom-002",
+  "category": "geography",
+  "format": "zoom",
+  "difficulty": 1,
+  "prompt": "Which country is this?",
+  "voice": "Glitzy, tiny and on the Med. Which country?",
+  "options": [
+   "Monaco",
+   "Andorra",
+   "San Marino"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Monaco is smaller than New York's Central Park.",
+  "visual": {
+   "iso": "492",
+   "start_zoom": 30
+  }
+ },
+ {
+  "id": "geo-zoom-003",
+  "category": "geography",
+  "format": "zoom",
+  "difficulty": 2,
+  "prompt": "Which country is this?",
+  "voice": "Small, rich and very European. Name it.",
+  "options": [
+   "Luxembourg",
+   "Belgium",
+   "Liechtenstein"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "In 2020 Luxembourg made all public transport free nationwide.",
+  "visual": {
+   "iso": "442",
+   "start_zoom": 14
+  }
+ },
+ {
+  "id": "geo-zoom-004",
+  "category": "geography",
+  "format": "zoom",
+  "difficulty": 2,
+  "prompt": "Which island nation is this?",
+  "voice": "A little island nation. Which one?",
+  "options": [
+   "Bahrain",
+   "Malta",
+   "Cyprus"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Malta has around 360 churches for roughly half a million people.",
+  "visual": {
+   "iso": "470",
+   "start_zoom": 18
+  }
+ },
+ {
+  "id": "geo-zoom-005",
+  "category": "geography",
+  "format": "zoom",
+  "difficulty": 3,
+  "prompt": "Which mountain microstate is this?",
+  "voice": "Tiny and mountainous. Which country is it?",
+  "options": [
+   "Andorra",
+   "Liechtenstein",
+   "Monaco"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Andorra has two heads of state: France's president and a Spanish bishop.",
+  "visual": {
+   "iso": "020",
+   "start_zoom": 20
+  }
+ },
+ {
+  "id": "geo-zoom-006",
+  "category": "geography",
+  "format": "zoom",
+  "difficulty": 3,
+  "prompt": "Which country is this?",
+  "voice": "A peninsula poking into the Gulf. Who?",
+  "options": [
+   "Bahrain",
+   "Qatar",
+   "Kuwait"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Qatar's only land border is with Saudi Arabia.",
+  "visual": {
+   "iso": "634",
+   "start_zoom": 10
+  }
+ },
+ {
+  "id": "geo-zoom-007",
+  "category": "geography",
+  "format": "zoom",
+  "difficulty": 4,
+  "prompt": "Which microstate is this?",
+  "voice": "Blink and you miss it. Which microstate?",
+  "options": [
+   "San Marino",
+   "Andorra",
+   "Liechtenstein"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Liechtenstein is one of only two doubly landlocked countries.",
+  "visual": {
+   "iso": "438",
+   "start_zoom": 24
+  }
+ },
+ {
+  "id": "geo-zoom-008",
+  "category": "geography",
+  "format": "zoom",
+  "difficulty": 4,
+  "prompt": "Which country is this?",
+  "voice": "Small, oil rich, on a big island. Name it.",
+  "options": [
+   "Bahrain",
+   "Timor-Leste",
+   "Brunei"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Brunei is split into two parts, separated by Malaysian territory.",
+  "visual": {
+   "iso": "096",
+   "start_zoom": 12
+  }
+ },
+ {
+  "id": "geo-zoom-009",
+  "category": "geography",
+  "format": "zoom",
+  "difficulty": 5,
+  "prompt": "Which microstate is this?",
+  "voice": "Surrounded on all sides. Which microstate?",
+  "options": [
+   "Vatican City",
+   "San Marino",
+   "Monaco"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "San Marino claims to be the world's oldest republic, founded in 301 AD.",
+  "visual": {
+   "iso": "674",
+   "start_zoom": 28
+  }
+ },
+ {
+  "id": "geo-zoom-010",
+  "category": "geography",
+  "format": "zoom",
+  "difficulty": 5,
+  "prompt": "Which African country is this?",
+  "voice": "Small, landlocked, African. Which one?",
+  "options": [
+   "Eswatini",
+   "Rwanda",
+   "Lesotho"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Eswatini is one of the world's last absolute monarchies.",
+  "visual": {
+   "iso": "748",
+   "start_zoom": 8
+  }
+ },
+ {
+  "id": "geo-pins-001",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 1,
+  "prompt": "Which pin is Sydney?",
+  "voice": "Find Sydney. Three pins, one harbour.",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "The Sydney Opera House roof is covered in over one million tiles.",
+  "visual": {
+   "bbox": [
+    112,
+    -44,
+    154,
+    -10
+   ],
+   "target": "Sydney",
+   "pins": [
+    [
+     151.21,
+     -33.87
+    ],
+    [
+     130.84,
+     -12.46
+    ],
+    [
+     115.86,
+     -31.95
+    ]
+   ]
+  }
+ },
+ {
+  "id": "geo-pins-002",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 1,
+  "prompt": "Which pin is Rome?",
+  "voice": "All roads lead here. Which pin is Rome?",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Rome contains an entire country inside it: Vatican City.",
+  "visual": {
+   "bbox": [
+    6,
+    36,
+    19,
+    47.5
+   ],
+   "target": "Rome",
+   "pins": [
+    [
+     13.36,
+     38.12
+    ],
+    [
+     12.5,
+     41.9
+    ],
+    [
+     9.19,
+     45.46
+    ]
+   ]
+  }
+ },
+ {
+  "id": "geo-pins-003",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 1,
+  "prompt": "Which pin is Istanbul?",
+  "voice": "Spot Istanbul. Should be easy, right?",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Istanbul isn't Turkey's capital; Ankara has been since 1923.",
+  "visual": {
+   "bbox": [
+    25,
+    35.5,
+    45,
+    42.5
+   ],
+   "target": "Istanbul",
+   "pins": [
+    [
+     28.98,
+     41.01
+    ],
+    [
+     27.14,
+     38.42
+    ],
+    [
+     32.85,
+     39.93
+    ]
+   ]
+  }
+ },
+ {
+  "id": "geo-pins-004",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 2,
+  "prompt": "Which pin is Rio de Janeiro?",
+  "voice": "Two pins are close. Which one is Rio?",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Rio was Brazil's capital until 1960, when Brasília took over.",
+  "visual": {
+   "bbox": [
+    -74,
+    -34,
+    -34,
+    6
+   ],
+   "target": "Rio de Janeiro",
+   "pins": [
+    [
+     -38.5,
+     -12.97
+    ],
+    [
+     -46.63,
+     -23.55
+    ],
+    [
+     -43.17,
+     -22.91
+    ]
+   ]
+  }
+ },
+ {
+  "id": "geo-pins-005",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 2,
+  "prompt": "Which pin is Hamburg?",
+  "voice": "Germany's great port city. Which pin?",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Hamburg has more bridges than Venice and Amsterdam combined.",
+  "visual": {
+   "bbox": [
+    5.5,
+    47,
+    15.5,
+    55.2
+   ],
+   "target": "Hamburg",
+   "pins": [
+    [
+     8.68,
+     50.11
+    ],
+    [
+     11.58,
+     48.14
+    ],
+    [
+     9.99,
+     53.55
+    ]
+   ]
+  }
+ },
+ {
+  "id": "geo-pins-006",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 2,
+  "prompt": "Which pin is Wellington?",
+  "voice": "New Zealand's capital. Which pin is it?",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Wellington is the southernmost capital city of any sovereign state.",
+  "visual": {
+   "bbox": [
+    166,
+    -47.5,
+    179,
+    -34
+   ],
+   "target": "Wellington",
+   "pins": [
+    [
+     174.78,
+     -41.29
+    ],
+    [
+     172.64,
+     -43.53
+    ],
+    [
+     174.76,
+     -36.85
+    ]
+   ]
+  }
+ },
+ {
+  "id": "geo-pins-007",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 3,
+  "prompt": "Which pin is Edinburgh?",
+  "voice": "Scotland's capital. Careful, it's a close one.",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Edinburgh lies further west than Bristol.",
+  "visual": {
+   "bbox": [
+    -8.5,
+    49.8,
+    2,
+    59
+   ],
+   "target": "Edinburgh",
+   "pins": [
+    [
+     -4.25,
+     55.86
+    ],
+    [
+     -3.19,
+     55.95
+    ],
+    [
+     -2.1,
+     57.15
+    ]
+   ]
+  }
+ },
+ {
+  "id": "geo-pins-008",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 3,
+  "prompt": "Which pin is Lagos?",
+  "voice": "Africa's megacity. Which pin is Lagos?",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Lagos stopped being Nigeria's capital in 1991, when Abuja took over.",
+  "visual": {
+   "bbox": [
+    -18,
+    0,
+    16,
+    20
+   ],
+   "target": "Lagos",
+   "pins": [
+    [
+     -0.19,
+     5.6
+    ],
+    [
+     3.38,
+     6.52
+    ],
+    [
+     -17.45,
+     14.69
+    ]
+   ]
+  }
+ },
+ {
+  "id": "geo-pins-009",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 3,
+  "prompt": "Which pin is Hanoi?",
+  "voice": "Vietnam's capital. North, middle or south?",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Hanoi was founded as the royal capital Thăng Long in 1010.",
+  "visual": {
+   "bbox": [
+    102,
+    8,
+    110,
+    23.5
+   ],
+   "target": "Hanoi",
+   "pins": [
+    [
+     108.22,
+     16.05
+    ],
+    [
+     105.85,
+     21.03
+    ],
+    [
+     106.7,
+     10.78
+    ]
+   ]
+  }
+ },
+ {
+  "id": "geo-pins-010",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 4,
+  "prompt": "Which pin is Astana?",
+  "voice": "Kazakhstan's capital. Not the one you think?",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Astana was officially called Nur-Sultan from 2019 to 2022.",
+  "visual": {
+   "bbox": [
+    46,
+    40,
+    88,
+    56
+   ],
+   "target": "Astana",
+   "pins": [
+    [
+     76.89,
+     43.24
+    ],
+    [
+     71.43,
+     51.13
+    ],
+    [
+     69.6,
+     42.32
+    ]
+   ]
+  }
+ },
+ {
+  "id": "geo-pins-011",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 4,
+  "prompt": "Which pin is Bern?",
+  "voice": "Switzerland's seat of government. Which pin?",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Switzerland has no official capital; Bern is called the \"federal city\".",
+  "visual": {
+   "bbox": [
+    5.9,
+    45.8,
+    10.5,
+    47.9
+   ],
+   "target": "Bern",
+   "pins": [
+    [
+     8.54,
+     47.37
+    ],
+    [
+     6.14,
+     46.2
+    ],
+    [
+     7.45,
+     46.95
+    ]
+   ]
+  }
+ },
+ {
+  "id": "geo-pins-012",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 4,
+  "prompt": "Which pin is Canberra?",
+  "voice": "Australia's capital. Don't say Sydney.",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Canberra was purpose-built as a compromise between rivals Sydney and Melbourne.",
+  "visual": {
+   "bbox": [
+    138,
+    -40,
+    154,
+    -30
+   ],
+   "target": "Canberra",
+   "pins": [
+    [
+     144.96,
+     -37.81
+    ],
+    [
+     151.21,
+     -33.87
+    ],
+    [
+     149.13,
+     -35.28
+    ]
+   ]
+  }
+ },
+ {
+  "id": "geo-pins-013",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 5,
+  "prompt": "Which pin is Sucre?",
+  "voice": "Bolivia's constitutional capital. Which pin?",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Sucre is Bolivia's constitutional capital, but government sits in La Paz.",
+  "visual": {
+   "bbox": [
+    -70,
+    -23,
+    -57,
+    -9.5
+   ],
+   "target": "Sucre",
+   "pins": [
+    [
+     -68.15,
+     -16.5
+    ],
+    [
+     -63.18,
+     -17.78
+    ],
+    [
+     -65.26,
+     -19.04
+    ]
+   ]
+  }
+ },
+ {
+  "id": "geo-pins-014",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 5,
+  "prompt": "Which pin is Dodoma?",
+  "voice": "Tanzania's official capital. Which pin?",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Dodoma is Tanzania's official capital, but Dar es Salaam is far bigger.",
+  "visual": {
+   "bbox": [
+    29,
+    -12,
+    41,
+    -1
+   ],
+   "target": "Dodoma",
+   "pins": [
+    [
+     35.74,
+     -6.17
+    ],
+    [
+     36.68,
+     -3.39
+    ],
+    [
+     39.28,
+     -6.79
+    ]
+   ]
+  }
+ },
+ {
+  "id": "geo-pins-015",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 5,
+  "prompt": "Which pin is Yamoussoukro?",
+  "voice": "Ivory Coast's capital. Good luck with this one.",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Yamoussoukro's basilica is listed by Guinness as the world's largest church.",
+  "visual": {
+   "bbox": [
+    -8.6,
+    4.3,
+    -2.5,
+    10.8
+   ],
+   "target": "Yamoussoukro",
+   "pins": [
+    [
+     -5.28,
+     6.82
+    ],
+    [
+     -4.01,
+     5.36
+    ],
+    [
+     -5.03,
+     7.69
+    ]
+   ]
+  }
+ },
+ {
+  "id": "geo-borders-001",
+  "category": "geography",
+  "format": "borders",
+  "difficulty": 1,
+  "prompt": "Which country borders all three?",
+  "voice": "France, Austria and Italy. Who touches all three?",
+  "options": [
+   "Germany",
+   "Slovenia",
+   "Switzerland"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Switzerland has four official languages, including Romansh.",
+  "visual": {
+   "highlight": [
+    "250",
+    "040",
+    "380"
+   ]
+  }
+ },
+ {
+  "id": "geo-borders-002",
+  "category": "geography",
+  "format": "borders",
+  "difficulty": 1,
+  "prompt": "Which country borders all three?",
+  "voice": "Belgium, the Netherlands, France. Who borders all three?",
+  "options": [
+   "Switzerland",
+   "Luxembourg",
+   "Germany"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Germany shares land borders with nine different countries.",
+  "visual": {
+   "highlight": [
+    "056",
+    "528",
+    "250"
+   ]
+  }
+ },
+ {
+  "id": "geo-borders-003",
+  "category": "geography",
+  "format": "borders",
+  "difficulty": 2,
+  "prompt": "Which country borders all three?",
+  "voice": "Argentina, Bolivia and Brazil. Who's in the middle?",
+  "options": [
+   "Paraguay",
+   "Uruguay",
+   "Chile"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Paraguay and Bolivia are South America's only landlocked countries.",
+  "visual": {
+   "highlight": [
+    "032",
+    "068",
+    "076"
+   ]
+  }
+ },
+ {
+  "id": "geo-borders-004",
+  "category": "geography",
+  "format": "borders",
+  "difficulty": 2,
+  "prompt": "Which country borders all three?",
+  "voice": "Hungary, Ukraine, Bulgaria. Which country touches all three?",
+  "options": [
+   "Slovakia",
+   "Romania",
+   "Serbia"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Romania's Palace of the Parliament is the world's heaviest building.",
+  "visual": {
+   "highlight": [
+    "348",
+    "804",
+    "100"
+   ]
+  }
+ },
+ {
+  "id": "geo-borders-005",
+  "category": "geography",
+  "format": "borders",
+  "difficulty": 3,
+  "prompt": "Which country borders all three?",
+  "voice": "Thailand, Vietnam and China. Who borders the lot?",
+  "options": [
+   "Laos",
+   "Cambodia",
+   "Myanmar"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Laos is Southeast Asia's only landlocked country.",
+  "visual": {
+   "highlight": [
+    "764",
+    "704",
+    "156"
+   ]
+  }
+ },
+ {
+  "id": "geo-borders-006",
+  "category": "geography",
+  "format": "borders",
+  "difficulty": 3,
+  "prompt": "Which country borders all three?",
+  "voice": "Egypt, Libya and Chad. Who borders all three?",
+  "options": [
+   "Sudan",
+   "Niger",
+   "South Sudan"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Sudan has more pyramids than Egypt: over 200 of them.",
+  "visual": {
+   "highlight": [
+    "818",
+    "434",
+    "148"
+   ]
+  }
+ },
+ {
+  "id": "geo-borders-007",
+  "category": "geography",
+  "format": "borders",
+  "difficulty": 4,
+  "prompt": "Which country borders all three?",
+  "voice": "Slovenia, Ukraine and Serbia. One country touches all three.",
+  "options": [
+   "Croatia",
+   "Romania",
+   "Hungary"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Lake Hévíz in Hungary is the largest thermal lake you can swim in.",
+  "visual": {
+   "highlight": [
+    "705",
+    "804",
+    "688"
+   ]
+  }
+ },
+ {
+  "id": "geo-borders-008",
+  "category": "geography",
+  "format": "borders",
+  "difficulty": 4,
+  "prompt": "Which country borders all three?",
+  "voice": "Senegal, Algeria, Ivory Coast. Who links them all?",
+  "options": [
+   "Mauritania",
+   "Mali",
+   "Guinea"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Timbuktu in Mali holds hundreds of thousands of medieval manuscripts.",
+  "visual": {
+   "highlight": [
+    "686",
+    "012",
+    "384"
+   ]
+  }
+ },
+ {
+  "id": "geo-borders-009",
+  "category": "geography",
+  "format": "borders",
+  "difficulty": 5,
+  "prompt": "Which country borders all three?",
+  "voice": "Afghanistan, China, Uzbekistan. Which stan borders all three?",
+  "options": [
+   "Turkmenistan",
+   "Tajikistan",
+   "Kyrgyzstan"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Tajik is a form of Persian, unlike the Turkic languages next door.",
+  "visual": {
+   "highlight": [
+    "004",
+    "156",
+    "860"
+   ]
+  }
+ },
+ {
+  "id": "geo-borders-010",
+  "category": "geography",
+  "format": "borders",
+  "difficulty": 5,
+  "prompt": "Which country borders all three?",
+  "voice": "Zambia, Namibia, Zimbabwe. Who touches all three?",
+  "options": [
+   "Botswana",
+   "South Africa",
+   "Angola"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Botswana and Zambia share a border only about 150 metres long.",
+  "visual": {
+   "highlight": [
+    "894",
+    "516",
+    "716"
+   ]
+  }
+ },
+ {
+  "id": "geo-flag-001",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 1,
+  "prompt": "Whose flag is this?",
+  "voice": "A red sun on white. Whose flag?",
+  "options": [
+   "Bangladesh",
+   "Palau",
+   "Japan"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Japan's flag is officially called Nisshōki, the \"sun-mark flag\".",
+  "visual": {
+   "iso2": "jp"
+  }
+ },
+ {
+  "id": "geo-flag-002",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 1,
+  "prompt": "Whose flag is this?",
+  "voice": "Red, white and a leaf. Easy one.",
+  "options": [
+   "Canada",
+   "Peru",
+   "Lebanon"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Canada's maple leaf flag only became official in 1965.",
+  "visual": {
+   "iso2": "ca"
+  }
+ },
+ {
+  "id": "geo-flag-003",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 1,
+  "prompt": "Whose flag is this?",
+  "voice": "Green, gold and a starry globe. Whose?",
+  "options": [
+   "Portugal",
+   "Brazil",
+   "Guyana"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "The stars on Brazil's flag show the sky over Rio on 15 November 1889.",
+  "visual": {
+   "iso2": "br"
+  }
+ },
+ {
+  "id": "geo-flag-004",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 2,
+  "prompt": "Whose square flag is this?",
+  "voice": "A white cross on red. Careful now.",
+  "options": [
+   "Switzerland",
+   "Tonga",
+   "Denmark"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Switzerland and Vatican City have the only square national flags.",
+  "visual": {
+   "iso2": "ch"
+  }
+ },
+ {
+  "id": "geo-flag-005",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 2,
+  "prompt": "Whose flag is this?",
+  "voice": "Not even a rectangle. Whose flag?",
+  "options": [
+   "Bhutan",
+   "Sri Lanka",
+   "Nepal"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Nepal's is the only national flag that isn't a rectangle.",
+  "visual": {
+   "iso2": "np"
+  }
+ },
+ {
+  "id": "geo-flag-006",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 2,
+  "prompt": "Whose flag is this?",
+  "voice": "Red over white. Three suspects.",
+  "options": [
+   "Monaco",
+   "Indonesia",
+   "Poland"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Indonesia and Monaco have the same flag; only the proportions differ.",
+  "visual": {
+   "iso2": "id"
+  }
+ },
+ {
+  "id": "geo-flag-007",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 3,
+  "prompt": "Whose flag is this?",
+  "voice": "Orange, white, green. Not who you think.",
+  "options": [
+   "Ivory Coast",
+   "Ireland",
+   "Italy"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Ireland's flag is green-white-orange; Ivory Coast's is its mirror image.",
+  "visual": {
+   "iso2": "ci"
+  }
+ },
+ {
+  "id": "geo-flag-008",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 3,
+  "prompt": "Whose flag is this?",
+  "voice": "A map on a flag. Whose?",
+  "options": [
+   "Greece",
+   "Cyprus",
+   "Malta"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "The copper-coloured island nods to Cyprus, which gave copper its name.",
+  "visual": {
+   "iso2": "cy"
+  }
+ },
+ {
+  "id": "geo-flag-009",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 3,
+  "prompt": "Whose flag is this?",
+  "voice": "A book, a hoe and a rifle. Whose?",
+  "options": [
+   "Mozambique",
+   "Zimbabwe",
+   "Angola"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Mozambique's is the only national flag featuring a modern rifle, an AK-47.",
+  "visual": {
+   "iso2": "mz"
+  }
+ },
+ {
+  "id": "geo-flag-010",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 4,
+  "prompt": "Whose flag is this?",
+  "voice": "Blue, yellow, red. Look very closely.",
+  "options": [
+   "Romania",
+   "Andorra",
+   "Chad"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Chad's and Romania's flags differ only by a slightly darker shade of blue.",
+  "visual": {
+   "iso2": "td"
+  }
+ },
+ {
+  "id": "geo-flag-011",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 4,
+  "prompt": "Whose flag is this?",
+  "voice": "Stripes and a lone star. Whose flag?",
+  "options": [
+   "Togo",
+   "Liberia",
+   "Malaysia"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Liberia's 11 stripes honour the signatories of its 1847 declaration of independence.",
+  "visual": {
+   "iso2": "lr"
+  }
+ },
+ {
+  "id": "geo-flag-012",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 4,
+  "prompt": "Whose flag is this?",
+  "voice": "Four bright stripes. Which island nation?",
+  "options": [
+   "Seychelles",
+   "Gabon",
+   "Mauritius"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Mauritius was the only home of the dodo, extinct by the late 1600s.",
+  "visual": {
+   "iso2": "mu"
+  }
+ },
+ {
+  "id": "geo-flag-013",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 5,
+  "prompt": "Whose flag is this?",
+  "voice": "Green with carpet patterns. Whose flag?",
+  "options": [
+   "Uzbekistan",
+   "Azerbaijan",
+   "Turkmenistan"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Turkmenistan's flag features five intricate traditional carpet patterns.",
+  "visual": {
+   "iso2": "tm"
+  }
+ },
+ {
+  "id": "geo-flag-014",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 5,
+  "prompt": "Whose flag is this?",
+  "voice": "A parrot in the middle. Whose flag?",
+  "options": [
+   "Grenada",
+   "Dominica",
+   "Saint Lucia"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Dominica's sisserou parrot makes it one of the very few flags using purple.",
+  "visual": {
+   "iso2": "dm"
+  }
+ },
+ {
+  "id": "geo-flag-015",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 5,
+  "prompt": "Whose flag is this?",
+  "voice": "A hat on a flag. Whose?",
+  "options": [
+   "Lesotho",
+   "Eswatini",
+   "Botswana"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "The emblem on Lesotho's flag is a mokorotlo, a traditional Basotho hat.",
+  "visual": {
+   "iso2": "ls"
+  }
+ },
+ {
+  "id": "geo-river-001",
+  "category": "geography",
+  "format": "river",
+  "difficulty": 1,
+  "prompt": "Name this river",
+  "voice": "Follow the blue line. Which river is it?",
+  "options": [
+   "Niger",
+   "Congo",
+   "Nile"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Ancient Egyptians built their calendar around the Nile's yearly flood.",
+  "visual": {
+   "name": "Nile"
+  }
+ },
+ {
+  "id": "geo-river-002",
+  "category": "geography",
+  "format": "river",
+  "difficulty": 1,
+  "prompt": "Name this river",
+  "voice": "Old Man River. Or is it?",
+  "options": [
+   "Colorado",
+   "Mississippi",
+   "Missouri"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "The Missouri is actually slightly longer than the Mississippi.",
+  "visual": {
+   "name": "Mississippi"
+  }
+ },
+ {
+  "id": "geo-river-003",
+  "category": "geography",
+  "format": "river",
+  "difficulty": 2,
+  "prompt": "Name this river",
+  "voice": "A river that loves a waltz. Which one?",
+  "options": [
+   "Danube",
+   "Rhine",
+   "Elbe"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "The Danube flows through ten countries, more than any other river.",
+  "visual": {
+   "name": "Danube"
+  }
+ },
+ {
+  "id": "geo-river-004",
+  "category": "geography",
+  "format": "river",
+  "difficulty": 2,
+  "prompt": "Name this river",
+  "voice": "Europe's biggest. Name this river.",
+  "options": [
+   "Don",
+   "Volga",
+   "Dnieper"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "The Volga is Europe's longest river and ends in the landlocked Caspian Sea.",
+  "visual": {
+   "name": "Volga"
+  }
+ },
+ {
+  "id": "geo-river-005",
+  "category": "geography",
+  "format": "river",
+  "difficulty": 3,
+  "prompt": "Name this river",
+  "voice": "Southeast Asia's great river. Which?",
+  "options": [
+   "Mekong",
+   "Irrawaddy",
+   "Yangtze"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "The Mekong's Tonlé Sap tributary reverses its flow every rainy season.",
+  "visual": {
+   "name": "Mekong"
+  }
+ },
+ {
+  "id": "geo-river-006",
+  "category": "geography",
+  "format": "river",
+  "difficulty": 3,
+  "prompt": "Name this river",
+  "voice": "Thundering waterfalls ahead. Which river?",
+  "options": [
+   "Limpopo",
+   "Orange",
+   "Zambezi"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "The Zambezi plunges over Victoria Falls, the largest sheet of falling water.",
+  "visual": {
+   "name": "Zambezi"
+  }
+ },
+ {
+  "id": "geo-river-007",
+  "category": "geography",
+  "format": "river",
+  "difficulty": 4,
+  "prompt": "Name this river",
+  "voice": "South America, but not the obvious one.",
+  "options": [
+   "Orinoco",
+   "Amazon",
+   "Magdalena"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "The Orinoco is linked to the Amazon basin by a natural canal, the Casiquiare.",
+  "visual": {
+   "name": "Orinoco"
+  }
+ },
+ {
+  "id": "geo-river-008",
+  "category": "geography",
+  "format": "river",
+  "difficulty": 5,
+  "prompt": "Name this river",
+  "voice": "Down Under's big river. Which one?",
+  "options": [
+   "Fitzroy",
+   "Murray",
+   "Darling"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "The Murray is Australia's longest river, at about 2,500 km.",
+  "visual": {
+   "name": "Murray"
+  }
+ },
+ {
+  "id": "geo-classic-001",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 1,
+  "prompt": "What is the capital of Australia?",
+  "voice": "Australia's capital. Don't overthink it.",
+  "options": [
+   "Canberra",
+   "Sydney",
+   "Melbourne"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Canberra was designed by American architects Walter Burley Griffin and Marion Mahony.",
+  "visual": {
+   "icon": "🦘"
+  }
+ },
+ {
+  "id": "geo-classic-002",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 1,
+  "prompt": "Which is the largest ocean?",
+  "voice": "Biggest ocean on the planet. Go.",
+  "options": [
+   "Pacific",
+   "Atlantic",
+   "Indian"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "The Pacific is larger than all of Earth's land area combined.",
+  "visual": {
+   "icon": "🌊"
+  }
+ },
+ {
+  "id": "geo-classic-003",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 1,
+  "prompt": "Machu Picchu is in which country?",
+  "voice": "The famous Inca citadel. Where is it?",
+  "options": [
+   "Bolivia",
+   "Mexico",
+   "Peru"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Machu Picchu sits at about 2,430 m and its walls were built without mortar.",
+  "visual": {
+   "icon": "🦙"
+  }
+ },
+ {
+  "id": "geo-classic-004",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 2,
+  "prompt": "What is the largest desert on Earth?",
+  "voice": "The biggest desert of all. Think carefully.",
+  "options": [
+   "Sahara",
+   "Antarctica",
+   "Gobi"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Antarctica is the largest desert; the Sahara is only the largest hot one.",
+  "visual": {
+   "icon": "🏜️"
+  }
+ },
+ {
+  "id": "geo-classic-005",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 2,
+  "prompt": "Which country has the most lakes?",
+  "voice": "Most lakes in the world. Which country?",
+  "options": [
+   "Russia",
+   "Finland",
+   "Canada"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Canada holds more lakes than the rest of the world combined.",
+  "visual": {
+   "icon": "🛶"
+  }
+ },
+ {
+  "id": "geo-classic-006",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 2,
+  "prompt": "Lake Baikal is in which country?",
+  "voice": "The world's deepest lake. Where is it?",
+  "options": [
+   "Mongolia",
+   "Russia",
+   "Kazakhstan"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Lake Baikal holds about a fifth of the world's unfrozen surface fresh water.",
+  "visual": {
+   "icon": "❄️"
+  }
+ },
+ {
+  "id": "geo-classic-007",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 3,
+  "prompt": "Which country has the most time zones?",
+  "voice": "Most time zones of any country. Think big.",
+  "options": [
+   "Russia",
+   "France",
+   "USA"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Thanks to its overseas territories, France spans 12 time zones.",
+  "visual": {
+   "icon": "🕐"
+  }
+ },
+ {
+  "id": "geo-classic-008",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 3,
+  "prompt": "Which city is furthest south?",
+  "voice": "Three cities. Which one sits furthest south?",
+  "options": [
+   "New York",
+   "Barcelona",
+   "Rome"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Rome is further north than New York; ocean currents keep Europe mild.",
+  "visual": {
+   "icon": "🗽"
+  }
+ },
+ {
+  "id": "geo-classic-009",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 3,
+  "prompt": "Which is Africa's largest country?",
+  "voice": "Africa's biggest country by area. Who?",
+  "options": [
+   "Sudan",
+   "DR Congo",
+   "Algeria"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Algeria became Africa's largest country when South Sudan split off in 2011.",
+  "visual": {
+   "icon": "🐪"
+  }
+ },
+ {
+  "id": "geo-classic-010",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 4,
+  "prompt": "Which US state is closest to Africa?",
+  "voice": "Closest US state to Africa. It's not the obvious one.",
+  "options": [
+   "Massachusetts",
+   "Maine",
+   "Florida"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Quoddy Head in Maine is the easternmost point of the contiguous US.",
+  "visual": {
+   "icon": "🦞"
+  }
+ },
+ {
+  "id": "geo-classic-011",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 4,
+  "prompt": "Ouagadougou is the capital of…?",
+  "voice": "Say it with me: Wah-gah-doo-goo. Whose capital?",
+  "options": [
+   "Burkina Faso",
+   "Mali",
+   "Niger"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Burkina Faso means \"land of upright people\".",
+  "visual": {
+   "icon": "🏛️"
+  }
+ },
+ {
+  "id": "geo-classic-012",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 4,
+  "prompt": "The Darién Gap links Panama and…?",
+  "voice": "A roadless jungle. Panama and which country?",
+  "options": [
+   "Venezuela",
+   "Colombia",
+   "Costa Rica"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "The Darién Gap is the only break in the Pan-American Highway.",
+  "visual": {
+   "icon": "🌴"
+  }
+ },
+ {
+  "id": "geo-classic-013",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 5,
+  "prompt": "Which sea has no coastline?",
+  "voice": "A sea with no shore at all. Which one?",
+  "options": [
+   "Sargasso Sea",
+   "Caspian Sea",
+   "Coral Sea"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "The Sargasso Sea is bounded only by ocean currents, not land.",
+  "visual": {
+   "icon": "🐢"
+  }
+ },
+ {
+  "id": "geo-classic-014",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 5,
+  "prompt": "Which country has the most islands?",
+  "voice": "Most islands in the world. Brace yourself.",
+  "options": [
+   "Philippines",
+   "Indonesia",
+   "Sweden"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Sweden has about 267,000 islands; fewer than 1,000 are inhabited.",
+  "visual": {
+   "icon": "🏝️"
+  }
+ },
+ {
+  "id": "geo-classic-015",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 5,
+  "prompt": "Point Nemo, Earth's remotest spot, is in…?",
+  "voice": "The most remote point at sea. Which ocean?",
+  "options": [
+   "Southern Ocean",
+   "Indian Ocean",
+   "Pacific Ocean"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "At Point Nemo the nearest humans are often astronauts on the ISS.",
+  "visual": {
+   "icon": "🛰️"
+  }
+ },
+ {
+  "id": "geo-higher-001",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 1,
+  "prompt": "Which mountain is tallest?",
+  "voice": "Three giants. Which one is tallest?",
+  "options": [
+   "K2",
+   "Everest",
+   "Kilimanjaro"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Everest grows a few millimetres a year as India pushes into Asia.",
+  "visual": {
+   "values": [
+    8611,
+    8849,
+    5895
+   ],
+   "unit": "m"
+  }
+ },
+ {
+  "id": "geo-higher-002",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 1,
+  "prompt": "Which country is biggest?",
+  "voice": "Biggest country by area. Easy money.",
+  "options": [
+   "Canada",
+   "China",
+   "Russia"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Russia's area is larger than the entire surface of Pluto.",
+  "visual": {
+   "values": [
+    9984670,
+    9596961,
+    17098246
+   ],
+   "unit": "km²"
+  }
+ },
+ {
+  "id": "geo-higher-003",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 2,
+  "prompt": "Which has the most people?",
+  "voice": "Most populous country on Earth. Has it changed?",
+  "options": [
+   "China",
+   "India",
+   "USA"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "India overtook China as the world's most populous country in 2023.",
+  "visual": {
+   "values": [
+    1419,
+    1451,
+    345
+   ],
+   "unit": "million"
+  }
+ },
+ {
+  "id": "geo-higher-004",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 2,
+  "prompt": "Which river is longest?",
+  "voice": "Longest river of these three. Go.",
+  "options": [
+   "Mekong",
+   "Yangtze",
+   "Volga"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "The Yangtze is the longest river flowing entirely within one country.",
+  "visual": {
+   "values": [
+    4350,
+    6300,
+    3530
+   ],
+   "unit": "km"
+  }
+ },
+ {
+  "id": "geo-higher-005",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 3,
+  "prompt": "Which has the most people?",
+  "voice": "Africa's most populous country. Which one?",
+  "options": [
+   "Nigeria",
+   "Egypt",
+   "Ethiopia"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Nigeria has more people than Russia.",
+  "visual": {
+   "values": [
+    228,
+    116,
+    132
+   ],
+   "unit": "million"
+  }
+ },
+ {
+  "id": "geo-higher-006",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 3,
+  "prompt": "Which country is biggest?",
+  "voice": "Biggest by area. Closer than you think.",
+  "options": [
+   "Brazil",
+   "Argentina",
+   "Australia"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Brazil is larger than the contiguous United States.",
+  "visual": {
+   "values": [
+    8515767,
+    2780400,
+    7692024
+   ],
+   "unit": "km²"
+  }
+ },
+ {
+  "id": "geo-higher-007",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 4,
+  "prompt": "Which island is biggest?",
+  "voice": "Biggest island here. No Greenland allowed.",
+  "options": [
+   "Borneo",
+   "New Guinea",
+   "Madagascar"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "New Guinea is the world's second-largest island, after Greenland.",
+  "visual": {
+   "values": [
+    743330,
+    785753,
+    587041
+   ],
+   "unit": "km²"
+  }
+ },
+ {
+  "id": "geo-higher-008",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 4,
+  "prompt": "Which lake is deepest?",
+  "voice": "Deepest lake of the three. Dive in.",
+  "options": [
+   "Tanganyika",
+   "Caspian Sea",
+   "Baikal"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Lake Baikal is over 1.6 km deep and around 25 million years old.",
+  "visual": {
+   "values": [
+    1470,
+    1025,
+    1642
+   ],
+   "unit": "m"
+  }
+ },
+ {
+  "id": "geo-higher-009",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 4,
+  "prompt": "Which mountain is tallest?",
+  "voice": "Continental high points. Which is tallest?",
+  "options": [
+   "Elbrus",
+   "Denali",
+   "Aconcagua"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Aconcagua is the highest mountain outside Asia.",
+  "visual": {
+   "values": [
+    5642,
+    6190,
+    6961
+   ],
+   "unit": "m"
+  }
+ },
+ {
+  "id": "geo-higher-010",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 5,
+  "prompt": "Which has the most people?",
+  "voice": "Most people of these three. Prepare to be surprised.",
+  "options": [
+   "Bangladesh",
+   "Japan",
+   "Russia"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Bangladesh fits more people than Russia into under 1% of Russia's area.",
+  "visual": {
+   "values": [
+    174,
+    124,
+    145
+   ],
+   "unit": "million"
+  }
+ },
+ {
+  "id": "geo-higher-011",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 5,
+  "prompt": "Which country is biggest?",
+  "voice": "Three huge countries. Which is the biggest?",
+  "options": [
+   "Saudi Arabia",
+   "DR Congo",
+   "Algeria"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Algeria is more than four times the size of mainland France.",
+  "visual": {
+   "values": [
+    2149690,
+    2344858,
+    2381741
+   ],
+   "unit": "km²"
+  }
+ },
+ {
+  "id": "geo-higher-012",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 5,
+  "prompt": "Which country is biggest?",
+  "voice": "Biggest by area. A real photo finish.",
+  "options": [
+   "Argentina",
+   "Kazakhstan",
+   "Mongolia"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Kazakhstan is the world's largest landlocked country.",
+  "visual": {
+   "values": [
+    2780400,
+    2724900,
+    1564116
+   ],
+   "unit": "km²"
+  }
+ }
+]
