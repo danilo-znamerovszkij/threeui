@@ -1,0 +1,299 @@
+<title>What Time Is It?</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Field notes on a planet that counts: how humans have measured and imagined time, from Babylon to the caesium atom.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column of hand-set type, engraved plates breaking out to the full measure,
+   a live instrument panel up top, and a thin rail of canonical hours tracking the reader down the page. */
+:root {
+  --paper: #e9e7e0;        /* limestone, slightly green */
+  --paper-2: #dfddd4;
+  --ink: #1c1b18;          /* iron-gall */
+  --ink-2: #55524a;
+  --rule: #b9b5a9;
+  --verdigris: #2c6658;    /* copper gone green: the alchemist's accent */
+  --gilt: #94702a;
+  --plate-blend: multiply;
+  --plate-filter: grayscale(1) contrast(1.06) brightness(1.02);
+
+  --f-display: "IM Fell English", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --f-sc: "IM Fell English SC", "IM Fell English", Georgia, serif;
+  --f-body: "Newsreader", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --measure: 36rem;
+  --wide: 62rem;
+  --step--1: clamp(0.82rem, 0.79rem + 0.15vw, 0.9rem);
+  --step-0: clamp(1.06rem, 1rem + 0.3vw, 1.24rem);
+  --step-1: clamp(1.3rem, 1.18rem + 0.6vw, 1.65rem);
+  --step-2: clamp(1.7rem, 1.4rem + 1.4vw, 2.6rem);
+  --step-3: clamp(2.4rem, 1.7rem + 3.4vw, 4.6rem);
+  --step-4: clamp(3rem, 1.8rem + 6vw, 7.4rem);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0e1219; --paper-2: #151b26; --ink: #e2dccd; --ink-2: #a39d90; --rule: #2c3443;
+    --verdigris: #7fc0ae; --gilt: #d1ad5d;
+    --plate-blend: screen; --plate-filter: grayscale(1) invert(1) contrast(1.1) brightness(0.92);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0e1219; --paper-2: #151b26; --ink: #e2dccd; --ink-2: #a39d90; --rule: #2c3443;
+  --verdigris: #7fc0ae; --gilt: #d1ad5d;
+  --plate-blend: screen; --plate-filter: grayscale(1) invert(1) contrast(1.1) brightness(0.92);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  background: var(--paper); color: var(--ink);
+  font-family: var(--f-body); font-size: var(--step-0); line-height: 1.62;
+  font-optical-sizing: auto; font-weight: 380;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  font-feature-settings: "kern", "liga", "onum";
+}
+::selection { background: var(--verdigris); color: var(--paper); }
+a { color: inherit; text-decoration-color: var(--verdigris); text-underline-offset: 0.18em; }
+a:focus-visible, input:focus-visible, select:focus-visible, button:focus-visible { outline: 2px solid var(--verdigris); outline-offset: 3px; }
+i, em, cite { font-style: italic; }
+
+/* ---------- Hero ---------- */
+.hero { max-width: var(--wide); margin: 0 auto; padding-block: clamp(2.5rem, 6vw, 5rem) 1rem; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: center; }
+.hero-kicker { font-family: var(--f-sc); letter-spacing: 0.14em; font-size: var(--step--1); color: var(--ink-2); margin: 0 0 1.2rem; }
+.hero h1 { font-family: var(--f-display); font-weight: 400; font-size: var(--step-4); line-height: 0.92; letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.hero h1 .q { color: var(--verdigris); }
+.hero-pair { margin: 1.6rem 0 0; display: grid; gap: 0.3rem; font-family: var(--f-display); font-size: var(--step-1); line-height: 1.25; }
+.hero-pair span { display: block; }
+.hero-pair .muted { color: var(--ink-2); font-style: italic; }
+.hero-lede { margin-top: 1.6rem; max-width: 30rem; color: var(--ink-2); font-size: var(--step-0); }
+.hero-lede b { color: var(--ink); font-weight: 500; }
+
+.orrery { position: relative; width: 100%; max-width: 30rem; aspect-ratio: 1; margin-inline: auto; }
+.orrery svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.orrery .ring-text { font-family: var(--f-sc); font-size: 15.5px; letter-spacing: 0.32em; fill: var(--ink); }
+.orrery .ring-text-2 { font-family: var(--f-mono); font-size: 8.5px; letter-spacing: 0.18em; fill: var(--ink-2); }
+.orrery .tick { stroke: var(--ink); }
+.orrery .tick.major { stroke-width: 1.2; }
+.orrery .tick.minor { stroke-width: 0.5; opacity: 0.6; }
+.orrery .hand { stroke: var(--verdigris); stroke-width: 1.4; stroke-linecap: round; }
+.orrery .hand-dot { fill: var(--verdigris); }
+.orrery .plate-disc { position: absolute; inset: 17%; border-radius: 50%; overflow: hidden; }
+.orrery .plate-disc img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 47%; mix-blend-mode: var(--plate-blend); filter: var(--plate-filter); transform: scale(1.42); }
+.spin-slow { transform-origin: 0 0; animation: spin 240s linear infinite; }
+.spin-rev { transform-origin: 0 0; animation: spin 360s linear infinite reverse; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spin-slow, .spin-rev { animation: none; } }
+
+/* ---------- Live answers ---------- */
+.answers { max-width: var(--wide); margin: clamp(1.5rem, 4vw, 3rem) auto 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule); padding-block: 1.2rem 1.6rem; }
+.answers-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; align-items: baseline; margin-bottom: 1.1rem; }
+.answers-head h2 { font-family: var(--f-display); font-weight: 400; font-size: var(--step-1); margin: 0; }
+.answers-head p { margin: 0; font-size: var(--step--1); color: var(--ink-2); max-width: 34rem; }
+.answer-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14.5rem), 1fr)); gap: 0; margin: 0; }
+.answer { padding: 0.85rem 1rem 0.9rem 0; border-top: 1px solid var(--rule); min-width: 0; }
+.answer dt { font-family: var(--f-sc); letter-spacing: 0.08em; font-size: var(--step--1); color: var(--ink-2); display: flex; justify-content: space-between; gap: 0.5rem; }
+.answer dd { margin: 0.15rem 0 0; }
+.answer .v { font-family: var(--f-mono); font-size: 1.02rem; font-weight: 500; font-variant-numeric: tabular-nums; display: block; overflow-wrap: anywhere; line-height: 1.35; }
+.answer .n { display: block; font-size: 0.83rem; line-height: 1.35; color: var(--ink-2); margin-top: 0.2rem; }
+.answer .o { display: block; font-size: 0.78rem; line-height: 1.35; color: var(--ink-2); font-style: italic; margin-top: 0.15rem; opacity: 0.85; }
+.answer.civil .v { color: var(--verdigris); }
+
+/* ---------- Contents ---------- */
+.contents { max-width: var(--wide); margin: 2.4rem auto 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: 0.15rem 2rem; font-size: var(--step--1); }
+.contents a { display: flex; gap: 0.7rem; text-decoration: none; padding: 0.3rem 0; border-bottom: 1px dotted var(--rule); }
+.contents a span:first-child { font-family: var(--f-display); color: var(--verdigris); min-width: 2.2rem; }
+.contents a:hover span:last-child { text-decoration: underline; text-decoration-color: var(--verdigris); }
+
+/* ---------- Chapters ---------- */
+main { padding-bottom: 6rem; }
+.chapter { max-width: var(--wide); margin: 0 auto; padding-top: clamp(4rem, 9vw, 8rem); }
+.ch-head { text-align: center; margin-bottom: clamp(1.8rem, 4vw, 3rem); }
+.ch-num { font-family: var(--f-display); font-size: var(--step-2); color: var(--verdigris); margin: 0; line-height: 1; }
+.ch-head h2 { font-family: var(--f-display); font-weight: 400; font-size: var(--step-3); line-height: 1; margin: 0.4rem 0 0; text-wrap: balance; letter-spacing: -0.005em; }
+.ch-sub { font-family: var(--f-display); font-style: italic; color: var(--ink-2); font-size: var(--step-1); margin: 0.6rem 0 0; }
+.ch-head::after { content: ""; display: block; width: 3.2rem; height: 9px; margin: 1.4rem auto 0;
+  background: radial-gradient(circle, var(--ink) 1.6px, transparent 2px) center / 9px 9px no-repeat,
+              linear-gradient(var(--rule), var(--rule)) center / 100% 1px no-repeat; }
+
+.prose { max-width: var(--measure); margin: 0 auto; position: relative; }
+.prose p { margin: 0 0 1.05em; hyphens: auto; -webkit-hyphens: auto; }
+.prose p + p { text-indent: 1.4em; }
+.prose p.drop + p { text-indent: 1.4em; }
+.drop::first-letter { font-family: var(--f-display); float: left; font-size: 3.55em; line-height: 0.84; padding: 0.06em 0.09em 0 0; color: var(--verdigris); }
+.loop-line { font-style: italic; }
+
+.pull { margin: 2.2rem 0; padding: 0; text-indent: 0; }
+.pull p { font-family: var(--f-display); font-size: var(--step-1); line-height: 1.32; margin: 0 0 0.7rem !important; text-indent: 0 !important; text-wrap: pretty; }
+.pull cite { display: block; font-style: normal; font-family: var(--f-sc); letter-spacing: 0.06em; font-size: var(--step--1); color: var(--ink-2); }
+.pull cite i { font-family: var(--f-display); letter-spacing: 0; }
+.pull::before { content: "❧"; display: block; color: var(--gilt); font-size: 1.3rem; line-height: 1; margin-bottom: 0.6rem; }
+
+.margin { font-size: 0.86rem; line-height: 1.5; color: var(--ink-2); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 0.8rem 0; margin: 1.6rem 0; }
+.margin p { margin: 0 !important; text-indent: 0 !important; }
+.m-label { font-family: var(--f-sc); letter-spacing: 0.1em; color: var(--verdigris); margin-bottom: 0.3rem !important; }
+@media (min-width: 72rem) {
+  .margin { position: absolute; right: calc(100% + 3rem); width: 12.5rem; margin: 0.3rem 0 0; border-bottom: 0; }
+}
+
+.lexicon { margin: 1.6rem 0 1.8rem; display: grid; gap: 0; border-top: 1px solid var(--ink); }
+.lexicon > div { display: grid; grid-template-columns: minmax(0, 9rem) minmax(0, 1fr); gap: 1rem; padding: 0.8rem 0; border-bottom: 1px solid var(--rule); }
+.lexicon dt { font-family: var(--f-display); font-size: var(--step-1); line-height: 1.1; }
+.lexicon dt span { display: block; font-family: var(--f-sc); font-size: var(--step--1); letter-spacing: 0.1em; color: var(--verdigris); margin-top: 0.2rem; }
+.lexicon dd { margin: 0; font-size: 0.98rem; }
+
+/* ---------- Plates ---------- */
+.plates { max-width: var(--wide); margin: clamp(2.2rem, 5vw, 3.6rem) auto; display: grid; gap: clamp(1.2rem, 3vw, 2.4rem); align-items: end; }
+.plates.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.plates.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.plates.one { max-width: 44rem; }
+.plates.one.tall { max-width: 34rem; }
+.plates.one.wide { max-width: var(--wide); }
+.plate { margin: 0; min-width: 0; }
+.plate .frame { position: relative; }
+.plate img { display: block; width: 100%; height: auto; max-width: 100%; mix-blend-mode: var(--plate-blend); filter: var(--plate-filter); }
+.plate figcaption { margin-top: 0.7rem; font-size: 0.8rem; line-height: 1.45; color: var(--ink-2); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.6rem; }
+.plate figcaption .pl { font-family: var(--f-sc); letter-spacing: 0.08em; color: var(--verdigris); white-space: nowrap; }
+.plate figcaption i { color: var(--ink); }
+.plate figcaption .src { display: block; font-size: 0.72rem; opacity: 0.85; margin-top: 0.15rem; }
+.plate figcaption a { text-decoration-thickness: 1px; }
+@media (max-width: 40rem) {
+  .plates.two, .plates.three { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ---------- Instruments ---------- */
+.instrument { max-width: 44rem; margin: clamp(2.4rem, 5vw, 3.6rem) auto; border: 1px solid var(--ink); background: var(--paper-2); padding: clamp(1rem, 3vw, 1.6rem); }
+.inst-head { display: grid; gap: 0.25rem; margin-bottom: 1.2rem; }
+.inst-label { font-family: var(--f-sc); letter-spacing: 0.14em; font-size: var(--step--1); color: var(--verdigris); }
+.inst-title { font-family: var(--f-display); font-size: var(--step-1); line-height: 1.15; }
+.inst-note { font-size: 0.88rem; color: var(--ink-2); line-height: 1.5; }
+.inst-note.center { text-align: center; display: block; margin-top: 0.6rem; }
+.inst-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 1.6rem; align-items: start; }
+@media (max-width: 40rem) { .inst-body { grid-template-columns: minmax(0, 1fr); } }
+.inst-controls { display: grid; gap: 0.5rem; font-size: 0.9rem; }
+.inst-controls label { display: flex; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; font-family: var(--f-sc); letter-spacing: 0.05em; color: var(--ink-2); }
+.inst-controls output { font-family: var(--f-mono); font-size: 0.82rem; color: var(--ink); letter-spacing: 0; }
+.inst-controls input[type=range] { width: 100%; accent-color: var(--verdigris); margin-bottom: 0.8rem; }
+.inst-controls select { font: inherit; font-family: var(--f-body); background: var(--paper); color: var(--ink); border: 1px solid var(--rule); padding: 0.4rem 0.5rem; border-radius: 0; width: 100%; }
+.hour-bar { display: flex; height: 2.2rem; border: 1px solid var(--ink); }
+.hour-bar span { display: block; height: 100%; transition: flex-basis 0.25s ease; }
+.hb-day { background: repeating-linear-gradient(90deg, var(--paper) 0 calc(100% / 12 - 1px), var(--ink) calc(100% / 12 - 1px) calc(100% / 12)); }
+.hb-night { background: repeating-linear-gradient(90deg, var(--ink) 0 calc(100% / 12 - 1px), var(--paper-2) calc(100% / 12 - 1px) calc(100% / 12)); }
+.readings { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.8rem; margin: 1rem 0 0; }
+.readings dt { font-size: 0.75rem; color: var(--ink-2); line-height: 1.3; }
+.readings dd { margin: 0.25rem 0 0; font-family: var(--f-mono); font-size: 1.05rem; font-variant-numeric: tabular-nums; }
+.heptagram-wrap { background: transparent; border: 0; padding: 0; max-width: 26rem; }
+#heptagram { width: 100%; height: auto; display: block; overflow: visible; }
+#heptagram .circ { fill: none; stroke: var(--rule); }
+#heptagram .star { fill: none; stroke: var(--ink); stroke-width: 0.8; }
+#heptagram .trace { fill: none; stroke: var(--verdigris); stroke-width: 2; stroke-linecap: round; }
+#heptagram .node { fill: var(--paper); stroke: var(--ink); stroke-width: 0.8; }
+#heptagram .node.on { fill: var(--verdigris); stroke: var(--verdigris); }
+#heptagram text { font-family: var(--f-display); font-size: 13px; fill: var(--ink); }
+#heptagram text.sym { font-family: var(--f-body); font-size: 15px; }
+#heptagram text.day { font-family: var(--f-sc); font-size: 9px; letter-spacing: 0.12em; fill: var(--ink-2); }
+.hept-day { display: block; font-family: var(--f-display); font-size: 1.15rem; color: var(--verdigris); margin-top: 0.3rem; min-height: 1.6rem; }
+
+/* ---------- Coda ---------- */
+.begin-again { display: block; text-align: center; text-decoration: none; margin: 3rem auto 0; max-width: 30rem; padding: 2rem 1rem; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+.ba-q { display: block; font-family: var(--f-display); font-size: var(--step-3); line-height: 1; }
+.ba-note { display: block; margin-top: 0.8rem; font-family: var(--f-sc); letter-spacing: 0.14em; font-size: var(--step--1); color: var(--verdigris); }
+.begin-again:hover .ba-q { color: var(--verdigris); }
+
+/* ---------- Hour rail ---------- */
+.rail { display: none; }
+@media (min-width: 84rem) {
+  .rail { display: block; position: fixed; left: max(1.2rem, env(safe-area-inset-left, 0px)); top: 50%; transform: translateY(-50%); z-index: 5; font-family: var(--f-sc); font-size: 0.72rem; letter-spacing: 0.12em; color: var(--ink-2); }
+  .rail ol { list-style: none; margin: 0; padding: 0 0 0 0.9rem; border-left: 1px solid var(--rule); display: grid; gap: 0.75rem; position: relative; }
+  .rail li { opacity: 0.45; transition: opacity 0.4s, color 0.4s; }
+  .rail li.on { opacity: 1; color: var(--verdigris); }
+  .rail .bead { position: absolute; left: -4px; width: 7px; height: 7px; border-radius: 50%; background: var(--verdigris); top: 0; transition: top 0.25s linear; }
+  .rail .rail-title { margin-bottom: 0.9rem; font-size: 0.66rem; opacity: 0.7; }
+}
+
+/* ---------- Colophon ---------- */
+.colophon { max-width: var(--wide); margin: 0 auto; padding-block: 3rem 4rem; border-top: 1px solid var(--rule); font-size: 0.82rem; color: var(--ink-2); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem; }
+.colophon h3 { font-family: var(--f-sc); letter-spacing: 0.12em; font-weight: 400; font-size: 0.82rem; color: var(--ink); margin: 0 0 0.6rem; }
+.colophon p { margin: 0 0 0.6rem; }
+@media (max-width: 40rem) { .colophon { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- Responsive hero ---------- */
+@media (max-width: 52rem) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .orrery { max-width: 22rem; order: -1; }
+}
+
+/* Gentle reveal of plates: they are visible at rest; motion only adds a lift. */
+@media (prefers-reduced-motion: no-preference) {
+  .plate.lift { transform: translateY(14px); transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
+  .plate.lift.in { transform: none; }
+}
+</style>
+
+<div id="top"></div>
+<nav class="rail" aria-label="Reading position, told in canonical hours">
+  <div class="rail-title">The hours</div>
+  <ol id="rail-list">
+    <li data-at="0">Vigils</li><li data-at="0.13">Lauds</li><li data-at="0.26">Prime</li><li data-at="0.39">Terce</li>
+    <li data-at="0.52">Sext</li><li data-at="0.65">None</li><li data-at="0.78">Vespers</li><li data-at="0.9">Compline</li>
+    <span class="bead" id="rail-bead" aria-hidden="true"></span>
+  </ol>
+</nav>
+
+<header class="hero">
+  <div>
+    <p class="hero-kicker">Field notes on a planet that counts</p>
+    <h1>What time <span class="q">is it?</span></h1>
+    <p class="hero-pair"><span>is a simple question.</span><span class="muted">What is time? is not.</span></p>
+    <p class="hero-lede">A visitor with no idea of time arrives and asks about it. What follows is the report: <b>sixteen chapters</b> on how humans have counted, feared, sold, hurried and doubted the hours, illustrated with engravings from the sixteenth to the eighteenth century.</p>
+  </div>
+  <div class="orrery" aria-hidden="true">
+    {{HERO_IMG}}
+    <svg viewBox="-250 -250 500 500">
+      <defs><path id="ring1" d="M 0,-212 A 212,212 0 1,1 -0.01,-212"/><path id="ring2" d="M 0,-232 A 232,232 0 1,1 -0.01,-232"/></defs>
+      <g class="spin-slow"><text class="ring-text"><textPath href="#ring1" textLength="1325">What time is it · What is time · What time is it · What is time ·</textPath></text></g>
+      <g class="spin-rev"><text class="ring-text-2"><textPath href="#ring2" textLength="1450">60 · 60 · 24 · 7 · 12 · 360 · 9 192 631 770 · 4 320 000 · 52 · 1 461 · 25 772 · 19 · 235 · 13.0.0.0.0 · 100 · 1 000 ·</textPath></text></g>
+      <g id="dial-ticks"></g>
+      <line class="hand" id="hand-sec" x1="0" y1="0" x2="0" y2="-196"/>
+      <circle class="hand-dot" r="3.2"/>
+    </svg>
+  </div>
+</header>
+
+<section class="answers" aria-labelledby="answers-h">
+  <div class="answers-head">
+    <h2 id="answers-h">This moment, answered fifteen ways</h2>
+    <p>The same instant, as it is named by systems humans have used. Computed live from your device’s clock; some are rough by design, as the notes say.</p>
+  </div>
+  <dl class="answer-grid" id="answer-grid"></dl>
+</section>
+
+<nav class="contents" aria-label="Chapters">{{CONTENTS}}</nav>
+
+<main>
+{{ESSAY}}
+</main>
+
+<footer class="colophon">
+  <div>
+    <h3>About this report</h3>
+    <p>Written from notes compiled by thirty-two research briefs, each checking dates and quotations against primary texts or standard translations. Quotations are given in the translations named beside them. Where scholars dispute a story, such as the eleven-day riots or the terrors of the year 1000, the text says so.</p>
+    <p>The live clocks are approximate where the old systems depended on sunrise and sunset: Babylonian and planetary hours here count from 18:00 and 06:00, and the canonical hours are rounded to the usual three-hour blocks.</p>
+  </div>
+  <div>
+    <h3>The plates</h3>
+    <p>Engravings and woodcuts from the Wellcome Collection and other open-access collections, used under the Public Domain Mark or CC0 unless noted. Each caption names the work and links to its source.</p>
+    <p>Set in IM Fell English, cut from the types Bishop John Fell gave to Oxford in the 1670s, with Newsreader for the text and IBM Plex Mono for the machine count.</p>
+  </div>
+</footer>
+
+<script>
+{{CLOCKS_JS}}
+{{PAGE_JS}}
+</script>

@@ -1,0 +1,1027 @@
+<title>What Time Is It?</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Field notes on a planet that counts: how humans have measured and imagined time, from Babylon to the caesium atom.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column of hand-set type, engraved plates breaking out to the full measure,
+   a live instrument panel up top, and a thin rail of canonical hours tracking the reader down the page. */
+:root {
+  --paper: #e9e7e0;        /* limestone, slightly green */
+  --paper-2: #dfddd4;
+  --ink: #1c1b18;          /* iron-gall */
+  --ink-2: #55524a;
+  --rule: #b9b5a9;
+  --verdigris: #2c6658;    /* copper gone green: the alchemist's accent */
+  --gilt: #94702a;
+  --plate-blend: multiply;
+  --plate-filter: grayscale(1) contrast(1.06) brightness(1.02);
+
+  --f-display: "IM Fell English", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --f-sc: "IM Fell English SC", "IM Fell English", Georgia, serif;
+  --f-body: "Newsreader", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --measure: 36rem;
+  --wide: 62rem;
+  --step--1: clamp(0.82rem, 0.79rem + 0.15vw, 0.9rem);
+  --step-0: clamp(1.06rem, 1rem + 0.3vw, 1.24rem);
+  --step-1: clamp(1.3rem, 1.18rem + 0.6vw, 1.65rem);
+  --step-2: clamp(1.7rem, 1.4rem + 1.4vw, 2.6rem);
+  --step-3: clamp(2.4rem, 1.7rem + 3.4vw, 4.6rem);
+  --step-4: clamp(3rem, 1.8rem + 6vw, 7.4rem);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0e1219; --paper-2: #151b26; --ink: #e2dccd; --ink-2: #a39d90; --rule: #2c3443;
+    --verdigris: #7fc0ae; --gilt: #d1ad5d;
+    --plate-blend: screen; --plate-filter: grayscale(1) invert(1) contrast(1.1) brightness(0.92);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0e1219; --paper-2: #151b26; --ink: #e2dccd; --ink-2: #a39d90; --rule: #2c3443;
+  --verdigris: #7fc0ae; --gilt: #d1ad5d;
+  --plate-blend: screen; --plate-filter: grayscale(1) invert(1) contrast(1.1) brightness(0.92);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  background: var(--paper); color: var(--ink);
+  font-family: var(--f-body); font-size: var(--step-0); line-height: 1.62;
+  font-optical-sizing: auto; font-weight: 380;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  font-feature-settings: "kern", "liga", "onum";
+}
+::selection { background: var(--verdigris); color: var(--paper); }
+a { color: inherit; text-decoration-color: var(--verdigris); text-underline-offset: 0.18em; }
+a:focus-visible, input:focus-visible, select:focus-visible, button:focus-visible { outline: 2px solid var(--verdigris); outline-offset: 3px; }
+i, em, cite { font-style: italic; }
+
+/* ---------- Hero ---------- */
+.hero { max-width: var(--wide); margin: 0 auto; padding-block: clamp(2.5rem, 6vw, 5rem) 1rem; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: center; }
+.hero-kicker { font-family: var(--f-sc); letter-spacing: 0.14em; font-size: var(--step--1); color: var(--ink-2); margin: 0 0 1.2rem; }
+.hero h1 { font-family: var(--f-display); font-weight: 400; font-size: var(--step-4); line-height: 0.92; letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.hero h1 .q { color: var(--verdigris); }
+.hero-pair { margin: 1.6rem 0 0; display: grid; gap: 0.3rem; font-family: var(--f-display); font-size: var(--step-1); line-height: 1.25; }
+.hero-pair span { display: block; }
+.hero-pair .muted { color: var(--ink-2); font-style: italic; }
+.hero-lede { margin-top: 1.6rem; max-width: 30rem; color: var(--ink-2); font-size: var(--step-0); }
+.hero-lede b { color: var(--ink); font-weight: 500; }
+
+.orrery { position: relative; width: 100%; max-width: 30rem; aspect-ratio: 1; margin-inline: auto; }
+.orrery svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.orrery .ring-text { font-family: var(--f-sc); font-size: 15.5px; letter-spacing: 0.32em; fill: var(--ink); }
+.orrery .ring-text-2 { font-family: var(--f-mono); font-size: 8.5px; letter-spacing: 0.18em; fill: var(--ink-2); }
+.orrery .tick { stroke: var(--ink); }
+.orrery .tick.major { stroke-width: 1.2; }
+.orrery .tick.minor { stroke-width: 0.5; opacity: 0.6; }
+.orrery .hand { stroke: var(--verdigris); stroke-width: 1.4; stroke-linecap: round; }
+.orrery .hand-dot { fill: var(--verdigris); }
+.orrery .plate-disc { position: absolute; inset: 17%; border-radius: 50%; overflow: hidden; }
+.orrery .plate-disc img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 47%; mix-blend-mode: var(--plate-blend); filter: var(--plate-filter); transform: scale(1.42); }
+.spin-slow { transform-origin: 0 0; animation: spin 240s linear infinite; }
+.spin-rev { transform-origin: 0 0; animation: spin 360s linear infinite reverse; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spin-slow, .spin-rev { animation: none; } }
+
+/* ---------- Live answers ---------- */
+.answers { max-width: var(--wide); margin: clamp(1.5rem, 4vw, 3rem) auto 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule); padding-block: 1.2rem 1.6rem; }
+.answers-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; align-items: baseline; margin-bottom: 1.1rem; }
+.answers-head h2 { font-family: var(--f-display); font-weight: 400; font-size: var(--step-1); margin: 0; }
+.answers-head p { margin: 0; font-size: var(--step--1); color: var(--ink-2); max-width: 34rem; }
+.answer-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14.5rem), 1fr)); gap: 0; margin: 0; }
+.answer { padding: 0.85rem 1rem 0.9rem 0; border-top: 1px solid var(--rule); min-width: 0; }
+.answer dt { font-family: var(--f-sc); letter-spacing: 0.08em; font-size: var(--step--1); color: var(--ink-2); display: flex; justify-content: space-between; gap: 0.5rem; }
+.answer dd { margin: 0.15rem 0 0; }
+.answer .v { font-family: var(--f-mono); font-size: 1.02rem; font-weight: 500; font-variant-numeric: tabular-nums; display: block; overflow-wrap: anywhere; line-height: 1.35; }
+.answer .n { display: block; font-size: 0.83rem; line-height: 1.35; color: var(--ink-2); margin-top: 0.2rem; }
+.answer .o { display: block; font-size: 0.78rem; line-height: 1.35; color: var(--ink-2); font-style: italic; margin-top: 0.15rem; opacity: 0.85; }
+.answer.civil .v { color: var(--verdigris); }
+
+/* ---------- Contents ---------- */
+.contents { max-width: var(--wide); margin: 2.4rem auto 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: 0.15rem 2rem; font-size: var(--step--1); }
+.contents a { display: flex; gap: 0.7rem; text-decoration: none; padding: 0.3rem 0; border-bottom: 1px dotted var(--rule); }
+.contents a span:first-child { font-family: var(--f-display); color: var(--verdigris); min-width: 2.2rem; }
+.contents a:hover span:last-child { text-decoration: underline; text-decoration-color: var(--verdigris); }
+
+/* ---------- Chapters ---------- */
+main { padding-bottom: 6rem; }
+.chapter { max-width: var(--wide); margin: 0 auto; padding-top: clamp(4rem, 9vw, 8rem); }
+.ch-head { text-align: center; margin-bottom: clamp(1.8rem, 4vw, 3rem); }
+.ch-num { font-family: var(--f-display); font-size: var(--step-2); color: var(--verdigris); margin: 0; line-height: 1; }
+.ch-head h2 { font-family: var(--f-display); font-weight: 400; font-size: var(--step-3); line-height: 1; margin: 0.4rem 0 0; text-wrap: balance; letter-spacing: -0.005em; }
+.ch-sub { font-family: var(--f-display); font-style: italic; color: var(--ink-2); font-size: var(--step-1); margin: 0.6rem 0 0; }
+.ch-head::after { content: ""; display: block; width: 3.2rem; height: 9px; margin: 1.4rem auto 0;
+  background: radial-gradient(circle, var(--ink) 1.6px, transparent 2px) center / 9px 9px no-repeat,
+              linear-gradient(var(--rule), var(--rule)) center / 100% 1px no-repeat; }
+
+.prose { max-width: var(--measure); margin: 0 auto; position: relative; }
+.prose p { margin: 0 0 1.05em; hyphens: auto; -webkit-hyphens: auto; }
+.prose p + p { text-indent: 1.4em; }
+.prose p.drop + p { text-indent: 1.4em; }
+.drop::first-letter { font-family: var(--f-display); float: left; font-size: 3.55em; line-height: 0.84; padding: 0.06em 0.09em 0 0; color: var(--verdigris); }
+.loop-line { font-style: italic; }
+
+.pull { margin: 2.2rem 0; padding: 0; text-indent: 0; }
+.pull p { font-family: var(--f-display); font-size: var(--step-1); line-height: 1.32; margin: 0 0 0.7rem !important; text-indent: 0 !important; text-wrap: pretty; }
+.pull cite { display: block; font-style: normal; font-family: var(--f-sc); letter-spacing: 0.06em; font-size: var(--step--1); color: var(--ink-2); }
+.pull cite i { font-family: var(--f-display); letter-spacing: 0; }
+.pull::before { content: "❧"; display: block; color: var(--gilt); font-size: 1.3rem; line-height: 1; margin-bottom: 0.6rem; }
+
+.margin { font-size: 0.86rem; line-height: 1.5; color: var(--ink-2); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 0.8rem 0; margin: 1.6rem 0; }
+.margin p { margin: 0 !important; text-indent: 0 !important; }
+.m-label { font-family: var(--f-sc); letter-spacing: 0.1em; color: var(--verdigris); margin-bottom: 0.3rem !important; }
+@media (min-width: 72rem) {
+  .margin { position: absolute; right: calc(100% + 3rem); width: 12.5rem; margin: 0.3rem 0 0; border-bottom: 0; }
+}
+
+.lexicon { margin: 1.6rem 0 1.8rem; display: grid; gap: 0; border-top: 1px solid var(--ink); }
+.lexicon > div { display: grid; grid-template-columns: minmax(0, 9rem) minmax(0, 1fr); gap: 1rem; padding: 0.8rem 0; border-bottom: 1px solid var(--rule); }
+.lexicon dt { font-family: var(--f-display); font-size: var(--step-1); line-height: 1.1; }
+.lexicon dt span { display: block; font-family: var(--f-sc); font-size: var(--step--1); letter-spacing: 0.1em; color: var(--verdigris); margin-top: 0.2rem; }
+.lexicon dd { margin: 0; font-size: 0.98rem; }
+
+/* ---------- Plates ---------- */
+.plates { max-width: var(--wide); margin: clamp(2.2rem, 5vw, 3.6rem) auto; display: grid; gap: clamp(1.2rem, 3vw, 2.4rem); align-items: end; }
+.plates.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.plates.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.plates.one { max-width: 44rem; }
+.plates.one.tall { max-width: 34rem; }
+.plates.one.wide { max-width: var(--wide); }
+.plate { margin: 0; min-width: 0; }
+.plate .frame { position: relative; }
+.plate img { display: block; width: 100%; height: auto; max-width: 100%; mix-blend-mode: var(--plate-blend); filter: var(--plate-filter); }
+.plate figcaption { margin-top: 0.7rem; font-size: 0.8rem; line-height: 1.45; color: var(--ink-2); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.6rem; }
+.plate figcaption .pl { font-family: var(--f-sc); letter-spacing: 0.08em; color: var(--verdigris); white-space: nowrap; }
+.plate figcaption i { color: var(--ink); }
+.plate figcaption .src { display: block; font-size: 0.72rem; opacity: 0.85; margin-top: 0.15rem; }
+.plate figcaption a { text-decoration-thickness: 1px; }
+@media (max-width: 40rem) {
+  .plates.two, .plates.three { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ---------- Instruments ---------- */
+.instrument { max-width: 44rem; margin: clamp(2.4rem, 5vw, 3.6rem) auto; border: 1px solid var(--ink); background: var(--paper-2); padding: clamp(1rem, 3vw, 1.6rem); }
+.inst-head { display: grid; gap: 0.25rem; margin-bottom: 1.2rem; }
+.inst-label { font-family: var(--f-sc); letter-spacing: 0.14em; font-size: var(--step--1); color: var(--verdigris); }
+.inst-title { font-family: var(--f-display); font-size: var(--step-1); line-height: 1.15; }
+.inst-note { font-size: 0.88rem; color: var(--ink-2); line-height: 1.5; }
+.inst-note.center { text-align: center; display: block; margin-top: 0.6rem; }
+.inst-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 1.6rem; align-items: start; }
+@media (max-width: 40rem) { .inst-body { grid-template-columns: minmax(0, 1fr); } }
+.inst-controls { display: grid; gap: 0.5rem; font-size: 0.9rem; }
+.inst-controls label { display: flex; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; font-family: var(--f-sc); letter-spacing: 0.05em; color: var(--ink-2); }
+.inst-controls output { font-family: var(--f-mono); font-size: 0.82rem; color: var(--ink); letter-spacing: 0; }
+.inst-controls input[type=range] { width: 100%; accent-color: var(--verdigris); margin-bottom: 0.8rem; }
+.inst-controls select { font: inherit; font-family: var(--f-body); background: var(--paper); color: var(--ink); border: 1px solid var(--rule); padding: 0.4rem 0.5rem; border-radius: 0; width: 100%; }
+.hour-bar { display: flex; height: 2.2rem; border: 1px solid var(--ink); }
+.hour-bar span { display: block; height: 100%; transition: flex-basis 0.25s ease; }
+.hb-day { background: repeating-linear-gradient(90deg, var(--paper) 0 calc(100% / 12 - 1px), var(--ink) calc(100% / 12 - 1px) calc(100% / 12)); }
+.hb-night { background: repeating-linear-gradient(90deg, var(--ink) 0 calc(100% / 12 - 1px), var(--paper-2) calc(100% / 12 - 1px) calc(100% / 12)); }
+.readings { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.8rem; margin: 1rem 0 0; }
+.readings dt { font-size: 0.75rem; color: var(--ink-2); line-height: 1.3; }
+.readings dd { margin: 0.25rem 0 0; font-family: var(--f-mono); font-size: 1.05rem; font-variant-numeric: tabular-nums; }
+.heptagram-wrap { background: transparent; border: 0; padding: 0; max-width: 26rem; }
+#heptagram { width: 100%; height: auto; display: block; overflow: visible; }
+#heptagram .circ { fill: none; stroke: var(--rule); }
+#heptagram .star { fill: none; stroke: var(--ink); stroke-width: 0.8; }
+#heptagram .trace { fill: none; stroke: var(--verdigris); stroke-width: 2; stroke-linecap: round; }
+#heptagram .node { fill: var(--paper); stroke: var(--ink); stroke-width: 0.8; }
+#heptagram .node.on { fill: var(--verdigris); stroke: var(--verdigris); }
+#heptagram text { font-family: var(--f-display); font-size: 13px; fill: var(--ink); }
+#heptagram text.sym { font-family: var(--f-body); font-size: 15px; }
+#heptagram text.day { font-family: var(--f-sc); font-size: 9px; letter-spacing: 0.12em; fill: var(--ink-2); }
+.hept-day { display: block; font-family: var(--f-display); font-size: 1.15rem; color: var(--verdigris); margin-top: 0.3rem; min-height: 1.6rem; }
+
+/* ---------- Coda ---------- */
+.begin-again { display: block; text-align: center; text-decoration: none; margin: 3rem auto 0; max-width: 30rem; padding: 2rem 1rem; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+.ba-q { display: block; font-family: var(--f-display); font-size: var(--step-3); line-height: 1; }
+.ba-note { display: block; margin-top: 0.8rem; font-family: var(--f-sc); letter-spacing: 0.14em; font-size: var(--step--1); color: var(--verdigris); }
+.begin-again:hover .ba-q { color: var(--verdigris); }
+
+/* ---------- Hour rail ---------- */
+.rail { display: none; }
+@media (min-width: 84rem) {
+  .rail { display: block; position: fixed; left: max(1.2rem, env(safe-area-inset-left, 0px)); top: 50%; transform: translateY(-50%); z-index: 5; font-family: var(--f-sc); font-size: 0.72rem; letter-spacing: 0.12em; color: var(--ink-2); }
+  .rail ol { list-style: none; margin: 0; padding: 0 0 0 0.9rem; border-left: 1px solid var(--rule); display: grid; gap: 0.75rem; position: relative; }
+  .rail li { opacity: 0.45; transition: opacity 0.4s, color 0.4s; }
+  .rail li.on { opacity: 1; color: var(--verdigris); }
+  .rail .bead { position: absolute; left: -4px; width: 7px; height: 7px; border-radius: 50%; background: var(--verdigris); top: 0; transition: top 0.25s linear; }
+  .rail .rail-title { margin-bottom: 0.9rem; font-size: 0.66rem; opacity: 0.7; }
+}
+
+/* ---------- Colophon ---------- */
+.colophon { max-width: var(--wide); margin: 0 auto; padding-block: 3rem 4rem; border-top: 1px solid var(--rule); font-size: 0.82rem; color: var(--ink-2); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem; }
+.colophon h3 { font-family: var(--f-sc); letter-spacing: 0.12em; font-weight: 400; font-size: 0.82rem; color: var(--ink); margin: 0 0 0.6rem; }
+.colophon p { margin: 0 0 0.6rem; }
+@media (max-width: 40rem) { .colophon { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- Responsive hero ---------- */
+@media (max-width: 52rem) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .orrery { max-width: 22rem; order: -1; }
+}
+
+/* Gentle reveal of plates: they are visible at rest; motion only adds a lift. */
+@media (prefers-reduced-motion: no-preference) {
+  .plate.lift { transform: translateY(14px); transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
+  .plate.lift.in { transform: none; }
+}
+</style>
+
+<div id="top"></div>
+<nav class="rail" aria-label="Reading position, told in canonical hours">
+  <div class="rail-title">The hours</div>
+  <ol id="rail-list">
+    <li data-at="0">Vigils</li><li data-at="0.13">Lauds</li><li data-at="0.26">Prime</li><li data-at="0.39">Terce</li>
+    <li data-at="0.52">Sext</li><li data-at="0.65">None</li><li data-at="0.78">Vespers</li><li data-at="0.9">Compline</li>
+    <span class="bead" id="rail-bead" aria-hidden="true"></span>
+  </ol>
+</nav>
+
+<header class="hero">
+  <div>
+    <p class="hero-kicker">Field notes on a planet that counts</p>
+    <h1>What time <span class="q">is it?</span></h1>
+    <p class="hero-pair"><span>is a simple question.</span><span class="muted">What is time? is not.</span></p>
+    <p class="hero-lede">A visitor with no idea of time arrives and asks about it. What follows is the report: <b>sixteen chapters</b> on how humans have counted, feared, sold, hurried and doubted the hours, illustrated with engravings from the sixteenth to the eighteenth century.</p>
+  </div>
+  <div class="orrery" aria-hidden="true">
+    <div class="plate-disc"><img src="images/sol-luna-dragon-1620.jpg" width="1053" height="1450" alt=""></div>
+    <svg viewBox="-250 -250 500 500">
+      <defs><path id="ring1" d="M 0,-212 A 212,212 0 1,1 -0.01,-212"/><path id="ring2" d="M 0,-232 A 232,232 0 1,1 -0.01,-232"/></defs>
+      <g class="spin-slow"><text class="ring-text"><textPath href="#ring1" textLength="1325">What time is it · What is time · What time is it · What is time ·</textPath></text></g>
+      <g class="spin-rev"><text class="ring-text-2"><textPath href="#ring2" textLength="1450">60 · 60 · 24 · 7 · 12 · 360 · 9 192 631 770 · 4 320 000 · 52 · 1 461 · 25 772 · 19 · 235 · 13.0.0.0.0 · 100 · 1 000 ·</textPath></text></g>
+      <g id="dial-ticks"></g>
+      <line class="hand" id="hand-sec" x1="0" y1="0" x2="0" y2="-196"/>
+      <circle class="hand-dot" r="3.2"/>
+    </svg>
+  </div>
+</header>
+
+<section class="answers" aria-labelledby="answers-h">
+  <div class="answers-head">
+    <h2 id="answers-h">This moment, answered fifteen ways</h2>
+    <p>The same instant, as it is named by systems humans have used. Computed live from your device’s clock; some are rough by design, as the notes say.</p>
+  </div>
+  <dl class="answer-grid" id="answer-grid"></dl>
+</section>
+
+<nav class="contents" aria-label="Chapters"><a href="#arrival"><span>Prologue</span><span>Arrival</span></a><a href="#sky"><span>I</span><span>The Sky Ledger</span></a><a href="#seven"><span>II</span><span>Seven</span></a><a href="#wheel"><span>III</span><span>The Wheel</span></a><a href="#three-words"><span>IV</span><span>Three Words</span></a><a href="#arrow"><span>V</span><span>The Arrow</span></a><a href="#strait-gate"><span>VI</span><span>The Strait Gate</span></a><a href="#other-rooms"><span>VII</span><span>Other Rooms</span></a><a href="#furnace"><span>VIII</span><span>The Furnace</span></a><a href="#bells"><span>IX</span><span>Bells</span></a><a href="#escapement"><span>X</span><span>The Escapement</span></a><a href="#money"><span>XI</span><span>Time Is Money</span></a><a href="#one-noon"><span>XII</span><span>One Noon</span></a><a href="#erasures"><span>XIII</span><span>Erasures</span></a><a href="#shadows"><span>XIV</span><span>Mere Shadows</span></a><a href="#atom"><span>XV</span><span>The Atom’s Second</span></a><a href="#abyss"><span>XVI</span><span>Abyss and Pulse</span></a><a href="#report"><span>Coda</span><span>Report</span></a></nav>
+
+<main>
+<section class="chapter" id="arrival">
+  <header class="ch-head">
+    <p class="ch-num">Prologue</p>
+    <h2>Arrival</h2>
+  </header>
+  <div class="prose">
+    <p class="drop">The first thing I noticed was the glancing. Every few minutes, wherever I stood, someone would tilt a wrist or wake a small glowing rectangle, look at it for less than a second, and go back to what they were doing. Sometimes they would then speed up. Sometimes they would sigh. Once, on a train platform, I watched four hundred people glance at once at a board hanging from the ceiling, and four hundred people moved, as if the board had pulled a string tied to each of them.</p>
+    <p>I asked one of them what they were looking at. “The time,” she said, as though I had asked what the sky was made of.</p>
+    <p>So I asked the obvious next thing. What time is it? She told me a number. I asked a second person and got the same number, give or take one. I asked a third person on the other side of the planet and got a completely different number, and they all agreed that this was fine.</p>
+    <p>Then I asked the less obvious thing. What <em>is</em> time? Nobody gave me a number. A few people laughed. One quoted a man who had died sixteen centuries ago, and I have since found that this is what humans usually do when the question comes up. They reach for him.</p>
+    <blockquote class="pull">
+      <p>“What, then, is time? If no one ask of me, I know; if I wish to explain to him who asks, I know not.”</p>
+      <cite>Augustine of Hippo, <i>Confessions</i> XI.14, c. 400 CE</cite>
+    </blockquote>
+    <p>What follows is my field report. I went looking for the thing they glance at, and found that it is not one thing. It has been a god who eats his children, a debt, a snake, a ladder of ages, a stack of wet reeds, a bell rope, a shadow on a stick, a measure of water in a pot, the number of times a metal atom shivers. The version they live inside now, the one on the wrist, is very young. It is younger than their oldest trees. I want to understand how they came to believe it was the only one.</p>
+  </div>
+</section>
+
+<div class="plates one tall"><figure class="plate"><div class="frame"><img src="images/fludd-mind-head-1619.jpg" width="925" height="1450" loading="lazy" decoding="async" alt="Fludd&#x27;s diagram of the mind: a profile head with nested worlds of sense, imagination and reason rising toward God."></div><figcaption><span class="pl">Pl. I</span><span><i>De triplici animae in corpore visione</i>. Robert Fludd’s map of the mind: senses, imagination and reason nested in the skull, rising toward God. Augustine looked for time in the same place.<span class="src"><a href="https://wellcomecollection.org/works/dnfwm9xh" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure></div>
+
+<section class="chapter" id="sky">
+  <header class="ch-head">
+    <p class="ch-num">I</p>
+    <h2>The Sky Ledger</h2>
+    <p class="ch-sub">Babylon, Egypt, and the stones of the north</p>
+  </header>
+  <div class="prose">
+    <p class="drop">Start with the numbers on the wrist, because they are stranger than they look. Sixty seconds, sixty minutes, twenty-four hours. Humans count nearly everything in tens, because they have ten fingers. Their time does not. Their time is counted in a system invented, about five thousand years ago in the land they call Sumer, for keeping accounts of grain and silver.</p>
+    <p>Sixty is a merchant’s number. It splits cleanly into halves, thirds, quarters, fifths and sixths. The Babylonian scribes who inherited it from the Sumerians turned it on the sky. Their day was twelve <i>bēru</i>, “double hours”, of thirty <i>UŠ</i> each, three hundred and sixty in all. One UŠ was about four of your minutes. It was also one degree of the sky. That detail stopped me for a while. For these people an angle and a span of the day were the same quantity. To say “it is later” and to say “the star has moved” were one sentence.</p>
+    <p>They kept diaries of the heavens for roughly seven hundred years, and in the same entries, next to an eclipse or a conjunction of planets, they wrote down the height of the Euphrates and the price of barley, dates, mustard, cress and wool. Sky time and market time sat on the same clay. The month began when a person actually saw the new crescent, which means a cloudy evening could delay it. Time waited for the weather.</p>
+    <aside class="margin">
+      <p class="m-label">Leftover words</p>
+      <p>“Minute” is Latin <i>pars minuta prima</i>, the first small part. “Second” is <i>pars minuta secunda</i>, the second small part. Into the eighteenth century a sixtieth of a second was still called a <i>tierce</i>, the third.</p>
+    </aside>
+    <p>The twenty-four is not Babylonian. It came from Egypt, from stars painted on the inside of coffin lids. Around 2000 BCE the Egyptians drew tables of thirty-six star groups, the decans, each of which rose at dawn for about ten days before handing over to the next. On any one night, twelve decans rose through the dark, and so the night had twelve hours. The day was given twelve to match. Greek astronomers later married the Egyptian twelves to the Babylonian sixties, and medieval Latin translators turned Ptolemy’s fractions of an angle into fractions of an hour. The face on the wrist is a marriage contract between two dead empires.</p>
+    <p>But here is what got lost in the marriage. An Egyptian hour was a twelfth of whatever night there was. A winter hour in Thebes was noticeably longer than a summer one. The great water clock from Karnak, a stone bowl made for Amenhotep III, has twelve different scales cut inside it, one for each month, so that its dripping could stay honest about the seasons. Their hour was not a container. It was a fraction of the dark.</p>
+    <p>And the dark was a place. Each night the sun god Ra sailed through twelve districts of the underworld, one per hour, each with its own gate and its own monsters, until he was reborn at dawn as a scarab. To know the hour was to know where the sun was in its danger. The Egyptians even had two words for the long run of time: <i>neheh</i>, the time that comes back, like the sunrise and the flood, and <i>djet</i>, the time that stays, finished and still, like stone. One goes in circles. One stands.</p>
+  </div>
+
+  <div class="plates two"><figure class="plate"><div class="frame"><img src="images/egyptian-zodiac-barberini.jpg" width="1105" height="1450" loading="lazy" decoding="async" alt="The &quot;ancient zodiac of Egypt&quot; from the Barberini Museum: a radiant sun circled by the twelve signs."></div><figcaption><span class="pl">Pl. II</span><span><i>The Ancient Zodiac of Egypt</i>, from the Barberini collection, engraved for Thomas Maurice. The sun at the centre, the twelve signs around it.<span class="src"><a href="https://wellcomecollection.org/works/uudv6zd7" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure><figure class="plate"><div class="frame"><img src="images/moon-phases-miotte-1646.jpg" width="1041" height="1450" loading="lazy" decoding="async" alt="The 28 phases of a lunar month arranged in two spiralling wheels with sun and moon faces."></div><figcaption><span class="pl">Pl. III</span><span>The twenty-eight faces of a lunar month, engraved by Pierre Miotte for Athanasius Kircher’s <i>Ars magna lucis et umbrae</i>, 1646.<span class="src"><a href="https://wellcomecollection.org/works/kfzjpurt" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure></div>
+
+  <div class="prose">
+    <p>Far to the north, people with no writing at all built the same kind of attention into rock. At Newgrange in Ireland, around 3200 BCE, builders left a narrow box above the doorway of a mound so that for a few minutes on the mornings around the winter solstice the rising sun reaches down a nineteen-metre passage to the floor of the inner chamber. The whole hill is an instrument that is read once a year by light. Julius Caesar, campaigning in Gaul, noticed that the Gauls counted time by nights, not days. The English still say <i>fortnight</i>, fourteen nights, without hearing it.</p>
+    <p>What strikes me about all of these is that time was something <em>read</em>. It was not kept. It came down from the sky, in crescents and star risings and a thread of light on a chamber floor, and humans listened for it. The arithmetic of sixties survived. The listening did not.</p>
+  </div>
+
+  <figure class="instrument" id="stretchy">
+    <figcaption class="inst-head">
+      <span class="inst-label">Instrument</span>
+      <span class="inst-title">The stretchy hour</span>
+      <span class="inst-note">Before the 14th century most people counted twelve hours of daylight whatever the season. Move through the year to see how long one of those hours lasted.</span>
+    </figcaption>
+    <div class="inst-body">
+      <div class="inst-controls">
+        <label for="doy">Day of the year <output id="doy-out">21 June</output></label>
+        <input type="range" id="doy" min="1" max="365" value="172">
+        <label for="lat">Latitude <output id="lat-out">51.5° N (London)</output></label>
+        <select id="lat">
+          <option value="25.7">25.7° N · Thebes (Luxor)</option>
+          <option value="32.5">32.5° N · Babylon</option>
+          <option value="41.9">41.9° N · Rome</option>
+          <option value="51.5" selected>51.5° N · London</option>
+          <option value="59.9">59.9° N · Uppsala</option>
+        </select>
+      </div>
+      <div class="inst-readout">
+        <div class="hour-bar"><span class="hb-day" id="hb-day"></span><span class="hb-night" id="hb-night"></span></div>
+        <dl class="readings">
+          <div><dt>One hour of daylight</dt><dd id="r-day">—</dd></div>
+          <div><dt>One hour of night</dt><dd id="r-night">—</dd></div>
+          <div><dt>Your hour</dt><dd>60 min, always</dd></div>
+        </dl>
+      </div>
+    </div>
+  </figure>
+</section>
+
+<section class="chapter" id="seven">
+  <header class="ch-head">
+    <p class="ch-num">II</p>
+    <h2>Seven</h2>
+    <p class="ch-sub">The only unit with nothing in the sky</p>
+  </header>
+  <div class="prose">
+    <p class="drop">The day is the planet turning. The month is the moon. The year is the sun’s circuit. Then there is the week, and the week follows nothing at all. Seven days does not divide the month, which is about twenty-nine and a half days, or the year, which is three hundred and sixty-five and a quarter. It is a purely social rhythm, a habit, and humans have kept it running without a single break for more than two thousand years. When the British deleted eleven days from their calendar in 1752, Wednesday the second of September was followed by Thursday the fourteenth. They will skip days. They will not skip a weekday.</p>
+    <p>It came together from several directions. The Hebrews counted a seventh day of rest regardless of the moon. The Babylonians had marked the seventh, fourteenth, twenty-first and twenty-eighth days of the lunar month as unlucky. And Hellenistic astrologers had seven wandering lights in the sky, the planets, including the sun and moon, which they ranked by how slowly they seemed to move: Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon.</p>
+    <p>Then they did something I find delightful. They gave each <em>hour</em> of the day to a planet, in that order, over and over. Twenty-four hours is three full rounds of seven plus three left over, so the planet that rules the first hour of each day jumps three places along the list. Follow the jumps and you get Saturn, Sun, Moon, Mars, Mercury, Jupiter, Venus. Saturday, Sunday, Monday. The order of the week falls out of a schedule of hours. Draw it and it makes a seven-pointed star.</p>
+  </div>
+
+  <figure class="instrument heptagram-wrap" aria-label="The planetary week as a seven-pointed star">
+    <svg id="heptagram" viewBox="-185 -180 370 360" role="img" aria-labelledby="hept-t">
+      <title id="hept-t">Seven planets around a circle in the old order of speed. A star traced through every third planet gives the order of the weekdays.</title>
+    </svg>
+    <figcaption class="inst-note center">Around the circle, the planets in order of their apparent speed. Follow the star and you read the week. <span id="hept-day" class="hept-day">Saturn · Saturday</span></figcaption>
+  </figure>
+
+  <div class="prose">
+    <p>Romans had used an eight-day market cycle until the planetary week displaced it. On the seventh of March in the year 321, the emperor Constantine ordered that on “the venerable Day of the Sun” the magistrates and city-dwellers should rest and the workshops close. The northern peoples later swapped the Roman gods for their own: Tiw for Mars, Woden for Mercury, Thor for Jupiter, Frigg for Venus. Saturn kept his Latin name. English speakers still name four days of every week after gods almost none of them worship.</p>
+    <p>Revolutions have tried to break it. In 1793 France replaced the week with a ten-day <i>décade</i>, which meant one day of rest in ten instead of one in seven; people went on quietly keeping Sunday, and the Concordat of 1802 gave it back. In 1929 the Soviet Union introduced the <i>nepreryvka</i>, the continuous week: five days, every worker assigned a colour, each colour resting on a different day, so the factories would never stop. Husbands and wives in different colours never had a day off together. It was quietly dismantled, and on the twenty-sixth of June 1940 the seven-day week came back.</p>
+    <p>So the oldest piece of purely abstract time, a count with no anchor in nature, is also the hardest to kill. I take that as a warning. The abstraction of time did not begin with machines. It began with agreements.</p>
+  </div>
+</section>
+
+<div class="plates one"><figure class="plate"><div class="frame"><img src="images/pythagorean-celestial-orbs-1605.jpg" width="1121" height="1450" loading="lazy" decoding="async" alt="&quot;A perfit description of the Caelestiall Orbes&quot;: concentric planetary spheres with stars, from Digges&#x27; Prognostication."></div><figcaption><span class="pl">Pl. IV</span><span><i>A perfit description of the Caelestiall Orbes</i>, after Thomas Digges, 1605. The planets in their spheres: the order behind the names of the week.<span class="src"><a href="https://wellcomecollection.org/works/pwneanbw" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure></div>
+
+<section class="chapter" id="wheel">
+  <header class="ch-head">
+    <p class="ch-num">III</p>
+    <h2>The Wheel</h2>
+    <p class="ch-sub">Time that comes back</p>
+  </header>
+  <div class="prose">
+    <p class="drop">For most of the humans who have ever lived, time was round.</p>
+    <p>The Greek poet Hesiod, around 700 BCE, described five races of people: gold, silver, bronze, the heroes, and finally iron, which is his own. He ranked the ages by metal, like coins, and the present was the cheapest. In the iron age, he warned, children will be born with grey hair at their temples. And then he wrote a line that only makes sense if the wheel keeps turning: “would that I were not among the men of the fifth generation, but either had died before or been born afterwards.” Afterwards. Something comes after iron.</p>
+    <p>The philosophers made it precise. There would be a Great Year, when every planet returned to the same position, and then the world would begin again. The Stoics said it would end in fire and be reborn exactly as it was. A student of Aristotle named Eudemus turned this into a lecture-room joke: if the Pythagoreans are right, he told his students, then one day “you will be sitting here and I shall talk to you, holding this stick,” all over again. Then he asked the question that has bothered me ever since. If everything is identical, is it the same time happening again, or a different time that looks the same?</p>
+    <p>In India the wheel was enormous, and it was ratioed. The four ages, Krita, Treta, Dvapara and Kali, run in proportions of 4:3:2:1. Together they make a <i>mahayuga</i> of 4,320,000 years. A thousand of those make a single day of the creator Brahma, 4.32 billion years, followed by a night of equal length. Brahma lives a hundred years of such days. By the traditional reckoning, the present age, the Kali Yuga, the worst one, began at midnight between the seventeenth and eighteenth of February, 3102 BCE, on the meridian of Ujjain.</p>
+    <blockquote class="pull">
+      <p>“I saw the ants, O Indra, filing in long parade. Each was once an Indra … This army is an army of former Indras.”</p>
+      <cite>Brahmavaivarta Purana, retold by Heinrich Zimmer, 1946</cite>
+    </blockquote>
+    <p>The story goes that Indra, king of the gods, was building himself a palace too grand for any god, and a boy came to the building site and pointed at a column of ants crossing the floor. Every one of them had once been an Indra. Even gods are temporary here, recycled through the same ledger as insects. The Sanskrit word for time, <i>kāla</i>, also means death, and also black. In the Bhagavad Gita, the god Krishna reveals himself not as the one who lives forever but as the one who eats: “Thou seest Me as Time who kills.”</p>
+    <p>The Buddhists measured the same scale with deliberately impossible chores. How long is an eon? Imagine a mountain of solid rock, a league high, a league wide, and once every hundred years a man brushes it with a cloth of fine silk. The mountain will be worn away before the eon ends. Or imagine an iron city a league on each side packed with mustard seeds, and once a century someone removes one seed. At the other end of the scale, the Abhidharma scholars counted sixty-five instants in the snap of a finger. A unit of time was a gesture of the hand.</p>
+  </div>
+
+  <div class="plates three"><figure class="plate"><div class="frame"><img src="images/reign-of-saturn-goltzius-1596.jpg" width="1026" height="1450" loading="lazy" decoding="async" alt="A statue of Saturn presides over the Golden Age as peasants work the earth and harvest beneath planetary roundels."></div><figcaption><span class="pl">Pl. V</span><span><i>The Reign of Saturn</i>: the Golden Age, engraved by Jan Saenredam after Hendrik Goltzius, 1596.<span class="src"><a href="https://wellcomecollection.org/works/t4vyb54t" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure><figure class="plate"><div class="frame"><img src="images/bhavacakra-yama.jpg" width="1150" height="1227" loading="lazy" decoding="async" alt="Ink drawing of the Tibetan Wheel of Life (Bhavacakra) held in the jaws of Yama."></div><figcaption><span class="pl">Pl. VI</span><span>The Wheel of Life, <i>bhavacakra</i>, held in the jaws of Yama, lord of death.<span class="src"><a href="https://wellcomecollection.org/works/jzbgkq4r" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure><figure class="plate"><div class="frame"><img src="images/ages-of-man-bertelli.jpg" width="1150" height="1007" loading="lazy" decoding="async" alt="Bertelli&#x27;s &quot;Échelle de la vie humaine&quot;: the ages of man as a staircase rising and falling, with death below."></div><figcaption><span class="pl">Pl. VII</span><span><i>L’échelle de la vie humaine</i>: the ages of a life as a staircase that rises and falls, after Cristofano Bertelli.<span class="src"><a href="https://wellcomecollection.org/works/qh5yjsjc" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure></div>
+
+  <div class="prose">
+    <p>Across the ocean, in what is now Mexico and Guatemala, the wheel had teeth. The Maya ran two calendars at once, a sacred count of 260 days and a solar count of 365, meshed like gears; the same combination of names comes round only once every fifty-two years. Each day had a name and a personality, and you were born into it. In the solar year five days were nameless and dangerous, and people avoided washing or combing their hair while they passed. Underneath it all ran the Long Count, a tally of days from a creation on the eleventh of August, 3114 BCE. The famous “end of the world” in December 2012 was the odometer rolling over to 13.0.0.0.0. The inscriptions themselves refer to dates beyond it.</p>
+    <p>The Aztecs had the same fifty-two-year round, and at its end they did something I cannot stop thinking about. Every fire in the empire was put out. People waited in the dark on a hill outside the city to see whether the world would go on. When the priests had a new flame, they lit it in the chest of a sacrificed man and carried it out to every hearth. The years themselves were bundles of reeds, tied together and burned. Time was not a line or a number. It was a load that had to be carried, handed on, and sometimes renewed by force.</p>
+    <p>The historian of religion Mircea Eliade argued that archaic societies used ritual to abolish history, returning again and again to the first time, the moment of creation, so that nothing new could pile up and crush them. He called the modern alternative “the terror of history”. I think he meant this: if time does not come back, then every loss is final, and every day is spent for good.</p>
+  </div>
+</section>
+
+<section class="chapter" id="three-words">
+  <header class="ch-head">
+    <p class="ch-num">IV</p>
+    <h2>Three Words</h2>
+    <p class="ch-sub">Chronos, Kairos, Aion, and the old man with the scythe</p>
+  </header>
+  <div class="prose">
+    <p class="drop">The Greeks did not have one word for what I was asking about. They had at least three.</p>
+    <dl class="lexicon">
+      <div><dt lang="grc">χρόνος <span>chronos</span></dt><dd>Counted time. One thing after another. The one that the wrist measures.</dd></div>
+      <div><dt lang="grc">καιρός <span>kairos</span></dt><dd>The right moment. The opening. The time to act, which arrives and then is gone.</dd></div>
+      <div><dt lang="grc">αἰών <span>aion</span></dt><dd>A lifetime, an age, eternity. “Aion is a child playing draughts; the kingship is the child’s,” said Heraclitus.</dd></div>
+    </dl>
+    <p>The sculptor Lysippos made a bronze of Kairos and set it in his own porch as a lesson. A poem by Posidippus has the statue explain itself. Wings on the feet, because he runs. A razor in the hand, because he is sharper than any blade. A long lock of hair hanging over the face, so that you can seize him as he approaches. And the back of the head shaved bald, so that once he has passed no one can grab him. Opportunity was a kind of time, and it had a haircut.</p>
+    <p>Plato called time “a moving image of eternity”. Aristotle, more dryly, called it “number of motion in respect of ‘before’ and ‘after’”, which is the first definition I have found that a clock could satisfy. In the Athenian courts, a speech lasted as long as a jar of water took to drain, about six minutes for a standard jar, and the more money at stake, the more water you got. When documents were read aloud a juror put his finger over the spout. Time was paid out in water, in proportion to value.</p>
+    <p>Then a pun happened. <i>Chronos</i>, time, sounded almost like <i>Kronos</i>, the Titan who castrated his father with a sickle and swallowed his own children so that none of them could replace him. By Plutarch’s day some Greeks were already reading Kronos as an allegory of Time, devouring everything it brings forth. The Romans merged Kronos with Saturn, their god of sowing, who also held a curved blade. The Renaissance stacked it all together: wings, an hourglass, a scythe, a crutch, an old man eating a child. Father Time, the figure you still see on New Year’s cards, is the illustration of a misheard word.</p>
+  </div>
+  <div class="plates two"><figure class="plate"><div class="frame"><img src="images/saturn-scythe-dorigny-1695.jpg" width="1108" height="1450" loading="lazy" decoding="async" alt="Saturn as winged old man with scythe and zodiac wheel (Aquarius, Capricorn), an angel above looking heavenward."></div><figcaption><span class="pl">Pl. VIII</span><span><i>Saturnus</i>. Saturn with his scythe, Capricorn and Aquarius at his feet. Nicolas Dorigny after Raphael, 1695.<span class="src"><a href="https://wellcomecollection.org/works/qaut8xsw" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure><figure class="plate"><div class="frame"><img src="images/chronos-passes-reading-woman.jpg" width="1139" height="1450" loading="lazy" decoding="async" alt="Winged Chronos with scythe and hourglass strides past a reading woman who vainly tries to hold him back."></div><figcaption><span class="pl">Pl. IX</span><span>Winged Time with scythe and hourglass strides past a woman who tries to hold him back.<span class="src"><a href="https://wellcomecollection.org/works/skhq7xtu" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure></div>
+</section>
+
+<section class="chapter" id="arrow">
+  <header class="ch-head">
+    <p class="ch-num">V</p>
+    <h2>The Arrow</h2>
+    <p class="ch-sub">Time with a beginning and an end</p>
+  </header>
+  <div class="prose">
+    <p class="drop">Somewhere in this history the wheel was cut, and the cut ends were pulled into a line. The ancient Hebrews played a large part in that. Their God acted in history, in particular events, on particular days, and the people were commanded to <i>remember</i>. Time had a direction because it had a story: a creation, a covenant, an exile, and a promised end of days.</p>
+    <p>They kept the cycles too, but put them to work. The day begins at sunset, “and the evening and the morning were the first day”, so tomorrow begins at dinner. Every seventh year the land was to rest. Every fiftieth year, the jubilee, debts were to be released and land returned to the families it came from. A scheduled reset of the economy, written into the calendar. The rabbi Abraham Joshua Heschel, in 1951, described the Sabbath as a building made of hours: “The Sabbaths are our great cathedrals; and our Holy of Holies is a shrine that neither the Romans nor the Germans were able to burn.”</p>
+    <p>And in the same scriptures, as if to argue with itself, Ecclesiastes sighs that “there is no new thing under the sun.” The wheel never quite went away.</p>
+    <p>Christianity made the line sharp. Augustine, in the City of God, attacked the philosophers’ cycles directly. If everything recurs, then Christ will be crucified again and again, and that he would not accept: Christ died once, and “rising from the dead, He dies no more.” History now had a beginning, a centre and an end. It could only be lived once.</p>
+    <p>The numbering followed. In 525 a monk named Dionysius Exiguus, working out tables to find the date of Easter, began counting years from the Incarnation rather than from the reign of a persecuting emperor. That count, <i>Anno Domini</i>, is the one on nearly every document on this planet. There is no year zero; 1 BC is followed by AD 1. The idea of counting backwards before Christ was popularised only in 1627. The most widely used count of years in the world is a side effect of an Easter spreadsheet.</p>
+    <p>A line has an end, and the end was described in the Book of Revelation, where an angel swears “that there should be time no longer.” Modern translators say the Greek means “no more delay”, but the older English has stuck, and I like it better. The apocalypse, in that reading, is the abolition of time itself. In 1493 the printers of the Nuremberg Chronicle, a history of the world from creation, left a few blank leaves near the end so that owners could write in whatever happened before the Last Judgment. A book with the end of time built into its binding.</p>
+  </div>
+  <div class="plates two"><figure class="plate"><div class="frame"><img src="images/skeleton-nescitis-diem.jpg" width="1067" height="1450" loading="lazy" decoding="async" alt="A skeleton holding an hourglass and banner &quot;Nescitis diem neque horam&quot; rises over an open grave in a town."></div><figcaption><span class="pl">Pl. X</span><span><i>Nescitis diem neque horam</i>: “Ye know neither the day nor the hour.” Death rises over an open grave with an hourglass.<span class="src"><a href="https://wellcomecollection.org/works/dbukxhwc" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure><figure class="plate"><div class="frame"><img src="images/hogarth-bathos-time-dying-1798.jpg" width="1150" height="1098" loading="lazy" decoding="async" alt="Hogarth&#x27;s Tailpiece: Father Time expires among ruins with broken scythe, hourglass and pipe, uttering &quot;Finis&quot;."></div><figcaption><span class="pl">Pl. XI</span><span>William Hogarth, <i>Tailpiece, or The Bathos</i>, his last print. Time lies dying among ruins with a broken scythe and hourglass, and breathes out his last word: <i>Finis</i>.<span class="src"><a href="https://wellcomecollection.org/works/d23k9nez" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure></div>
+  <div class="prose">
+    <p>Augustine also did something stranger, which I want to note because it comes back later. Having nailed history to a single unrepeatable cross, he went looking for time inside the mind. The past no longer exists. The future does not exist yet. The present has no length. So where is time? He decided there were three presents: “a present of things past, a present of things present, and a present of things future.” Memory, attention, expectation. Time, he suspected, was a stretching of the soul itself, <i>distentio animi</i>. He put time outside in history and inside in the mind at once, and the two have never quite agreed since.</p>
+  </div>
+</section>
+
+<section class="chapter" id="strait-gate">
+  <header class="ch-head">
+    <p class="ch-num">VI</p>
+    <h2>The Strait Gate</h2>
+    <p class="ch-sub">Messianic time</p>
+  </header>
+  <div class="prose">
+    <p class="drop">If the line has an end, then every moment is a moment the end might arrive. This is a different feeling from either the wheel or the clock, and I found it in an unexpected place: in the last essay of a German-Jewish critic named Walter Benjamin, written in 1940 while he was trying to escape the Nazis.</p>
+    <p>Benjamin owned a small watercolour by Paul Klee of a startled angel. He carried it through every exile. In the essay he made it the Angel of History, facing the past, where he sees a single catastrophe piling wreckage at his feet. He would like to stay and mend what has been smashed, but a storm blowing from Paradise has caught his wings and drives him backwards into the future. “This storm,” Benjamin wrote, “is what we call progress.”</p>
+    <p>Against progress he set two kinds of time. One is “homogeneous, empty time”, a smooth track of identical units down which history supposedly rolls. The other is <i>Jetztzeit</i>, now-time, a present charged with everything the past failed to finish. He noticed that during the July Revolution of 1830, in several parts of Paris at once, people fired at the clocks on church towers, as if a clock face were the enemy. And he ended with a remark about an older tradition that forbade its followers to predict the future but did not, because of that, treat the future as empty:</p>
+    <blockquote class="pull">
+      <p>“For every second of time was the strait gate through which the Messiah might enter.”</p>
+      <cite>Walter Benjamin, “Theses on the Philosophy of History”, 1940, trans. Harry Zohn</cite>
+    </blockquote>
+    <p>I keep turning this over. The clock tells you that the next second will be like this one. Messianic time tells you that the next second might be the door. Paul of Tarsus wrote to the Corinthians that “the time is short”, and the philosopher Giorgio Agamben reads the Greek as “the time has contracted”: the time that remains, folded in on itself, in which you go on marrying and buying and mourning, but “as not”, holding everything loosely. It is time measured by what could happen in it, not by how much of it there is.</p>
+  </div>
+</section>
+
+<div class="plates one tall"><figure class="plate"><div class="frame"><img src="images/kircher-arithmologia-1665.jpg" width="1029" height="1450" loading="lazy" decoding="async" alt="Kircher&#x27;s Arithmologia frontispiece: the divine eye in a radiant triangle above the celestial sphere."></div><figcaption><span class="pl">Pl. XII</span><span>Frontispiece of Athanasius Kircher’s <i>Arithmologia</i>, 1665. The eye of God in a blaze of light above the turning sphere.<span class="src"><a href="https://wellcomecollection.org/works/g2fes35g" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure></div>
+
+<section class="chapter" id="other-rooms">
+  <header class="ch-head">
+    <p class="ch-num">VII</p>
+    <h2>Other Rooms</h2>
+    <p class="ch-sub">China, Islam, Japan, and time told by cattle</p>
+  </header>
+  <div class="prose">
+    <p class="drop">I had been following one corridor of the house. There are others.</p>
+    <p>In imperial China the day was divided into twelve <i>shí</i>, double hours, named for the earthly branches and their animals: the hour of the Rat around midnight, the Horse at noon. Alongside them ran a separate count of one hundred <i>kè</i>, changed to ninety-six in 1628 to fit the Western hours the Jesuits brought. The night was split into five watches that stretched and shrank with the seasons, and they were beaten out on drums from towers; in Beijing the Drum Tower kept official time until 1924. Some households told the hour by incense: a coil of powdered incense burned along a maze-like groove, and some mixtures changed their scent as the hours passed. Time could be smelled.</p>
+    <p>The calendar belonged to the emperor. Issuing it was an act of rule, under the Mandate of Heaven, and a wrongly predicted eclipse could be read as a sign that Heaven had withdrawn its support. In 1088 the official Su Song built a clock tower at Kaifeng over twelve metres tall, driven by a water wheel and regulated by an escapement, with an armillary sphere on the roof and little wooden figures that appeared to announce the hours. When the capital fell to invaders in 1127 it was carried off and nobody could make it work again. Centuries later, Jesuit missionaries got into the Forbidden City by bringing European clocks as gifts and offering to repair them.</p>
+    <p>In the Islamic world the year itself was chosen to be out of step with the seasons. The Hijri calendar is purely lunar, 354 or 355 days, and each month begins when the crescent is actually seen. Ramadan drifts backward through the solar year and comes round the seasons in about thirty-three years, so a person can fast through snow in childhood and desert heat in middle age. The day was organised by five prayers fixed by the sun: dawn, noon, the afternoon prayer when a shadow reaches a certain length (and the law schools disagree about which length), sunset, and night. Mosques employed a <i>muwaqqit</i>, a salaried astronomer whose job was to tell people when to pray, using astrolabes and sundials. In 1206 the engineer al-Jazari drew a clock in the shape of an elephant carrying a castle, with a mechanical scribe, serpents and a bird that whistled at the half hours.</p>
+    <p>Some Muslim theologians went further than any engineer. The Ash‘arites held that the world is made of atoms of matter and atoms of time, and that God recreates the whole universe at every instant. Fire burns cotton only because, each time, God makes it so. The universe stops and is rebuilt, moment by moment, and the smoothness we feel is a habit of creation.</p>
+  </div>
+
+  <div class="plates two"><figure class="plate"><div class="frame"><img src="images/kircher-catoptric-sundial-1635.jpg" width="1012" height="1450" loading="lazy" decoding="async" alt="Kircher&#x27;s vaulted reflecting sundial: a hall whose ceiling is drawn with hour lines, zodiac and sun."></div><figcaption><span class="pl">Pl. XIII</span><span>Kircher’s reflecting sundial, 1635: a vaulted hall whose ceiling is ruled with hour lines and read by a spot of reflected sun.<span class="src"><a href="https://wellcomecollection.org/works/cpz7rp2p" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure><figure class="plate"><div class="frame"><img src="images/universal-sundial.jpg" width="831" height="1450" loading="lazy" decoding="async" alt="A universal dial with a terrestrial globe on a pillar above a compass, showing hours across the world."></div><figcaption><span class="pl">Pl. XIV</span><span>A universal dial: a globe on a pillar above a compass, meant to show the hour everywhere on Earth at once.<span class="src"><a href="https://wellcomecollection.org/works/cpyrw6ej" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure></div>
+
+  <div class="prose">
+    <p>Japan kept unequal hours until 1873. When European clocks arrived, Japanese clockmakers took their precise mechanisms and rebuilt them to show <em>variable</em> hours: six for the day, six for the night, their length adjusted by moving weights on the balance bar, at first twice a day at dawn and dusk and later about twice a month. The hours were counted downward, nine, eight, seven, six, five, four, then nine again. Midnight and noon were both nine. The clockmakers had in their hands the device that would make time uniform, and they bent it back to follow the sun.</p>
+    <p>In 1240 the Zen teacher Dōgen wrote an essay called <i>Uji</i>. The word means “sometimes”, “for the time being”, and Dōgen split it into its two characters, being and time. “Time itself is being,” he wrote, “and all being is time.” Mountains are time. Oceans are time. “Do not think that time merely flies away.” It is the most complete refusal I have found of the idea that time is a container things sit inside.</p>
+    <p>And in many places time was simply what was happening. When the anthropologist E. E. Evans-Pritchard lived among the Nuer of what is now South Sudan in the 1930s, he wrote that “the daily timepiece is the cattle clock”: milking, taking the herds to pasture, bringing them back. He added that the Nuer had no word equivalent to his “time”, nothing that could be wasted or saved or fought against. In Madagascar a duration might be “a rice-cooking”, about half an hour, or “the frying of a locust”, a moment. In Burundi, the psychologist Robert Levine was told, a late appointment is “when the cows come in.” Old English had “a pissing while.” In Nairobi and Addis Ababa today, the clock is counted from dawn, so the hour the visitor calls seven is called one. Both are correct.</p>
+    <p>Then there are the people who put the future somewhere else entirely. Speakers of Aymara, in the Andes, gesture forward to mean the past and point over their shoulder for what is to come. The past is what you can see. In Māori, <i>mua</i> means both “in front” and “the time before”; <i>muri</i> means both “behind” and “the future”. The anthropologist W. E. H. Stanner, writing about Aboriginal Australians in the 1950s, tried to explain that the Dreaming could not be fixed at a point in the past, because it “was, and is, everywhen”. He was an outsider reaching for a word, and he knew it. But his word has stayed with me.</p>
+  </div>
+</section>
+
+<section class="chapter" id="furnace">
+  <header class="ch-head">
+    <p class="ch-num">VIII</p>
+    <h2>The Furnace</h2>
+    <p class="ch-sub">Alchemists, who tried to hurry time</p>
+  </header>
+  <div class="prose">
+    <p class="drop">I nearly skipped the alchemists. I thought they belonged to chemistry, or to fraud. But they turned out to be the hinge of this whole report, because they were the first humans I can find who set out to take time into their own hands.</p>
+    <p>The old belief was that metals grow in the earth the way an embryo grows in a womb. Lead is gold that has not had time to ripen. Left in the dark for ages, it would get there on its own. In Ben Jonson’s comedy <i>The Alchemist</i>, from 1610, the swindler Subtle explains it to a sceptic: “The same we say of lead and other metals, / Which would be gold, if they had time.” And the greedy Sir Epicure Mammon answers: “And that / Our art doth further.”</p>
+    <p>Our art doth further. The furnace was a machine for speeding up geology. The alchemist did in weeks what nature would do in millennia. The work went through coloured stages in order, black, then white, then yellow, then red, and if a rainbow film appeared on the matter, the peacock’s tail, you knew you were on schedule. Time was read in colours.</p>
+  </div>
+
+  <div class="plates one wide"><figure class="plate"><div class="frame"><img src="images/melencolia-durer-facsimile.jpg" width="1132" height="1450" loading="lazy" decoding="async" alt="Copy of Dürer&#x27;s Melencolia I: a brooding winged figure amid hourglass, bell, magic square, polyhedron and comet."></div><figcaption><span class="pl">Pl. XV</span><span>Albrecht Dürer, <i>Melencolia I</i>, 1514 (nineteenth-century facsimile). The hourglass and bell overhead; the magic square whose bottom row gives the year.<span class="src"><a href="https://wellcomecollection.org/works/sdrkq9e2" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure></div>
+<div class="plates three"><figure class="plate"><div class="frame"><img src="images/atalanta-saturn-stone-1618.jpg" width="1033" height="1450" loading="lazy" decoding="async" alt="Maier&#x27;s Atalanta fugiens emblem XII: the stone Saturn vomited up is set on Mount Helicon as a monument."></div><figcaption><span class="pl">Pl. XVI</span><span>Michael Maier, <i>Atalanta fugiens</i>, Emblem XII. The stone Saturn swallowed in place of his son is set up on Helicon “as a monument to mortals”.<span class="src"><a href="https://wellcomecollection.org/works/ut2w4vzd" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure><figure class="plate"><div class="frame"><img src="images/sol-luna-dragon-1620.jpg" width="1053" height="1450" loading="lazy" decoding="async" alt="Maier emblem: Sun and Moon in the heavens with a dragon&#x27;s spiralling body and the words &quot;deferens caput et caudam draconis&quot;."></div><figcaption><span class="pl">Pl. XVII</span><span>Sun and Moon over a coiled dragon, from Maier’s circle, 1620.<span class="src"><a href="https://wellcomecollection.org/works/jbv8efwf" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure><figure class="plate"><div class="frame"><img src="images/basilius-serpents-alchemy-1618.jpg" width="1150" height="1144" loading="lazy" decoding="async" alt="Alchemical emblem: three serpents knotted in a circle above a winged dragon-like creature."></div><figcaption><span class="pl">Pl. XVIII</span><span>Serpents knotted in a ring, from the <i>Tripus aureus</i>, 1618.<span class="src"><a href="https://wellcomecollection.org/works/u2h4eujj" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure></div>
+
+  <div class="prose">
+    <p>The god of the first, black stage was Saturn. Lead was his metal. Melancholy was his temper, the black bile that belonged to scholars, geniuses and alchemists. In Albrecht Dürer’s engraving <i>Melencolia I</i> of 1514, a winged figure sits idle among tools, with an hourglass and a bell over her head and a magic square whose bottom row spells out the year. Their emblem of time itself was the ouroboros, a serpent swallowing its tail, labelled in one Greek manuscript “the One is the All”. A loop with no beginning.</p>
+    <p>Eliade, the historian I quoted before, saw where this led. The alchemist “put himself in the place of Time”, he wrote, achieving in weeks what would have taken aeons. And then the sentence that made me stop reading for a day:</p>
+    <blockquote class="pull">
+      <p>“Henceforth science and labour are to do the work of Time.”</p>
+      <cite>Mircea Eliade, <i>The Forge and the Crucible</i>, 1956; trans. Stephen Corrin</cite>
+    </blockquote>
+    <p>The alchemist was afraid of time, Eliade thought, and kept a kind of reverence for it. The modern world kept the ambition and lost the fear. Factories, laboratories, express trains and overnight delivery are all furnaces. They are all built on the conviction that whatever nature takes ages to do, we can do faster, and that time is the obstacle between us and the gold.</p>
+  </div>
+</section>
+
+<section class="chapter" id="bells">
+  <header class="ch-head">
+    <p class="ch-num">IX</p>
+    <h2>Bells</h2>
+    <p class="ch-sub">The monastery and the market</p>
+  </header>
+  <div class="prose">
+    <p class="drop">The machine that would finish the job was born in a place devoted to eternity.</p>
+    <p>Around 530 Benedict of Nursia wrote a rule for monks that divided the day into offices of prayer: Vigils in the night, then Lauds, Prime, Terce, Sext, None, Vespers and Compline. “As soon as the signal for the time of the divine office is heard,” the Rule says, “let everyone, leaving whatever he hath in his hands, hasten with all speed.” Someone had to give that signal. A whole community’s clock was a person, a monk responsible for judging the hour from the stars or from the number of psalms he had chanted, and ringing a bell.</p>
+    <p>The word noon comes from None, the ninth hour after sunrise, around three in the afternoon. Over a couple of centuries it slid back to midday. One explanation is that monks who fasted until None quietly said it earlier and earlier.</p>
+    <p>Bells spread from the cloister to the town. In the cloth cities of Flanders and Artois, merchants hung work bells to mark the start and end of the labour day and the breaks within it. The workers fought them. In 1367 the town of Thérouanne got rid of its workers’ bell because, the record says, it caused discord. The historian Jacques Le Goff described this as a struggle between the Church’s time and the merchant’s time. For the Church, time belonged to God, which is part of why charging interest was condemned: the usurer was selling time, and time was not his to sell. For the merchant, time was a cost and a price, and it belonged to whoever paid for it.</p>
+  </div>
+  <div class="plates one tall"><figure class="plate"><div class="frame"><img src="images/time-is-time-was-woodcut-1700.jpg" width="1150" height="974" loading="lazy" decoding="async" alt="Crude woodcut of Friar Bacon&#x27;s brass head proclaiming &quot;Time is&quot; and &quot;Time was&quot; as a man sleeps."></div><figcaption><span class="pl">Pl. XIX</span><span>The brass head of Friar Bacon speaks three times: “Time is.” “Time was.” “Time is past.” The friar sleeps through it. Woodcut, c. 1700–1720.<span class="src"><a href="https://wellcomecollection.org/works/ekj4rgvc" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure></div>
+  <div class="prose">
+    <p>In 1934 the American critic Lewis Mumford put the argument in a single line that I have seen quoted more than any other in my research.</p>
+    <blockquote class="pull">
+      <p>“The clock, not the steam-engine, is the key-machine of the modern industrial age.”</p>
+      <cite>Lewis Mumford, <i>Technics and Civilization</i>, 1934</cite>
+    </blockquote>
+    <p>The clock, Mumford wrote, “dissociated time from human events”. Its product is seconds and minutes. The monasteries, he thought, had given human enterprise “the regular collective beat and rhythm of the machine”, centuries before there was a machine to beat it.</p>
+  </div>
+</section>
+
+<section class="chapter" id="escapement">
+  <header class="ch-head">
+    <p class="ch-num">X</p>
+    <h2>The Escapement</h2>
+    <p class="ch-sub">A wheel that turns once a day</p>
+  </header>
+  <div class="prose">
+    <p class="drop">In 1271 an English scholar called Robertus Anglicus wrote that clockmakers were trying to make a wheel that would turn exactly once for each turn of the heavens, “but they cannot quite perfect their work.” Notice how the problem was put. The day was one rotation. The hours were what you got by cutting it up.</p>
+    <p>Within a few decades someone solved it with the verge escapement, a device that lets a falling weight turn a wheel by just one tooth at a time, tick, tick, tick, at a rate that does not change with the seasons. That is the decisive thing. The mechanical clock could not stretch its hours. It made every hour equal, winter and summer, day and night, because it had no idea where the sun was.</p>
+    <p>The first ones had no faces. The clock at Salisbury Cathedral, from about 1386, simply struck a bell. Time was a sound that rolled over the town. Dials came, then figures: at Wells, four mounted knights have charged round a little tilting yard and one has been knocked down at the striking of the hour, again and again, since about 1390. At Strasbourg a gilded mechanical rooster, built in the 1350s, flapped its wings and crowed. For roughly three hundred years, most clocks had only an hour hand. The minute hand became common only after 1656, when Christiaan Huygens hung a pendulum on a clock and improved its accuracy from something like a quarter of an hour a day to something like a quarter of a minute.</p>
+  </div>
+  <div class="plates two"><figure class="plate"><div class="frame"><img src="images/strasbourg-astronomical-clock.jpg" width="922" height="1450" loading="lazy" decoding="async" alt="The towering Gothic astronomical clock of Strasbourg with its astrolabe dial, calendar ring, automata and spiral stair tower."></div><figcaption><span class="pl">Pl. XX</span><span>The astronomical clock of Strasbourg Cathedral, a Gothic tower of dials, automata and calendar wheels.<span class="src"><a href="https://www.rijksmuseum.nl/en/collection/RP-P-1904-990" target="_blank" rel="noopener">Open-access museum collection</a></span></span></figcaption></figure><figure class="plate"><div class="frame"><img src="images/time-and-death-clock-1746.jpg" width="945" height="1450" loading="lazy" decoding="async" alt="Winged Time and a skeleton Death flank a clock face below a draped memorial inscription for Emperor Charles VII."></div><figcaption><span class="pl">Pl. XXI</span><span>Time and Death flank a clock face on a memorial print for Emperor Charles VI, 1746.<span class="src"><a href="https://wellcomecollection.org/works/dhnmp8xu" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure></div>
+  <div class="prose">
+    <p>Once there was a machine that ticked identically forever, the philosophers began to say the universe was one. Johannes Kepler wrote in 1605 that his aim was to show “the celestial machine is not like a divine creature, but like a clock.” Robert Boyle called the world “a great piece of clock-work.” Gottfried Leibniz pictured God as a perfect clockmaker who had built body and soul like two timepieces set going so precisely at the start that they would agree forever.</p>
+    <p>And Isaac Newton, in 1687, wrote down the version of time that most of the people I met still carry around without knowing it:</p>
+    <blockquote class="pull">
+      <p>“Absolute, true, and mathematical time, of itself, and from its own nature, flows equably without relation to anything external.”</p>
+      <cite>Isaac Newton, <i>Principia</i>, Scholium, 1687, trans. Motte & Cajori</cite>
+    </blockquote>
+    <p>Without relation to anything external. Not the sun, not the stars, not the cattle or the prayers or the price of barley. A river with no banks that flows at the same rate everywhere, whether or not anything happens in it. What I find most interesting is that Newton admitted no one could ever observe this time. “It may be,” he wrote in the same passage, “that there is no such thing as an equable motion, whereby time may be accurately measured.” He invented a perfect clock that nobody could see, and then asked astronomers to correct the sun to match it.</p>
+  </div>
+</section>
+
+<section class="chapter" id="money">
+  <header class="ch-head">
+    <p class="ch-num">XI</p>
+    <h2>Time Is Money</h2>
+    <p class="ch-sub">The factory</p>
+  </header>
+  <div class="prose">
+    <p class="drop">In 1748 Benjamin Franklin wrote advice to a young tradesman. “Remember that time is money,” it begins. He meant it as a calculation: a man who could earn ten shillings a day and spent half of it idle had not just spent sixpence on his amusement but thrown away five shillings besides. To an outsider like me this is the strangest sentence in the archive. Money is a promise among humans. Time had been the motion of the heavens. Franklin made them exchangeable.</p>
+    <p>In 1967 the historian E. P. Thompson wrote the essay that explains what happened next. Before the factories, he argued, most work was <em>task-oriented</em>. You worked until the hay was in, or the catch was landed, or the cloth was finished, and then you stopped, and work and life were mixed together in the day. Weavers worked in bursts and took Monday off; they called it Saint Monday, as if it were a holy day. Franklin, in his own memoirs, boasts that he never made a Saint Monday.</p>
+    <p>The factory changed the unit. A worker was no longer paid for a task but for <em>time</em>, and so the employer had to own the time and police it. There were bells, then factory clocks, then fines for lateness. Some masters were accused of setting the clocks back in the morning and forward at night. Workers were sometimes discouraged from carrying watches of their own. At one ironworks, the rulebook appointed a Monitor whose whole job was to keep the record of other men’s time. “Time is now currency,” Thompson wrote. “It is not passed but spent.”</p>
+    <blockquote class="pull">
+      <p>“A stern room, with a deadly statistical clock in it, which measured every second with a beat like a rap upon a coffin-lid.”</p>
+      <cite>Charles Dickens, <i>Hard Times</i>, 1854</cite>
+    </blockquote>
+    <p>In 1888 a jeweller in Auburn, New York, named Willard Bundy patented a clock that stamped the time on a card when a worker arrived and left. A little later, Frederick Winslow Taylor walked factory floors with a stopwatch, breaking each job into motions and timing every one. A worker’s day became a sum of measured seconds. In Charlie Chaplin’s film <i>Modern Times</i> a salesman demonstrates a machine that feeds a man his lunch so he can keep working, and an image of the boss appears on a giant screen in the washroom to tell him to stop stalling.</p>
+    <p>The workers learned. Thompson’s sharpest observation is that the next generations stopped fighting <em>against</em> time and started fighting <em>about</em> it, for the ten-hour day, for overtime pay, for the weekend. “They had learned their lesson, that time is money, only too well.” The linguists George Lakoff and Mark Johnson pointed out in 1980 that English speakers spend time, save it, waste it, invest it, budget it, borrow it, and run out of it, and that these habits of speech “are relatively new in the history of the human race” and “have arisen in modern industrialized societies.” I had thought I was hearing the way humans think about time. I was hearing the way they think about wages.</p>
+  </div>
+  <div class="plates two"><figure class="plate"><div class="frame"><img src="images/stimmer-skeleton-old-man-1580.jpg" width="1150" height="1335" loading="lazy" decoding="async" alt="Bold woodcut of Death with hourglass whispering to a weary old man."></div><figcaption><span class="pl">Pl. XXII</span><span>Tobias Stimmer, 1580. Death holds up the hourglass to a tired old man.<span class="src"><a href="https://wellcomecollection.org/works/f87kgrd3" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure><figure class="plate"><div class="frame"><img src="images/blindfolded-mower-17c.jpg" width="970" height="1450" loading="lazy" decoding="async" alt="A blindfolded naked man scythes a field of grain, an emblem of death&#x27;s indifference."></div><figcaption><span class="pl">Pl. XXIII</span><span>A blindfolded mower scythes the grain without looking. Seventeenth-century emblem.<span class="src"><a href="https://wellcomecollection.org/works/qpryav6g" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure></div>
+</section>
+
+<section class="chapter" id="one-noon">
+  <header class="ch-head">
+    <p class="ch-num">XII</p>
+    <h2>One Noon</h2>
+    <p class="ch-sub">Railways and the standard hour</p>
+  </header>
+  <div class="prose">
+    <p class="drop">Even after the clocks were everywhere, every town still had its own noon, because noon was when the sun stood highest over that town. Bristol was about ten minutes behind London. Nobody minded, because nobody could get from one to the other in less than ten minutes of difference.</p>
+    <p>The railway could. A timetable is useless if every station keeps its own time, and so in 1840 the Great Western Railway began running all its trains on London time, and in 1847 the Railway Clearing House recommended Greenwich time for every line in Britain. The towns resisted. The clock on the Exchange in Bristol still has two minute hands, one for Bristol and one for Greenwich. A city lived in two nows at once and decided to keep both.</p>
+    <p>In the United States there were dozens of railway times, and on the eighteenth of November 1883 the railroads simply agreed among themselves to replace them with four standard zones. In many towns the clocks struck twelve, were stopped or set back, and struck twelve again. People called it the Day of Two Noons. A newspaper in Indianapolis grumbled that people “will have to marry by railroad time and die by railroad time.” The law caught up years later.</p>
+    <p>In 1884 delegates from twenty-five nations met in Washington and voted, twenty-two to one, with two abstaining, to make the meridian through Greenwich the zero line of the world. France abstained, kept Paris time, and when it finally gave in, in 1911, wrote its law so as not to name Greenwich at all: legal time would be “Paris mean time, retarded by 9 minutes and 21 seconds.”</p>
+  </div>
+  <div class="plates one wide"><figure class="plate"><div class="frame"><img src="images/eclipse-london-1748.jpg" width="1150" height="972" loading="lazy" decoding="async" alt="Diagrams of the solar eclipse of 1748 and Earth&#x27;s motion above a panorama of London and St Paul&#x27;s."></div><figcaption><span class="pl">Pl. XXIV</span><span>The solar eclipse of 1748, its path and the motion of the Earth worked out over a panorama of London.<span class="src"><a href="https://wellcomecollection.org/works/w23frzxr" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure></div>
+  <div class="prose">
+    <p>For decades, in London, a woman named Ruth Belville sold time door to door. Each week she took her chronometer, a watch made in 1794 that she called Arnold, to the Royal Observatory, set it by the official clock, and then travelled round to her subscribers, mostly watchmakers, so they could set their clocks by hers. She carried the time in her handbag.</p>
+    <p>In 1894 a young anarchist named Martial Bourdin blew himself up in Greenwich Park, near the Observatory. No one knows what he intended. Joseph Conrad turned it into the plot of <i>The Secret Agent</i>, in which a foreign diplomat explains why the bomb must go there: an attack on art or on a king would be understood, but an attack on Greenwich, on the zero line of time, would be absurd, and the absurd is what terrifies. “The whole civilised world has heard of Greenwich,” he says. Conrad understood that the most fundamental fact about the new time was that people had stopped seeing it as an invention.</p>
+    <p>Today China, a country about as wide as the continental United States, keeps one single time zone. In the far west, in Xinjiang, the sun can rise in winter well after what the clocks call nine. Many offices there keep an unofficial local time two hours behind. Two nows again, in one country, a hundred and seventy years after Bristol.</p>
+  </div>
+</section>
+
+<section class="chapter" id="erasures">
+  <header class="ch-head">
+    <p class="ch-num">XIII</p>
+    <h2>Erasures</h2>
+    <p class="ch-sub">Deleting days, decimalising hours</p>
+  </header>
+  <div class="prose">
+    <p class="drop">If time belongs to whoever measures it, then it can be edited.</p>
+    <p>The Roman calendar had drifted so badly by Caesar’s time that 46 BCE was made 445 days long to set it right. Sixteen centuries later Caesar’s year had drifted again, about ten days against the equinox, which mattered because the date of Easter depended on it. In 1582 Pope Gregory XIII decreed that “ten days shall be removed from the month of October.” In Catholic Europe the fourth of October was followed by the fifteenth. Britain, being Protestant, waited until 1752, by which time the gap was eleven days. The story that crowds rioted shouting “Give us our eleven days” is very probably a myth; it seems to have grown from a banner in a satirical painting by Hogarth. But the British tax year still ends on the fifth of April because of those missing days. Sweden, trying to do it gradually, ended up with a thirtieth of February in 1712.</p>
+    <p>The French Revolution went further. Its calendar, adopted in 1793, began the era not with Christ but with the Republic, and dismissed the old count as the “vulgar era”. The months were renamed for the weather: Vendémiaire for the vintage, Brumaire for fog, Frimaire for frost, Nivôse for snow. The days, instead of saints, were given plants, animals and tools. You might be born on the day of the carrot, the horse or the wine vat. And the Revolution decimalised the hour itself: ten hours in a day, a hundred minutes in an hour, a hundred seconds in a minute. Clockmakers made dials with both scales.</p>
+  </div>
+  <div class="plates two"><figure class="plate"><div class="frame"><img src="images/old-man-hourglass-ancora-imparo-1538.jpg" width="1059" height="1450" loading="lazy" decoding="async" alt="A bent old man in a walking frame with an hourglass beneath the motto &quot;Ancora imparo&quot; (I am still learning)."></div><figcaption><span class="pl">Pl. XXV</span><span><i>Ancora imparo</i>, “I am still learning.” An old man with a walker and an hourglass. Antonio Salamanca, Rome, 1538.<span class="src"><a href="https://wellcomecollection.org/works/acemrwpz" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure><figure class="plate"><div class="frame"><img src="images/amman-astronomer-woodcut-1568.jpg" width="1110" height="1450" loading="lazy" decoding="async" alt="Jost Amman woodcut of a bearded astronomer measuring a globe with dividers, armillary sphere beside him."></div><figcaption><span class="pl">Pl. XXVI</span><span>The astronomer, from Jost Amman’s <i>Book of Trades</i>, 1568.<span class="src"><a href="https://wellcomecollection.org/works/egcu9yww" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure></div>
+  <div class="prose">
+    <p>Decimal time was suspended after about six months, in 1795. The metre and the gram came out of the same reforming laws and conquered most of the planet. Time was the one quantity people would not let be rationalised. They will accept a new length and a new weight. They would not accept a new hour. I suspect this is because the hour had already sunk below the level where people think it was ever decided.</p>
+  </div>
+</section>
+
+<section class="chapter" id="shadows">
+  <header class="ch-head">
+    <p class="ch-num">XIV</p>
+    <h2>Mere Shadows</h2>
+    <p class="ch-sub">What the physicists did to Newton’s river</p>
+  </header>
+  <div class="prose">
+    <p class="drop">The most famous revision of time in human history opens with a train timetable. In 1905 a clerk at the Swiss patent office named Albert Einstein wrote: “If, for instance, I say, ‘That train arrives here at 7 o’clock,’ I mean something like this: ‘The pointing of the small hand of my watch to 7 and the arrival of the train are simultaneous events.’” Then he asked what “simultaneous” could mean for two events far apart, and answered that it could only mean whatever you got by sending light signals between clocks. Time was not a river. It was a procedure for synchronising clocks, exactly the problem the railways and telegraphs had been working on for fifty years.</p>
+    <p>The consequences are well known now and still unsettling. Clocks that move run slow compared with clocks that stay put. Clocks lower in a gravitational field run slow compared with clocks higher up. In 2010 physicists at the American standards laboratory measured the difference with two clocks a third of a metre apart in height. Your head ages faster than your feet. The navigation satellites that tell your phone where it is have their clocks deliberately tuned to the wrong rate before launch, so that up there, in weaker gravity and at high speed, relativity tunes them to the right one. Without that correction they would drift by about thirty-eight millionths of a second a day, and the map would be off by kilometres within a day.</p>
+    <blockquote class="pull">
+      <p>“Henceforth space by itself, and time by itself, are doomed to fade away into mere shadows, and only a kind of union of the two will preserve an independent reality.”</p>
+      <cite>Hermann Minkowski, Cologne, 21 September 1908</cite>
+    </blockquote>
+    <p>Spacetime. It is an abstraction, but it is the most human abstraction I know, because it is built entirely out of the act of looking: light leaving one thing and arriving at another. In 1922 in Paris the philosopher Henri Bergson, then more famous than Einstein, argued that the time of physics was a spatialised fiction and that real time was <i>durée</i>, the lived flowing of experience, the time you spend waiting for sugar to dissolve in water. Einstein answered briefly that the time of the philosophers did not exist; there was only a psychological time, different from the physicist’s. Many people decided Bergson lost. I am not sure he did. They were describing two different animals and arguing over which one was the real one.</p>
+    <p>Physics then made it stranger. Its fundamental equations work just as well forwards as backwards. The only law that cares about the direction is the one about disorder: heat spreads, things mix, entropy rises. In 1928 the astronomer Arthur Eddington named this “time’s arrow”. The physicist Carlo Rovelli puts it this way: “In the elementary equations of the world, the arrow of time appears only where there is heat.” The future, in this account, is just the direction in which things get shuffled. And when physicists tried to write down a quantum description of the whole universe, the equation they got, in 1967, has no time in it at all. Julian Barbour concluded that “time as such does not exist,” and that we are a series of still configurations, each containing records that feel like memories.</p>
+    <p>Einstein, when his oldest friend Michele Besso died in 1955, wrote to the family that for believing physicists the distinction between past, present and future was only an illusion, however stubborn. He wrote it as a condolence. He died four weeks later. The most famous human sentence calling time an illusion was written to comfort a grieving family.</p>
+  </div>
+  <div class="plates two"><figure class="plate"><div class="frame"><img src="images/kircher-microcosm-macrocosm-1650.jpg" width="999" height="1450" loading="lazy" decoding="async" alt="Kircher&#x27;s &quot;Typus sympathicus microcosmi cum megacosmo&quot;: a man inside an oval of zodiac and planetary correspondences."></div><figcaption><span class="pl">Pl. XXVII</span><span>Kircher, <i>Typus sympathicus microcosmi cum megacosmo</i>, 1650. A human body laid out inside the zodiac: the cosmos measured from the human outward.<span class="src"><a href="https://wellcomecollection.org/works/nu5fhxgj" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure><figure class="plate"><div class="frame"><img src="images/fludd-hochma-cosmos-1626.jpg" width="980" height="1450" loading="lazy" decoding="async" alt="Fludd: a cosmic sunburst of Wisdom (Hochma) ringed by clouds and the angelic orders."></div><figcaption><span class="pl">Pl. XXVIII</span><span>Robert Fludd, 1626. Light pours out of the centre through rings of cloud.<span class="src"><a href="https://wellcomecollection.org/works/zqj8k7r2" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure></div>
+</section>
+
+<section class="chapter" id="atom">
+  <header class="ch-head">
+    <p class="ch-num">XV</p>
+    <h2>The Atom’s Second</h2>
+    <p class="ch-sub">Time without a planet</p>
+  </header>
+  <div class="prose">
+    <p class="drop">For all of human history the second was a fraction of the day. In 1967 that ended. The world’s metrologists decided that a second would be “the duration of 9 192 631 770 periods of the radiation corresponding to the transition between the two hyperfine levels of the ground state of the caesium 133 atom.” The second was cut loose from the Earth.</p>
+    <p>The Earth did not keep up. Its spin wobbles and slows, very slightly, and so from 1972 a committee began inserting an extra second into the year now and then, twenty-seven times in all, to keep the atom’s clock in step with the planet. For that one second the clock reads 23:59:60, a time that much software insists cannot exist. Some companies stopped inserting it and instead smeared it, stretching every second for most of a day by a tiny amount. In 2022 the metrologists voted to stop adding leap seconds altogether by 2035 and let noon drift away from the sun over the centuries. After about five thousand years of humans adjusting their clocks to match the sky, they decided to let the sky be wrong.</p>
+    <p>Most of the machines on this planet count seconds from midnight at the start of the first of January 1970, an arbitrary Thursday, and many of them store that count in a way that will overflow on a Tuesday in January 2038. Your phone does not really tell the time. It receives it, invisibly, from a hierarchy of servers built on a protocol a single professor designed in 1985, ultimately from atomic clocks, ultimately from caesium. In 1998 a Swiss watch company tried to replace hours and time zones with a thousand “beats” a day, the same everywhere on Earth, counted from a meridian in the town of Biel. It did not catch on. Even the Moon is getting its own time standard, because clocks there run fast by a few dozen microseconds a day.</p>
+    <p>And this, I realised, is the end of the road that began at the alchemist’s furnace. The sky has been taken out of time completely. What is left is a count of vibrations, perfectly regular, belonging to no place and no one, a frame laid over the world. Newton’s river, built out of metal. It is extraordinarily useful. It is also the most unusual way to experience time that humans have ever tried, and they have been trying it, at this level of precision, for about the length of one human life.</p>
+  </div>
+  <div class="plates one"><figure class="plate"><div class="frame"><img src="images/solar-system-comets.jpg" width="1150" height="1088" loading="lazy" decoding="async" alt="The solar system with orbits of five remarkable comets, Saturn and Jupiter drawn with their moons."></div><figcaption><span class="pl">Pl. XXIX</span><span>The solar system with the orbits of five remarkable comets, eighteenth century.<span class="src"><a href="https://wellcomecollection.org/works/sgb9rs7p" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure></div>
+</section>
+
+<section class="chapter" id="abyss">
+  <header class="ch-head">
+    <p class="ch-num">XVI</p>
+    <h2>Abyss and Pulse</h2>
+    <p class="ch-sub">The very long and the very close</p>
+  </header>
+  <div class="prose">
+    <p class="drop">Two other discoveries kept interrupting the story, from opposite ends of the scale.</p>
+    <p>The first is depth. In 1650 Archbishop James Ussher calculated from the Bible that Creation had begun at the start of the evening preceding the twenty-third of October, 4004 BC. He gave it a time of day, like an appointment. In 1788 the geologist James Hutton, looking at rock layers laid down and lifted and worn and laid down again, concluded that in the history of the Earth “we find no vestige of a beginning,—no prospect of an end.” His friend John Playfair, who went with him by boat to see the tilted cliffs at Siccar Point, wrote afterwards that “the mind seemed to grow giddy by looking so far into the abyss of time.” Deep time began as a kind of vertigo before it was a number. The number, when it came, was about four and a half billion years. The writer John McPhee observed that if the Earth’s history were the length of your outstretched arms, one stroke of a nail file would erase all of human history.</p>
+    <p>The second is the pulse. In 1729 a French astronomer named de Mairan put a mimosa plant in a dark cupboard and found that its leaves went on opening and closing on a daily rhythm without any sun at all. There was a clock inside the plant. In 1751 Linnaeus imagined a garden of flowers that opened and closed at known hours, a flower clock, which would of course have been correct only in Uppsala. In 1962 a young French cave explorer, Michel Siffre, lived for two months in an underground glacier with no clock and no daylight. When his team told him it was over, he thought it was the twentieth of August. It was the fourteenth of September. He had lost nearly a month, and a count of five real minutes felt to him like two. “It’s like one long day,” he said.</p>
+    <p>The body keeps its own time, roughly a day long, and the clock on the wall does not always agree with it. Many people now shift their sleep by an hour or more every weekend, as if flying across time zones without leaving home. Researchers call it social jetlag. In seventeenth-century Europe, according to the historian Roger Ekirch, many people slept in two pieces, waking around midnight for an hour to pray, think, talk or make love, and then sleeping again. Others now question how widespread it was. But I notice that the people I met who wake in the middle of the night think there is something wrong with them.</p>
+  </div>
+  <div class="plates two"><figure class="plate"><div class="frame"><img src="images/skull-timepiece-faithorne-1654.jpg" width="1150" height="1040" loading="lazy" decoding="async" alt="Vanitas still life: a large skull beside a pocket watch and a rose in a glass vase."></div><figcaption><span class="pl">Pl. XXX</span><span>A skull, a watch, a rose. William Faithorne after Philippe de Champaigne, c. 1654–62. CC BY 4.0, Wellcome Collection.<span class="src"><a href="https://wellcomecollection.org/works/k4hymg3k" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure><figure class="plate"><div class="frame"><img src="images/death-spear-hourglass-hondius-17c.jpg" width="928" height="1450" loading="lazy" decoding="async" alt="A skeleton leans on a spear beside an hourglass above the motto &quot;Post funera vita&quot;."></div><figcaption><span class="pl">Pl. XXXI</span><span>Death leans beside an hourglass above the motto <i>Post funera vita</i>, life after death. Hendrik Hondius, seventeenth century.<span class="src"><a href="https://wellcomecollection.org/works/kbnjc3fv" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure></div>
+</section>
+
+<section class="chapter coda" id="report">
+  <header class="ch-head">
+    <p class="ch-num">Coda</p>
+    <h2>Report</h2>
+  </header>
+  <div class="prose">
+    <p class="drop">Here is what I will tell them at home.</p>
+    <p>The humans have tried many times. They have read time from the stars and from the moon and from shadows and the flooding of rivers. They have made it a wheel and an arrow and a snake. They have counted it in sixties, and in sevens that came from nowhere, and in eras that begin with a god’s birth or a king’s flight or a republic. They have measured it in water, sand, fire, incense, chanted psalms, cooked rice, cows coming home, and the shivering of an atom. They have thought of it as a god who eats his children, a debt, an opportunity with a haircut, a burden carried by gods, a stretching of the soul, a door through which salvation might enter at any second, and a coordinate.</p>
+    <p>The one they live in now is uniform, empty, and owned. It flows at the same rate whether anything happens or not. It is sold by the hour. It is the same in every room of the planet to within a billionth of a second, and it is wrong about the sun on purpose. It was made, piece by piece, by monks who wanted to pray on time, merchants who wanted to be paid for it, alchemists who wanted to hurry it, physicists who wanted to describe it and factories that wanted to own it. Most of it is less than three centuries old. Its current precision is younger than some of the people wearing it.</p>
+    <p>It works. I would not want to catch a train without it. But I am struck by how completely they have forgotten that it was an invention, and how many other kinds of time are still here, underneath, if you know where to look. In the stretch of an evening when a meal takes as long as it takes. In a church bell. In the five nameless days. In the moment that is right for something, and then gone. In a Sabbath that cannot be burned. In a body that wakes at three in the morning for no reason it can give.</p>
+    <p>I asked one of them, near the end, whether she thought her people would ever go back to any of the old ways. She looked at her wrist, which I now understand was not an answer but a habit, and said she did not know, but that she had to go.</p>
+    <p class="loop-line">So I asked her the only question I had learned to ask properly.</p>
+  </div>
+  <div class="plates one tall"><figure class="plate"><div class="frame"><img src="images/phoenix-droeshout.jpg" width="1045" height="1450" loading="lazy" decoding="async" alt="The phoenix immolating itself on a pyre beneath the sun&#x27;s rays, emblem of eternity and rebirth."></div><figcaption><span class="pl">Pl. XXXII</span><span>The phoenix on its pyre beneath the sun: the old emblem of time that ends and begins again. John Droeshout.<span class="src"><a href="https://wellcomecollection.org/works/p9mbt6cn" target="_blank" rel="noopener">Wellcome Collection</a></span></span></figcaption></figure></div>
+  <a class="begin-again" href="#top" id="begin-again">
+    <span class="ba-q">What time is it?</span>
+    <span class="ba-note">Return to the beginning</span>
+  </a>
+</section>
+
+</main>
+
+<footer class="colophon">
+  <div>
+    <h3>About this report</h3>
+    <p>Written from notes compiled by thirty-two research briefs, each checking dates and quotations against primary texts or standard translations. Quotations are given in the translations named beside them. Where scholars dispute a story, such as the eleven-day riots or the terrors of the year 1000, the text says so.</p>
+    <p>The live clocks are approximate where the old systems depended on sunrise and sunset: Babylonian and planetary hours here count from 18:00 and 06:00, and the canonical hours are rounded to the usual three-hour blocks.</p>
+  </div>
+  <div>
+    <h3>The plates</h3>
+    <p>Engravings and woodcuts from the Wellcome Collection and other open-access collections, used under the Public Domain Mark or CC0 unless noted. Each caption names the work and links to its source.</p>
+    <p>Set in IM Fell English, cut from the types Bishop John Fell gave to Oxford in the 1670s, with Newsreader for the text and IBM Plex Mono for the machine count.</p>
+  </div>
+</footer>
+
+<script>
+// One instant, many answers. Each function takes a Date and returns
+// { value, note } describing how some human system would name that moment.
+// Everything is computed locally from the viewer's clock; nothing is fetched.
+
+const pad = (n, w = 2) => String(n).padStart(w, "0");
+const DAY = 86400000;
+
+function fracOfLocalDay(d) {
+  const m = new Date(d); m.setHours(0, 0, 0, 0);
+  return (d - m) / DAY;
+}
+function julianDay(d) { return d.getTime() / DAY + 2440587.5; }
+
+function intlDate(d, cal, opts) {
+  try {
+    return new Intl.DateTimeFormat("en-u-ca-" + cal, opts || { year: "numeric", month: "long", day: "numeric" }).format(d);
+  } catch (e) { return null; }
+}
+
+const BRANCHES = [
+  ["Zǐ", "Rat"], ["Chǒu", "Ox"], ["Yín", "Tiger"], ["Mǎo", "Rabbit"], ["Chén", "Dragon"], ["Sì", "Snake"],
+  ["Wǔ", "Horse"], ["Wèi", "Goat"], ["Shēn", "Monkey"], ["Yǒu", "Rooster"], ["Xū", "Dog"], ["Hài", "Pig"],
+];
+const TZOLKIN = ["Imix", "Ik'", "Ak'bal", "K'an", "Chikchan", "Kimi", "Manik'", "Lamat", "Muluk", "Ok",
+  "Chuwen", "Eb'", "B'en", "Ix", "Men", "K'ib'", "Kab'an", "Etz'nab'", "Kawak", "Ajaw"];
+const HAAB = ["Pop", "Wo'", "Sip", "Sotz'", "Sek", "Xul", "Yaxk'in", "Mol", "Ch'en", "Yax", "Sak'", "Keh",
+  "Mak", "K'ank'in", "Muwan", "Pax", "K'ayab", "Kumk'u", "Wayeb'"];
+const PLANET_DAY = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"];
+const CHALDEAN = ["Saturn", "Jupiter", "Mars", "Sun", "Venus", "Mercury", "Moon"];
+
+const clocks = [
+  {
+    id: "civil", label: "Your device", origin: "Civil time, set by treaty and satellite",
+    fn: (d) => ({
+      value: `${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`,
+      note: Intl.DateTimeFormat().resolvedOptions().timeZone || "local zone",
+    }),
+  },
+  {
+    id: "unix", label: "Unix", origin: "Seconds since 1 January 1970, midnight UTC",
+    fn: (d) => ({ value: Math.floor(d.getTime() / 1000).toLocaleString("en-US"), note: "the machines’ count" }),
+  },
+  {
+    id: "babylon", label: "Babylon", origin: "12 bēru of 30 UŠ, counted from sunset",
+    fn: (d) => {
+      // Day taken to begin at 18:00 local, a stand-in for sunset.
+      let f = fracOfLocalDay(d) - 0.75; if (f < 0) f += 1;
+      const us = f * 360;
+      const beru = Math.floor(us / 30);
+      return { value: `bēru ${beru + 1} · UŠ ${Math.floor(us % 30) + 1}`, note: "one UŠ ≈ 4 minutes, also one degree of sky" };
+    },
+  },
+  {
+    id: "china", label: "Imperial China", origin: "12 shí of the earthly branches; 96 kè",
+    fn: (d) => {
+      const h = d.getHours() + d.getMinutes() / 60;
+      const i = Math.floor(((h + 1) % 24) / 2);
+      const ke = Math.floor(fracOfLocalDay(d) * 96) + 1;
+      return { value: `${BRANCHES[i][0]} shí`, note: `hour of the ${BRANCHES[i][1]} · kè ${ke} of 96` };
+    },
+  },
+  {
+    id: "monastery", label: "A Benedictine house", origin: "Canonical hours, rung by a bell",
+    fn: (d) => {
+      const h = d.getHours();
+      const hours = [[0, "Vigils"], [3, "Lauds"], [6, "Prime"], [9, "Terce"], [12, "Sext"], [15, "None"], [18, "Vespers"], [21, "Compline"]];
+      let name = "Vigils"; for (const [s, n] of hours) if (h >= s) name = n;
+      return { value: name, note: "approximate: the real hours moved with the light" };
+    },
+  },
+  {
+    id: "swahili", label: "Swahili & Ethiopian", origin: "Hours counted from dawn",
+    fn: (d) => {
+      const h = (d.getHours() + 18) % 12 || 12;
+      const part = d.getHours() >= 6 && d.getHours() < 18 ? "of the day" : "of the night";
+      return { value: `saa ${h}:${pad(d.getMinutes())}`, note: `hour ${h} ${part}` };
+    },
+  },
+  {
+    id: "decimal", label: "French Republic", origin: "10 hours of 100 minutes of 100 seconds, 1793",
+    fn: (d) => {
+      const f = fracOfLocalDay(d) * 100000;
+      const h = Math.floor(f / 10000), m = Math.floor((f % 10000) / 100), s = Math.floor(f % 100);
+      return { value: `${h}h ${pad(m)}m ${pad(s)}s`, note: "decreed 1793, suspended 1795" };
+    },
+  },
+  {
+    id: "beat", label: "Internet Time", origin: "1,000 .beats a day from Biel, Switzerland, 1998",
+    fn: (d) => {
+      const s = (d.getUTCHours() * 3600 + d.getUTCMinutes() * 60 + d.getUTCSeconds() + 3600) % 86400;
+      return { value: "@" + (s / 86.4).toFixed(2).padStart(6, "0"), note: "the same for everyone on Earth" };
+    },
+  },
+  {
+    id: "planet", label: "Planetary hour", origin: "Day ruled by one planet, hour by another",
+    fn: (d) => {
+      const dayRuler = PLANET_DAY[d.getDay()];
+      // Equal hours from 06:00 as a simple stand-in for sunrise.
+      let h = d.getHours() - 6; if (h < 0) h += 24;
+      const start = CHALDEAN.indexOf(dayRuler);
+      const hourRuler = CHALDEAN[(start + h) % 7];
+      return { value: `hour of ${hourRuler}`, note: `in the day of ${dayRuler}` };
+    },
+  },
+  {
+    id: "maya", label: "Maya Long Count", origin: "Days since 11 August 3114 BCE",
+    fn: (d) => {
+      const jdn = Math.floor(julianDay(d) + 0.5);
+      // Use local calendar date, not UTC, so the day turns at local midnight.
+      const local = new Date(d.getFullYear(), d.getMonth(), d.getDate(), 12);
+      const n = Math.floor(julianDay(local) + 0.5) - 584283;
+      const b = Math.floor(n / 144000), k = Math.floor(n % 144000 / 7200), t = Math.floor(n % 7200 / 360),
+        w = Math.floor(n % 360 / 20), ki = n % 20;
+      const tz = `${((n + 3) % 13) + 1} ${TZOLKIN[(n + 19) % 20]}`;
+      const hd = (n + 348) % 365;
+      const haab = `${hd % 20} ${HAAB[Math.floor(hd / 20)]}`;
+      void jdn;
+      return { value: `${b}.${k}.${t}.${w}.${ki}`, note: `${tz} · ${haab}` };
+    },
+  },
+  {
+    id: "hebrew", label: "Hebrew", origin: "Years from Creation, months from the moon",
+    fn: (d) => ({ value: intlDate(d, "hebrew") || "—", note: "the day began at the last sunset" }),
+  },
+  {
+    id: "hijri", label: "Hijri", origin: "Purely lunar, from the Hijra of 622",
+    fn: (d) => ({ value: (intlDate(d, "islamic-umalqura") || "—").replace(" AH", ""), note: "Ramadan laps the seasons every ~33 years" }),
+  },
+  {
+    id: "sexagenary", label: "Sixty-year cycle", origin: "Heavenly stem × earthly branch",
+    fn: (d) => {
+      let name = "—";
+      try {
+        const p = new Intl.DateTimeFormat("en-u-ca-chinese", { year: "numeric" }).formatToParts(d);
+        const y = p.find((x) => x.type === "yearName"); if (y) name = y.value;
+      } catch (e) {}
+      return { value: name.replace(/-/g, " "), note: intlDate(d, "chinese", { month: "long", day: "numeric" }) || "" };
+    },
+  },
+  {
+    id: "kali", label: "Kali Yuga", origin: "From midnight, 17/18 February 3102 BCE, at Ujjain",
+    fn: (d) => {
+      const days = julianDay(d) - 588465.5;
+      const yrs = days / 365.25636;
+      return { value: `year ${Math.floor(yrs) + 1}`, note: `${(432000 - yrs).toLocaleString("en-US", { maximumFractionDigits: 0 })} years of this age remain` };
+    },
+  },
+  {
+    id: "caesium", label: "Caesium-133", origin: "9,192,631,770 oscillations make one second",
+    fn: (d) => {
+      const ms = d.getTime() % 60000;
+      return { value: Math.floor(ms * 9192631.77).toLocaleString("en-US"), note: "oscillations so far this minute" };
+    },
+  },
+];
+
+// Day length and the length of one "unequal" hour, for the stretchy-hour instrument.
+function unequalHour(dayOfYear, latDeg) {
+  const decl = 23.44 * Math.sin((2 * Math.PI * (284 + dayOfYear)) / 365);
+  const phi = (latDeg * Math.PI) / 180, del = (decl * Math.PI) / 180;
+  let c = -Math.tan(phi) * Math.tan(del);
+  c = Math.max(-1, Math.min(1, c));
+  const dayHours = (2 * Math.acos(c) * 180) / Math.PI / 15;
+  return { dayHours, dayHour: (dayHours / 12) * 60, nightHour: ((24 - dayHours) / 12) * 60 };
+}
+
+(function () {
+  const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const NS = "http://www.w3.org/2000/svg";
+
+  /* ---- Live answers ---- */
+  const grid = document.getElementById("answer-grid");
+  const cells = clocks.map((c) => {
+    const wrap = document.createElement("div");
+    wrap.className = "answer " + c.id;
+    const dt = document.createElement("dt");
+    dt.textContent = c.label;
+    const dd = document.createElement("dd");
+    const v = document.createElement("span"); v.className = "v";
+    const n = document.createElement("span"); n.className = "n";
+    const o = document.createElement("span"); o.className = "o"; o.textContent = c.origin;
+    dd.append(v, n, o); wrap.append(dt, dd); grid.append(wrap);
+    return { c, v, n };
+  });
+  function paint() {
+    const d = new Date();
+    for (const cell of cells) {
+      try {
+        const r = cell.c.fn(d);
+        if (cell.v.textContent !== r.value) cell.v.textContent = r.value;
+        if (cell.n.textContent !== r.note) cell.n.textContent = r.note;
+      } catch (e) { cell.v.textContent = "—"; }
+    }
+  }
+  paint();
+  setInterval(paint, reduce ? 1000 : 250);
+
+  /* ---- Dial: 60 ticks, 12 majors, a sweeping second hand ---- */
+  const ticks = document.getElementById("dial-ticks");
+  for (let i = 0; i < 60; i++) {
+    const a = (i / 60) * Math.PI * 2;
+    const major = i % 5 === 0;
+    const r1 = 188, r2 = major ? 174 : 181;
+    const l = document.createElementNS(NS, "line");
+    l.setAttribute("x1", (Math.sin(a) * r1).toFixed(2)); l.setAttribute("y1", (-Math.cos(a) * r1).toFixed(2));
+    l.setAttribute("x2", (Math.sin(a) * r2).toFixed(2)); l.setAttribute("y2", (-Math.cos(a) * r2).toFixed(2));
+    l.setAttribute("class", "tick " + (major ? "major" : "minor"));
+    ticks.append(l);
+  }
+  const hand = document.getElementById("hand-sec");
+  function sweep() {
+    const d = new Date();
+    const s = d.getSeconds() + (reduce ? 0 : d.getMilliseconds() / 1000);
+    hand.setAttribute("transform", "rotate(" + (s * 6).toFixed(2) + ")");
+    if (!reduce) requestAnimationFrame(sweep);
+  }
+  sweep();
+  if (reduce) setInterval(sweep, 1000);
+
+  /* ---- The stretchy hour ---- */
+  const doy = document.getElementById("doy"), lat = document.getElementById("lat");
+  if (doy && lat) {
+    const out = document.getElementById("doy-out");
+    const latOut = document.getElementById("lat-out");
+    const fmtMin = (m) => { const h = Math.floor(m / 60), mm = Math.round(m % 60); return h ? `${h} h ${mm} min` : `${mm} min`; };
+    function upd() {
+      const n = +doy.value;
+      const date = new Date(2026, 0, n);
+      out.textContent = date.toLocaleDateString("en-GB", { day: "numeric", month: "long" });
+      latOut.textContent = lat.options[lat.selectedIndex].text.replace(" · ", " (") + ")";
+      const r = unequalHour(n, +lat.value);
+      document.getElementById("r-day").textContent = fmtMin(r.dayHour);
+      document.getElementById("r-night").textContent = fmtMin(r.nightHour);
+      document.getElementById("hb-day").style.flexBasis = (r.dayHours / 24 * 100) + "%";
+      document.getElementById("hb-night").style.flexBasis = ((24 - r.dayHours) / 24 * 100) + "%";
+    }
+    doy.addEventListener("input", upd); lat.addEventListener("change", upd); upd();
+  }
+
+  /* ---- Heptagram of the planetary week ---- */
+  const hept = document.getElementById("heptagram");
+  if (hept) {
+    const P = [
+      ["Saturn", "♄︎", "Saturday"], ["Jupiter", "♃︎", "Thursday"], ["Mars", "♂︎", "Tuesday"],
+      ["Sun", "☉︎", "Sunday"], ["Venus", "♀︎", "Friday"], ["Mercury", "☿︎", "Wednesday"], ["Moon", "☽︎", "Monday"],
+    ];
+    const R = 118;
+    const pt = (i, r = R) => { const a = (i / 7) * Math.PI * 2; return [Math.sin(a) * r, -Math.cos(a) * r]; };
+    const el = (tag, attrs, parent = hept) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent.append(e); return e; };
+    el("circle", { r: R, class: "circ" });
+    const order = [0, 3, 6, 2, 5, 1, 4]; // Saturday, Sunday, Monday, Tuesday, Wednesday, Thursday, Friday
+    const d = order.concat(order[0]).map((i) => pt(i).map((v) => v.toFixed(2)).join(",")).join(" ");
+    el("polyline", { points: d, class: "star" });
+    const trace = el("line", { class: "trace", x1: 0, y1: 0, x2: 0, y2: 0 });
+    const nodes = P.map((p, i) => {
+      const [x, y] = pt(i);
+      const node = el("circle", { cx: x, cy: y, r: 13, class: "node" });
+      const [lx, ly] = pt(i, R + 40);
+      const t = el("text", { x: lx, y: ly - 2, "text-anchor": "middle" }); t.textContent = p[0];
+      const dt = el("text", { x: lx, y: ly + 11, "text-anchor": "middle", class: "day" }); dt.textContent = p[2].toUpperCase();
+      const s = el("text", { x: x, y: y + 5, "text-anchor": "middle", class: "sym" }); s.textContent = p[1];
+      return { node, s };
+    });
+    const label = document.getElementById("hept-day");
+    let k = 0;
+    function step() {
+      const from = order[k % 7], to = order[(k + 1) % 7];
+      nodes.forEach((n) => n.node.classList.remove("on"));
+      nodes[to].node.classList.add("on");
+      const [x1, y1] = pt(from), [x2, y2] = pt(to);
+      trace.setAttribute("x1", x1); trace.setAttribute("y1", y1); trace.setAttribute("x2", x2); trace.setAttribute("y2", y2);
+      label.textContent = P[to][0] + " · " + P[to][2];
+      k++;
+    }
+    // Start showing today's day.
+    const today = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"][new Date().getDay()];
+    k = (order.findIndex((i) => P[i][0] === today) + 6) % 7;
+    step();
+    if (!reduce) setInterval(step, 1700);
+  }
+
+  /* ---- Hour rail: reading position as canonical hours ---- */
+  const rail = document.getElementById("rail-list");
+  if (rail) {
+    const items = [...rail.querySelectorAll("li")];
+    const bead = document.getElementById("rail-bead");
+    let ticking = false;
+    function onScroll() {
+      ticking = false;
+      const h = document.documentElement.scrollHeight - innerHeight;
+      const p = h > 0 ? Math.min(1, Math.max(0, scrollY / h)) : 0;
+      let cur = 0; items.forEach((li, i) => { if (p >= +li.dataset.at) cur = i; });
+      items.forEach((li, i) => li.classList.toggle("on", i === cur));
+      const first = items[0], last = items[items.length - 1];
+      const top = first.offsetTop + p * (last.offsetTop - first.offsetTop) + first.offsetHeight / 2 - 3;
+      bead.style.top = top + "px";
+    }
+    addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+    onScroll();
+  }
+
+  /* ---- Plates lift gently into place (they are visible at rest) ---- */
+  if (!reduce && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
+    document.querySelectorAll(".plate").forEach((p) => {
+      const r = p.getBoundingClientRect();
+      if (r.top > innerHeight) { p.classList.add("lift"); io.observe(p); }
+    });
+  }
+
+  /* ---- The loop: the last question returns to the first ---- */
+  const again = document.getElementById("begin-again");
+  if (again) again.addEventListener("click", (e) => { e.preventDefault(); scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" }); });
+})();
+
+</script>
