@@ -4,6 +4,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Symbols&text=%E2%99%84%E2%99%83%E2%99%82%E2%98%89%E2%99%80%E2%98%BF%E2%98%BD&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=GFS+Didot&text=%CF%87%CF%81%CF%8C%CE%BD%CE%BF%CF%82%CE%BA%CE%B1%CE%B9%CE%B1%E1%BC%B0%CF%8E%CE%BD%CF%89&display=swap">
 <style>
 /* Layout: one reading column of hand-set type, engraved plates breaking out to the full measure,
    a live instrument panel up top, and a quick bar that tells the reader's position in canonical hours. */
@@ -93,19 +95,62 @@ i, em, cite { font-style: italic; }
 @keyframes spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .spin-slow, .spin-rev { animation: none; } }
 
-/* ---------- Live answers ---------- */
-.answers { max-width: var(--wide); margin: clamp(1.5rem, 4vw, 3rem) auto 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule); padding-block: 1.2rem 1.6rem; }
-.answers-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; align-items: baseline; margin-bottom: 1.1rem; }
-.answers-head h2 { font-family: var(--f-display); font-weight: 400; font-size: var(--step-1); margin: 0; }
-.answers-head p { margin: 0; font-size: var(--step--1); color: var(--ink-2); max-width: 34rem; }
-.answer-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14.5rem), 1fr)); gap: 0; margin: 0; }
-.answer { padding: 0.85rem 1rem 0.9rem 0; border-top: 1px solid var(--rule); min-width: 0; }
-.answer dt { font-family: var(--f-sc); letter-spacing: 0.08em; font-size: var(--step--1); color: var(--ink-2); display: flex; justify-content: space-between; gap: 0.5rem; }
-.answer dd { margin: 0.15rem 0 0; }
-.answer .v { font-family: var(--f-mono); font-size: 1.02rem; font-weight: 500; font-variant-numeric: tabular-nums; display: block; overflow-wrap: anywhere; line-height: 1.35; }
-.answer .n { display: block; font-size: 0.83rem; line-height: 1.35; color: var(--ink-2); margin-top: 0.2rem; }
-.answer .o { display: block; font-size: 0.78rem; line-height: 1.35; color: var(--ink-2); font-style: italic; margin-top: 0.15rem; opacity: 0.85; }
-.answer.civil .v { color: var(--verdigris); }
+/* ---------- Explorer ---------- */
+.explorer { max-width: var(--wide); margin: clamp(1.5rem, 4vw, 3rem) auto 0; border-top: 1px solid var(--ink); padding-top: 1.2rem; }
+.ex-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; align-items: baseline; margin-bottom: 1.2rem; }
+.ex-head h2 { font-family: var(--f-display); font-weight: 400; font-size: var(--step-1); margin: 0; }
+.ex-head p { margin: 0; font-size: var(--step--1); color: var(--ink-2); max-width: 34rem; }
+.ex-body { display: grid; grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); gap: clamp(1rem, 3vw, 2rem); align-items: start; }
+.ex-list { display: grid; border-top: 1px solid var(--rule); max-height: 40rem; overflow-y: auto; scrollbar-width: thin; }
+.ex-item { appearance: none; border: 0; border-bottom: 1px solid var(--rule); background: none; color: var(--ink); text-align: left; font: inherit; cursor: pointer; padding: 0.55rem 0.7rem 0.6rem; display: grid; gap: 0.15rem; position: relative; transition: background var(--fast) var(--ease); -webkit-tap-highlight-color: transparent; }
+.ex-item::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: var(--verdigris); transform: scaleY(0); transition: transform 220ms var(--ease); }
+.ex-item:hover { background: color-mix(in srgb, var(--ink) 5%, transparent); }
+.ex-item[aria-selected="true"] { background: color-mix(in srgb, var(--verdigris) 10%, transparent); }
+.ex-item[aria-selected="true"]::before { transform: none; }
+.ex-item:active { transform: scale(.99); }
+.ex-i-top { display: flex; justify-content: space-between; gap: 0.6rem; align-items: baseline; }
+.ex-i-name { font-family: var(--f-sc); letter-spacing: 0.06em; font-size: 0.85rem; }
+.ex-item[aria-selected="true"] .ex-i-name { color: var(--verdigris); }
+.ex-i-era { font-size: 0.7rem; color: var(--ink-2); font-style: italic; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ex-i-val { font-family: var(--f-mono); font-size: 0.8rem; font-variant-numeric: tabular-nums; color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ex-stage { min-width: 0; }
+.ex-stage.swap .ex-readout, .ex-stage.swap .ex-text { animation: exIn 380ms var(--ease); }
+@keyframes exIn { from { opacity: 0.2; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .ex-stage.swap .ex-readout, .ex-stage.swap .ex-text { animation: none; } }
+.ex-dial { position: relative; }
+.ex-canvas { width: 100%; aspect-ratio: 16 / 11; position: relative; cursor: crosshair; touch-action: pan-y; }
+.ex-canvas canvas { position: absolute; inset: 0; width: 100% !important; height: 100% !important; display: block; }
+.ex-readout { position: absolute; left: 0; top: 0; max-width: 36%; pointer-events: none; }
+.ex-era { margin: 0; font-size: 0.75rem; color: var(--ink-2); font-family: var(--f-sc); letter-spacing: 0.08em; }
+.ex-title { margin: 0.15rem 0 0.4rem; font-family: var(--f-display); font-weight: 400; font-size: var(--step-2); line-height: 1; }
+.ex-value { margin: 0; font-family: var(--f-mono); font-size: clamp(1rem, 0.9rem + 0.6vw, 1.35rem); font-weight: 500; color: var(--verdigris); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.ex-note { margin: 0.2rem 0 0; font-size: 0.82rem; color: var(--ink-2); }
+.ex-text { display: grid; gap: 0.8rem; margin-top: 0.4rem; max-width: 40rem; }
+.ex-read { margin: 0; font-size: 1.02rem; line-height: 1.5; }
+.ex-about { margin: 0; font-size: 0.9rem; line-height: 1.55; color: var(--ink-2); }
+.ex-tl { margin-top: 0.4rem; }
+.ex-tl-track { position: relative; height: 26px; border-bottom: 1px solid var(--ink); }
+.ex-tl-dot { position: absolute; bottom: -5px; width: 9px; height: 9px; margin-left: -4.5px; border-radius: 50%; background: var(--verdigris); transition: left 420ms var(--ease), opacity 200ms; }
+.ex-tl-label { position: absolute; bottom: 8px; transform: translateX(-50%); font-family: var(--f-mono); font-size: 0.75rem; color: var(--verdigris); white-space: nowrap; transition: left 420ms var(--ease); }
+.ex-tl-ticks { position: relative; height: 1.4rem; font-family: var(--f-sc); font-size: 0.66rem; letter-spacing: 0.04em; color: var(--ink-2); }
+.ex-tl-ticks span { position: absolute; top: 0.25rem; transform: translateX(-50%); white-space: nowrap; }
+.ex-tl-ticks span::before { content: ""; position: absolute; left: 50%; top: -0.35rem; height: 5px; border-left: 1px solid var(--ink); }
+.ex-tl-ticks span:first-child { transform: none; } .ex-tl-ticks span:first-child::before { left: 0; }
+.ex-tl-ticks span:last-child { transform: translateX(-100%); } .ex-tl-ticks span:last-child::before { left: 100%; }
+.ex-link { justify-self: start; font-family: var(--f-sc); letter-spacing: 0.08em; font-size: 0.8rem; color: var(--verdigris); text-decoration: none; padding: 0.4rem 0; border-bottom: 1px solid currentColor; transition: letter-spacing 300ms var(--ease); }
+.ex-link:hover { letter-spacing: 0.11em; }
+.explorer.no-gl .ex-canvas { display: none; }
+.explorer.no-gl .ex-readout { position: static; max-width: none; }
+@media (max-width: 52rem) {
+  .ex-body { grid-template-columns: minmax(0, 1fr); }
+  .ex-list { display: flex; overflow-x: auto; overflow-y: hidden; max-height: none; border-top: 0; gap: 0.4rem; padding-bottom: 0.4rem; scroll-snap-type: x proximity; scrollbar-width: none; }
+  .ex-list::-webkit-scrollbar { display: none; }
+  .ex-item { flex: 0 0 auto; min-width: 9.5rem; max-width: 12rem; border: 1px solid var(--rule); scroll-snap-align: center; }
+  .ex-item::before { left: 0; right: 0; top: auto; bottom: 0; width: auto; height: 2px; transform: scaleX(0); }
+  .ex-item[aria-selected="true"]::before { transform: none; }
+  .ex-canvas { aspect-ratio: 1 / 1; }
+  .ex-readout { position: static; max-width: none; margin-bottom: 0.2rem; }
+}
 
 
 /* ---------- Chapters ---------- */
@@ -141,7 +186,7 @@ main { padding-bottom: 6rem; }
 
 .lexicon { margin: 1.6rem 0 1.8rem; display: grid; gap: 0; border-top: 1px solid var(--ink); }
 .lexicon > div { display: grid; grid-template-columns: minmax(0, 9rem) minmax(0, 1fr); gap: 1rem; padding: 0.8rem 0; border-bottom: 1px solid var(--rule); }
-.lexicon dt { font-family: var(--f-display); font-size: var(--step-1); line-height: 1.1; }
+.lexicon dt { font-family: "GFS Didot", var(--f-display); font-size: var(--step-1); line-height: 1.1; }
 .lexicon dt span { display: block; font-family: var(--f-sc); font-size: var(--step--1); letter-spacing: 0.1em; color: var(--verdigris); margin-top: 0.2rem; }
 .lexicon dd { margin: 0; font-size: 0.98rem; }
 
@@ -238,7 +283,7 @@ main { padding-bottom: 6rem; }
 #heptagram .planet.on text.sym { fill: var(--paper); }
 #heptagram text.sym { transition: fill var(--fast) var(--ease); pointer-events: none; }
 #heptagram text { font-family: var(--f-display); font-size: 13px; fill: var(--ink); }
-#heptagram text.sym { font-family: var(--f-body); font-size: 15px; }
+#heptagram text.sym { font-family: "Noto Sans Symbols", "Segoe UI Symbol", "Apple Symbols", sans-serif; font-size: 14px; }
 #heptagram text.day { font-family: var(--f-sc); font-size: 9px; letter-spacing: 0.12em; fill: var(--ink-2); }
 .hept-day { display: block; font-family: var(--f-display); font-size: 1.15rem; color: var(--verdigris); margin-top: 0.3rem; min-height: 1.6rem; }
 .hept-actions { display: flex; justify-content: center; margin-top: 0.8rem; }
@@ -362,12 +407,36 @@ main { padding-bottom: 6rem; }
   </div>
 </header>
 
-<section class="answers" aria-labelledby="answers-h">
-  <div class="answers-head">
-    <h2 id="answers-h">This moment, answered fifteen ways</h2>
-    <p>The same instant, as it is named by systems humans have used. Computed live from your device’s clock; some are rough by design, as the notes say.</p>
+<section class="explorer" id="explorer" aria-labelledby="ex-h">
+  <div class="ex-head">
+    <h2 id="ex-h">This moment, answered fifteen ways</h2>
+    <p>The same instant, named by systems humans have used. Pick one to see where it comes from and how to read it. Computed live from your device’s clock; some are approximate by design.</p>
   </div>
-  <dl class="answer-grid" id="answer-grid"></dl>
+  <div class="ex-body">
+    <div class="ex-list" id="ex-list" role="tablist" aria-label="Ways of telling the time" aria-orientation="vertical"></div>
+    <div class="ex-stage" id="ex-stage">
+      <div class="ex-panel" id="ex-panel" role="tabpanel" aria-live="polite">
+        <div class="ex-dial">
+          <div class="ex-canvas" id="ex-canvas"></div>
+          <div class="ex-readout">
+            <p class="ex-era" id="ex-era"></p>
+            <h3 class="ex-title" id="ex-title"></h3>
+            <p class="ex-value" id="ex-value"></p>
+            <p class="ex-note" id="ex-note"></p>
+          </div>
+        </div>
+        <div class="ex-text">
+          <p class="ex-read" id="ex-read"></p>
+          <p class="ex-about" id="ex-about"></p>
+          <div class="ex-tl" aria-hidden="true">
+            <div class="ex-tl-track"><span class="ex-tl-dot" id="ex-tl-dot"></span><span class="ex-tl-label" id="ex-tl-label"></span></div>
+            <div class="ex-tl-ticks" id="ex-tl-ticks"></div>
+          </div>
+          <a class="ex-link" id="ex-link" href="#sky"></a>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
 <nav class="toc" id="contents" aria-labelledby="toc-h">
@@ -393,7 +462,10 @@ main { padding-bottom: 6rem; }
   </div>
 </footer>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 {{CLOCKS_JS}}
+{{CONTEXT_JS}}
+{{EXPLORER_JS}}
 {{PAGE_JS}}
 </script>

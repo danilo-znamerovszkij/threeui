@@ -4,33 +4,6 @@
   const NS = "http://www.w3.org/2000/svg";
   const PLAY = "M2 1l9 5-9 5z", PAUSE = "M2 1h3v10H2zM7 1h3v10H7z";
 
-  /* ---- Live answers ---- */
-  const grid = document.getElementById("answer-grid");
-  const cells = clocks.map((c) => {
-    const wrap = document.createElement("div");
-    wrap.className = "answer " + c.id;
-    const dt = document.createElement("dt");
-    dt.textContent = c.label;
-    const dd = document.createElement("dd");
-    const v = document.createElement("span"); v.className = "v";
-    const n = document.createElement("span"); n.className = "n";
-    const o = document.createElement("span"); o.className = "o"; o.textContent = c.origin;
-    dd.append(v, n, o); wrap.append(dt, dd); grid.append(wrap);
-    return { c, v, n };
-  });
-  function paint() {
-    const d = new Date();
-    for (const cell of cells) {
-      try {
-        const r = cell.c.fn(d);
-        if (cell.v.textContent !== r.value) cell.v.textContent = r.value;
-        if (cell.n.textContent !== r.note) cell.n.textContent = r.note;
-      } catch (e) { cell.v.textContent = "—"; }
-    }
-  }
-  paint();
-  setInterval(paint, reduce ? 1000 : 250);
-
   /* ---- Dial: 60 ticks and a sweeping second hand ---- */
   const ticks = document.getElementById("dial-ticks");
   for (let i = 0; i < 60; i++) {

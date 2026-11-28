@@ -136,7 +136,7 @@ hero_img = f'<div class="plate-disc"><img src="images/{HERO}" width="{w}" height
 clocks_js = (ROOT / "src" / "clocks.js").read_text().replace("export const", "const").replace("export function", "function")
 page = (ROOT / "src" / "shell.html").read_text()
 page = (page.replace("{{ESSAY}}", essay).replace("{{CONTENTS}}", "".join(toc)).replace("{{CHAPTERS_JSON}}", json.dumps(chapters, ensure_ascii=False)).replace("{{HERO_IMG}}", hero_img)
-        .replace("{{CLOCKS_JS}}", clocks_js).replace("{{PAGE_JS}}", (ROOT / "src" / "page.js").read_text()))
+        .replace("{{CLOCKS_JS}}", clocks_js).replace("{{CONTEXT_JS}}", (ROOT / "src" / "context.js").read_text()).replace("{{EXPLORER_JS}}", (ROOT / "src" / "explorer.js").read_text()).replace("{{PAGE_JS}}", (ROOT / "src" / "page.js").read_text()))
 # Bare page for publishing as an artifact (the host adds the document skeleton) …
 (ROOT / "dist").mkdir(exist_ok=True)
 (ROOT / "dist" / "page.html").write_text(page)
