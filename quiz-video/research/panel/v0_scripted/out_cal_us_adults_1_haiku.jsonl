@@ -1,0 +1,304 @@
+{"persona": "us_adults-09", "item": "pb-001", "text": "Ukraine isn't in NATO, I'm fairly sure, Turkey and Bulgaria definitely are.", "pick": "Ukraine", "conf": 4}
+{"persona": "us_adults-09", "item": "pb-002", "text": "The guy with the big hair and the missile tests, that's North Korea, easy.", "pick": "North Korea", "conf": 5}
+{"persona": "us_adults-09", "item": "pb-003", "text": "Latin America is mostly Catholic, that's the Spanish and Portuguese history from the shows.", "pick": "Catholicism", "conf": 4}
+{"persona": "us_adults-09", "item": "pb-004", "text": "That's the euro sign, obviously.", "pick": "Euro", "conf": 5}
+{"persona": "us_adults-09", "item": "pb-005", "text": "Blinken was Biden's Secretary of State, I think he got it early in 2021.", "pick": "Antony Blinken", "conf": 4}
+{"persona": "us_adults-09", "item": "pb-006", "text": "Boris Johnson was still PM in early 2022 before the Partygate stuff pushed him out.", "pick": "Boris Johnson", "conf": 4}
+{"persona": "us_adults-09", "item": "pb-007", "text": "Xinjiang, the Uyghurs are mostly Muslim there, I saw that on a documentary.", "pick": "Xinjiang", "conf": 4}
+{"persona": "us_adults-09", "item": "pb-008", "text": "NAFTA got renegotiated into the USMCA under Trump, so it has to be NAFTA.", "pick": "NAFTA", "conf": 4}
+{"persona": "us_adults-09", "item": "pb-009", "text": "The orange, white and green with the wheel, that's India.", "pick": "India", "conf": 5}
+{"persona": "us_adults-09", "item": "pb-010", "text": "Jerusalem, that was the big announcement, they moved it from Tel Aviv.", "pick": "Jerusalem", "conf": 4}
+{"persona": "us_adults-09", "item": "pb-011", "text": "Kabul, I'm pretty sure, Kandahar is the other big one but that's not the capital.", "pick": "Kabul", "conf": 4}
+{"persona": "us_adults-09", "item": "pb-012", "text": "Nigeria has the most people in Africa and it's big on oil, I'm fairly sure.", "pick": "Nigeria", "conf": 3}
+{"persona": "us_adults-09", "item": "pb-039", "text": "Mexico City's up high and nowhere near the coast, so that one. Honolulu's out in the middle of the ocean.", "pick": "Mexico City", "conf": 3}
+{"persona": "us_adults-09", "item": "pb-040", "text": "South America, obviously.", "pick": "South America", "conf": 5}
+{"persona": "us_adults-09", "item": "pb-041", "text": "Africa, it's the small one in the middle, the genocide history.", "pick": "Africa", "conf": 4}
+{"persona": "us_adults-09", "item": "pb-042", "text": "Europe, the skiing, France and Switzerland.", "pick": "Europe", "conf": 5}
+{"persona": "us_adults-09", "item": "pb-043", "text": "South America, the rainforest.", "pick": "South America", "conf": 5}
+{"persona": "us_adults-09", "item": "pb-044", "text": "Africa, the big desert.", "pick": "Africa", "conf": 5}
+{"persona": "us_adults-09", "item": "pb-045", "text": "Asia, it's right next to India.", "pick": "Asia", "conf": 4}
+{"persona": "us_adults-09", "item": "pb-046", "text": "Africa, that's the one that split into two countries.", "pick": "Africa", "conf": 4}
+{"persona": "us_adults-09", "item": "pb-047", "text": "Asia, Everest is right there.", "pick": "Asia", "conf": 5}
+{"persona": "us_adults-09", "item": "pb-048", "text": "Africa I think, the lake one down south.", "pick": "Africa", "conf": 3}
+{"persona": "us_adults-09", "item": "pb-049", "text": "The Amazon, it's got to be.", "pick": "The Amazon Basin, South America", "conf": 4}
+{"persona": "us_adults-09", "item": "pb-050", "text": "Indonesia, I think it's the biggest Muslim country. India's mostly Hindu.", "pick": "Indonesia", "conf": 4}
+{"persona": "us_adults-09", "item": "pb-051", "text": "Maybe four or five percent? The world has so many people now, so between 4% and 5%.", "pick": "Between 4% and 5%", "conf": 3}
+{"persona": "us_adults-09", "item": "pb-052", "text": "Three percent, I remember that from a documentary about running out of water.", "pick": "3%", "conf": 3}
+{"persona": "us_adults-09", "item": "pb-053", "text": "Afghanistan, with the Taliban, though Pakistan also comes up in the stories.", "pick": "Afghanistan", "conf": 3}
+{"persona": "us_adults-09", "item": "pb-054", "text": "The Soviet Union, that was the whole point, the Cold War.", "pick": "The Soviet Union", "conf": 5}
+{"persona": "us_adults-09", "item": "pb-055", "text": "False, we're nowhere near the top, I heard that on a podcast.", "pick": "False", "conf": 4}
+{"persona": "us_adults-09", "item": "pb-056", "text": "China, I guess, they're the big one for everything we buy.", "pick": "China", "conf": 3}
+{"persona": "us_adults-09", "item": "pb-057", "text": "The Paris Agreement, I remember the news about that.", "pick": "Paris Agreement", "conf": 4}
+{"persona": "us_adults-09", "item": "pb-058", "text": "Nine, I think. US, Russia, China, UK, France, India, Pakistan, Israel, North Korea.", "pick": "Nine", "conf": 3}
+{"persona": "us_adults-09", "item": "pb-059", "text": "Maybe ten percent? Feels like a lot but I honestly don't know.", "pick": "10%", "conf": 2}
+{"persona": "us_adults-09", "item": "pb-060", "text": "Congress, the legislative branch. The president can't just declare war.", "pick": "Legislative", "conf": 4}
+{"persona": "us_adults-09", "item": "pb-061", "text": "Department of State, the embassies belong to them.", "pick": "Department of State", "conf": 4}
+{"persona": "us_adults-09", "item": "pb-062", "text": "Deficit, the national debt is the total pile and the deficit is the yearly gap.", "pick": "Deficit", "conf": 4}
+{"persona": "us_adults-09", "item": "pb-063", "text": "President signs and Senate approves by two-thirds, that sounds right.", "pick": "President signs and Senate approves by two-thirds", "conf": 4}
+{"persona": "us_adults-09", "item": "pb-064", "text": "No clue where the Chagos are, somewhere in the ocean I think. Just pick one.", "pick": "5 map locations", "conf": 1}
+{"persona": "us_adults-10", "item": "pb-001", "text": "Turkey's in NATO for sure, Bulgaria too. Estonia's one of the Baltics. Ukraine I don't think is.", "pick": "Ukraine", "conf": 3}
+{"persona": "us_adults-10", "item": "pb-002", "text": "North Korea, the dictator with the haircut, that's easy.", "pick": "North Korea", "conf": 5}
+{"persona": "us_adults-10", "item": "pb-003", "text": "Probably Catholicism, that's the usual answer for down there.", "pick": "Catholicism", "conf": 4}
+{"persona": "us_adults-10", "item": "pb-004", "text": "Euro, it's the one with the circle of stars.", "pick": "Euro", "conf": 5}
+{"persona": "us_adults-10", "item": "pb-005", "text": "Mike Pompeo? He was Trump's guy, but I think it's Pompeo still. Not sure.", "pick": "Mike Pompeo", "conf": 2}
+{"persona": "us_adults-10", "item": "pb-006", "text": "Boris Johnson, the Brexit guy, I'm pretty sure.", "pick": "Boris Johnson", "conf": 4}
+{"persona": "us_adults-10", "item": "pb-007", "text": "Xinjiang, the Uyghurs, I've seen the news on that.", "pick": "Xinjiang", "conf": 3}
+{"persona": "us_adults-10", "item": "pb-008", "text": "NAFTA, I think that's the one they replaced.", "pick": "NAFTA", "conf": 4}
+{"persona": "us_adults-10", "item": "pb-009", "text": "India, obviously.", "pick": "India", "conf": 5}
+{"persona": "us_adults-10", "item": "pb-010", "text": "Tel Aviv, that's where everything in Israel is, right?", "pick": "Tel Aviv", "conf": 2}
+{"persona": "us_adults-10", "item": "pb-011", "text": "Kabul, I think. Sounds right for a capital.", "pick": "Kabul", "conf": 4}
+{"persona": "us_adults-10", "item": "pb-012", "text": "Nigeria, I think. The oil stuff.", "pick": "Nigeria", "conf": 2}
+{"persona": "us_adults-10", "item": "pb-039", "text": "Honolulu, it's in the middle of the Pacific so the wave would hit there first.", "pick": "Honolulu", "conf": 2}
+{"persona": "us_adults-10", "item": "pb-040", "text": "South America, Venezuela's up top of it.", "pick": "South America", "conf": 4}
+{"persona": "us_adults-10", "item": "pb-041", "text": "Africa, I'd guess.", "pick": "Africa", "conf": 3}
+{"persona": "us_adults-10", "item": "pb-042", "text": "Europe, the Alps are in Europe, duh.", "pick": "Europe", "conf": 5}
+{"persona": "us_adults-10", "item": "pb-043", "text": "South America, the Amazon.", "pick": "South America", "conf": 5}
+{"persona": "us_adults-10", "item": "pb-044", "text": "Africa, the desert, easy.", "pick": "Africa", "conf": 5}
+{"persona": "us_adults-10", "item": "pb-045", "text": "Asia, Pakistan's out that way.", "pick": "Asia", "conf": 4}
+{"persona": "us_adults-10", "item": "pb-046", "text": "Africa, I'm guessing.", "pick": "Africa", "conf": 3}
+{"persona": "us_adults-10", "item": "pb-047", "text": "Asia, the Himalayas are there.", "pick": "Asia", "conf": 4}
+{"persona": "us_adults-10", "item": "pb-048", "text": "Africa, I don't really know, I'd guess.", "pick": "Africa", "conf": 2}
+{"persona": "us_adults-10", "item": "pb-049", "text": "The Amazon, sure.", "pick": "The Amazon Basin, South America", "conf": 4}
+{"persona": "us_adults-10", "item": "pb-050", "text": "Indonesia? India has tons of Muslims but it's not majority, right.", "pick": "Indonesia", "conf": 3}
+{"persona": "us_adults-10", "item": "pb-051", "text": "Something like fourteen or fifteen percent?", "pick": "Between 14% and 15%", "conf": 1}
+{"persona": "us_adults-10", "item": "pb-052", "text": "Twenty-three percent, sounds about right.", "pick": "23%", "conf": 2}
+{"persona": "us_adults-10", "item": "pb-053", "text": "Iraq, Saddam and all that, or whoever.", "pick": "Iraq", "conf": 2}
+{"persona": "us_adults-10", "item": "pb-054", "text": "The Soviet Union.", "pick": "The Soviet Union", "conf": 5}
+{"persona": "us_adults-10", "item": "pb-055", "text": "True, we're the best, right? We have the best doctors.", "pick": "True", "conf": 2}
+{"persona": "us_adults-10", "item": "pb-056", "text": "Canada, we're neighbors and they buy a ton from us.", "pick": "Canada", "conf": 3}
+{"persona": "us_adults-10", "item": "pb-057", "text": "The Paris Agreement, that's the one everyone talks about.", "pick": "Paris Agreement", "conf": 4}
+{"persona": "us_adults-10", "item": "pb-058", "text": "Five, the big ones at least.", "pick": "Five", "conf": 2}
+{"persona": "us_adults-10", "item": "pb-059", "text": "I'd guess thirty percent, it seems like a huge chunk.", "pick": "30%", "conf": 1}
+{"persona": "us_adults-10", "item": "pb-060", "text": "The executive, the president's the commander so he decides.", "pick": "Executive", "conf": 2}
+{"persona": "us_adults-10", "item": "pb-061", "text": "National Security Council, that's the big one in the White House.", "pick": "National Security Council", "conf": 2}
+{"persona": "us_adults-10", "item": "pb-062", "text": "National debt, I think, it's the big number.", "pick": "National debt", "conf": 2}
+{"persona": "us_adults-10", "item": "pb-063", "text": "President alone, he can just sign it I think.", "pick": "President alone", "conf": 2}
+{"persona": "us_adults-10", "item": "pb-064", "text": "No idea, I'd just guess one of them.", "pick": "5 map locations", "conf": 1}
+{"persona": "us_adults-11", "item": "pb-001", "text": "Ukraine isn't in NATO, it's been talked about for years but it never joined.", "pick": "Ukraine", "conf": 4}
+{"persona": "us_adults-11", "item": "pb-002", "text": "North Korea, that's the one with the military parades.", "pick": "North Korea", "conf": 5}
+{"persona": "us_adults-11", "item": "pb-003", "text": "Catholicism, that's pretty standard for Latin America.", "pick": "Catholicism", "conf": 5}
+{"persona": "us_adults-11", "item": "pb-004", "text": "Euro, obviously.", "pick": "Euro", "conf": 5}
+{"persona": "us_adults-11", "item": "pb-005", "text": "Antony Blinken, I'm pretty sure he was in the job by then.", "pick": "Antony Blinken", "conf": 5}
+{"persona": "us_adults-11", "item": "pb-006", "text": "Boris Johnson, that was his time before Truss and Sunak.", "pick": "Boris Johnson", "conf": 5}
+{"persona": "us_adults-11", "item": "pb-007", "text": "Xinjiang, that's where most of the Muslim population in China is.", "pick": "Xinjiang", "conf": 4}
+{"persona": "us_adults-11", "item": "pb-008", "text": "NAFTA, which became the USMCA.", "pick": "NAFTA", "conf": 4}
+{"persona": "us_adults-11", "item": "pb-009", "text": "India, the flag is pretty recognizable.", "pick": "India", "conf": 5}
+{"persona": "us_adults-11", "item": "pb-010", "text": "Jerusalem, the embassy move was a big news story.", "pick": "Jerusalem", "conf": 4}
+{"persona": "us_adults-11", "item": "pb-011", "text": "Kabul, that's the capital.", "pick": "Kabul", "conf": 4}
+{"persona": "us_adults-11", "item": "pb-012", "text": "Nigeria, I'm fairly sure, it's the biggest in Africa by population.", "pick": "Nigeria", "conf": 4}
+{"persona": "us_adults-11", "item": "pb-039", "text": "Mexico City, it's inland and high up, so tsunamis wouldn't reach it. I'm not totally sure though.", "pick": "Mexico City", "conf": 3}
+{"persona": "us_adults-11", "item": "pb-040", "text": "South America, Venezuela is up on the top.", "pick": "South America", "conf": 5}
+{"persona": "us_adults-11", "item": "pb-041", "text": "Africa, Rwanda's in the middle of the continent.", "pick": "Africa", "conf": 4}
+{"persona": "us_adults-11", "item": "pb-042", "text": "Europe, the Alps are in Europe.", "pick": "Europe", "conf": 5}
+{"persona": "us_adults-11", "item": "pb-043", "text": "South America, obviously.", "pick": "South America", "conf": 5}
+{"persona": "us_adults-11", "item": "pb-044", "text": "Africa, it's the big desert.", "pick": "Africa", "conf": 5}
+{"persona": "us_adults-11", "item": "pb-045", "text": "Asia, it's next to India.", "pick": "Asia", "conf": 5}
+{"persona": "us_adults-11", "item": "pb-046", "text": "Africa, it's the one that split in two.", "pick": "Africa", "conf": 4}
+{"persona": "us_adults-11", "item": "pb-047", "text": "Asia, Nepal's in the Himalayas.", "pick": "Asia", "conf": 5}
+{"persona": "us_adults-11", "item": "pb-048", "text": "Africa, it's the lake one.", "pick": "Africa", "conf": 4}
+{"persona": "us_adults-11", "item": "pb-049", "text": "The Amazon Basin, the species thing is well known.", "pick": "The Amazon Basin, South America", "conf": 4}
+{"persona": "us_adults-11", "item": "pb-050", "text": "Indonesia, it's the biggest Muslim country by population.", "pick": "Indonesia", "conf": 4}
+{"persona": "us_adults-11", "item": "pb-051", "text": "I'd say between 4% and 5%, the US is big but the world is way bigger.", "pick": "Between 4% and 5%", "conf": 3}
+{"persona": "us_adults-11", "item": "pb-052", "text": "Three percent, the rest is salt water.", "pick": "3%", "conf": 4}
+{"persona": "us_adults-11", "item": "pb-053", "text": "Afghanistan, under the Taliban.", "pick": "Afghanistan", "conf": 3}
+{"persona": "us_adults-11", "item": "pb-054", "text": "The Soviet Union, that's the whole NATO reason.", "pick": "The Soviet Union", "conf": 5}
+{"persona": "us_adults-11", "item": "pb-055", "text": "False, we're not number one, I'm pretty sure.", "pick": "False", "conf": 4}
+{"persona": "us_adults-11", "item": "pb-056", "text": "Canada, they're our biggest neighbor and buy a lot.", "pick": "Canada", "conf": 3}
+{"persona": "us_adults-11", "item": "pb-057", "text": "The Paris Agreement, it was in the news a lot.", "pick": "Paris Agreement", "conf": 5}
+{"persona": "us_adults-11", "item": "pb-058", "text": "Nine, I'm pretty sure.", "pick": "Nine", "conf": 4}
+{"persona": "us_adults-11", "item": "pb-059", "text": "One percent, I think it's a tiny slice.", "pick": "1%", "conf": 2}
+{"persona": "us_adults-11", "item": "pb-060", "text": "Legislative, Congress declares war.", "pick": "Legislative", "conf": 4}
+{"persona": "us_adults-11", "item": "pb-061", "text": "Department of State, the embassies.", "pick": "Department of State", "conf": 5}
+{"persona": "us_adults-11", "item": "pb-062", "text": "Deficit, the yearly one.", "pick": "Deficit", "conf": 4}
+{"persona": "us_adults-11", "item": "pb-063", "text": "President signs and Senate approves by two-thirds.", "pick": "President signs and Senate approves by two-thirds", "conf": 4}
+{"persona": "us_adults-11", "item": "pb-064", "text": "No idea where the Chagos are, I'd just guess.", "pick": "5 map locations", "conf": 1}
+{"persona": "us_adults-12", "item": "pb-001", "text": "Turkey's NATO, Bulgaria too. Ukraine's not, is it? Estonia's up north.", "pick": "Ukraine", "conf": 3}
+{"persona": "us_adults-12", "item": "pb-002", "text": "North Korea, the guy with the missiles.", "pick": "North Korea", "conf": 5}
+{"persona": "us_adults-12", "item": "pb-003", "text": "Catholicism, I think.", "pick": "Catholicism", "conf": 4}
+{"persona": "us_adults-12", "item": "pb-004", "text": "Euro, the sign's right there.", "pick": "Euro", "conf": 5}
+{"persona": "us_adults-12", "item": "pb-005", "text": "Antony Blinken, I think, the one on the news.", "pick": "Antony Blinken", "conf": 3}
+{"persona": "us_adults-12", "item": "pb-006", "text": "Boris Johnson, I'm pretty sure.", "pick": "Boris Johnson", "conf": 4}
+{"persona": "us_adults-12", "item": "pb-007", "text": "Xinjiang, I think.", "pick": "Xinjiang", "conf": 3}
+{"persona": "us_adults-12", "item": "pb-008", "text": "NAFTA, I think.", "pick": "NAFTA", "conf": 4}
+{"persona": "us_adults-12", "item": "pb-009", "text": "India, the flag's easy.", "pick": "India", "conf": 5}
+{"persona": "us_adults-12", "item": "pb-010", "text": "Jerusalem, I think they moved it there.", "pick": "Jerusalem", "conf": 3}
+{"persona": "us_adults-12", "item": "pb-011", "text": "Kabul, I think.", "pick": "Kabul", "conf": 4}
+{"persona": "us_adults-12", "item": "pb-012", "text": "Nigeria, they've got the oil fields.", "pick": "Nigeria", "conf": 2}
+{"persona": "us_adults-12", "item": "pb-039", "text": "Honolulu, it's out in the Pacific, so the tsunamis would hit it.", "pick": "Honolulu", "conf": 2}
+{"persona": "us_adults-12", "item": "pb-040", "text": "South America, obviously.", "pick": "South America", "conf": 5}
+{"persona": "us_adults-12", "item": "pb-041", "text": "Africa, I'd guess.", "pick": "Africa", "conf": 4}
+{"persona": "us_adults-12", "item": "pb-042", "text": "Europe, the skiing.", "pick": "Europe", "conf": 5}
+{"persona": "us_adults-12", "item": "pb-043", "text": "South America, the Amazon.", "pick": "South America", "conf": 4}
+{"persona": "us_adults-12", "item": "pb-044", "text": "Africa, the desert.", "pick": "Africa", "conf": 5}
+{"persona": "us_adults-12", "item": "pb-045", "text": "Asia, I think.", "pick": "Asia", "conf": 4}
+{"persona": "us_adults-12", "item": "pb-046", "text": "Africa, I think.", "pick": "Africa", "conf": 3}
+{"persona": "us_adults-12", "item": "pb-047", "text": "Asia, the mountains.", "pick": "Asia", "conf": 4}
+{"persona": "us_adults-12", "item": "pb-048", "text": "Africa, it's a guess.", "pick": "Africa", "conf": 3}
+{"persona": "us_adults-12", "item": "pb-049", "text": "The Amazon, the rainforest.", "pick": "The Amazon Basin, South America", "conf": 4}
+{"persona": "us_adults-12", "item": "pb-050", "text": "Indonesia, I think.", "pick": "Indonesia", "conf": 3}
+{"persona": "us_adults-12", "item": "pb-051", "text": "Between 4% and 5%, maybe.", "pick": "Between 4% and 5%", "conf": 2}
+{"persona": "us_adults-12", "item": "pb-052", "text": "Three percent, I remember reading that.", "pick": "3%", "conf": 4}
+{"persona": "us_adults-12", "item": "pb-053", "text": "Afghanistan, the Taliban, I think.", "pick": "Afghanistan", "conf": 3}
+{"persona": "us_adults-12", "item": "pb-054", "text": "The Soviet Union.", "pick": "The Soviet Union", "conf": 5}
+{"persona": "us_adults-12", "item": "pb-055", "text": "False, I'm pretty sure.", "pick": "False", "conf": 3}
+{"persona": "us_adults-12", "item": "pb-056", "text": "China, I think they're the big one.", "pick": "China", "conf": 2}
+{"persona": "us_adults-12", "item": "pb-057", "text": "The Paris Agreement, I think.", "pick": "Paris Agreement", "conf": 4}
+{"persona": "us_adults-12", "item": "pb-058", "text": "Nine, I think.", "pick": "Nine", "conf": 3}
+{"persona": "us_adults-12", "item": "pb-059", "text": "Ten percent, maybe.", "pick": "10%", "conf": 1}
+{"persona": "us_adults-12", "item": "pb-060", "text": "Legislative, Congress.", "pick": "Legislative", "conf": 4}
+{"persona": "us_adults-12", "item": "pb-061", "text": "Department of State, I think.", "pick": "Department of State", "conf": 3}
+{"persona": "us_adults-12", "item": "pb-062", "text": "National debt, I think.", "pick": "National debt", "conf": 2}
+{"persona": "us_adults-12", "item": "pb-063", "text": "President signs and Senate approves by two-thirds, I think.", "pick": "President signs and Senate approves by two-thirds", "conf": 3}
+{"persona": "us_adults-12", "item": "pb-064", "text": "No clue, just pick one.", "pick": "5 map locations", "conf": 1}
+{"persona": "us_adults-13", "item": "pb-001", "text": "Ukraine isn't in NATO, I'm fairly confident, it's been in talks but never joined.", "pick": "Ukraine", "conf": 4}
+{"persona": "us_adults-13", "item": "pb-002", "text": "North Korea, the one with the missile tests.", "pick": "North Korea", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-003", "text": "Catholicism, Spanish and Portuguese colonization made it that way.", "pick": "Catholicism", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-004", "text": "Euro, obviously.", "pick": "Euro", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-005", "text": "Antony Blinken, he was Biden's Secretary of State from 2021.", "pick": "Antony Blinken", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-006", "text": "Boris Johnson, in early 2022 he was still PM.", "pick": "Boris Johnson", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-007", "text": "Xinjiang, the Uyghur region.", "pick": "Xinjiang", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-008", "text": "NAFTA, which was rebranded as the USMCA.", "pick": "NAFTA", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-009", "text": "India, that flag's easy.", "pick": "India", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-010", "text": "Jerusalem, moved from Tel Aviv in 2018.", "pick": "Jerusalem", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-011", "text": "Kabul, the capital.", "pick": "Kabul", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-012", "text": "Nigeria, biggest population and a big oil producer.", "pick": "Nigeria", "conf": 4}
+{"persona": "us_adults-13", "item": "pb-039", "text": "Mexico City, it's inland and high up.", "pick": "Mexico City", "conf": 4}
+{"persona": "us_adults-13", "item": "pb-040", "text": "South America, Venezuela.", "pick": "South America", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-041", "text": "Africa, Rwanda's in central Africa.", "pick": "Africa", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-042", "text": "Europe, the Alps.", "pick": "Europe", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-043", "text": "South America, obviously.", "pick": "South America", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-044", "text": "Africa, the Sahara.", "pick": "Africa", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-045", "text": "Asia, Pakistan borders India.", "pick": "Asia", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-046", "text": "Africa, Sudan's in northeast Africa.", "pick": "Africa", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-047", "text": "Asia, the Himalayas.", "pick": "Asia", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-048", "text": "Africa, Malawi is in southeast Africa.", "pick": "Africa", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-049", "text": "The Amazon Basin, the most biodiverse place.", "pick": "The Amazon Basin, South America", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-050", "text": "Indonesia, the largest Muslim-majority country.", "pick": "Indonesia", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-051", "text": "Between 4% and 5%, the US is about 4 percent of world population.", "pick": "Between 4% and 5%", "conf": 4}
+{"persona": "us_adults-13", "item": "pb-052", "text": "Three percent, the rest is salt water.", "pick": "3%", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-053", "text": "Afghanistan, under the Taliban, though Pakistan also hosted al-Qaeda figures.", "pick": "Afghanistan", "conf": 4}
+{"persona": "us_adults-13", "item": "pb-054", "text": "The Soviet Union, the reason NATO exists.", "pick": "The Soviet Union", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-055", "text": "False, the US ranks well behind several countries.", "pick": "False", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-056", "text": "Canada, by total trade, with Mexico and China close behind.", "pick": "Canada", "conf": 3}
+{"persona": "us_adults-13", "item": "pb-057", "text": "The Paris Agreement.", "pick": "Paris Agreement", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-058", "text": "Nine.", "pick": "Nine", "conf": 4}
+{"persona": "us_adults-13", "item": "pb-059", "text": "One percent, roughly.", "pick": "1%", "conf": 3}
+{"persona": "us_adults-13", "item": "pb-060", "text": "Legislative, Congress.", "pick": "Legislative", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-061", "text": "Department of State.", "pick": "Department of State", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-062", "text": "Deficit.", "pick": "Deficit", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-063", "text": "President signs and Senate approves by two-thirds.", "pick": "President signs and Senate approves by two-thirds", "conf": 5}
+{"persona": "us_adults-13", "item": "pb-064", "text": "I've been to a lot of places but not sure where the Chagos are, just picking.", "pick": "5 map locations", "conf": 1}
+{"persona": "us_adults-14", "item": "pb-001", "text": "Ukraine isn't in NATO, I think, the others are in.", "pick": "Ukraine", "conf": 3}
+{"persona": "us_adults-14", "item": "pb-002", "text": "North Korea, that's the one with the missiles.", "pick": "North Korea", "conf": 5}
+{"persona": "us_adults-14", "item": "pb-003", "text": "Catholicism, pretty sure.", "pick": "Catholicism", "conf": 4}
+{"persona": "us_adults-14", "item": "pb-004", "text": "Euro, the sign's a giveaway.", "pick": "Euro", "conf": 5}
+{"persona": "us_adults-14", "item": "pb-005", "text": "Antony Blinken, I think, he was Biden's guy.", "pick": "Antony Blinken", "conf": 3}
+{"persona": "us_adults-14", "item": "pb-006", "text": "Boris Johnson, I think.", "pick": "Boris Johnson", "conf": 4}
+{"persona": "us_adults-14", "item": "pb-007", "text": "Xinjiang, I'm fairly sure.", "pick": "Xinjiang", "conf": 4}
+{"persona": "us_adults-14", "item": "pb-008", "text": "NAFTA, which became the USMCA.", "pick": "NAFTA", "conf": 4}
+{"persona": "us_adults-14", "item": "pb-009", "text": "India, the flag.", "pick": "India", "conf": 5}
+{"persona": "us_adults-14", "item": "pb-010", "text": "Jerusalem, I think, from Tel Aviv.", "pick": "Jerusalem", "conf": 4}
+{"persona": "us_adults-14", "item": "pb-011", "text": "Kabul, I'm pretty sure.", "pick": "Kabul", "conf": 4}
+{"persona": "us_adults-14", "item": "pb-012", "text": "Nigeria, I think.", "pick": "Nigeria", "conf": 3}
+{"persona": "us_adults-14", "item": "pb-039", "text": "Mexico City, it's up high and away from the coast.", "pick": "Mexico City", "conf": 2}
+{"persona": "us_adults-14", "item": "pb-040", "text": "South America.", "pick": "South America", "conf": 5}
+{"persona": "us_adults-14", "item": "pb-041", "text": "Africa, Rwanda.", "pick": "Africa", "conf": 4}
+{"persona": "us_adults-14", "item": "pb-042", "text": "Europe.", "pick": "Europe", "conf": 5}
+{"persona": "us_adults-14", "item": "pb-043", "text": "South America.", "pick": "South America", "conf": 5}
+{"persona": "us_adults-14", "item": "pb-044", "text": "Africa.", "pick": "Africa", "conf": 5}
+{"persona": "us_adults-14", "item": "pb-045", "text": "Asia, right next to India.", "pick": "Asia", "conf": 4}
+{"persona": "us_adults-14", "item": "pb-046", "text": "Africa, I think.", "pick": "Africa", "conf": 4}
+{"persona": "us_adults-14", "item": "pb-047", "text": "Asia, Nepal's by Everest.", "pick": "Asia", "conf": 4}
+{"persona": "us_adults-14", "item": "pb-048", "text": "Africa, I think.", "pick": "Africa", "conf": 3}
+{"persona": "us_adults-14", "item": "pb-049", "text": "The Amazon, the rainforest.", "pick": "The Amazon Basin, South America", "conf": 4}
+{"persona": "us_adults-14", "item": "pb-050", "text": "Indonesia, I think.", "pick": "Indonesia", "conf": 4}
+{"persona": "us_adults-14", "item": "pb-051", "text": "Between 4% and 5%, I'd guess.", "pick": "Between 4% and 5%", "conf": 3}
+{"persona": "us_adults-14", "item": "pb-052", "text": "Three percent.", "pick": "3%", "conf": 4}
+{"persona": "us_adults-14", "item": "pb-053", "text": "Afghanistan.", "pick": "Afghanistan", "conf": 3}
+{"persona": "us_adults-14", "item": "pb-054", "text": "The Soviet Union.", "pick": "The Soviet Union", "conf": 5}
+{"persona": "us_adults-14", "item": "pb-055", "text": "False, I'm pretty sure.", "pick": "False", "conf": 4}
+{"persona": "us_adults-14", "item": "pb-056", "text": "China, they make everything.", "pick": "China", "conf": 2}
+{"persona": "us_adults-14", "item": "pb-057", "text": "The Paris Agreement.", "pick": "Paris Agreement", "conf": 4}
+{"persona": "us_adults-14", "item": "pb-058", "text": "Nine, I think.", "pick": "Nine", "conf": 3}
+{"persona": "us_adults-14", "item": "pb-059", "text": "Five percent, not a huge chunk I'd guess.", "pick": "5%", "conf": 1}
+{"persona": "us_adults-14", "item": "pb-060", "text": "Legislative, Congress.", "pick": "Legislative", "conf": 4}
+{"persona": "us_adults-14", "item": "pb-061", "text": "Department of State, I'd think.", "pick": "Department of State", "conf": 4}
+{"persona": "us_adults-14", "item": "pb-062", "text": "Deficit.", "pick": "Deficit", "conf": 4}
+{"persona": "us_adults-14", "item": "pb-063", "text": "President signs and Senate approves by two-thirds.", "pick": "President signs and Senate approves by two-thirds", "conf": 4}
+{"persona": "us_adults-14", "item": "pb-064", "text": "No clue, I'd just guess.", "pick": "5 map locations", "conf": 1}
+{"persona": "us_adults-15", "item": "pb-001", "text": "Ukraine, I think it's not in. Turkey's in, I'm sure of that.", "pick": "Ukraine", "conf": 3}
+{"persona": "us_adults-15", "item": "pb-002", "text": "North Korea, the one with the hair.", "pick": "North Korea", "conf": 5}
+{"persona": "us_adults-15", "item": "pb-003", "text": "Catholicism, I'd say.", "pick": "Catholicism", "conf": 4}
+{"persona": "us_adults-15", "item": "pb-004", "text": "Euro, obviously.", "pick": "Euro", "conf": 5}
+{"persona": "us_adults-15", "item": "pb-005", "text": "Antony Blinken, I think. Pompeo was earlier.", "pick": "Antony Blinken", "conf": 3}
+{"persona": "us_adults-15", "item": "pb-006", "text": "Boris Johnson, the Brexit guy.", "pick": "Boris Johnson", "conf": 4}
+{"persona": "us_adults-15", "item": "pb-007", "text": "Xinjiang, I think.", "pick": "Xinjiang", "conf": 3}
+{"persona": "us_adults-15", "item": "pb-008", "text": "NAFTA, I'm fairly sure.", "pick": "NAFTA", "conf": 4}
+{"persona": "us_adults-15", "item": "pb-009", "text": "India, that flag's easy.", "pick": "India", "conf": 5}
+{"persona": "us_adults-15", "item": "pb-010", "text": "Jerusalem, the embassy move.", "pick": "Jerusalem", "conf": 4}
+{"persona": "us_adults-15", "item": "pb-011", "text": "Kabul.", "pick": "Kabul", "conf": 4}
+{"persona": "us_adults-15", "item": "pb-012", "text": "South Africa, I think, it's the big one at the bottom.", "pick": "South Africa", "conf": 2}
+{"persona": "us_adults-15", "item": "pb-039", "text": "Honolulu, it's out in the middle of the Pacific, not near a fault line.", "pick": "Honolulu", "conf": 2}
+{"persona": "us_adults-15", "item": "pb-040", "text": "South America.", "pick": "South America", "conf": 5}
+{"persona": "us_adults-15", "item": "pb-041", "text": "Africa.", "pick": "Africa", "conf": 4}
+{"persona": "us_adults-15", "item": "pb-042", "text": "Europe.", "pick": "Europe", "conf": 5}
+{"persona": "us_adults-15", "item": "pb-043", "text": "South America.", "pick": "South America", "conf": 5}
+{"persona": "us_adults-15", "item": "pb-044", "text": "Africa.", "pick": "Africa", "conf": 5}
+{"persona": "us_adults-15", "item": "pb-045", "text": "Asia.", "pick": "Asia", "conf": 4}
+{"persona": "us_adults-15", "item": "pb-046", "text": "Africa.", "pick": "Africa", "conf": 4}
+{"persona": "us_adults-15", "item": "pb-047", "text": "Asia.", "pick": "Asia", "conf": 4}
+{"persona": "us_adults-15", "item": "pb-048", "text": "Africa.", "pick": "Africa", "conf": 4}
+{"persona": "us_adults-15", "item": "pb-049", "text": "The Amazon, probably.", "pick": "The Amazon Basin, South America", "conf": 4}
+{"persona": "us_adults-15", "item": "pb-050", "text": "Indonesia, I think, lots of people out there.", "pick": "Indonesia", "conf": 3}
+{"persona": "us_adults-15", "item": "pb-051", "text": "Between 19% and 20%, we're a big chunk of everything.", "pick": "Between 19% and 20%", "conf": 1}
+{"persona": "us_adults-15", "item": "pb-052", "text": "Three percent, I think.", "pick": "3%", "conf": 3}
+{"persona": "us_adults-15", "item": "pb-053", "text": "Iraq, Saddam and all that.", "pick": "Iraq", "conf": 2}
+{"persona": "us_adults-15", "item": "pb-054", "text": "The Soviet Union.", "pick": "The Soviet Union", "conf": 5}
+{"persona": "us_adults-15", "item": "pb-055", "text": "True, I think we're number one for that.", "pick": "True", "conf": 2}
+{"persona": "us_adults-15", "item": "pb-056", "text": "China, I think.", "pick": "China", "conf": 2}
+{"persona": "us_adults-15", "item": "pb-057", "text": "The Paris Agreement, I think.", "pick": "Paris Agreement", "conf": 4}
+{"persona": "us_adults-15", "item": "pb-058", "text": "Five, the old ones at least.", "pick": "Five", "conf": 2}
+{"persona": "us_adults-15", "item": "pb-059", "text": "Thirty percent, it feels like a lot.", "pick": "30%", "conf": 1}
+{"persona": "us_adults-15", "item": "pb-060", "text": "Executive, the president.", "pick": "Executive", "conf": 3}
+{"persona": "us_adults-15", "item": "pb-061", "text": "National Security Council.", "pick": "National Security Council", "conf": 2}
+{"persona": "us_adults-15", "item": "pb-062", "text": "Deficit, I'd say.", "pick": "Deficit", "conf": 4}
+{"persona": "us_adults-15", "item": "pb-063", "text": "President signs and Senate approves by two-thirds, I'd guess.", "pick": "President signs and Senate approves by two-thirds", "conf": 3}
+{"persona": "us_adults-15", "item": "pb-064", "text": "No idea, I'd guess.", "pick": "5 map locations", "conf": 1}
+{"persona": "us_adults-16", "item": "pb-001", "text": "Ukraine, I think it's not in NATO? I'm not sure.", "pick": "Ukraine", "conf": 2}
+{"persona": "us_adults-16", "item": "pb-002", "text": "North Korea, the one with the missiles on the news.", "pick": "North Korea", "conf": 5}
+{"persona": "us_adults-16", "item": "pb-003", "text": "Catholicism, I think.", "pick": "Catholicism", "conf": 3}
+{"persona": "us_adults-16", "item": "pb-004", "text": "Euro, that's easy.", "pick": "Euro", "conf": 5}
+{"persona": "us_adults-16", "item": "pb-005", "text": "Mike Pompeo, I think he's still the one.", "pick": "Mike Pompeo", "conf": 2}
+{"persona": "us_adults-16", "item": "pb-006", "text": "Boris Johnson, I think.", "pick": "Boris Johnson", "conf": 3}
+{"persona": "us_adults-16", "item": "pb-007", "text": "Tibet, the Dalai Lama stuff, I think.", "pick": "Tibet", "conf": 1}
+{"persona": "us_adults-16", "item": "pb-008", "text": "NAFTA, I think.", "pick": "NAFTA", "conf": 3}
+{"persona": "us_adults-16", "item": "pb-009", "text": "India, the flag.", "pick": "India", "conf": 5}
+{"persona": "us_adults-16", "item": "pb-010", "text": "Tel Aviv, I think.", "pick": "Tel Aviv", "conf": 2}
+{"persona": "us_adults-16", "item": "pb-011", "text": "Kabul, I guess.", "pick": "Kabul", "conf": 3}
+{"persona": "us_adults-16", "item": "pb-012", "text": "Nigeria, I'm not sure.", "pick": "Nigeria", "conf": 2}
+{"persona": "us_adults-16", "item": "pb-039", "text": "Honolulu, it's out in the ocean.", "pick": "Honolulu", "conf": 2}
+{"persona": "us_adults-16", "item": "pb-040", "text": "South America, I'd guess.", "pick": "South America", "conf": 4}
+{"persona": "us_adults-16", "item": "pb-041", "text": "Africa, I think.", "pick": "Africa", "conf": 3}
+{"persona": "us_adults-16", "item": "pb-042", "text": "Europe, I think.", "pick": "Europe", "conf": 4}
+{"persona": "us_adults-16", "item": "pb-043", "text": "South America, the Amazon.", "pick": "South America", "conf": 4}
+{"persona": "us_adults-16", "item": "pb-044", "text": "Africa, the desert.", "pick": "Africa", "conf": 4}
+{"persona": "us_adults-16", "item": "pb-045", "text": "Asia, I think.", "pick": "Asia", "conf": 3}
+{"persona": "us_adults-16", "item": "pb-046", "text": "Africa, I'm not sure.", "pick": "Africa", "conf": 2}
+{"persona": "us_adults-16", "item": "pb-047", "text": "Asia, I think.", "pick": "Asia", "conf": 3}
+{"persona": "us_adults-16", "item": "pb-048", "text": "Africa, I'm guessing.", "pick": "Africa", "conf": 2}
+{"persona": "us_adults-16", "item": "pb-049", "text": "The Amazon.", "pick": "The Amazon Basin, South America", "conf": 4}
+{"persona": "us_adults-16", "item": "pb-050", "text": "India, I think, a lot of people.", "pick": "India", "conf": 1}
+{"persona": "us_adults-16", "item": "pb-051", "text": "Between 14% and 15%, I'm just guessing.", "pick": "Between 14% and 15%", "conf": 1}
+{"persona": "us_adults-16", "item": "pb-052", "text": "Twenty-three percent, I guess.", "pick": "23%", "conf": 1}
+{"persona": "us_adults-16", "item": "pb-053", "text": "Iraq, I think.", "pick": "Iraq", "conf": 1}
+{"persona": "us_adults-16", "item": "pb-054", "text": "The Soviet Union.", "pick": "The Soviet Union", "conf": 4}
+{"persona": "us_adults-16", "item": "pb-055", "text": "True, we're the best I think.", "pick": "True", "conf": 2}
+{"persona": "us_adults-16", "item": "pb-056", "text": "Mexico, they're on the border.", "pick": "Mexico", "conf": 2}
+{"persona": "us_adults-16", "item": "pb-057", "text": "The Paris Agreement, I think.", "pick": "Paris Agreement", "conf": 3}
+{"persona": "us_adults-16", "item": "pb-058", "text": "Five, I think.", "pick": "Five", "conf": 1}
+{"persona": "us_adults-16", "item": "pb-059", "text": "Thirty percent, I think.", "pick": "30%", "conf": 1}
+{"persona": "us_adults-16", "item": "pb-060", "text": "Executive, the president.", "pick": "Executive", "conf": 2}
+{"persona": "us_adults-16", "item": "pb-061", "text": "Department of State, I think.", "pick": "Department of State", "conf": 3}
+{"persona": "us_adults-16", "item": "pb-062", "text": "National debt, I think.", "pick": "National debt", "conf": 2}
+{"persona": "us_adults-16", "item": "pb-063", "text": "President alone, I'd guess.", "pick": "President alone", "conf": 1}
+{"persona": "us_adults-16", "item": "pb-064", "text": "No clue, I'd just guess.", "pick": "5 map locations", "conf": 1}

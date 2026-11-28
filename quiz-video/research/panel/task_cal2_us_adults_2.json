@@ -1,0 +1,386 @@
+{
+ "task": "cal2_us_adults_2",
+ "personas": [
+  {
+   "id": "us_adults-07",
+   "bio": "49-year-old man living in the Midwest of the United States; education: high school or less; works as: solicitor/lawyer; reads novels, into video games."
+  },
+  {
+   "id": "us_adults-08",
+   "bio": "48-year-old woman living in the South of the United States; education: high school or less; works as: call-centre agent; loves trivia apps, into video games."
+  },
+  {
+   "id": "us_adults-09",
+   "bio": "45-year-old woman living in the South of the United States; education: some college / associate degree; works as: bartender; likes history documentaries, listens to podcasts."
+  }
+ ],
+ "items": [
+  {
+   "item": "pb-001",
+   "question": "Which of the following countries is NOT a member of NATO?",
+   "options": [
+    "Estonia",
+    "Turkey",
+    "Bulgaria",
+    "Ukraine"
+   ]
+  },
+  {
+   "item": "pb-002",
+   "question": "(Photo of Kim Jong Un) What country does this person lead?",
+   "options": [
+    "Malaysia",
+    "North Korea",
+    "China",
+    "South Korea"
+   ]
+  },
+  {
+   "item": "pb-003",
+   "question": "Which of the following is the dominant religion in Latin America?",
+   "options": [
+    "Protestantism",
+    "Buddhism",
+    "Catholicism",
+    "Judaism"
+   ]
+  },
+  {
+   "item": "pb-004",
+   "question": "(Euro symbol shown) What currency does this symbol represent?",
+   "options": [
+    "Euro",
+    "Yen",
+    "Pound",
+    "Dollar"
+   ]
+  },
+  {
+   "item": "pb-005",
+   "question": "Who is the current U.S. Secretary of State? (March 2022)",
+   "options": [
+    "Antony Blinken",
+    "Hillary Clinton",
+    "Merrick Garland",
+    "Mike Pompeo"
+   ]
+  },
+  {
+   "item": "pb-006",
+   "question": "Who is the current Prime Minister of the United Kingdom? (March 2022)",
+   "options": [
+    "Justin Trudeau",
+    "Boris Johnson",
+    "Theresa May",
+    "Scott Morrison"
+   ]
+  },
+  {
+   "item": "pb-007",
+   "question": "Which of the following regions or provinces of China has the highest per capita population of Muslims?",
+   "options": [
+    "Tibet",
+    "Macau",
+    "Xinjiang",
+    "Guangdong"
+   ]
+  },
+  {
+   "item": "pb-008",
+   "question": "The USMCA is a trade agreement that replaces which previous trade agreement?",
+   "options": [
+    "NAFTA",
+    "AUKUS",
+    "KORUS",
+    "IMF"
+   ]
+  },
+  {
+   "item": "pb-009",
+   "question": "(Flag of India shown) Which country does this flag belong to?",
+   "options": [
+    "Argentina",
+    "France",
+    "Ghana",
+    "India"
+   ]
+  },
+  {
+   "item": "pb-010",
+   "question": "In 2018, the U.S. Embassy in Israel moved from one city to another. Where is it currently located?",
+   "options": [
+    "Tel Aviv",
+    "Jerusalem",
+    "Haifa",
+    "New York City"
+   ]
+  },
+  {
+   "item": "pb-011",
+   "question": "Which of the following is the capital of Afghanistan?",
+   "options": [
+    "Tehran",
+    "Kandahar",
+    "Baghdad",
+    "Kabul"
+   ]
+  },
+  {
+   "item": "pb-012",
+   "question": "Which country in Africa is known for both having the largest population and for being one of the largest oil producers on the continent?",
+   "options": [
+    "Sudan",
+    "Kenya",
+    "South Africa",
+    "Nigeria"
+   ]
+  },
+  {
+   "item": "pb-039",
+   "question": "Which city would be LEAST likely to be threatened by a tsunami?",
+   "options": [
+    "Mexico City",
+    "Manila",
+    "Tokyo",
+    "Honolulu"
+   ]
+  },
+  {
+   "item": "pb-040",
+   "question": "Match the place with its continent: Venezuela",
+   "options": [
+    "Africa",
+    "Asia",
+    "Europe",
+    "South America"
+   ]
+  },
+  {
+   "item": "pb-041",
+   "question": "Match the place with its continent: Rwanda",
+   "options": [
+    "Africa",
+    "Asia",
+    "Europe",
+    "South America"
+   ]
+  },
+  {
+   "item": "pb-042",
+   "question": "Match the place with its continent: The Alps",
+   "options": [
+    "Africa",
+    "Asia",
+    "Europe",
+    "South America"
+   ]
+  },
+  {
+   "item": "pb-043",
+   "question": "Match the place with its continent: The Amazon Rainforest",
+   "options": [
+    "Africa",
+    "Asia",
+    "Europe",
+    "South America"
+   ]
+  },
+  {
+   "item": "pb-044",
+   "question": "Match the place with its continent: The Sahara",
+   "options": [
+    "Africa",
+    "Asia",
+    "Europe",
+    "South America"
+   ]
+  },
+  {
+   "item": "pb-045",
+   "question": "Match the place with its continent: Pakistan",
+   "options": [
+    "Africa",
+    "Asia",
+    "Europe",
+    "South America"
+   ]
+  },
+  {
+   "item": "pb-046",
+   "question": "Match the place with its continent: Sudan",
+   "options": [
+    "Africa",
+    "Asia",
+    "Europe",
+    "South America"
+   ]
+  },
+  {
+   "item": "pb-047",
+   "question": "Match the place with its continent: Nepal",
+   "options": [
+    "Africa",
+    "Asia",
+    "Europe",
+    "South America"
+   ]
+  },
+  {
+   "item": "pb-048",
+   "question": "Match the place with its continent: Malawi",
+   "options": [
+    "Africa",
+    "Asia",
+    "Europe",
+    "South America"
+   ]
+  },
+  {
+   "item": "pb-049",
+   "question": "Which environment is home to the greatest number of plant and animal species?",
+   "options": [
+    "The Tibetan Plateau, Asia",
+    "Cascade Mountains, North America",
+    "The Amazon Basin, South America",
+    "The Serengeti, Africa"
+   ]
+  },
+  {
+   "item": "pb-050",
+   "question": "In which one of these countries is a majority of the population Muslim?",
+   "options": [
+    "South Africa",
+    "Armenia",
+    "India",
+    "Indonesia"
+   ]
+  },
+  {
+   "item": "pb-051",
+   "question": "What percentage of the world's population lives in the U.S.?",
+   "options": [
+    "Between 1% and 2%",
+    "Between 4% and 5%",
+    "Between 14% and 15%",
+    "Between 19% and 20%"
+   ]
+  },
+  {
+   "item": "pb-052",
+   "question": "Roughly what percentage of water on earth is fresh water?",
+   "options": [
+    "3%",
+    "23%",
+    "53%",
+    "83%"
+   ]
+  },
+  {
+   "item": "pb-053",
+   "question": "Which country's government gave safe haven to al-Qaeda in the years before the 9/11 attacks?",
+   "options": [
+    "Iraq",
+    "Pakistan",
+    "Syria",
+    "Afghanistan"
+   ]
+  },
+  {
+   "item": "pb-054",
+   "question": "When founded in 1949, NATO was primarily intended to prevent an attack on the U.S. and its allies by which country?",
+   "options": [
+    "The Soviet Union",
+    "Germany",
+    "China",
+    "Italy"
+   ]
+  },
+  {
+   "item": "pb-055",
+   "question": "True or False: The U.S. has the highest life expectancy in the world.",
+   "options": [
+    "True",
+    "False"
+   ]
+  },
+  {
+   "item": "pb-056",
+   "question": "Which single country was the largest U.S. trading partner in 2017 by total value of goods and services?",
+   "options": [
+    "China",
+    "Canada",
+    "Mexico",
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "item": "pb-057",
+   "question": "In 2017 President Trump announced his intention to withdraw the U.S. from which international climate agreement?",
+   "options": [
+    "UN Framework Convention on Climate Change",
+    "Clean Air Act",
+    "Paris Agreement",
+    "Kyoto Protocol"
+   ]
+  },
+  {
+   "item": "pb-058",
+   "question": "How many countries are known or believed to have nuclear weapons today?",
+   "options": [
+    "Two",
+    "Five",
+    "Nine",
+    "Seventeen"
+   ]
+  },
+  {
+   "item": "pb-059",
+   "question": "Approximately what percentage of the U.S. federal budget is spent on foreign aid?",
+   "options": [
+    "1%",
+    "5%",
+    "10%",
+    "30%",
+    "40%"
+   ]
+  },
+  {
+   "item": "pb-060",
+   "question": "Which U.S. government branch has the constitutional authority to declare war?",
+   "options": [
+    "Executive",
+    "Legislative",
+    "Judicial"
+   ]
+  },
+  {
+   "item": "pb-061",
+   "question": "Which part of the U.S. government is responsible for diplomatic relations, including managing U.S. embassies?",
+   "options": [
+    "Department of Defense",
+    "Department of the Treasury",
+    "National Security Council",
+    "U.S. Senate",
+    "Department of State"
+   ]
+  },
+  {
+   "item": "pb-062",
+   "question": "The amount spent by the federal government over what it receives in revenue in a given year is known as the:",
+   "options": [
+    "Deficit",
+    "National debt"
+   ]
+  },
+  {
+   "item": "pb-063",
+   "question": "By what process can the U.S. reach treaties with foreign countries?",
+   "options": [
+    "President alone",
+    "President signs and Senate approves by two-thirds",
+    "President signs and House and Senate approve by two-thirds",
+    "Senate alone"
+   ]
+  }
+ ]
+}

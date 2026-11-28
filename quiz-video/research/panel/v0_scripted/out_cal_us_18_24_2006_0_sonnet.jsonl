@@ -1,0 +1,208 @@
+{"persona": "us_18_24_2006-01", "item": "pb-013", "text": "I fly out there a lot. LA is three hours behind, so 9 in the morning.", "pick": "9:00 a.m.", "conf": 5}
+{"persona": "us_18_24_2006-02", "item": "pb-013", "text": "California is on Pacific time, three hours behind the East Coast, so 9 a.m.", "pick": "9:00 a.m.", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-013", "text": "Hmm, west is earlier I think. Three hours back, 9 a.m. probably.", "pick": "9:00 a.m.", "conf": 3}
+{"persona": "us_18_24_2006-04", "item": "pb-013", "text": "Pacific is behind Eastern, so 9 a.m. I've watched enough West Coast game delays to know that.", "pick": "9:00 a.m.", "conf": 4}
+{"persona": "us_18_24_2006-05", "item": "pb-013", "text": "I don't really know, they're far apart. Maybe it's later there? 3 p.m.", "pick": "3:00 p.m.", "conf": 2}
+{"persona": "us_18_24_2006-06", "item": "pb-013", "text": "Pacific time is three hours back from Eastern, so 9 a.m. I think.", "pick": "9:00 a.m.", "conf": 3}
+{"persona": "us_18_24_2006-07", "item": "pb-013", "text": "Three hours behind, so 9 a.m. Pretty sure on that one.", "pick": "9:00 a.m.", "conf": 5}
+{"persona": "us_18_24_2006-08", "item": "pb-013", "text": "Not sure, I think the west coast is behind. 9 a.m. maybe, could be off.", "pick": "9:00 a.m.", "conf": 3}
+{"persona": "us_18_24_2006-01", "item": "pb-014", "text": "We burn a ton of diesel on the farm, and America drives everywhere. United States.", "pick": "United States", "conf": 4}
+{"persona": "us_18_24_2006-02", "item": "pb-014", "text": "Americans use gas like crazy. I'd say the United States for sure.", "pick": "United States", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-014", "text": "Probably us, everybody has a car and SUVs are huge.", "pick": "United States", "conf": 3}
+{"persona": "us_18_24_2006-04", "item": "pb-014", "text": "The US, I'd say. We drive everything everywhere.", "pick": "United States", "conf": 4}
+{"persona": "us_18_24_2006-05", "item": "pb-014", "text": "I guess the United States? Seems like the obvious one.", "pick": "United States", "conf": 2}
+{"persona": "us_18_24_2006-06", "item": "pb-014", "text": "United States, no question, trucks and highways everywhere.", "pick": "United States", "conf": 4}
+{"persona": "us_18_24_2006-07", "item": "pb-014", "text": "The US uses the most, though China is growing fast. I'll go with the US.", "pick": "United States", "conf": 4}
+{"persona": "us_18_24_2006-08", "item": "pb-014", "text": "China has so many people so maybe them? I'm not sure.", "pick": "China", "conf": 2}
+{"persona": "us_18_24_2006-01", "item": "pb-015", "text": "Bird flu came out of Asia, I remember it from the news. Seen it in some of the places I've been.", "pick": "Asia", "conf": 4}
+{"persona": "us_18_24_2006-02", "item": "pb-015", "text": "Asia, I think, Vietnam and Thailand with the chickens.", "pick": "Asia", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-015", "text": "Asia. We talked about H5N1 in nursing school, it started in Southeast Asia.", "pick": "Asia", "conf": 5}
+{"persona": "us_18_24_2006-04", "item": "pb-015", "text": "It was on the news a lot, Asia I think, China maybe.", "pick": "Asia", "conf": 3}
+{"persona": "us_18_24_2006-05", "item": "pb-015", "text": "I think Asia? Something about chickens in China.", "pick": "Asia", "conf": 2}
+{"persona": "us_18_24_2006-06", "item": "pb-015", "text": "Asia, that's where they had the outbreaks first.", "pick": "Asia", "conf": 3}
+{"persona": "us_18_24_2006-07", "item": "pb-015", "text": "H5N1 began in Asia, Hong Kong in the 90s and then Southeast Asia.", "pick": "Asia", "conf": 4}
+{"persona": "us_18_24_2006-08", "item": "pb-015", "text": "Asia, I guess, I remember something on TV about it.", "pick": "Asia", "conf": 3}
+{"persona": "us_18_24_2006-01", "item": "pb-016", "text": "Mexico City is way inland up in the mountains, no ocean. So that one.", "pick": "Mexico City, Mexico", "conf": 4}
+{"persona": "us_18_24_2006-02", "item": "pb-016", "text": "Mexico City is inland and high up, so no tsunami there.", "pick": "Mexico City, Mexico", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-016", "text": "A tsunami needs an ocean, and Mexico City isn't on the coast, I think.", "pick": "Mexico City, Mexico", "conf": 4}
+{"persona": "us_18_24_2006-04", "item": "pb-016", "text": "Mexico City, it's not on the coast as far as I know.", "pick": "Mexico City, Mexico", "conf": 3}
+{"persona": "us_18_24_2006-05", "item": "pb-016", "text": "Honolulu? It's just an island, so maybe not. Total guess.", "pick": "Honolulu, United States", "conf": 1}
+{"persona": "us_18_24_2006-06", "item": "pb-016", "text": "Mexico City is landlocked as far as I know, so it'd be safest.", "pick": "Mexico City, Mexico", "conf": 3}
+{"persona": "us_18_24_2006-07", "item": "pb-016", "text": "Mexico City sits on a high plateau away from the sea. Easy one.", "pick": "Mexico City, Mexico", "conf": 4}
+{"persona": "us_18_24_2006-08", "item": "pb-016", "text": "I don't know, maybe Manila? Honestly a guess.", "pick": "Manila, Philippines", "conf": 2}
+{"persona": "us_18_24_2006-01", "item": "pb-017", "text": "That was in Kashmir, in Pakistan, if I remember right.", "pick": "Pakistan", "conf": 3}
+{"persona": "us_18_24_2006-02", "item": "pb-017", "text": "I recall the Kashmir quake. Pakistan.", "pick": "Pakistan", "conf": 3}
+{"persona": "us_18_24_2006-03", "item": "pb-017", "text": "Pakistan, I remember it was in the mountains near Kashmir and the death count was huge.", "pick": "Pakistan", "conf": 3}
+{"persona": "us_18_24_2006-04", "item": "pb-017", "text": "There was the tsunami in Sri Lanka and I'm mixing it up. Sri Lanka maybe.", "pick": "Sri Lanka", "conf": 2}
+{"persona": "us_18_24_2006-05", "item": "pb-017", "text": "No idea. Sri Lanka, because of the tsunami thing?", "pick": "Sri Lanka", "conf": 1}
+{"persona": "us_18_24_2006-06", "item": "pb-017", "text": "Pakistan, I think. It was a big news story that fall.", "pick": "Pakistan", "conf": 3}
+{"persona": "us_18_24_2006-07", "item": "pb-017", "text": "Pakistan, October 2005, the Kashmir earthquake. Fairly sure.", "pick": "Pakistan", "conf": 4}
+{"persona": "us_18_24_2006-08", "item": "pb-017", "text": "Japan always has earthquakes, so Japan I guess.", "pick": "Japan", "conf": 2}
+{"persona": "us_18_24_2006-01", "item": "pb-018", "text": "I've seen the DMZ on the news, Korea is the most locked down.", "pick": "North Korea and South Korea", "conf": 3}
+{"persona": "us_18_24_2006-02", "item": "pb-018", "text": "The Korean DMZ, that's the one that always gets called the most fortified.", "pick": "North Korea and South Korea", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-018", "text": "North and South Korea, from what I've heard on the news.", "pick": "North Korea and South Korea", "conf": 3}
+{"persona": "us_18_24_2006-04", "item": "pb-018", "text": "North and South Korea, I think. Soldiers face each other all day.", "pick": "North Korea and South Korea", "conf": 3}
+{"persona": "us_18_24_2006-05", "item": "pb-018", "text": "United States and Mexico, since people always talk about the fence.", "pick": "United States and Mexico", "conf": 2}
+{"persona": "us_18_24_2006-06", "item": "pb-018", "text": "North and South Korea, the demilitarized zone.", "pick": "North Korea and South Korea", "conf": 3}
+{"persona": "us_18_24_2006-07", "item": "pb-018", "text": "The DMZ between the Koreas is the most heavily fortified, I'm fairly confident.", "pick": "North Korea and South Korea", "conf": 4}
+{"persona": "us_18_24_2006-08", "item": "pb-018", "text": "US and Mexico, with all the border talk on TV.", "pick": "United States and Mexico", "conf": 2}
+{"persona": "us_18_24_2006-01", "item": "pb-019", "text": "I've been through Indonesia, it's mostly Muslim.", "pick": "Indonesia", "conf": 4}
+{"persona": "us_18_24_2006-02", "item": "pb-019", "text": "Indonesia, biggest Muslim population in the world I think.", "pick": "Indonesia", "conf": 3}
+{"persona": "us_18_24_2006-03", "item": "pb-019", "text": "Indonesia, probably. India's mostly Hindu.", "pick": "Indonesia", "conf": 2}
+{"persona": "us_18_24_2006-04", "item": "pb-019", "text": "Indonesia I think, it's in Southeast Asia and a lot of people there are Muslim.", "pick": "Indonesia", "conf": 3}
+{"persona": "us_18_24_2006-05", "item": "pb-019", "text": "India? Lots of people there, I think they're Muslim.", "pick": "India", "conf": 1}
+{"persona": "us_18_24_2006-06", "item": "pb-019", "text": "Indonesia. India is mostly Hindu, I think.", "pick": "Indonesia", "conf": 3}
+{"persona": "us_18_24_2006-07", "item": "pb-019", "text": "Indonesia has the largest Muslim population. India is Hindu majority.", "pick": "Indonesia", "conf": 4}
+{"persona": "us_18_24_2006-08", "item": "pb-019", "text": "India, I guess, I don't really know.", "pick": "India", "conf": 2}
+{"persona": "us_18_24_2006-01", "item": "pb-020", "text": "Mandarin, because China has over a billion people.", "pick": "Mandarin Chinese", "conf": 4}
+{"persona": "us_18_24_2006-02", "item": "pb-020", "text": "Mandarin Chinese, simply due to population.", "pick": "Mandarin Chinese", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-020", "text": "Chinese, there's so many people in China.", "pick": "Mandarin Chinese", "conf": 4}
+{"persona": "us_18_24_2006-04", "item": "pb-020", "text": "Mandarin, it's the one with the most speakers.", "pick": "Mandarin Chinese", "conf": 4}
+{"persona": "us_18_24_2006-05", "item": "pb-020", "text": "English? It's what everyone speaks, I guess.", "pick": "English", "conf": 2}
+{"persona": "us_18_24_2006-06", "item": "pb-020", "text": "Mandarin Chinese, based on population.", "pick": "Mandarin Chinese", "conf": 4}
+{"persona": "us_18_24_2006-07", "item": "pb-020", "text": "Mandarin by native speakers, English is second language-wise but not first.", "pick": "Mandarin Chinese", "conf": 5}
+{"persona": "us_18_24_2006-08", "item": "pb-020", "text": "Mandarin, because of how big China is.", "pick": "Mandarin Chinese", "conf": 3}
+{"persona": "us_18_24_2006-01", "item": "pb-021", "text": "Is it the US? We sell a lot, but China makes everything. I'd go US.", "pick": "United States", "conf": 3}
+{"persona": "us_18_24_2006-02", "item": "pb-021", "text": "The US, I'd guess. China is rising but I think we're still ahead.", "pick": "United States", "conf": 3}
+{"persona": "us_18_24_2006-03", "item": "pb-021", "text": "Probably the US, I'm not totally sure.", "pick": "United States", "conf": 3}
+{"persona": "us_18_24_2006-04", "item": "pb-021", "text": "United States, I think. China is big but the US sells services too.", "pick": "United States", "conf": 3}
+{"persona": "us_18_24_2006-05", "item": "pb-021", "text": "US, I guess.", "pick": "United States", "conf": 2}
+{"persona": "us_18_24_2006-06", "item": "pb-021", "text": "China, everything is made there now, Wal-Mart is full of it.", "pick": "China", "conf": 2}
+{"persona": "us_18_24_2006-07", "item": "pb-021", "text": "The US is likely still on top for goods and services together, though Germany is close.", "pick": "United States", "conf": 3}
+{"persona": "us_18_24_2006-08", "item": "pb-021", "text": "China, everything says made in China.", "pick": "China", "conf": 2}
+{"persona": "us_18_24_2006-01", "item": "pb-022", "text": "Hmm. The levees failed, the city is below sea level... river at record highs doesn't ring a bell.", "pick": "The Mississippi River was at record high flow levels", "conf": 2}
+{"persona": "us_18_24_2006-02", "item": "pb-022", "text": "The Mississippi wasn't high that week, it was the storm surge. So that one.", "pick": "The Mississippi River was at record high flow levels", "conf": 3}
+{"persona": "us_18_24_2006-03", "item": "pb-022", "text": "I know the levees broke and the city is a bowl. The river flooding doesn't sound right.", "pick": "The Mississippi River was at record high flow levels", "conf": 2}
+{"persona": "us_18_24_2006-04", "item": "pb-022", "text": "Marshes disappearing sounds like something I haven't heard about. I'll say that.", "pick": "Protective coastal marshes had disappeared", "conf": 2}
+{"persona": "us_18_24_2006-05", "item": "pb-022", "text": "I don't know, below sea level seems weird.", "pick": "Much of the city was located below sea level", "conf": 1}
+{"persona": "us_18_24_2006-06", "item": "pb-022", "text": "The river wasn't flooding, it was the lake and the surge. I'll go with the river one.", "pick": "The Mississippi River was at record high flow levels", "conf": 2}
+{"persona": "us_18_24_2006-07", "item": "pb-022", "text": "The river was not at record flow; the surge and levee failures did it.", "pick": "The Mississippi River was at record high flow levels", "conf": 3}
+{"persona": "us_18_24_2006-08", "item": "pb-022", "text": "Flood walls failing, was that it? I'm guessing it's that one.", "pick": "Flood protection walls failed", "conf": 1}
+{"persona": "us_18_24_2006-01", "item": "pb-023", "text": "About 300 million, I think.", "pick": "150 million - 350 million", "conf": 4}
+{"persona": "us_18_24_2006-02", "item": "pb-023", "text": "It's around 300 million now.", "pick": "150 million - 350 million", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-023", "text": "Around 300 million I believe.", "pick": "150 million - 350 million", "conf": 4}
+{"persona": "us_18_24_2006-04", "item": "pb-023", "text": "Something like 295 or 300 million.", "pick": "150 million - 350 million", "conf": 4}
+{"persona": "us_18_24_2006-05", "item": "pb-023", "text": "Hundreds of millions, I guess. 300 maybe.", "pick": "150 million - 350 million", "conf": 3}
+{"persona": "us_18_24_2006-06", "item": "pb-023", "text": "It's right at about 300 million.", "pick": "150 million - 350 million", "conf": 4}
+{"persona": "us_18_24_2006-07", "item": "pb-023", "text": "About 300 million, we're about to hit that milestone.", "pick": "150 million - 350 million", "conf": 5}
+{"persona": "us_18_24_2006-08", "item": "pb-023", "text": "I'd say 300 million, around there.", "pick": "150 million - 350 million", "conf": 3}
+{"persona": "us_18_24_2006-01", "item": "pb-024", "text": "No clue. Sounds like not the majority, maybe 22%.", "pick": "22%", "conf": 2}
+{"persona": "us_18_24_2006-02", "item": "pb-024", "text": "I'd guess a third, but it's a stab in the dark.", "pick": "33%", "conf": 2}
+{"persona": "us_18_24_2006-03", "item": "pb-024", "text": "I have no idea. 22% feels modest.", "pick": "22%", "conf": 1}
+{"persona": "us_18_24_2006-04", "item": "pb-024", "text": "A third maybe, with all the talk about immigration.", "pick": "33%", "conf": 2}
+{"persona": "us_18_24_2006-05", "item": "pb-024", "text": "Hardly any, I'd say 5%.", "pick": "5%", "conf": 1}
+{"persona": "us_18_24_2006-06", "item": "pb-024", "text": "More than half? Maybe 54%, but it's a pure guess.", "pick": "54%", "conf": 1}
+{"persona": "us_18_24_2006-07", "item": "pb-024", "text": "Probably about a third, the rest is births. Not sure.", "pick": "33%", "conf": 2}
+{"persona": "us_18_24_2006-08", "item": "pb-024", "text": "Maybe 22%. I don't know.", "pick": "22%", "conf": 1}
+{"persona": "us_18_24_2006-01", "item": "pb-025", "text": "Pretty sure: upper left area of the Americas, the big country in the middle of North America, above Mexico and below Canada.", "pick": "Upper left area of the Americas, the big country in the middle of North America, above Mexico and below Canada.", "conf": 5}
+{"persona": "us_18_24_2006-02", "item": "pb-025", "text": "I know this one. upper left area of the Americas, the big country in the middle of North America, above Mexico and below Canada.", "pick": "Upper left area of the Americas, the big country in the middle of North America, above Mexico and below Canada.", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-025", "text": "North America, the middle chunk between Canada and Mexico, west of the Atlantic.", "pick": "North America, the middle chunk between Canada and Mexico, west of the Atlantic.", "conf": 3}
+{"persona": "us_18_24_2006-04", "item": "pb-025", "text": "I think north America, the middle chunk between Canada and Mexico, west of the Atlantic.", "pick": "North America, the middle chunk between Canada and Mexico, west of the Atlantic.", "conf": 3}
+{"persona": "us_18_24_2006-05", "item": "pb-025", "text": "Roughly, north America, the middle chunk between Canada and Mexico, west of the Atlantic.", "pick": "North America, the middle chunk between Canada and Mexico, west of the Atlantic.", "conf": 3}
+{"persona": "us_18_24_2006-06", "item": "pb-025", "text": "North America, the middle chunk between Canada and Mexico, west of the Atlantic.", "pick": "North America, the middle chunk between Canada and Mexico, west of the Atlantic.", "conf": 3}
+{"persona": "us_18_24_2006-07", "item": "pb-025", "text": "Pretty sure: upper left area of the Americas, the big country in the middle of North America, above Mexico and below Canada.", "pick": "Upper left area of the Americas, the big country in the middle of North America, above Mexico and below Canada.", "conf": 5}
+{"persona": "us_18_24_2006-08", "item": "pb-025", "text": "Total guess: somewhere on the left side of the map, I guess North America.", "pick": "Somewhere on the left side of the map, I guess North America.", "conf": 1}
+{"persona": "us_18_24_2006-01", "item": "pb-026", "text": "Pretty sure: the big country across the top of North America, north of the United States.", "pick": "The big country across the top of North America, north of the United States.", "conf": 5}
+{"persona": "us_18_24_2006-02", "item": "pb-026", "text": "I know this one. the big country across the top of North America, north of the United States.", "pick": "The big country across the top of North America, north of the United States.", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-026", "text": "North of the US, top of North America, big and pale.", "pick": "North of the US, top of North America, big and pale.", "conf": 3}
+{"persona": "us_18_24_2006-04", "item": "pb-026", "text": "I think north of the US, top of North America, big and pale.", "pick": "North of the US, top of North America, big and pale.", "conf": 3}
+{"persona": "us_18_24_2006-05", "item": "pb-026", "text": "Roughly, north of the US, top of North America, big and pale.", "pick": "North of the US, top of North America, big and pale.", "conf": 3}
+{"persona": "us_18_24_2006-06", "item": "pb-026", "text": "North of the US, top of North America, big and pale.", "pick": "North of the US, top of North America, big and pale.", "conf": 3}
+{"persona": "us_18_24_2006-07", "item": "pb-026", "text": "Pretty sure: the big country across the top of North America, north of the United States.", "pick": "The big country across the top of North America, north of the United States.", "conf": 5}
+{"persona": "us_18_24_2006-08", "item": "pb-026", "text": "Total guess: up north above America, on the left top.", "pick": "Up north above America, on the left top.", "conf": 1}
+{"persona": "us_18_24_2006-01", "item": "pb-027", "text": "Pretty sure: the country just south of the US, at the bottom of North America, narrowing toward Central America.", "pick": "The country just south of the US, at the bottom of North America, narrowing toward Central America.", "conf": 5}
+{"persona": "us_18_24_2006-02", "item": "pb-027", "text": "I know this one. the country just south of the US, at the bottom of North America, narrowing toward Central America.", "pick": "The country just south of the US, at the bottom of North America, narrowing toward Central America.", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-027", "text": "South of the United States, next to Texas and California.", "pick": "South of the United States, next to Texas and California.", "conf": 3}
+{"persona": "us_18_24_2006-04", "item": "pb-027", "text": "I think south of the United States, next to Texas and California.", "pick": "South of the United States, next to Texas and California.", "conf": 3}
+{"persona": "us_18_24_2006-05", "item": "pb-027", "text": "Not sure, but below the US, I think left side bottom.", "pick": "Below the US, I think left side bottom.", "conf": 1}
+{"persona": "us_18_24_2006-06", "item": "pb-027", "text": "South of the United States, next to Texas and California.", "pick": "South of the United States, next to Texas and California.", "conf": 3}
+{"persona": "us_18_24_2006-07", "item": "pb-027", "text": "Pretty sure: the country just south of the US, at the bottom of North America, narrowing toward Central America.", "pick": "The country just south of the US, at the bottom of North America, narrowing toward Central America.", "conf": 5}
+{"persona": "us_18_24_2006-08", "item": "pb-027", "text": "Total guess: below the US, I think left side bottom.", "pick": "Below the US, I think left side bottom.", "conf": 1}
+{"persona": "us_18_24_2006-01", "item": "pb-028", "text": "Pretty sure: the huge ocean on the left side of the map, between Asia and the Americas.", "pick": "The huge ocean on the left side of the map, between Asia and the Americas.", "conf": 5}
+{"persona": "us_18_24_2006-02", "item": "pb-028", "text": "I know this one. the huge ocean on the left side of the map, between Asia and the Americas.", "pick": "The huge ocean on the left side of the map, between Asia and the Americas.", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-028", "text": "The big ocean on the left or in the middle, west of America and east of Asia.", "pick": "The big ocean on the left or in the middle, west of America and east of Asia.", "conf": 3}
+{"persona": "us_18_24_2006-04", "item": "pb-028", "text": "I think the big ocean on the left or in the middle, west of America and east of Asia.", "pick": "The big ocean on the left or in the middle, west of America and east of Asia.", "conf": 3}
+{"persona": "us_18_24_2006-05", "item": "pb-028", "text": "Not sure, but the big blue part on the left, I guess, west of America.", "pick": "The big blue part on the left, I guess, west of America.", "conf": 1}
+{"persona": "us_18_24_2006-06", "item": "pb-028", "text": "The big ocean on the left or in the middle, west of America and east of Asia.", "pick": "The big ocean on the left or in the middle, west of America and east of Asia.", "conf": 3}
+{"persona": "us_18_24_2006-07", "item": "pb-028", "text": "Pretty sure: the huge ocean on the left side of the map, between Asia and the Americas.", "pick": "The huge ocean on the left side of the map, between Asia and the Americas.", "conf": 5}
+{"persona": "us_18_24_2006-08", "item": "pb-028", "text": "Total guess: the big blue part on the left, I guess, west of America.", "pick": "The big blue part on the left, I guess, west of America.", "conf": 1}
+{"persona": "us_18_24_2006-01", "item": "pb-029", "text": "Pretty sure: the body of water south of Louisiana and Texas, east of Mexico, bordered by Florida and Cuba.", "pick": "The body of water south of Louisiana and Texas, east of Mexico, bordered by Florida and Cuba.", "conf": 5}
+{"persona": "us_18_24_2006-02", "item": "pb-029", "text": "I know this one. the body of water south of Louisiana and Texas, east of Mexico, bordered by Florida and Cuba.", "pick": "The body of water south of Louisiana and Texas, east of Mexico, bordered by Florida and Cuba.", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-029", "text": "The water off the southern US coast, down by Texas and Florida.", "pick": "The water off the southern US coast, down by Texas and Florida.", "conf": 3}
+{"persona": "us_18_24_2006-04", "item": "pb-029", "text": "I think the water off the southern US coast, down by Texas and Florida.", "pick": "The water off the southern US coast, down by Texas and Florida.", "conf": 3}
+{"persona": "us_18_24_2006-05", "item": "pb-029", "text": "Not sure, but down below Florida and Texas somewhere.", "pick": "Down below Florida and Texas somewhere.", "conf": 1}
+{"persona": "us_18_24_2006-06", "item": "pb-029", "text": "The water off the southern US coast, down by Texas and Florida.", "pick": "The water off the southern US coast, down by Texas and Florida.", "conf": 3}
+{"persona": "us_18_24_2006-07", "item": "pb-029", "text": "Pretty sure: the body of water south of Louisiana and Texas, east of Mexico, bordered by Florida and Cuba.", "pick": "The body of water south of Louisiana and Texas, east of Mexico, bordered by Florida and Cuba.", "conf": 5}
+{"persona": "us_18_24_2006-08", "item": "pb-029", "text": "Total guess: down below Florida and Texas somewhere.", "pick": "Down below Florida and Texas somewhere.", "conf": 1}
+{"persona": "us_18_24_2006-01", "item": "pb-030", "text": "Pretty sure: the island continent in the bottom right, south of Indonesia, in the Southern Hemisphere.", "pick": "The island continent in the bottom right, south of Indonesia, in the Southern Hemisphere.", "conf": 5}
+{"persona": "us_18_24_2006-02", "item": "pb-030", "text": "I know this one. the island continent in the bottom right, south of Indonesia, in the Southern Hemisphere.", "pick": "The island continent in the bottom right, south of Indonesia, in the Southern Hemisphere.", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-030", "text": "Down in the bottom right, southeast of Asia.", "pick": "Down in the bottom right, southeast of Asia.", "conf": 3}
+{"persona": "us_18_24_2006-04", "item": "pb-030", "text": "I think down in the bottom right, southeast of Asia.", "pick": "Down in the bottom right, southeast of Asia.", "conf": 3}
+{"persona": "us_18_24_2006-05", "item": "pb-030", "text": "Not sure, but bottom right corner I guess, by the bottom.", "pick": "Bottom right corner I guess, by the bottom.", "conf": 1}
+{"persona": "us_18_24_2006-06", "item": "pb-030", "text": "Down in the bottom right, southeast of Asia.", "pick": "Down in the bottom right, southeast of Asia.", "conf": 3}
+{"persona": "us_18_24_2006-07", "item": "pb-030", "text": "Pretty sure: the island continent in the bottom right, south of Indonesia, in the Southern Hemisphere.", "pick": "The island continent in the bottom right, south of Indonesia, in the Southern Hemisphere.", "conf": 5}
+{"persona": "us_18_24_2006-08", "item": "pb-030", "text": "Total guess: bottom right corner I guess, by the bottom.", "pick": "Bottom right corner I guess, by the bottom.", "conf": 1}
+{"persona": "us_18_24_2006-01", "item": "pb-031", "text": "Pretty sure: big country on the east side of Asia, north of India, east of Russia and Mongolia.", "pick": "Big country on the east side of Asia, north of India, east of Russia and Mongolia.", "conf": 5}
+{"persona": "us_18_24_2006-02", "item": "pb-031", "text": "I know this one. big country on the east side of Asia, north of India, east of Russia and Mongolia.", "pick": "Big country on the east side of Asia, north of India, east of Russia and Mongolia.", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-031", "text": "Eastern Asia, the huge one right of India.", "pick": "Eastern Asia, the huge one right of India.", "conf": 3}
+{"persona": "us_18_24_2006-04", "item": "pb-031", "text": "I think eastern Asia, the huge one right of India.", "pick": "Eastern Asia, the huge one right of India.", "conf": 3}
+{"persona": "us_18_24_2006-05", "item": "pb-031", "text": "Not sure, but on the right side somewhere in Asia.", "pick": "On the right side somewhere in Asia.", "conf": 1}
+{"persona": "us_18_24_2006-06", "item": "pb-031", "text": "Eastern Asia, the huge one right of India.", "pick": "Eastern Asia, the huge one right of India.", "conf": 3}
+{"persona": "us_18_24_2006-07", "item": "pb-031", "text": "Pretty sure: big country on the east side of Asia, north of India, east of Russia and Mongolia.", "pick": "Big country on the east side of Asia, north of India, east of Russia and Mongolia.", "conf": 5}
+{"persona": "us_18_24_2006-08", "item": "pb-031", "text": "Total guess: on the right side somewhere in Asia.", "pick": "On the right side somewhere in Asia.", "conf": 1}
+{"persona": "us_18_24_2006-01", "item": "pb-032", "text": "Pretty sure: the big bulge of South America on the east side, the largest country there.", "pick": "The big bulge of South America on the east side, the largest country there.", "conf": 5}
+{"persona": "us_18_24_2006-02", "item": "pb-032", "text": "I know this one. the big bulge of South America on the east side, the largest country there.", "pick": "The big bulge of South America on the east side, the largest country there.", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-032", "text": "Eastern South America, big and bulging into the Atlantic.", "pick": "Eastern South America, big and bulging into the Atlantic.", "conf": 3}
+{"persona": "us_18_24_2006-04", "item": "pb-032", "text": "I think eastern South America, big and bulging into the Atlantic.", "pick": "Eastern South America, big and bulging into the Atlantic.", "conf": 3}
+{"persona": "us_18_24_2006-05", "item": "pb-032", "text": "Not sure, but south America somewhere, in the upper part probably.", "pick": "South America somewhere, in the upper part probably.", "conf": 1}
+{"persona": "us_18_24_2006-06", "item": "pb-032", "text": "Eastern South America, big and bulging into the Atlantic.", "pick": "Eastern South America, big and bulging into the Atlantic.", "conf": 3}
+{"persona": "us_18_24_2006-07", "item": "pb-032", "text": "Pretty sure: the big bulge of South America on the east side, the largest country there.", "pick": "The big bulge of South America on the east side, the largest country there.", "conf": 5}
+{"persona": "us_18_24_2006-08", "item": "pb-032", "text": "Total guess: south America somewhere, in the upper part probably.", "pick": "South America somewhere, in the upper part probably.", "conf": 1}
+{"persona": "us_18_24_2006-01", "item": "pb-033", "text": "Pretty sure: small islands off the northwest coast of Europe, northwest of France.", "pick": "Small islands off the northwest coast of Europe, northwest of France.", "conf": 5}
+{"persona": "us_18_24_2006-02", "item": "pb-033", "text": "I know this one. small islands off the northwest coast of Europe, northwest of France.", "pick": "Small islands off the northwest coast of Europe, northwest of France.", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-033", "text": "Northwest of Europe, island(s) across the channel from France.", "pick": "Northwest of Europe, island(s) across the channel from France.", "conf": 3}
+{"persona": "us_18_24_2006-04", "item": "pb-033", "text": "I think northwest of Europe, island(s) across the channel from France.", "pick": "Northwest of Europe, island(s) across the channel from France.", "conf": 3}
+{"persona": "us_18_24_2006-05", "item": "pb-033", "text": "Not sure, but over near Europe, a little island in the upper middle.", "pick": "Over near Europe, a little island in the upper middle.", "conf": 1}
+{"persona": "us_18_24_2006-06", "item": "pb-033", "text": "Northwest of Europe, island(s) across the channel from France.", "pick": "Northwest of Europe, island(s) across the channel from France.", "conf": 3}
+{"persona": "us_18_24_2006-07", "item": "pb-033", "text": "Pretty sure: small islands off the northwest coast of Europe, northwest of France.", "pick": "Small islands off the northwest coast of Europe, northwest of France.", "conf": 5}
+{"persona": "us_18_24_2006-08", "item": "pb-033", "text": "Total guess: over near Europe, a little island in the upper middle.", "pick": "Over near Europe, a little island in the upper middle.", "conf": 1}
+{"persona": "us_18_24_2006-01", "item": "pb-034", "text": "Pretty sure: northeast corner of Africa, along the Mediterranean and Red Sea, next to Israel.", "pick": "Northeast corner of Africa, along the Mediterranean and Red Sea, next to Israel.", "conf": 5}
+{"persona": "us_18_24_2006-02", "item": "pb-034", "text": "I know this one. northeast corner of Africa, along the Mediterranean and Red Sea, next to Israel.", "pick": "Northeast corner of Africa, along the Mediterranean and Red Sea, next to Israel.", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-034", "text": "Top right of Africa, by the Nile and the Red Sea.", "pick": "Top right of Africa, by the Nile and the Red Sea.", "conf": 3}
+{"persona": "us_18_24_2006-04", "item": "pb-034", "text": "I think top right of Africa, by the Nile and the Red Sea.", "pick": "Top right of Africa, by the Nile and the Red Sea.", "conf": 3}
+{"persona": "us_18_24_2006-05", "item": "pb-034", "text": "Not sure, but africa, top somewhere, I think.", "pick": "Africa, top somewhere, I think.", "conf": 1}
+{"persona": "us_18_24_2006-06", "item": "pb-034", "text": "Top right of Africa, by the Nile and the Red Sea.", "pick": "Top right of Africa, by the Nile and the Red Sea.", "conf": 3}
+{"persona": "us_18_24_2006-07", "item": "pb-034", "text": "Pretty sure: northeast corner of Africa, along the Mediterranean and Red Sea, next to Israel.", "pick": "Northeast corner of Africa, along the Mediterranean and Red Sea, next to Israel.", "conf": 5}
+{"persona": "us_18_24_2006-08", "item": "pb-034", "text": "Total guess: africa, top somewhere, I think.", "pick": "Africa, top somewhere, I think.", "conf": 1}
+{"persona": "us_18_24_2006-01", "item": "pb-035", "text": "Pretty sure: the chain of islands southeast of mainland Asia, between the Indian and Pacific oceans, near Australia.", "pick": "The chain of islands southeast of mainland Asia, between the Indian and Pacific oceans, near Australia.", "conf": 5}
+{"persona": "us_18_24_2006-02", "item": "pb-035", "text": "I know this one. the chain of islands southeast of mainland Asia, between the Indian and Pacific oceans, near Australia.", "pick": "The chain of islands southeast of mainland Asia, between the Indian and Pacific oceans, near Australia.", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-035", "text": "Southeast Asia, a bunch of islands above Australia.", "pick": "Southeast Asia, a bunch of islands above Australia.", "conf": 3}
+{"persona": "us_18_24_2006-04", "item": "pb-035", "text": "I think southeast Asia, a bunch of islands above Australia.", "pick": "Southeast Asia, a bunch of islands above Australia.", "conf": 3}
+{"persona": "us_18_24_2006-05", "item": "pb-035", "text": "Not sure, but over in Asia, lower right, islands.", "pick": "Over in Asia, lower right, islands.", "conf": 1}
+{"persona": "us_18_24_2006-06", "item": "pb-035", "text": "Southeast Asia, a bunch of islands above Australia.", "pick": "Southeast Asia, a bunch of islands above Australia.", "conf": 3}
+{"persona": "us_18_24_2006-07", "item": "pb-035", "text": "Pretty sure: the chain of islands southeast of mainland Asia, between the Indian and Pacific oceans, near Australia.", "pick": "The chain of islands southeast of mainland Asia, between the Indian and Pacific oceans, near Australia.", "conf": 5}
+{"persona": "us_18_24_2006-08", "item": "pb-035", "text": "Total guess: over in Asia, lower right, islands.", "pick": "Over in Asia, lower right, islands.", "conf": 1}
+{"persona": "us_18_24_2006-01", "item": "pb-036", "text": "Pretty sure: in the Middle East, between Iran and Saudi Arabia, east of Syria and Jordan, north of Kuwait.", "pick": "In the Middle East, between Iran and Saudi Arabia, east of Syria and Jordan, north of Kuwait.", "conf": 5}
+{"persona": "us_18_24_2006-02", "item": "pb-036", "text": "I know this one. in the Middle East, between Iran and Saudi Arabia, east of Syria and Jordan, north of Kuwait.", "pick": "In the Middle East, between Iran and Saudi Arabia, east of Syria and Jordan, north of Kuwait.", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-036", "text": "The Middle East, east of Syria and west of Iran.", "pick": "The Middle East, east of Syria and west of Iran.", "conf": 3}
+{"persona": "us_18_24_2006-04", "item": "pb-036", "text": "I think the Middle East, east of Syria and west of Iran.", "pick": "The Middle East, east of Syria and west of Iran.", "conf": 3}
+{"persona": "us_18_24_2006-05", "item": "pb-036", "text": "Roughly, the Middle East, east of Syria and west of Iran.", "pick": "The Middle East, east of Syria and west of Iran.", "conf": 3}
+{"persona": "us_18_24_2006-06", "item": "pb-036", "text": "The Middle East, east of Syria and west of Iran.", "pick": "The Middle East, east of Syria and west of Iran.", "conf": 3}
+{"persona": "us_18_24_2006-07", "item": "pb-036", "text": "Pretty sure: in the Middle East, between Iran and Saudi Arabia, east of Syria and Jordan, north of Kuwait.", "pick": "In the Middle East, between Iran and Saudi Arabia, east of Syria and Jordan, north of Kuwait.", "conf": 5}
+{"persona": "us_18_24_2006-08", "item": "pb-036", "text": "Roughly, the Middle East, east of Syria and west of Iran.", "pick": "The Middle East, east of Syria and west of Iran.", "conf": 3}
+{"persona": "us_18_24_2006-01", "item": "pb-037", "text": "Pretty sure: on the Gulf Coast, east of Texas, west of Mississippi, with the river delta at the bottom.", "pick": "On the Gulf Coast, east of Texas, west of Mississippi, with the river delta at the bottom.", "conf": 5}
+{"persona": "us_18_24_2006-02", "item": "pb-037", "text": "I know this one. on the Gulf Coast, east of Texas, west of Mississippi, with the river delta at the bottom.", "pick": "On the Gulf Coast, east of Texas, west of Mississippi, with the river delta at the bottom.", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-037", "text": "South part of the US, along the Gulf next to Texas and Mississippi.", "pick": "South part of the US, along the Gulf next to Texas and Mississippi.", "conf": 3}
+{"persona": "us_18_24_2006-04", "item": "pb-037", "text": "I think south part of the US, along the Gulf next to Texas and Mississippi.", "pick": "South part of the US, along the Gulf next to Texas and Mississippi.", "conf": 3}
+{"persona": "us_18_24_2006-05", "item": "pb-037", "text": "Not sure, but somewhere southern, near Texas, by the Gulf.", "pick": "Somewhere southern, near Texas, by the Gulf.", "conf": 1}
+{"persona": "us_18_24_2006-06", "item": "pb-037", "text": "South part of the US, along the Gulf next to Texas and Mississippi.", "pick": "South part of the US, along the Gulf next to Texas and Mississippi.", "conf": 3}
+{"persona": "us_18_24_2006-07", "item": "pb-037", "text": "Pretty sure: on the Gulf Coast, east of Texas, west of Mississippi, with the river delta at the bottom.", "pick": "On the Gulf Coast, east of Texas, west of Mississippi, with the river delta at the bottom.", "conf": 5}
+{"persona": "us_18_24_2006-08", "item": "pb-037", "text": "Total guess: somewhere southern, near Texas, by the Gulf.", "pick": "Somewhere southern, near Texas, by the Gulf.", "conf": 1}
+{"persona": "us_18_24_2006-01", "item": "pb-038", "text": "Pretty sure: between Iran and Pakistan in Central/South Asia, west of Pakistan and south of Turkmenistan and Tajikistan.", "pick": "Between Iran and Pakistan in Central/South Asia, west of Pakistan and south of Turkmenistan and Tajikistan.", "conf": 5}
+{"persona": "us_18_24_2006-02", "item": "pb-038", "text": "I know this one. between Iran and Pakistan in Central/South Asia, west of Pakistan and south of Turkmenistan and Tajikistan.", "pick": "Between Iran and Pakistan in Central/South Asia, west of Pakistan and south of Turkmenistan and Tajikistan.", "conf": 4}
+{"persona": "us_18_24_2006-03", "item": "pb-038", "text": "Next to Pakistan, west of it, near Iran.", "pick": "Next to Pakistan, west of it, near Iran.", "conf": 3}
+{"persona": "us_18_24_2006-04", "item": "pb-038", "text": "I think next to Pakistan, west of it, near Iran.", "pick": "Next to Pakistan, west of it, near Iran.", "conf": 3}
+{"persona": "us_18_24_2006-05", "item": "pb-038", "text": "Roughly, next to Pakistan, west of it, near Iran.", "pick": "Next to Pakistan, west of it, near Iran.", "conf": 3}
+{"persona": "us_18_24_2006-06", "item": "pb-038", "text": "Next to Pakistan, west of it, near Iran.", "pick": "Next to Pakistan, west of it, near Iran.", "conf": 3}
+{"persona": "us_18_24_2006-07", "item": "pb-038", "text": "Pretty sure: between Iran and Pakistan in Central/South Asia, west of Pakistan and south of Turkmenistan and Tajikistan.", "pick": "Between Iran and Pakistan in Central/South Asia, west of Pakistan and south of Turkmenistan and Tajikistan.", "conf": 5}
+{"persona": "us_18_24_2006-08", "item": "pb-038", "text": "Roughly, next to Pakistan, west of it, near Iran.", "pick": "Next to Pakistan, west of it, near Iran.", "conf": 3}

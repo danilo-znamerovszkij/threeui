@@ -1,0 +1,229 @@
+{
+ "task": "cal_us_18_24_2006_0",
+ "personas": [
+  {
+   "id": "us_18_24_2006-01",
+   "bio": "18-year-old man living in the West of the United States, in 2006; education: high school diploma, not in college; works as: farmer; has travelled abroad a lot, not into trivia at all."
+  },
+  {
+   "id": "us_18_24_2006-02",
+   "bio": "22-year-old man living in the South of the United States, in 2006; education: high school diploma, not in college; works as: lab technician; likes history documentaries, into gardening."
+  },
+  {
+   "id": "us_18_24_2006-03",
+   "bio": "22-year-old woman living in the South of the United States, in 2006; education: college graduate; works as: nurse; has never left the country, into video games."
+  },
+  {
+   "id": "us_18_24_2006-04",
+   "bio": "21-year-old woman living in the West of the United States, in 2006; education: currently in college; works as: student; watches a lot of sport, plays pub quizzes now and then."
+  },
+  {
+   "id": "us_18_24_2006-05",
+   "bio": "18-year-old man living in the Midwest of the United States, in 2006; education: high school diploma, not in college; works as: stay-at-home parent; into gardening, not into trivia at all."
+  },
+  {
+   "id": "us_18_24_2006-06",
+   "bio": "21-year-old man living in the South of the United States, in 2006; education: currently in college; works as: mechanic; has never left the country, reads novels."
+  },
+  {
+   "id": "us_18_24_2006-07",
+   "bio": "20-year-old woman living in the West of the United States, in 2006; education: college graduate; works as: student; likes history documentaries, into video games."
+  },
+  {
+   "id": "us_18_24_2006-08",
+   "bio": "21-year-old man living in the South of the United States, in 2006; education: high school diploma, not in college; works as: care worker; has never left the country, into video games."
+  }
+ ],
+ "items": [
+  {
+   "item": "pb-013",
+   "question": "If it is noon in New York, what time is it in Los Angeles?",
+   "options": [
+    "3:00 a.m.",
+    "9:00 a.m.",
+    "12:00 p.m.",
+    "3:00 p.m."
+   ]
+  },
+  {
+   "item": "pb-014",
+   "question": "Which of the following countries is the world's largest consumer of oil?",
+   "options": [
+    "United States",
+    "China",
+    "Russia",
+    "India"
+   ]
+  },
+  {
+   "item": "pb-015",
+   "question": "Which continent did the strain of avian flu of concern to world health officials come from originally?",
+   "options": [
+    "Europe",
+    "Asia",
+    "South America",
+    "Australia"
+   ]
+  },
+  {
+   "item": "pb-016",
+   "question": "Which city would be LEAST likely to be threatened by a tsunami?",
+   "options": [
+    "Honolulu, United States",
+    "Manila, Philippines",
+    "Tokyo, Japan",
+    "Mexico City, Mexico"
+   ]
+  },
+  {
+   "item": "pb-017",
+   "question": "In which of these countries did a catastrophic earthquake occur in October 2005, killing over 70,000 people?",
+   "options": [
+    "Sri Lanka",
+    "Japan",
+    "Pakistan",
+    "Mexico"
+   ]
+  },
+  {
+   "item": "pb-018",
+   "question": "The most heavily fortified border in the world exists between which two countries?",
+   "options": [
+    "China and Russia",
+    "United States and Mexico",
+    "North Korea and South Korea",
+    "Syria and Lebanon"
+   ]
+  },
+  {
+   "item": "pb-019",
+   "question": "In which of these countries is a majority of the population Muslim?",
+   "options": [
+    "Indonesia",
+    "South Africa",
+    "Armenia",
+    "India"
+   ]
+  },
+  {
+   "item": "pb-020",
+   "question": "Which language is spoken by the most people in the world as their primary language?",
+   "options": [
+    "Russian",
+    "Mandarin Chinese",
+    "English",
+    "Arabic"
+   ]
+  },
+  {
+   "item": "pb-021",
+   "question": "Which of these countries is the world's largest exporter of goods and services measured in dollar value?",
+   "options": [
+    "China",
+    "United States",
+    "Japan",
+    "France"
+   ]
+  },
+  {
+   "item": "pb-022",
+   "question": "Which was NOT a significant contributing factor in Hurricane Katrina's impact on New Orleans?",
+   "options": [
+    "Much of the city was located below sea level",
+    "The Mississippi River was at record high flow levels",
+    "Flood protection walls failed",
+    "Protective coastal marshes had disappeared"
+   ]
+  },
+  {
+   "item": "pb-023",
+   "question": "Which range contains the correct population of the United States today?",
+   "options": [
+    "10 million - 50 million",
+    "150 million - 350 million",
+    "500 million - 750 million",
+    "1 billion - 2 billion"
+   ]
+  },
+  {
+   "item": "pb-024",
+   "question": "In 2004, what percentage of U.S. population growth was due to immigration?",
+   "options": [
+    "5%",
+    "22%",
+    "33%",
+    "54%"
+   ]
+  },
+  {
+   "item": "pb-025",
+   "question": "Locate the United States on a blank world map.",
+   "options": []
+  },
+  {
+   "item": "pb-026",
+   "question": "Locate Canada on a blank world map.",
+   "options": []
+  },
+  {
+   "item": "pb-027",
+   "question": "Locate Mexico on a blank world map.",
+   "options": []
+  },
+  {
+   "item": "pb-028",
+   "question": "Locate the Pacific Ocean on a blank world map.",
+   "options": []
+  },
+  {
+   "item": "pb-029",
+   "question": "Locate the Gulf of Mexico on a blank world map.",
+   "options": []
+  },
+  {
+   "item": "pb-030",
+   "question": "Locate Australia on a blank world map.",
+   "options": []
+  },
+  {
+   "item": "pb-031",
+   "question": "Locate China on a blank world map.",
+   "options": []
+  },
+  {
+   "item": "pb-032",
+   "question": "Locate Brazil on a blank world map.",
+   "options": []
+  },
+  {
+   "item": "pb-033",
+   "question": "Locate the United Kingdom on a blank world map.",
+   "options": []
+  },
+  {
+   "item": "pb-034",
+   "question": "Locate Egypt on a blank world map.",
+   "options": []
+  },
+  {
+   "item": "pb-035",
+   "question": "Locate Indonesia on a blank world map.",
+   "options": []
+  },
+  {
+   "item": "pb-036",
+   "question": "Locate Iraq on a map of the Middle East.",
+   "options": []
+  },
+  {
+   "item": "pb-037",
+   "question": "Locate Louisiana on a map of the continental U.S.",
+   "options": []
+  },
+  {
+   "item": "pb-038",
+   "question": "Locate Afghanistan on a map of Asia.",
+   "options": []
+  }
+ ]
+}

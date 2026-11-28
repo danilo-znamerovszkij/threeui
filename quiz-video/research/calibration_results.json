@@ -1,0 +1,113 @@
+{
+ "v0_scripted_all": {
+  "name": "v0_scripted_all",
+  "n_items": 64,
+  "pick": {
+   "pearson": 0.128,
+   "spearman": 0.22,
+   "p": 0.3147644237376414,
+   "split_half": 0.956,
+   "loo_r": -0.128,
+   "loo_mae_pp": 21.0,
+   "mean": 60.16
+  },
+  "dlr": {
+   "pearson": 0.576,
+   "spearman": 0.603,
+   "p": 6.343782417507342e-07,
+   "split_half": 0.952,
+   "loo_r": 0.544,
+   "loo_mae_pp": 15.7,
+   "mean": 3.31
+  },
+  "ssr": {
+   "pearson": 0.132,
+   "spearman": 0.086,
+   "p": 0.2970081250326219,
+   "split_half": 0.902,
+   "loo_r": -0.09,
+   "loo_mae_pp": 20.9,
+   "mean": 2.97
+  },
+  "combined": {
+   "loo_r": -0.11,
+   "loo_mae_pp": 21.0
+  },
+  "human_mean": 57.6,
+  "n_responses": 1536
+ },
+ "v1_haiku": {
+  "name": "v1_haiku",
+  "n_items": 63,
+  "pick": {
+   "pearson": 0.062,
+   "spearman": 0.158,
+   "p": 0.6277695750784589,
+   "split_half": 0.9,
+   "loo_r": -0.406,
+   "loo_mae_pp": 21.1,
+   "mean": 67.46
+  },
+  "dlr": {
+   "pearson": 0.634,
+   "spearman": 0.632,
+   "p": 2.3620804407175422e-08,
+   "split_half": 0.939,
+   "loo_r": 0.608,
+   "loo_mae_pp": 15.3,
+   "mean": 3.34
+  },
+  "ssr": {
+   "pearson": 0.442,
+   "spearman": 0.449,
+   "p": 0.0002879418245334247,
+   "split_half": 0.841,
+   "loo_r": 0.38,
+   "loo_mae_pp": 18.5,
+   "mean": 2.85
+  },
+  "combined": {
+   "loo_r": 0.349,
+   "loo_mae_pp": 18.8
+  },
+  "human_mean": 58.0,
+  "n_responses": 756
+ },
+ "v1_sonnet": {
+  "name": "v1_sonnet",
+  "n_items": 63,
+  "pick": {
+   "pearson": 0.069,
+   "spearman": 0.119,
+   "p": 0.5935343527082858,
+   "split_half": 0.942,
+   "loo_r": -0.371,
+   "loo_mae_pp": 21.1,
+   "mean": 69.84
+  },
+  "dlr": {
+   "pearson": 0.581,
+   "spearman": 0.575,
+   "p": 6.053446011683239e-07,
+   "split_half": 0.838,
+   "loo_r": 0.55,
+   "loo_mae_pp": 15.7,
+   "mean": 3.92
+  },
+  "ssr": {
+   "pearson": 0.286,
+   "spearman": 0.251,
+   "p": 0.02325264719340298,
+   "split_half": 0.595,
+   "loo_r": 0.192,
+   "loo_mae_pp": 19.7,
+   "mean": 2.83
+  },
+  "combined": {
+   "loo_r": 0.133,
+   "loo_mae_pp": 20.0
+  },
+  "human_mean": 58.0,
+  "n_responses": 378
+ }
+}

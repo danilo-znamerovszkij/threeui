@@ -1,0 +1,450 @@
+[
+ {
+  "id": "us_adults-01",
+  "group": "us_adults",
+  "age": 46,
+  "sex": "man",
+  "edu": "high school or less",
+  "bio": "46-year-old man living in the South of the United States; education: high school or less; works as: lorry/truck driver; mostly on social media for memes, listens to podcasts."
+ },
+ {
+  "id": "us_adults-02",
+  "group": "us_adults",
+  "age": 56,
+  "sex": "woman",
+  "edu": "some college / associate degree",
+  "bio": "56-year-old woman living in the West of the United States; education: some college / associate degree; works as: bartender; likes history documentaries, into gardening."
+ },
+ {
+  "id": "us_adults-03",
+  "group": "us_adults",
+  "age": 59,
+  "sex": "man",
+  "edu": "bachelor's degree",
+  "bio": "59-year-old man living in the Midwest of the United States; education: bachelor's degree; works as: software developer; has never left the country, rarely follows the news."
+ },
+ {
+  "id": "us_adults-04",
+  "group": "us_adults",
+  "age": 22,
+  "sex": "man",
+  "edu": "high school",
+  "bio": "22-year-old man living in the West of the United States; education: high school; works as: student; plays pub quizzes now and then, likes history documentaries."
+ },
+ {
+  "id": "us_adults-05",
+  "group": "us_adults",
+  "age": 52,
+  "sex": "man",
+  "edu": "graduate degree",
+  "bio": "52-year-old man living in the South of the United States; education: graduate degree; works as: stay-at-home parent; plays pub quizzes now and then, listens to podcasts."
+ },
+ {
+  "id": "us_adults-06",
+  "group": "us_adults",
+  "age": 59,
+  "sex": "man",
+  "edu": "graduate degree",
+  "bio": "59-year-old man living in the South of the United States; education: graduate degree; works as: plumber; listens to podcasts, reads the news most days."
+ },
+ {
+  "id": "us_adults-07",
+  "group": "us_adults",
+  "age": 49,
+  "sex": "man",
+  "edu": "high school or less",
+  "bio": "49-year-old man living in the Midwest of the United States; education: high school or less; works as: solicitor/lawyer; reads novels, into video games."
+ },
+ {
+  "id": "us_adults-08",
+  "group": "us_adults",
+  "age": 48,
+  "sex": "woman",
+  "edu": "high school or less",
+  "bio": "48-year-old woman living in the South of the United States; education: high school or less; works as: call-centre agent; loves trivia apps, into video games."
+ },
+ {
+  "id": "us_adults-09",
+  "group": "us_adults",
+  "age": 45,
+  "sex": "woman",
+  "edu": "some college / associate degree",
+  "bio": "45-year-old woman living in the South of the United States; education: some college / associate degree; works as: bartender; likes history documentaries, listens to podcasts."
+ },
+ {
+  "id": "us_adults-10",
+  "group": "us_adults",
+  "age": 40,
+  "sex": "man",
+  "edu": "high school or less",
+  "bio": "40-year-old man living in the South of the United States; education: high school or less; works as: software developer; not into trivia at all, watches a lot of sport."
+ },
+ {
+  "id": "us_adults-11",
+  "group": "us_adults",
+  "age": 35,
+  "sex": "woman",
+  "edu": "some college / associate degree",
+  "bio": "35-year-old woman living in the Midwest of the United States; education: some college / associate degree; works as: sales rep; into gardening, loves trivia apps."
+ },
+ {
+  "id": "us_adults-12",
+  "group": "us_adults",
+  "age": 57,
+  "sex": "woman",
+  "edu": "some college / associate degree",
+  "bio": "57-year-old woman living in the West of the United States; education: some college / associate degree; works as: mechanic; plays pub quizzes now and then, into video games."
+ },
+ {
+  "id": "us_adults-13",
+  "group": "us_adults",
+  "age": 40,
+  "sex": "man",
+  "edu": "graduate degree",
+  "bio": "40-year-old man living in the South of the United States; education: graduate degree; works as: lorry/truck driver; has travelled abroad a lot, listens to podcasts."
+ },
+ {
+  "id": "us_adults-14",
+  "group": "us_adults",
+  "age": 43,
+  "sex": "man",
+  "edu": "bachelor's degree",
+  "bio": "43-year-old man living in the South of the United States; education: bachelor's degree; works as: plumber; plays pub quizzes now and then, likes history documentaries."
+ },
+ {
+  "id": "us_adults-15",
+  "group": "us_adults",
+  "age": 50,
+  "sex": "man",
+  "edu": "some college / associate degree",
+  "bio": "50-year-old man living in the Midwest of the United States; education: some college / associate degree; works as: graphic designer; likes history documentaries, mostly on social media for memes."
+ },
+ {
+  "id": "us_adults-16",
+  "group": "us_adults",
+  "age": 35,
+  "sex": "woman",
+  "edu": "some college / associate degree",
+  "bio": "35-year-old woman living in the South of the United States; education: some college / associate degree; works as: sales rep; has never left the country, mostly on social media for memes."
+ },
+ {
+  "id": "us_18_24_2006-01",
+  "group": "us_18_24_2006",
+  "age": 18,
+  "sex": "man",
+  "edu": "high school diploma, not in college",
+  "bio": "18-year-old man living in the West of the United States, in 2006; education: high school diploma, not in college; works as: farmer; has travelled abroad a lot, not into trivia at all."
+ },
+ {
+  "id": "us_18_24_2006-02",
+  "group": "us_18_24_2006",
+  "age": 22,
+  "sex": "man",
+  "edu": "high school diploma, not in college",
+  "bio": "22-year-old man living in the South of the United States, in 2006; education: high school diploma, not in college; works as: lab technician; likes history documentaries, into gardening."
+ },
+ {
+  "id": "us_18_24_2006-03",
+  "group": "us_18_24_2006",
+  "age": 22,
+  "sex": "woman",
+  "edu": "college graduate",
+  "bio": "22-year-old woman living in the South of the United States, in 2006; education: college graduate; works as: nurse; has never left the country, into video games."
+ },
+ {
+  "id": "us_18_24_2006-04",
+  "group": "us_18_24_2006",
+  "age": 21,
+  "sex": "woman",
+  "edu": "currently in college",
+  "bio": "21-year-old woman living in the West of the United States, in 2006; education: currently in college; works as: student; watches a lot of sport, plays pub quizzes now and then."
+ },
+ {
+  "id": "us_18_24_2006-05",
+  "group": "us_18_24_2006",
+  "age": 18,
+  "sex": "man",
+  "edu": "high school diploma, not in college",
+  "bio": "18-year-old man living in the Midwest of the United States, in 2006; education: high school diploma, not in college; works as: stay-at-home parent; into gardening, not into trivia at all."
+ },
+ {
+  "id": "us_18_24_2006-06",
+  "group": "us_18_24_2006",
+  "age": 21,
+  "sex": "man",
+  "edu": "currently in college",
+  "bio": "21-year-old man living in the South of the United States, in 2006; education: currently in college; works as: mechanic; has never left the country, reads novels."
+ },
+ {
+  "id": "us_18_24_2006-07",
+  "group": "us_18_24_2006",
+  "age": 20,
+  "sex": "woman",
+  "edu": "college graduate",
+  "bio": "20-year-old woman living in the West of the United States, in 2006; education: college graduate; works as: student; likes history documentaries, into video games."
+ },
+ {
+  "id": "us_18_24_2006-08",
+  "group": "us_18_24_2006",
+  "age": 21,
+  "sex": "man",
+  "edu": "high school diploma, not in college",
+  "bio": "21-year-old man living in the South of the United States, in 2006; education: high school diploma, not in college; works as: care worker; has never left the country, into video games."
+ },
+ {
+  "id": "us_18_24_2006-09",
+  "group": "us_18_24_2006",
+  "age": 20,
+  "sex": "woman",
+  "edu": "currently in college",
+  "bio": "20-year-old woman living in the West of the United States, in 2006; education: currently in college; works as: call-centre agent; not into trivia at all, plays pub quizzes now and then."
+ },
+ {
+  "id": "us_18_24_2006-10",
+  "group": "us_18_24_2006",
+  "age": 24,
+  "sex": "woman",
+  "edu": "currently in college",
+  "bio": "24-year-old woman living in the Northeast of the United States, in 2006; education: currently in college; works as: sales rep; has travelled abroad a lot, into video games."
+ },
+ {
+  "id": "us_18_24_2006-11",
+  "group": "us_18_24_2006",
+  "age": 20,
+  "sex": "woman",
+  "edu": "college graduate",
+  "bio": "20-year-old woman living in the South of the United States, in 2006; education: college graduate; works as: graphic designer; into gardening, reads novels."
+ },
+ {
+  "id": "us_18_24_2006-12",
+  "group": "us_18_24_2006",
+  "age": 20,
+  "sex": "woman",
+  "edu": "currently in college",
+  "bio": "20-year-old woman living in the South of the United States, in 2006; education: currently in college; works as: student; not into trivia at all, reads novels."
+ },
+ {
+  "id": "us_18_24_2006-13",
+  "group": "us_18_24_2006",
+  "age": 24,
+  "sex": "man",
+  "edu": "currently in college",
+  "bio": "24-year-old man living in the South of the United States, in 2006; education: currently in college; works as: accountant; reads the news most days, rarely follows the news."
+ },
+ {
+  "id": "us_18_24_2006-14",
+  "group": "us_18_24_2006",
+  "age": 20,
+  "sex": "man",
+  "edu": "currently in college",
+  "bio": "20-year-old man living in the South of the United States, in 2006; education: currently in college; works as: mechanic; into gardening, watches a lot of sport."
+ },
+ {
+  "id": "us_18_24_2006-15",
+  "group": "us_18_24_2006",
+  "age": 19,
+  "sex": "woman",
+  "edu": "currently in college",
+  "bio": "19-year-old woman living in the West of the United States, in 2006; education: currently in college; works as: student; rarely follows the news, not into trivia at all."
+ },
+ {
+  "id": "us_18_24_2006-16",
+  "group": "us_18_24_2006",
+  "age": 20,
+  "sex": "woman",
+  "edu": "high school diploma, not in college",
+  "bio": "20-year-old woman living in the South of the United States, in 2006; education: high school diploma, not in college; works as: student; reads the news most days, rarely follows the news."
+ },
+ {
+  "id": "tiktok-01",
+  "group": "tiktok",
+  "age": 42,
+  "sex": "man",
+  "edu": "high school or less",
+  "bio": "42-year-old man living in United Kingdom; education: high school or less; works as: lab technician; into gardening, reads the news most days."
+ },
+ {
+  "id": "tiktok-02",
+  "group": "tiktok",
+  "age": 57,
+  "sex": "man",
+  "edu": "high school or less",
+  "bio": "57-year-old man living in United States; education: high school or less; works as: barista; mostly on social media for memes, into video games."
+ },
+ {
+  "id": "tiktok-03",
+  "group": "tiktok",
+  "age": 32,
+  "sex": "woman",
+  "edu": "high school or less",
+  "bio": "32-year-old woman living in United States; education: high school or less; works as: graphic designer; likes history documentaries, reads novels."
+ },
+ {
+  "id": "tiktok-04",
+  "group": "tiktok",
+  "age": 41,
+  "sex": "man",
+  "edu": "high school or less",
+  "bio": "41-year-old man living in Australia; education: high school or less; works as: electrician; has travelled abroad a lot, not into trivia at all."
+ },
+ {
+  "id": "tiktok-05",
+  "group": "tiktok",
+  "age": 54,
+  "sex": "man",
+  "edu": "some college / associate degree",
+  "bio": "54-year-old man living in United Kingdom; education: some college / associate degree; works as: bartender; reads novels, not into trivia at all."
+ },
+ {
+  "id": "tiktok-06",
+  "group": "tiktok",
+  "age": 39,
+  "sex": "woman",
+  "edu": "some college / associate degree",
+  "bio": "39-year-old woman living in Australia; education: some college / associate degree; works as: stay-at-home parent; reads the news most days, rarely follows the news."
+ },
+ {
+  "id": "tiktok-07",
+  "group": "tiktok",
+  "age": 34,
+  "sex": "man",
+  "edu": "graduate degree",
+  "bio": "34-year-old man living in United States; education: graduate degree; works as: lab technician; loves trivia apps, has travelled abroad a lot."
+ },
+ {
+  "id": "tiktok-08",
+  "group": "tiktok",
+  "age": 36,
+  "sex": "woman",
+  "edu": "some college / associate degree",
+  "bio": "36-year-old woman living in United States; education: some college / associate degree; works as: civil servant; into gardening, plays pub quizzes now and then."
+ },
+ {
+  "id": "tiktok-09",
+  "group": "tiktok",
+  "age": 40,
+  "sex": "woman",
+  "edu": "graduate degree",
+  "bio": "40-year-old woman living in Ireland; education: graduate degree; works as: farmer; reads novels, watches a lot of sport."
+ },
+ {
+  "id": "tiktok-10",
+  "group": "tiktok",
+  "age": 74,
+  "sex": "woman",
+  "edu": "some college / associate degree",
+  "bio": "74-year-old woman living in United Kingdom; education: some college / associate degree; works as: retired; plays pub quizzes now and then, listens to podcasts."
+ },
+ {
+  "id": "tiktok-11",
+  "group": "tiktok",
+  "age": 25,
+  "sex": "woman",
+  "edu": "some college / associate degree",
+  "bio": "25-year-old woman living in United Kingdom; education: some college / associate degree; works as: call-centre agent; reads the news most days, has never left the country."
+ },
+ {
+  "id": "tiktok-12",
+  "group": "tiktok",
+  "age": 32,
+  "sex": "man",
+  "edu": "high school or less",
+  "bio": "32-year-old man living in United States; education: high school or less; works as: civil servant; loves trivia apps, reads the news most days."
+ },
+ {
+  "id": "tiktok-13",
+  "group": "tiktok",
+  "age": 40,
+  "sex": "man",
+  "edu": "some college / associate degree",
+  "bio": "40-year-old man living in United States; education: some college / associate degree; works as: plumber; has travelled abroad a lot, into video games."
+ },
+ {
+  "id": "tiktok-14",
+  "group": "tiktok",
+  "age": 69,
+  "sex": "man",
+  "edu": "high school or less",
+  "bio": "69-year-old man living in United States; education: high school or less; works as: retired; into video games, rarely follows the news."
+ },
+ {
+  "id": "tiktok-15",
+  "group": "tiktok",
+  "age": 69,
+  "sex": "man",
+  "edu": "some college / associate degree",
+  "bio": "69-year-old man living in United States; education: some college / associate degree; works as: retired; rarely follows the news, has never left the country."
+ },
+ {
+  "id": "tiktok-16",
+  "group": "tiktok",
+  "age": 26,
+  "sex": "woman",
+  "edu": "graduate degree",
+  "bio": "26-year-old woman living in United States; education: graduate degree; works as: lorry/truck driver; loves trivia apps, into video games."
+ },
+ {
+  "id": "tiktok-17",
+  "group": "tiktok",
+  "age": 49,
+  "sex": "woman",
+  "edu": "bachelor's degree",
+  "bio": "49-year-old woman living in United States; education: bachelor's degree; works as: care worker; into video games, has travelled abroad a lot."
+ },
+ {
+  "id": "tiktok-18",
+  "group": "tiktok",
+  "age": 43,
+  "sex": "woman",
+  "edu": "graduate degree",
+  "bio": "43-year-old woman living in United States; education: graduate degree; works as: chef; into video games, has travelled abroad a lot."
+ },
+ {
+  "id": "tiktok-19",
+  "group": "tiktok",
+  "age": 21,
+  "sex": "woman",
+  "edu": "in college / university",
+  "bio": "21-year-old woman living in United States; education: in college / university; works as: lab technician; watches a lot of sport, rarely follows the news."
+ },
+ {
+  "id": "tiktok-20",
+  "group": "tiktok",
+  "age": 35,
+  "sex": "woman",
+  "edu": "some college / associate degree",
+  "bio": "35-year-old woman living in United States; education: some college / associate degree; works as: call-centre agent; rarely follows the news, into gardening."
+ },
+ {
+  "id": "tiktok-21",
+  "group": "tiktok",
+  "age": 65,
+  "sex": "man",
+  "edu": "graduate degree",
+  "bio": "65-year-old man living in United States; education: graduate degree; works as: lorry/truck driver; has travelled abroad a lot, into gardening."
+ },
+ {
+  "id": "tiktok-22",
+  "group": "tiktok",
+  "age": 19,
+  "sex": "woman",
+  "edu": "in college / university",
+  "bio": "19-year-old woman living in United Kingdom; education: in college / university; works as: chef; has travelled abroad a lot, not into trivia at all."
+ },
+ {
+  "id": "tiktok-23",
+  "group": "tiktok",
+  "age": 24,
+  "sex": "woman",
+  "edu": "high school",
+  "bio": "24-year-old woman living in Ireland; education: high school; works as: farmer; reads novels, watches a lot of sport."
+ },
+ {
+  "id": "tiktok-24",
+  "group": "tiktok",
+  "age": 34,
+  "sex": "woman",
+  "edu": "high school or less",
+  "bio": "34-year-old woman living in United States; education: high school or less; works as: civil servant; listens to podcasts, reads novels."
+ }
+]

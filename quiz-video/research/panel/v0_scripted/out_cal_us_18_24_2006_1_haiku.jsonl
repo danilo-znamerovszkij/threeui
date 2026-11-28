@@ -1,0 +1,208 @@
+{"persona": "us_18_24_2006-09", "item": "pb-013", "text": "Noon in New York and LA is three hours behind, so nine in the morning. I'm pretty sure but I'd have to count it out.", "pick": "9:00 a.m.", "conf": 3}
+{"persona": "us_18_24_2006-09", "item": "pb-014", "text": "The US, I'd guess, everybody drives huge trucks over there. China might be catching up though.", "pick": "United States", "conf": 3}
+{"persona": "us_18_24_2006-09", "item": "pb-015", "text": "I heard it came from Asia on the news, but I could be mixing it up with something else.", "pick": "Asia", "conf": 2}
+{"persona": "us_18_24_2006-09", "item": "pb-016", "text": "Mexico City has to be furthest from the ocean, it's up in the mountains. Honolulu's basically an island.", "pick": "Mexico City, Mexico", "conf": 3}
+{"persona": "us_18_24_2006-09", "item": "pb-017", "text": "That earthquake with all the deaths, Pakistan I think, the pictures were of mountain villages. No real idea though.", "pick": "Pakistan", "conf": 3}
+{"persona": "us_18_24_2006-09", "item": "pb-018", "text": "That's the Korea one with the DMZ, everyone's seen the pictures of the soldiers.", "pick": "North Korea and South Korea", "conf": 4}
+{"persona": "us_18_24_2006-09", "item": "pb-019", "text": "Indonesia, I'd guess. India's mostly Hindu I think, so not that.", "pick": "Indonesia", "conf": 3}
+{"persona": "us_18_24_2006-09", "item": "pb-020", "text": "Most people speak Mandarin, I'm fairly sure of that one from school, there's just so many people in China.", "pick": "Mandarin Chinese", "conf": 4}
+{"persona": "us_18_24_2006-09", "item": "pb-021", "text": "China, they make everything in those shops now. Could be the US though.", "pick": "China", "conf": 2}
+{"persona": "us_18_24_2006-09", "item": "pb-022", "text": "The levees broke and the marshes were gone, those I know. The river being at record high I'm not sure about.", "pick": "The Mississippi River was at record high flow levels", "conf": 2}
+{"persona": "us_18_24_2006-09", "item": "pb-023", "text": "Around 300 million? That's the middle range anyway.", "pick": "150 million - 350 million", "conf": 4}
+{"persona": "us_18_24_2006-09", "item": "pb-024", "text": "I really don't know, maybe a third? Just picking the middle one.", "pick": "33%", "conf": 1}
+{"persona": "us_18_24_2006-09", "item": "pb-025", "text": "The US, big country at the top left of the map, above Mexico.", "pick": "Top left, large country above Mexico", "conf": 4}
+{"persona": "us_18_24_2006-09", "item": "pb-026", "text": "Canada, top of the map, above America.", "pick": "Top of the map, above the United States", "conf": 4}
+{"persona": "us_18_24_2006-09", "item": "pb-027", "text": "Mexico, just south of the US, roughly the middle left.", "pick": "Just south of the United States, center-left of the map", "conf": 4}
+{"persona": "us_18_24_2006-09", "item": "pb-028", "text": "The big blue part on the left side, between Asia and America.", "pick": "Large blue area on the left side of the map, between Asia and the Americas", "conf": 4}
+{"persona": "us_18_24_2006-09", "item": "pb-029", "text": "That little bit of water down by Texas and Mexico, I think.", "pick": "Water south of the US, between Texas and Mexico's east coast", "conf": 3}
+{"persona": "us_18_24_2006-09", "item": "pb-030", "text": "Australia, the big one down at the bottom on its own.", "pick": "Bottom right of the map, south of Asia", "conf": 4}
+{"persona": "us_18_24_2006-09", "item": "pb-031", "text": "China, the big one in Asia, a bit more to the right of center.", "pick": "Eastern Asia, center-right of the map", "conf": 4}
+{"persona": "us_18_24_2006-09", "item": "pb-032", "text": "Brazil, the big one on the right of South America, I think.", "pick": "Largest country in the eastern half of South America", "conf": 3}
+{"persona": "us_18_24_2006-09", "item": "pb-033", "text": "UK, little islands off the top of Europe, near France.", "pick": "Small islands northwest of France, off the coast of Europe", "conf": 3}
+{"persona": "us_18_24_2006-09", "item": "pb-034", "text": "Egypt, top left of Africa, by the sea.", "pick": "Northeast corner of Africa", "conf": 3}
+{"persona": "us_18_24_2006-09", "item": "pb-035", "text": "Those islands between Australia and Asia, I think, scattered.", "pick": "A scatter of islands between Asia and Australia", "conf": 3}
+{"persona": "us_18_24_2006-09", "item": "pb-036", "text": "Somewhere in the middle of the Middle East, near Iran.", "pick": "Center of the map, east of Syria", "conf": 2}
+{"persona": "us_18_24_2006-09", "item": "pb-037", "text": "Bottom of the US, the south, next to Texas.", "pick": "Gulf Coast, south-central US, east of Texas", "conf": 2}
+{"persona": "us_18_24_2006-09", "item": "pb-038", "text": "Somewhere between Iran and Pakistan, up top in Asia.", "pick": "Central Asia, between Iran and Pakistan", "conf": 2}
+{"persona": "us_18_24_2006-10", "item": "pb-013", "text": "LA is three hours behind New York, so it's nine a.m. I've flown enough to know that.", "pick": "9:00 a.m.", "conf": 4}
+{"persona": "us_18_24_2006-10", "item": "pb-014", "text": "The US is the biggest oil consumer, no question. China's growing but the US still uses way more.", "pick": "United States", "conf": 4}
+{"persona": "us_18_24_2006-10", "item": "pb-015", "text": "The H5N1 strain came out of Asia, I'm fairly sure, the poultry outbreaks in Southeast Asia.", "pick": "Asia", "conf": 4}
+{"persona": "us_18_24_2006-10", "item": "pb-016", "text": "Mexico City. It's high in the mountains and nowhere near the coast. Honolulu's a volcanic island in the middle of the Pacific.", "pick": "Mexico City, Mexico", "conf": 4}
+{"persona": "us_18_24_2006-10", "item": "pb-017", "text": "Kashmir, October 2005, Pakistan. It was in the news a lot, the Muzaffarabad area.", "pick": "Pakistan", "conf": 4}
+{"persona": "us_18_24_2006-10", "item": "pb-018", "text": "North and South Korea, the DMZ, that's the most militarized one. I'm pretty confident.", "pick": "North Korea and South Korea", "conf": 5}
+{"persona": "us_18_24_2006-10", "item": "pb-019", "text": "Indonesia has the most Muslims of any country, I'm pretty sure. India's big but mostly Hindu.", "pick": "Indonesia", "conf": 4}
+{"persona": "us_18_24_2006-10", "item": "pb-020", "text": "Native speakers, most is Mandarin, I'm fairly confident about that. English is more about how many speak it overall.", "pick": "Mandarin Chinese", "conf": 4}
+{"persona": "us_18_24_2006-10", "item": "pb-021", "text": "China is huge on exports now, though I think the US still leads when you add services. I'll go with the US.", "pick": "United States", "conf": 2}
+{"persona": "us_18_24_2006-10", "item": "pb-022", "text": "The river wasn't at record flow, that was the odd one out. The levees failing and the marshes being gone are the main reasons.", "pick": "The Mississippi River was at record high flow levels", "conf": 3}
+{"persona": "us_18_24_2006-10", "item": "pb-023", "text": "About 300 million. Definitely the middle range.", "pick": "150 million - 350 million", "conf": 5}
+{"persona": "us_18_24_2006-10", "item": "pb-024", "text": "Immigration was a big share of growth, but I'd guess about a third. Not certain on the exact figure.", "pick": "33%", "conf": 2}
+{"persona": "us_18_24_2006-10", "item": "pb-025", "text": "The United States, top half of the map, a huge chunk across the middle.", "pick": "Upper-middle of the map, the large country spanning the center", "conf": 4}
+{"persona": "us_18_24_2006-10", "item": "pb-026", "text": "Canada is the big country at the very top, above the US.", "pick": "Very top of the map, above the United States", "conf": 5}
+{"persona": "us_18_24_2006-10", "item": "pb-027", "text": "Mexico is directly south of the US, sort of the middle-left.", "pick": "Directly south of the United States", "conf": 5}
+{"persona": "us_18_24_2006-10", "item": "pb-028", "text": "The Pacific is the huge blue area between Asia and the Americas, on the left side.", "pick": "Large blue expanse on the left of the map, between Asia and North America", "conf": 5}
+{"persona": "us_18_24_2006-10", "item": "pb-029", "text": "The Gulf of Mexico is the bay below the US, between Texas, Florida and Mexico.", "pick": "Bay south of the US coast, bounded by Texas and Florida, above Mexico", "conf": 4}
+{"persona": "us_18_24_2006-10", "item": "pb-030", "text": "Australia, bottom right, its own continent.", "pick": "Bottom right, south of Indonesia", "conf": 5}
+{"persona": "us_18_24_2006-10", "item": "pb-031", "text": "China, east central Asia, the big one north of India.", "pick": "Eastern Asia, north of India", "conf": 5}
+{"persona": "us_18_24_2006-10", "item": "pb-032", "text": "Brazil is the huge one on the east side of South America.", "pick": "Eastern side of South America, the largest country", "conf": 4}
+{"persona": "us_18_24_2006-10", "item": "pb-033", "text": "The UK, the islands off the northwest coast of Europe, past France and across the channel.", "pick": "Islands northwest of France across the English Channel", "conf": 4}
+{"persona": "us_18_24_2006-10", "item": "pb-034", "text": "Egypt, the northeast corner of Africa on the Mediterranean.", "pick": "Northeast Africa, along the Mediterranean and Red Sea", "conf": 4}
+{"persona": "us_18_24_2006-10", "item": "pb-035", "text": "Indonesia is the island chain between Asia and Australia, the archipelago.", "pick": "Archipelago between Southeast Asia and Australia", "conf": 4}
+{"persona": "us_18_24_2006-10", "item": "pb-036", "text": "Iraq is between Iran and Syria, in the Mesopotamia area, next to the Gulf.", "pick": "Between Iran and Syria, north of the Persian Gulf", "conf": 4}
+{"persona": "us_18_24_2006-10", "item": "pb-037", "text": "Louisiana is on the Gulf Coast, the bottom of the US, just east of Texas.", "pick": "Gulf Coast, south-central US, east of Texas", "conf": 4}
+{"persona": "us_18_24_2006-10", "item": "pb-038", "text": "Afghanistan is landlocked, between Iran and Pakistan, north of there.", "pick": "Between Iran and Pakistan", "conf": 4}
+{"persona": "us_18_24_2006-11", "item": "pb-013", "text": "Noon in New York and it's three hours earlier in LA, so nine in the morning out there. I'm pretty sure.", "pick": "9:00 a.m.", "conf": 4}
+{"persona": "us_18_24_2006-11", "item": "pb-014", "text": "The US is the big oil user, I'd say. Lots of cars, lots of driving.", "pick": "United States", "conf": 3}
+{"persona": "us_18_24_2006-11", "item": "pb-015", "text": "Bird flu. It came out of Asia, I believe, Southeast Asia. I read about it in a magazine.", "pick": "Asia", "conf": 3}
+{"persona": "us_18_24_2006-11", "item": "pb-016", "text": "Mexico City is the one that's inland. Tokyo and Manila are right on the ocean with all that seismic activity.", "pick": "Mexico City, Mexico", "conf": 3}
+{"persona": "us_18_24_2006-11", "item": "pb-017", "text": "Pakistan. The Kashmir earthquake. I remember a photo of a village in the mountains.", "pick": "Pakistan", "conf": 3}
+{"persona": "us_18_24_2006-11", "item": "pb-018", "text": "The Korean DMZ, obviously. It's been the most fortified border in the news for years.", "pick": "North Korea and South Korea", "conf": 4}
+{"persona": "us_18_24_2006-11", "item": "pb-019", "text": "Indonesia, I think. It has the largest Muslim population, I've read that somewhere.", "pick": "Indonesia", "conf": 3}
+{"persona": "us_18_24_2006-11", "item": "pb-020", "text": "Mandarin. Chinese has the most native speakers, I'd guess, though it's hard to be sure.", "pick": "Mandarin Chinese", "conf": 3}
+{"persona": "us_18_24_2006-11", "item": "pb-021", "text": "Probably the US, though I'd guess China is coming up. I don't really follow trade numbers.", "pick": "United States", "conf": 2}
+{"persona": "us_18_24_2006-11", "item": "pb-022", "text": "The river being at record high flow is the one that doesn't fit. The levee breaks and the marshes are the real causes.", "pick": "The Mississippi River was at record high flow levels", "conf": 2}
+{"persona": "us_18_24_2006-11", "item": "pb-023", "text": "I'd say about 300 million. That's the middle range.", "pick": "150 million - 350 million", "conf": 4}
+{"persona": "us_18_24_2006-11", "item": "pb-024", "text": "I'd guess around a third. Immigration gets a lot of coverage, so that's my gut.", "pick": "33%", "conf": 2}
+{"persona": "us_18_24_2006-11", "item": "pb-025", "text": "Top middle-left of the map, the big country below Canada.", "pick": "Upper-middle of the map, below Canada", "conf": 4}
+{"persona": "us_18_24_2006-11", "item": "pb-026", "text": "Canada is the big top one, above the US.", "pick": "Top of the map, above the United States", "conf": 5}
+{"persona": "us_18_24_2006-11", "item": "pb-027", "text": "Mexico, below the US, the bottom of the continent.", "pick": "Below the United States, lower left-center", "conf": 4}
+{"persona": "us_18_24_2006-11", "item": "pb-028", "text": "The Pacific is the big ocean on the left between Asia and America.", "pick": "Big blue area on the left side of the map", "conf": 5}
+{"persona": "us_18_24_2006-11", "item": "pb-029", "text": "The Gulf is that bit of water south of Texas, I'd say, near Mexico.", "pick": "Water south of Texas and the southern US", "conf": 3}
+{"persona": "us_18_24_2006-11", "item": "pb-030", "text": "Australia, the continent on the bottom right.", "pick": "Bottom right, south of Asia", "conf": 5}
+{"persona": "us_18_24_2006-11", "item": "pb-031", "text": "China, east side of Asia, quite large, middle-top of the map.", "pick": "East of center, in Asia", "conf": 4}
+{"persona": "us_18_24_2006-11", "item": "pb-032", "text": "Brazil, the big one on the east side of South America.", "pick": "Eastern South America, the largest country", "conf": 4}
+{"persona": "us_18_24_2006-11", "item": "pb-033", "text": "The UK is the little islands above France, I'd picture.", "pick": "Small islands northwest of France", "conf": 4}
+{"persona": "us_18_24_2006-11", "item": "pb-034", "text": "Egypt, top corner of Africa on the Mediterranean side.", "pick": "Northeast corner of Africa", "conf": 4}
+{"persona": "us_18_24_2006-11", "item": "pb-035", "text": "Indonesia is the scattered islands between Asia and Australia.", "pick": "Islands between Asia and Australia", "conf": 4}
+{"persona": "us_18_24_2006-11", "item": "pb-036", "text": "Iraq is in the middle of the Middle East, near the Persian Gulf, I think.", "pick": "Center of the Middle East, near the Persian Gulf", "conf": 3}
+{"persona": "us_18_24_2006-11", "item": "pb-037", "text": "Louisiana is on the Gulf coast in the south, near New Orleans, I know that.", "pick": "Gulf Coast in the south, near New Orleans", "conf": 4}
+{"persona": "us_18_24_2006-11", "item": "pb-038", "text": "Afghanistan is landlocked in Central Asia, between Iran and Pakistan, I believe.", "pick": "Central Asia, between Iran and Pakistan", "conf": 3}
+{"persona": "us_18_24_2006-12", "item": "pb-013", "text": "Hm, LA is earlier than New York, so it's got to be earlier than noon. I'll just guess nine.", "pick": "9:00 a.m.", "conf": 2}
+{"persona": "us_18_24_2006-12", "item": "pb-014", "text": "China? They're always in the news for everything. Not sure though.", "pick": "China", "conf": 2}
+{"persona": "us_18_24_2006-12", "item": "pb-015", "text": "Asia, I think, the news kept mentioning Asian countries. Could be wrong.", "pick": "Asia", "conf": 2}
+{"persona": "us_18_24_2006-12", "item": "pb-016", "text": "Honolulu is an island, so it's probably more at risk. Mexico City is probably the safest.", "pick": "Mexico City, Mexico", "conf": 2}
+{"persona": "us_18_24_2006-12", "item": "pb-017", "text": "No clue, maybe Japan? Japan has a lot of earthquakes.", "pick": "Japan", "conf": 1}
+{"persona": "us_18_24_2006-12", "item": "pb-018", "text": "The US and Mexico, with all the fence building lately, I'd guess.", "pick": "United States and Mexico", "conf": 2}
+{"persona": "us_18_24_2006-12", "item": "pb-019", "text": "India? I know there are a lot of Muslims in India. I'm not sure.", "pick": "India", "conf": 1}
+{"persona": "us_18_24_2006-12", "item": "pb-020", "text": "English? It's everywhere, so that's my guess, but I could be wrong.", "pick": "English", "conf": 2}
+{"persona": "us_18_24_2006-12", "item": "pb-021", "text": "The US is probably the biggest exporter, that's what I'd guess.", "pick": "United States", "conf": 2}
+{"persona": "us_18_24_2006-12", "item": "pb-022", "text": "I don't know much about hurricanes, but I'd guess the river one is the odd one out.", "pick": "The Mississippi River was at record high flow levels", "conf": 1}
+{"persona": "us_18_24_2006-12", "item": "pb-023", "text": "300 million? I think it's about that.", "pick": "150 million - 350 million", "conf": 3}
+{"persona": "us_18_24_2006-12", "item": "pb-024", "text": "No idea. Half? I'll go with 54 since it sounds like a lot.", "pick": "54%", "conf": 1}
+{"persona": "us_18_24_2006-12", "item": "pb-025", "text": "The US is up top on the left side, I think.", "pick": "Upper left of the map", "conf": 3}
+{"persona": "us_18_24_2006-12", "item": "pb-026", "text": "Canada, the top, right above the US.", "pick": "Very top, above the United States", "conf": 4}
+{"persona": "us_18_24_2006-12", "item": "pb-027", "text": "Mexico is just under the US, maybe a bit to the left.", "pick": "Just below the United States", "conf": 3}
+{"persona": "us_18_24_2006-12", "item": "pb-028", "text": "The Pacific is the blue one on the side, the big one.", "pick": "Big blue area on the left side", "conf": 3}
+{"persona": "us_18_24_2006-12", "item": "pb-029", "text": "Gulf of Mexico, I'd say the water down near Mexico and Texas.", "pick": "Water between Texas and Mexico", "conf": 2}
+{"persona": "us_18_24_2006-12", "item": "pb-030", "text": "Australia, the one that looks like an island at the bottom.", "pick": "Bottom of the map", "conf": 3}
+{"persona": "us_18_24_2006-12", "item": "pb-031", "text": "China is in Asia somewhere, I'd put it middle of the map.", "pick": "Middle of the map, in Asia", "conf": 3}
+{"persona": "us_18_24_2006-12", "item": "pb-032", "text": "Brazil is the big one in South America.", "pick": "South America, big eastern country", "conf": 3}
+{"persona": "us_18_24_2006-12", "item": "pb-033", "text": "The UK, those small islands near Europe I think.", "pick": "Small islands off Europe", "conf": 2}
+{"persona": "us_18_24_2006-12", "item": "pb-034", "text": "Egypt, the top of Africa, I think.", "pick": "Northern Africa", "conf": 3}
+{"persona": "us_18_24_2006-12", "item": "pb-035", "text": "Indonesia, there's a bunch of islands, somewhere near Australia.", "pick": "Islands near Australia", "conf": 2}
+{"persona": "us_18_24_2006-12", "item": "pb-036", "text": "Iraq, I'd put it somewhere near Iran, maybe. I don't really know.", "pick": "Near Iran, middle of the map", "conf": 1}
+{"persona": "us_18_24_2006-12", "item": "pb-037", "text": "Louisiana, that's down by the Gulf I think, near New Orleans.", "pick": "Southern coast near the Gulf", "conf": 2}
+{"persona": "us_18_24_2006-12", "item": "pb-038", "text": "Afghanistan, somewhere in Asia near Pakistan.", "pick": "Central Asia near Pakistan", "conf": 2}
+{"persona": "us_18_24_2006-13", "item": "pb-013", "text": "LA is three hours behind, so it's nine a.m. I'm confident about that one.", "pick": "9:00 a.m.", "conf": 4}
+{"persona": "us_18_24_2006-13", "item": "pb-014", "text": "The US for oil, I'm pretty sure. China is catching up but the US is still the biggest.", "pick": "United States", "conf": 3}
+{"persona": "us_18_24_2006-13", "item": "pb-015", "text": "Most of the avian flu outbreaks reported were in Asia, so Asia.", "pick": "Asia", "conf": 3}
+{"persona": "us_18_24_2006-13", "item": "pb-016", "text": "Mexico City, it's inland and at altitude. Honolulu is an island in the middle of the Pacific.", "pick": "Mexico City, Mexico", "conf": 4}
+{"persona": "us_18_24_2006-13", "item": "pb-017", "text": "Pakistan, the October 2005 earthquake in Kashmir. I followed that one on the news.", "pick": "Pakistan", "conf": 4}
+{"persona": "us_18_24_2006-13", "item": "pb-018", "text": "North and South Korea, the DMZ is famous for being heavily guarded.", "pick": "North Korea and South Korea", "conf": 4}
+{"persona": "us_18_24_2006-13", "item": "pb-019", "text": "Indonesia has the largest Muslim population. Not India, that's Hindu-majority.", "pick": "Indonesia", "conf": 4}
+{"persona": "us_18_24_2006-13", "item": "pb-020", "text": "Mandarin Chinese has the most native speakers by a wide margin.", "pick": "Mandarin Chinese", "conf": 4}
+{"persona": "us_18_24_2006-13", "item": "pb-021", "text": "The US, I'd say, in goods and services together. Germany does a lot of goods too, but I'll stick with the US.", "pick": "United States", "conf": 3}
+{"persona": "us_18_24_2006-13", "item": "pb-022", "text": "The river was not at record flow levels, that's the one that doesn't fit with the levee story.", "pick": "The Mississippi River was at record high flow levels", "conf": 3}
+{"persona": "us_18_24_2006-13", "item": "pb-023", "text": "Around 300 million, the second range is right.", "pick": "150 million - 350 million", "conf": 5}
+{"persona": "us_18_24_2006-13", "item": "pb-024", "text": "About a third of growth from immigration, I'd guess. Not certain of the exact percentage.", "pick": "33%", "conf": 2}
+{"persona": "us_18_24_2006-13", "item": "pb-025", "text": "The US, top half of the map, a big country in the middle of the upper part.", "pick": "Upper half of the map, the large country in the center", "conf": 4}
+{"persona": "us_18_24_2006-13", "item": "pb-026", "text": "Canada, the very top, north of the US.", "pick": "Top of the map, north of the United States", "conf": 5}
+{"persona": "us_18_24_2006-13", "item": "pb-027", "text": "Mexico, south of the US, sort of left of center.", "pick": "Directly south of the United States", "conf": 4}
+{"persona": "us_18_24_2006-13", "item": "pb-028", "text": "The Pacific is the large blue area on the left side of the map.", "pick": "Large blue area on the left side of the map", "conf": 5}
+{"persona": "us_18_24_2006-13", "item": "pb-029", "text": "The Gulf of Mexico is the water between Texas, Florida and Mexico, on the bottom.", "pick": "Water between the southern US and Mexico", "conf": 4}
+{"persona": "us_18_24_2006-13", "item": "pb-030", "text": "Australia, bottom right.", "pick": "Bottom right, south of Asia", "conf": 5}
+{"persona": "us_18_24_2006-13", "item": "pb-031", "text": "China, central-east of Asia, north of India.", "pick": "Eastern Asia, north of India", "conf": 4}
+{"persona": "us_18_24_2006-13", "item": "pb-032", "text": "Brazil is the largest country in South America, on the east side.", "pick": "Eastern South America", "conf": 4}
+{"persona": "us_18_24_2006-13", "item": "pb-033", "text": "The UK, islands northwest of France, across the channel.", "pick": "Islands off northwest France", "conf": 4}
+{"persona": "us_18_24_2006-13", "item": "pb-034", "text": "Egypt is in the northeast corner of Africa, on the Mediterranean.", "pick": "Northeast Africa", "conf": 4}
+{"persona": "us_18_24_2006-13", "item": "pb-035", "text": "Indonesia, the islands between Asia and Australia.", "pick": "Islands between Asia and Australia", "conf": 4}
+{"persona": "us_18_24_2006-13", "item": "pb-036", "text": "Iraq is in the Middle East between Iran and Syria, I think, near the Gulf.", "pick": "Between Iran and Syria, near the Persian Gulf", "conf": 3}
+{"persona": "us_18_24_2006-13", "item": "pb-037", "text": "Louisiana is on the Gulf coast in the south, next to Texas.", "pick": "Gulf Coast, just east of Texas", "conf": 4}
+{"persona": "us_18_24_2006-13", "item": "pb-038", "text": "Afghanistan, landlocked, between Iran and Pakistan.", "pick": "Between Iran and Pakistan", "conf": 3}
+{"persona": "us_18_24_2006-14", "item": "pb-013", "text": "Time zones, I'd say nine. I don't go by the clock much, but LA's behind.", "pick": "9:00 a.m.", "conf": 3}
+{"persona": "us_18_24_2006-14", "item": "pb-014", "text": "The US uses the most oil, I'm sure of it. Trucks, cars, the whole thing.", "pick": "United States", "conf": 4}
+{"persona": "us_18_24_2006-14", "item": "pb-015", "text": "Bird flu, probably Asia. That's where they were killing the chickens.", "pick": "Asia", "conf": 3}
+{"persona": "us_18_24_2006-14", "item": "pb-016", "text": "Honolulu is the island, so it'd be most at risk. Mexico City is inland, I'd say.", "pick": "Mexico City, Mexico", "conf": 2}
+{"persona": "us_18_24_2006-14", "item": "pb-017", "text": "Pakistan, the earthquake with the mountains. I saw it on the sports channel news.", "pick": "Pakistan", "conf": 2}
+{"persona": "us_18_24_2006-14", "item": "pb-018", "text": "North and South Korea, the DMZ with all the guns.", "pick": "North Korea and South Korea", "conf": 4}
+{"persona": "us_18_24_2006-14", "item": "pb-019", "text": "Indonesia is Muslim, most of it. India's Hindu.", "pick": "Indonesia", "conf": 3}
+{"persona": "us_18_24_2006-14", "item": "pb-020", "text": "Mandarin, most people in China speak it.", "pick": "Mandarin Chinese", "conf": 3}
+{"persona": "us_18_24_2006-14", "item": "pb-021", "text": "The US exports the most I'd guess. Not sure about China.", "pick": "United States", "conf": 2}
+{"persona": "us_18_24_2006-14", "item": "pb-022", "text": "The river being high doesn't sound right to me. The levees and the marshes are the reason.", "pick": "The Mississippi River was at record high flow levels", "conf": 2}
+{"persona": "us_18_24_2006-14", "item": "pb-023", "text": "300 million, something like that.", "pick": "150 million - 350 million", "conf": 4}
+{"persona": "us_18_24_2006-14", "item": "pb-024", "text": "No clue. 54 seems too high. I'll say a third.", "pick": "33%", "conf": 1}
+{"persona": "us_18_24_2006-14", "item": "pb-025", "text": "The US is top left of the map.", "pick": "Upper left, big country", "conf": 3}
+{"persona": "us_18_24_2006-14", "item": "pb-026", "text": "Canada is the top, above the US.", "pick": "Top of the map", "conf": 4}
+{"persona": "us_18_24_2006-14", "item": "pb-027", "text": "Mexico, below the US.", "pick": "Below the US", "conf": 4}
+{"persona": "us_18_24_2006-14", "item": "pb-028", "text": "The Pacific is the big blue on the left.", "pick": "Left side, big blue area", "conf": 4}
+{"persona": "us_18_24_2006-14", "item": "pb-029", "text": "The Gulf of Mexico is by Texas, south of the US.", "pick": "Water south of Texas", "conf": 2}
+{"persona": "us_18_24_2006-14", "item": "pb-030", "text": "Australia, bottom right, the island by itself.", "pick": "Bottom right", "conf": 4}
+{"persona": "us_18_24_2006-14", "item": "pb-031", "text": "China, Asia, the big one in the middle right.", "pick": "Center-right, in Asia", "conf": 3}
+{"persona": "us_18_24_2006-14", "item": "pb-032", "text": "Brazil, big one on the right of South America.", "pick": "Eastern South America", "conf": 3}
+{"persona": "us_18_24_2006-14", "item": "pb-033", "text": "UK, little islands by France.", "pick": "Near France, northwest", "conf": 2}
+{"persona": "us_18_24_2006-14", "item": "pb-034", "text": "Egypt, I think it's the top of Africa, on the water.", "pick": "Top of Africa", "conf": 3}
+{"persona": "us_18_24_2006-14", "item": "pb-035", "text": "Indonesia is the islands between Australia and Asia.", "pick": "Islands between Asia and Australia", "conf": 4}
+{"persona": "us_18_24_2006-14", "item": "pb-036", "text": "Iraq, middle east, somewhere by Iran I think.", "pick": "Middle of the map, near Iran", "conf": 2}
+{"persona": "us_18_24_2006-14", "item": "pb-037", "text": "Louisiana is on the Gulf, down south, by Texas.", "pick": "South, by the Gulf", "conf": 2}
+{"persona": "us_18_24_2006-14", "item": "pb-038", "text": "Afghanistan is in Asia, near Pakistan I think.", "pick": "Asia, near Pakistan", "conf": 2}
+{"persona": "us_18_24_2006-15", "item": "pb-013", "text": "Ummm, LA is behind New York so it's, like, nine? I don't really know.", "pick": "9:00 a.m.", "conf": 2}
+{"persona": "us_18_24_2006-15", "item": "pb-014", "text": "China? Everybody's saying China is huge now.", "pick": "China", "conf": 2}
+{"persona": "us_18_24_2006-15", "item": "pb-015", "text": "Asia, I think, because the bird flu stuff was on the news and it was in Asia.", "pick": "Asia", "conf": 2}
+{"persona": "us_18_24_2006-15", "item": "pb-016", "text": "Mexico City? It's not by the ocean, so I'd say that one.", "pick": "Mexico City, Mexico", "conf": 3}
+{"persona": "us_18_24_2006-15", "item": "pb-017", "text": "I don't know, somewhere in Asia? Maybe Pakistan.", "pick": "Pakistan", "conf": 1}
+{"persona": "us_18_24_2006-15", "item": "pb-018", "text": "United States and Mexico, all those fences they keep talking about.", "pick": "United States and Mexico", "conf": 3}
+{"persona": "us_18_24_2006-15", "item": "pb-019", "text": "Indonesia? I don't know really.", "pick": "Indonesia", "conf": 2}
+{"persona": "us_18_24_2006-15", "item": "pb-020", "text": "English is everywhere so I'd say English.", "pick": "English", "conf": 3}
+{"persona": "us_18_24_2006-15", "item": "pb-021", "text": "Probably China, they export everything.", "pick": "China", "conf": 2}
+{"persona": "us_18_24_2006-15", "item": "pb-022", "text": "The river one doesn't sound like a reason, so probably that.", "pick": "The Mississippi River was at record high flow levels", "conf": 1}
+{"persona": "us_18_24_2006-15", "item": "pb-023", "text": "Like 300 million.", "pick": "150 million - 350 million", "conf": 3}
+{"persona": "us_18_24_2006-15", "item": "pb-024", "text": "Dunno, 33? Sounds about right.", "pick": "33%", "conf": 1}
+{"persona": "us_18_24_2006-15", "item": "pb-025", "text": "Top of the map, upper left, I think.", "pick": "Upper left of the map", "conf": 3}
+{"persona": "us_18_24_2006-15", "item": "pb-026", "text": "Canada is the one above the US, at the very top.", "pick": "Top of the map, above the US", "conf": 4}
+{"persona": "us_18_24_2006-15", "item": "pb-027", "text": "Mexico is south of the US, I think.", "pick": "Just south of the US", "conf": 3}
+{"persona": "us_18_24_2006-15", "item": "pb-028", "text": "The ocean on the left side, the big blue one.", "pick": "Left side, big blue area", "conf": 3}
+{"persona": "us_18_24_2006-15", "item": "pb-029", "text": "The Gulf is near Texas, I think, the water there.", "pick": "Water near Texas", "conf": 2}
+{"persona": "us_18_24_2006-15", "item": "pb-030", "text": "Australia, down at the bottom.", "pick": "Bottom of the map", "conf": 4}
+{"persona": "us_18_24_2006-15", "item": "pb-031", "text": "China, somewhere in Asia, top middle maybe.", "pick": "Top middle, in Asia", "conf": 3}
+{"persona": "us_18_24_2006-15", "item": "pb-032", "text": "Brazil is in South America, the big one.", "pick": "South America, big country", "conf": 3}
+{"persona": "us_18_24_2006-15", "item": "pb-033", "text": "The UK is by France, the islands.", "pick": "Islands near France", "conf": 3}
+{"persona": "us_18_24_2006-15", "item": "pb-034", "text": "Egypt is in Africa, the top part.", "pick": "Top of Africa", "conf": 3}
+{"persona": "us_18_24_2006-15", "item": "pb-035", "text": "Indonesia is the islands, near Australia.", "pick": "Islands near Australia", "conf": 3}
+{"persona": "us_18_24_2006-15", "item": "pb-036", "text": "Iraq, somewhere in the Middle East, I can't really tell.", "pick": "Middle of the map, Middle East", "conf": 1}
+{"persona": "us_18_24_2006-15", "item": "pb-037", "text": "Louisiana, the south part of the US, I think.", "pick": "Southern US", "conf": 2}
+{"persona": "us_18_24_2006-15", "item": "pb-038", "text": "Afghanistan, near Pakistan, in Asia.", "pick": "Near Pakistan, in Asia", "conf": 2}
+{"persona": "us_18_24_2006-16", "item": "pb-013", "text": "LA is three hours behind New York, so nine in the morning out there.", "pick": "9:00 a.m.", "conf": 4}
+{"persona": "us_18_24_2006-16", "item": "pb-014", "text": "The US for oil. Everybody's driving everywhere over there.", "pick": "United States", "conf": 3}
+{"persona": "us_18_24_2006-16", "item": "pb-015", "text": "Bird flu came from Asia I think, they were talking about it on the news.", "pick": "Asia", "conf": 3}
+{"persona": "us_18_24_2006-16", "item": "pb-016", "text": "Honolulu is an island so it's right there in the Pacific. Mexico City is inland, so probably that one.", "pick": "Mexico City, Mexico", "conf": 3}
+{"persona": "us_18_24_2006-16", "item": "pb-017", "text": "Pakistan had the big earthquake that year, I remember from the news.", "pick": "Pakistan", "conf": 3}
+{"persona": "us_18_24_2006-16", "item": "pb-018", "text": "The Korean border, I saw the DMZ on the news a lot.", "pick": "North Korea and South Korea", "conf": 4}
+{"persona": "us_18_24_2006-16", "item": "pb-019", "text": "Indonesia has the most Muslims, I'm pretty sure.", "pick": "Indonesia", "conf": 3}
+{"persona": "us_18_24_2006-16", "item": "pb-020", "text": "Mandarin Chinese I think, since China has so many people.", "pick": "Mandarin Chinese", "conf": 3}
+{"persona": "us_18_24_2006-16", "item": "pb-021", "text": "China is exporting a ton now, so I'd say China.", "pick": "China", "conf": 2}
+{"persona": "us_18_24_2006-16", "item": "pb-022", "text": "The levee stuff and the marshes disappearing are the real reasons. The river being record high I don't think happened.", "pick": "The Mississippi River was at record high flow levels", "conf": 2}
+{"persona": "us_18_24_2006-16", "item": "pb-023", "text": "Around 300 million, I'm fairly sure of that.", "pick": "150 million - 350 million", "conf": 4}
+{"persona": "us_18_24_2006-16", "item": "pb-024", "text": "Maybe a third? I really don't know the number.", "pick": "33%", "conf": 2}
+{"persona": "us_18_24_2006-16", "item": "pb-025", "text": "The US is top left, big country.", "pick": "Upper left, big country", "conf": 3}
+{"persona": "us_18_24_2006-16", "item": "pb-026", "text": "Canada is up top above the US.", "pick": "Top of the map", "conf": 4}
+{"persona": "us_18_24_2006-16", "item": "pb-027", "text": "Mexico is down by the US.", "pick": "Below the US", "conf": 4}
+{"persona": "us_18_24_2006-16", "item": "pb-028", "text": "The Pacific is the big blue area on the left.", "pick": "Left side, big blue area", "conf": 4}
+{"persona": "us_18_24_2006-16", "item": "pb-029", "text": "The Gulf is that water down by Texas and Mexico.", "pick": "Water by Texas and Mexico", "conf": 3}
+{"persona": "us_18_24_2006-16", "item": "pb-030", "text": "Australia is the big island at the bottom right.", "pick": "Bottom right", "conf": 4}
+{"persona": "us_18_24_2006-16", "item": "pb-031", "text": "China is in Asia, the middle to right.", "pick": "Middle-right, in Asia", "conf": 3}
+{"persona": "us_18_24_2006-16", "item": "pb-032", "text": "Brazil is the huge one in South America, on the right side.", "pick": "Eastern South America", "conf": 3}
+{"persona": "us_18_24_2006-16", "item": "pb-033", "text": "The UK is the islands next to France, I think.", "pick": "Islands near France", "conf": 3}
+{"persona": "us_18_24_2006-16", "item": "pb-034", "text": "Egypt is the top of Africa, by the sea.", "pick": "Northern Africa", "conf": 3}
+{"persona": "us_18_24_2006-16", "item": "pb-035", "text": "Indonesia is the scattered islands between Asia and Australia.", "pick": "Islands between Asia and Australia", "conf": 4}
+{"persona": "us_18_24_2006-16", "item": "pb-036", "text": "Iraq is in the middle of the Middle East, near Iran, I think.", "pick": "Middle of the Middle East, near Iran", "conf": 2}
+{"persona": "us_18_24_2006-16", "item": "pb-037", "text": "Louisiana is down south by the Gulf, next to Texas.", "pick": "Southern Gulf coast, near Texas", "conf": 3}
+{"persona": "us_18_24_2006-16", "item": "pb-038", "text": "Afghanistan is in Asia, between Iran and Pakistan.", "pick": "Between Iran and Pakistan", "conf": 3}

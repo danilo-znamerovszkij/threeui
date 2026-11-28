@@ -1,0 +1,1078 @@
+[
+ {
+  "id": "pb-001",
+  "source": "Pew Research Center, 2022 'What Do Americans Know About International Affairs?' (ATP Wave 105 topline)",
+  "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2022/05/PG_2022.05.25_international-knowledge_REPORT.pdf",
+  "year": 2022,
+  "population": "US adults (n=3,581), Mar 21-27 2022",
+  "question": "Which of the following countries is NOT a member of NATO?",
+  "format": "multiple-choice",
+  "options": [
+   "Estonia",
+   "Turkey",
+   "Bulgaria",
+   "Ukraine"
+  ],
+  "answer": "Ukraine",
+  "pct_correct": 56.0,
+  "category": "world-affairs"
+ },
+ {
+  "id": "pb-002",
+  "source": "Pew Research Center, 2022 'What Do Americans Know About International Affairs?' (ATP Wave 105 topline)",
+  "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2022/05/PG_2022.05.25_international-knowledge_REPORT.pdf",
+  "year": 2022,
+  "population": "US adults (n=3,581), Mar 21-27 2022",
+  "question": "(Photo of Kim Jong Un) What country does this person lead?",
+  "format": "multiple-choice",
+  "options": [
+   "Malaysia",
+   "North Korea",
+   "China",
+   "South Korea"
+  ],
+  "answer": "North Korea",
+  "pct_correct": 79.0,
+  "category": "world-affairs"
+ },
+ {
+  "id": "pb-003",
+  "source": "Pew Research Center, 2022 'What Do Americans Know About International Affairs?' (ATP Wave 105 topline)",
+  "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2022/05/PG_2022.05.25_international-knowledge_REPORT.pdf",
+  "year": 2022,
+  "population": "US adults (n=3,581), Mar 21-27 2022",
+  "question": "Which of the following is the dominant religion in Latin America?",
+  "format": "multiple-choice",
+  "options": [
+   "Protestantism",
+   "Buddhism",
+   "Catholicism",
+   "Judaism"
+  ],
+  "answer": "Catholicism",
+  "pct_correct": 74.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-004",
+  "source": "Pew Research Center, 2022 'What Do Americans Know About International Affairs?' (ATP Wave 105 topline)",
+  "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2022/05/PG_2022.05.25_international-knowledge_REPORT.pdf",
+  "year": 2022,
+  "population": "US adults (n=3,581), Mar 21-27 2022",
+  "question": "(Euro symbol shown) What currency does this symbol represent?",
+  "format": "multiple-choice",
+  "options": [
+   "Euro",
+   "Yen",
+   "Pound",
+   "Dollar"
+  ],
+  "answer": "Euro",
+  "pct_correct": 67.0,
+  "category": "world-affairs"
+ },
+ {
+  "id": "pb-005",
+  "source": "Pew Research Center, 2022 'What Do Americans Know About International Affairs?' (ATP Wave 105 topline)",
+  "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2022/05/PG_2022.05.25_international-knowledge_REPORT.pdf",
+  "year": 2022,
+  "population": "US adults (n=3,581), Mar 21-27 2022",
+  "question": "Who is the current U.S. Secretary of State? (March 2022)",
+  "format": "multiple-choice",
+  "options": [
+   "Antony Blinken",
+   "Hillary Clinton",
+   "Merrick Garland",
+   "Mike Pompeo"
+  ],
+  "answer": "Antony Blinken",
+  "pct_correct": 51.0,
+  "category": "world-affairs"
+ },
+ {
+  "id": "pb-006",
+  "source": "Pew Research Center, 2022 'What Do Americans Know About International Affairs?' (ATP Wave 105 topline)",
+  "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2022/05/PG_2022.05.25_international-knowledge_REPORT.pdf",
+  "year": 2022,
+  "population": "US adults (n=3,581), Mar 21-27 2022",
+  "question": "Who is the current Prime Minister of the United Kingdom? (March 2022)",
+  "format": "multiple-choice",
+  "options": [
+   "Justin Trudeau",
+   "Boris Johnson",
+   "Theresa May",
+   "Scott Morrison"
+  ],
+  "answer": "Boris Johnson",
+  "pct_correct": 65.0,
+  "category": "world-affairs"
+ },
+ {
+  "id": "pb-007",
+  "source": "Pew Research Center, 2022 'What Do Americans Know About International Affairs?' (ATP Wave 105 topline)",
+  "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2022/05/PG_2022.05.25_international-knowledge_REPORT.pdf",
+  "year": 2022,
+  "population": "US adults (n=3,581), Mar 21-27 2022",
+  "question": "Which of the following regions or provinces of China has the highest per capita population of Muslims?",
+  "format": "multiple-choice",
+  "options": [
+   "Tibet",
+   "Macau",
+   "Xinjiang",
+   "Guangdong"
+  ],
+  "answer": "Xinjiang",
+  "pct_correct": 17.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-008",
+  "source": "Pew Research Center, 2022 'What Do Americans Know About International Affairs?' (ATP Wave 105 topline)",
+  "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2022/05/PG_2022.05.25_international-knowledge_REPORT.pdf",
+  "year": 2022,
+  "population": "US adults (n=3,581), Mar 21-27 2022",
+  "question": "The USMCA is a trade agreement that replaces which previous trade agreement?",
+  "format": "multiple-choice",
+  "options": [
+   "NAFTA",
+   "AUKUS",
+   "KORUS",
+   "IMF"
+  ],
+  "answer": "NAFTA",
+  "pct_correct": 58.0,
+  "category": "world-affairs"
+ },
+ {
+  "id": "pb-009",
+  "source": "Pew Research Center, 2022 'What Do Americans Know About International Affairs?' (ATP Wave 105 topline)",
+  "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2022/05/PG_2022.05.25_international-knowledge_REPORT.pdf",
+  "year": 2022,
+  "population": "US adults (n=3,581), Mar 21-27 2022",
+  "question": "(Flag of India shown) Which country does this flag belong to?",
+  "format": "multiple-choice",
+  "options": [
+   "Argentina",
+   "France",
+   "Ghana",
+   "India"
+  ],
+  "answer": "India",
+  "pct_correct": 41.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-010",
+  "source": "Pew Research Center, 2022 'What Do Americans Know About International Affairs?' (ATP Wave 105 topline)",
+  "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2022/05/PG_2022.05.25_international-knowledge_REPORT.pdf",
+  "year": 2022,
+  "population": "US adults (n=3,581), Mar 21-27 2022",
+  "question": "In 2018, the U.S. Embassy in Israel moved from one city to another. Where is it currently located?",
+  "format": "multiple-choice",
+  "options": [
+   "Tel Aviv",
+   "Jerusalem",
+   "Haifa",
+   "New York City"
+  ],
+  "answer": "Jerusalem",
+  "pct_correct": 48.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-011",
+  "source": "Pew Research Center, 2022 'What Do Americans Know About International Affairs?' (ATP Wave 105 topline)",
+  "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2022/05/PG_2022.05.25_international-knowledge_REPORT.pdf",
+  "year": 2022,
+  "population": "US adults (n=3,581), Mar 21-27 2022",
+  "question": "Which of the following is the capital of Afghanistan?",
+  "format": "multiple-choice",
+  "options": [
+   "Tehran",
+   "Kandahar",
+   "Baghdad",
+   "Kabul"
+  ],
+  "answer": "Kabul",
+  "pct_correct": 48.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-012",
+  "source": "Pew Research Center, 2022 'What Do Americans Know About International Affairs?' (ATP Wave 105 topline)",
+  "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2022/05/PG_2022.05.25_international-knowledge_REPORT.pdf",
+  "year": 2022,
+  "population": "US adults (n=3,581), Mar 21-27 2022",
+  "question": "Which country in Africa is known for both having the largest population and for being one of the largest oil producers on the continent?",
+  "format": "multiple-choice",
+  "options": [
+   "Sudan",
+   "Kenya",
+   "South Africa",
+   "Nigeria"
+  ],
+  "answer": "Nigeria",
+  "pct_correct": 26.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-013",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "If it is noon in New York, what time is it in Los Angeles?",
+  "format": "multiple-choice",
+  "options": [
+   "3:00 a.m.",
+   "9:00 a.m.",
+   "12:00 p.m.",
+   "3:00 p.m."
+  ],
+  "answer": "9:00 a.m.",
+  "pct_correct": 68.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-014",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Which of the following countries is the world's largest consumer of oil?",
+  "format": "multiple-choice",
+  "options": [
+   "United States",
+   "China",
+   "Russia",
+   "India"
+  ],
+  "answer": "United States",
+  "pct_correct": 73.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-015",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Which continent did the strain of avian flu of concern to world health officials come from originally?",
+  "format": "multiple-choice",
+  "options": [
+   "Europe",
+   "Asia",
+   "South America",
+   "Australia"
+  ],
+  "answer": "Asia",
+  "pct_correct": 67.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-016",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Which city would be LEAST likely to be threatened by a tsunami?",
+  "format": "multiple-choice",
+  "options": [
+   "Honolulu, United States",
+   "Manila, Philippines",
+   "Tokyo, Japan",
+   "Mexico City, Mexico"
+  ],
+  "answer": "Mexico City, Mexico",
+  "pct_correct": 62.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-017",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "In which of these countries did a catastrophic earthquake occur in October 2005, killing over 70,000 people?",
+  "format": "multiple-choice",
+  "options": [
+   "Sri Lanka",
+   "Japan",
+   "Pakistan",
+   "Mexico"
+  ],
+  "answer": "Pakistan",
+  "pct_correct": 35.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-018",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "The most heavily fortified border in the world exists between which two countries?",
+  "format": "multiple-choice",
+  "options": [
+   "China and Russia",
+   "United States and Mexico",
+   "North Korea and South Korea",
+   "Syria and Lebanon"
+  ],
+  "answer": "North Korea and South Korea",
+  "pct_correct": 37.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-019",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "In which of these countries is a majority of the population Muslim?",
+  "format": "multiple-choice",
+  "options": [
+   "Indonesia",
+   "South Africa",
+   "Armenia",
+   "India"
+  ],
+  "answer": "Indonesia",
+  "pct_correct": 25.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-020",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Which language is spoken by the most people in the world as their primary language?",
+  "format": "multiple-choice",
+  "options": [
+   "Russian",
+   "Mandarin Chinese",
+   "English",
+   "Arabic"
+  ],
+  "answer": "Mandarin Chinese",
+  "pct_correct": 18.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-021",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Which of these countries is the world's largest exporter of goods and services measured in dollar value?",
+  "format": "multiple-choice",
+  "options": [
+   "China",
+   "United States",
+   "Japan",
+   "France"
+  ],
+  "answer": "United States",
+  "pct_correct": 29.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-022",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Which was NOT a significant contributing factor in Hurricane Katrina's impact on New Orleans?",
+  "format": "multiple-choice",
+  "options": [
+   "Much of the city was located below sea level",
+   "The Mississippi River was at record high flow levels",
+   "Flood protection walls failed",
+   "Protective coastal marshes had disappeared"
+  ],
+  "answer": "The Mississippi River was at record high flow levels",
+  "pct_correct": 33.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-023",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Which range contains the correct population of the United States today?",
+  "format": "multiple-choice",
+  "options": [
+   "10 million - 50 million",
+   "150 million - 350 million",
+   "500 million - 750 million",
+   "1 billion - 2 billion"
+  ],
+  "answer": "150 million - 350 million",
+  "pct_correct": 31.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-024",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "In 2004, what percentage of U.S. population growth was due to immigration?",
+  "format": "multiple-choice",
+  "options": [
+   "5%",
+   "22%",
+   "33%",
+   "54%"
+  ],
+  "answer": "33%",
+  "pct_correct": 27.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-025",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Locate the United States on a blank world map.",
+  "format": "map",
+  "options": [],
+  "answer": "The United States",
+  "pct_correct": 94.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-026",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Locate Canada on a blank world map.",
+  "format": "map",
+  "options": [],
+  "answer": "Canada",
+  "pct_correct": 92.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-027",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Locate Mexico on a blank world map.",
+  "format": "map",
+  "options": [],
+  "answer": "Mexico",
+  "pct_correct": 88.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-028",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Locate the Pacific Ocean on a blank world map.",
+  "format": "map",
+  "options": [],
+  "answer": "The Pacific Ocean",
+  "pct_correct": 79.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-029",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Locate the Gulf of Mexico on a blank world map.",
+  "format": "map",
+  "options": [],
+  "answer": "The Gulf of Mexico",
+  "pct_correct": 75.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-030",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Locate Australia on a blank world map.",
+  "format": "map",
+  "options": [],
+  "answer": "Australia",
+  "pct_correct": 74.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-031",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Locate China on a blank world map.",
+  "format": "map",
+  "options": [],
+  "answer": "China",
+  "pct_correct": 69.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-032",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Locate Brazil on a blank world map.",
+  "format": "map",
+  "options": [],
+  "answer": "Brazil",
+  "pct_correct": 56.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-033",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Locate the United Kingdom on a blank world map.",
+  "format": "map",
+  "options": [],
+  "answer": "The United Kingdom",
+  "pct_correct": 36.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-034",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Locate Egypt on a blank world map.",
+  "format": "map",
+  "options": [],
+  "answer": "Egypt",
+  "pct_correct": 30.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-035",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Locate Indonesia on a blank world map.",
+  "format": "map",
+  "options": [],
+  "answer": "Indonesia",
+  "pct_correct": 25.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-036",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Locate Iraq on a map of the Middle East.",
+  "format": "map",
+  "options": [],
+  "answer": "Iraq",
+  "pct_correct": 37.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-037",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Locate Louisiana on a map of the continental U.S.",
+  "format": "map",
+  "options": [],
+  "answer": "Louisiana",
+  "pct_correct": 67.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-038",
+  "source": "National Geographic-Roper 2006 Geographic Literacy Study (Final Report)",
+  "url": "https://sites.geography.unt.edu/~rice/geog3100/3100handouts/nationalgeographicpoll.pdf",
+  "year": 2006,
+  "population": "US young adults 18-24 (n=510), Dec 2005-Jan 2006",
+  "question": "Locate Afghanistan on a map of Asia.",
+  "format": "map",
+  "options": [],
+  "answer": "Afghanistan",
+  "pct_correct": 12.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-039",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "Which city would be LEAST likely to be threatened by a tsunami?",
+  "format": "multiple-choice",
+  "options": [
+   "Mexico City",
+   "Manila",
+   "Tokyo",
+   "Honolulu"
+  ],
+  "answer": "Mexico City",
+  "pct_correct": 86.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-040",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "Match the place with its continent: Venezuela",
+  "format": "multiple-choice",
+  "options": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "South America"
+  ],
+  "answer": "South America",
+  "pct_correct": 93.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-041",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "Match the place with its continent: Rwanda",
+  "format": "multiple-choice",
+  "options": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "South America"
+  ],
+  "answer": "Africa",
+  "pct_correct": 91.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-042",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "Match the place with its continent: The Alps",
+  "format": "multiple-choice",
+  "options": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "South America"
+  ],
+  "answer": "Europe",
+  "pct_correct": 89.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-043",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "Match the place with its continent: The Amazon Rainforest",
+  "format": "multiple-choice",
+  "options": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "South America"
+  ],
+  "answer": "South America",
+  "pct_correct": 85.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-044",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "Match the place with its continent: The Sahara",
+  "format": "multiple-choice",
+  "options": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "South America"
+  ],
+  "answer": "Africa",
+  "pct_correct": 85.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-045",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "Match the place with its continent: Pakistan",
+  "format": "multiple-choice",
+  "options": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "South America"
+  ],
+  "answer": "Asia",
+  "pct_correct": 79.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-046",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "Match the place with its continent: Sudan",
+  "format": "multiple-choice",
+  "options": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "South America"
+  ],
+  "answer": "Africa",
+  "pct_correct": 76.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-047",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "Match the place with its continent: Nepal",
+  "format": "multiple-choice",
+  "options": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "South America"
+  ],
+  "answer": "Asia",
+  "pct_correct": 73.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-048",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "Match the place with its continent: Malawi",
+  "format": "multiple-choice",
+  "options": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "South America"
+  ],
+  "answer": "Africa",
+  "pct_correct": 51.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-049",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "Which environment is home to the greatest number of plant and animal species?",
+  "format": "multiple-choice",
+  "options": [
+   "The Tibetan Plateau, Asia",
+   "Cascade Mountains, North America",
+   "The Amazon Basin, South America",
+   "The Serengeti, Africa"
+  ],
+  "answer": "The Amazon Basin, South America",
+  "pct_correct": 81.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-050",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "In which one of these countries is a majority of the population Muslim?",
+  "format": "multiple-choice",
+  "options": [
+   "South Africa",
+   "Armenia",
+   "India",
+   "Indonesia"
+  ],
+  "answer": "Indonesia",
+  "pct_correct": 48.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-051",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "What percentage of the world's population lives in the U.S.?",
+  "format": "multiple-choice",
+  "options": [
+   "Between 1% and 2%",
+   "Between 4% and 5%",
+   "Between 14% and 15%",
+   "Between 19% and 20%"
+  ],
+  "answer": "Between 4% and 5%",
+  "pct_correct": 45.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-052",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "Roughly what percentage of water on earth is fresh water?",
+  "format": "multiple-choice",
+  "options": [
+   "3%",
+   "23%",
+   "53%",
+   "83%"
+  ],
+  "answer": "3%",
+  "pct_correct": 41.0,
+  "category": "geography"
+ },
+ {
+  "id": "pb-053",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "Which country's government gave safe haven to al-Qaeda in the years before the 9/11 attacks?",
+  "format": "multiple-choice",
+  "options": [
+   "Iraq",
+   "Pakistan",
+   "Syria",
+   "Afghanistan"
+  ],
+  "answer": "Afghanistan",
+  "pct_correct": 47.0,
+  "category": "world-affairs"
+ },
+ {
+  "id": "pb-054",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "When founded in 1949, NATO was primarily intended to prevent an attack on the U.S. and its allies by which country?",
+  "format": "multiple-choice",
+  "options": [
+   "The Soviet Union",
+   "Germany",
+   "China",
+   "Italy"
+  ],
+  "answer": "The Soviet Union",
+  "pct_correct": 76.0,
+  "category": "world-affairs"
+ },
+ {
+  "id": "pb-055",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "True or False: The U.S. has the highest life expectancy in the world.",
+  "format": "multiple-choice",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": "False",
+  "pct_correct": 86.0,
+  "category": "world-affairs"
+ },
+ {
+  "id": "pb-056",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "Which single country was the largest U.S. trading partner in 2017 by total value of goods and services?",
+  "format": "multiple-choice",
+  "options": [
+   "China",
+   "Canada",
+   "Mexico",
+   "Saudi Arabia"
+  ],
+  "answer": "China",
+  "pct_correct": 73.0,
+  "category": "world-affairs"
+ },
+ {
+  "id": "pb-057",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "In 2017 President Trump announced his intention to withdraw the U.S. from which international climate agreement?",
+  "format": "multiple-choice",
+  "options": [
+   "UN Framework Convention on Climate Change",
+   "Clean Air Act",
+   "Paris Agreement",
+   "Kyoto Protocol"
+  ],
+  "answer": "Paris Agreement",
+  "pct_correct": 74.0,
+  "category": "world-affairs"
+ },
+ {
+  "id": "pb-058",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "How many countries are known or believed to have nuclear weapons today?",
+  "format": "multiple-choice",
+  "options": [
+   "Two",
+   "Five",
+   "Nine",
+   "Seventeen"
+  ],
+  "answer": "Nine",
+  "pct_correct": 39.0,
+  "category": "world-affairs"
+ },
+ {
+  "id": "pb-059",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "Approximately what percentage of the U.S. federal budget is spent on foreign aid?",
+  "format": "multiple-choice",
+  "options": [
+   "1%",
+   "5%",
+   "10%",
+   "30%",
+   "40%"
+  ],
+  "answer": "1%",
+  "pct_correct": 19.0,
+  "category": "world-affairs"
+ },
+ {
+  "id": "pb-060",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "Which U.S. government branch has the constitutional authority to declare war?",
+  "format": "multiple-choice",
+  "options": [
+   "Executive",
+   "Legislative",
+   "Judicial"
+  ],
+  "answer": "Legislative (Congress)",
+  "pct_correct": 64.0,
+  "category": "civics"
+ },
+ {
+  "id": "pb-061",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "Which part of the U.S. government is responsible for diplomatic relations, including managing U.S. embassies?",
+  "format": "multiple-choice",
+  "options": [
+   "Department of Defense",
+   "Department of the Treasury",
+   "National Security Council",
+   "U.S. Senate",
+   "Department of State"
+  ],
+  "answer": "Department of State",
+  "pct_correct": 78.0,
+  "category": "civics"
+ },
+ {
+  "id": "pb-062",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "The amount spent by the federal government over what it receives in revenue in a given year is known as the:",
+  "format": "multiple-choice",
+  "options": [
+   "Deficit",
+   "National debt"
+  ],
+  "answer": "Deficit",
+  "pct_correct": 75.0,
+  "category": "civics"
+ },
+ {
+  "id": "pb-063",
+  "source": "National Geographic / Council on Foreign Relations / Gallup, 'U.S. Adults' Knowledge About the World' (2018 survey, pub. 2019)",
+  "url": "https://www.cfr.org/sites/default/files/report_pdf/NatGeo_CFR_US%20Knoweldge.pdf",
+  "year": 2018,
+  "population": "US adults (n=2,486)",
+  "question": "By what process can the U.S. reach treaties with foreign countries?",
+  "format": "multiple-choice",
+  "options": [
+   "President alone",
+   "President signs and Senate approves by two-thirds",
+   "President signs and House and Senate approve by two-thirds",
+   "Senate alone"
+  ],
+  "answer": "President signs and Senate approves by two-thirds",
+  "pct_correct": 32.0,
+  "category": "civics"
+ },
+ {
+  "id": "pb-064",
+  "source": "Ipsos UK, 'Just one in three Britons can correctly identify the location of the Chagos Islands' (2025)",
+  "url": "https://www.ipsos.com/en-uk/just-one-three-britons-can-correctly-identify-location-chagos-islands",
+  "year": 2025,
+  "population": "Great Britain adults 18-75 (n=2,187), Feb 13-18 2025",
+  "question": "Identify the location of the Chagos Islands on a map (5 location options).",
+  "format": "map",
+  "options": [
+   "5 map locations"
+  ],
+  "answer": "Chagos Islands location (Indian Ocean)",
+  "pct_correct": 33.0,
+  "category": "geography"
+ }
+]

@@ -1,0 +1,111 @@
+{"persona": "us_adults-01", "item": "pb-001", "text": "Turkey's in NATO, I'm pretty sure, and so are the Baltic ones, Estonia I think. Ukraine's the one that's always in the news for not being in it. Not totally sure, though.", "pick": "Ukraine", "conf": 2}
+{"persona": "us_adults-01", "item": "pb-002", "text": "That's Kim Jong Un, no question. Him and his dad ran North Korea forever.", "pick": "North Korea", "conf": 5}
+{"persona": "us_adults-01", "item": "pb-003", "text": "Latin America is mostly Catholic, my grandma's whole side of the family went to mass. Pretty sure on that one.", "pick": "Catholicism", "conf": 4}
+{"persona": "us_adults-01", "item": "pb-004", "text": "The little E with the two lines through it, that's the euro. Everybody over in Europe uses it.", "pick": "Euro", "conf": 4}
+{"persona": "us_adults-01", "item": "pb-005", "text": "Pompeo was Trump's guy at State, so I'd say him, but I feel like it changed after Biden got in. Blinken rings a bell for that job.", "pick": "Antony Blinken", "conf": 2}
+{"persona": "us_adults-01", "item": "pb-006", "text": "Boris Johnson, the guy with the messy hair. I think he's still over there, though I might be behind on that one.", "pick": "Boris Johnson", "conf": 3}
+{"persona": "us_adults-01", "item": "pb-007", "text": "Xinjiang, the Uyghur stuff from the podcasts. Macau and Tibet aren't places I'd think of as heavily Muslim.", "pick": "Xinjiang", "conf": 3}
+{"persona": "us_adults-01", "item": "pb-008", "text": "NAFTA. Trump was always going on about NAFTA being a disaster, then they made a new one and called it USMCA. Easy one.", "pick": "NAFTA", "conf": 4}
+{"persona": "us_adults-01", "item": "pb-009", "text": "Saffron, white, green and the wheel in the middle. That's India, no doubt.", "pick": "India", "conf": 4}
+{"persona": "us_adults-01", "item": "pb-010", "text": "Jerusalem, that's where they moved it and everybody lost their minds. Tel Aviv was the capital before that, I think.", "pick": "Jerusalem", "conf": 4}
+{"persona": "us_adults-01", "item": "pb-011", "text": "Kabul. Kandahar is the city I hear about in the war news, but the capital is Kabul.", "pick": "Kabul", "conf": 4}
+{"persona": "us_adults-01", "item": "pb-012", "text": "Nigeria has the most people and they've got oil down in the Delta. South Africa's big but it's not the population.", "pick": "Nigeria", "conf": 4}
+{"persona": "us_adults-01", "item": "pb-039", "text": "Mexico City? It's up high and inland, so I'd figure a tsunami wouldn't reach it. Honolulu's out in the ocean, that's the one I'd worry about. Could be wrong on which is least.", "pick": "Mexico City", "conf": 2}
+{"persona": "us_adults-01", "item": "pb-040", "text": "Venezuela's up top in South America, next to Colombia. I'm fairly sure.", "pick": "South America", "conf": 4}
+{"persona": "us_adults-01", "item": "pb-041", "text": "Rwanda, that's the one with the gorillas and the hills. Africa for sure.", "pick": "Africa", "conf": 4}
+{"persona": "us_adults-01", "item": "pb-042", "text": "The Alps, that's Switzerland and Austria, skiing country. Europe.", "pick": "Europe", "conf": 5}
+{"persona": "us_adults-01", "item": "pb-043", "text": "The Amazon, South America, no brainer.", "pick": "South America", "conf": 5}
+{"persona": "us_adults-01", "item": "pb-044", "text": "The Sahara is Africa, I've been seeing pictures of camels my whole life.", "pick": "Africa", "conf": 5}
+{"persona": "us_adults-01", "item": "pb-045", "text": "Pakistan is next to India, so Asia. I think.", "pick": "Asia", "conf": 4}
+{"persona": "us_adults-01", "item": "pb-046", "text": "Sudan, Africa. There was the Darfur stuff on the news years back.", "pick": "Africa", "conf": 4}
+{"persona": "us_adults-01", "item": "pb-047", "text": "Nepal, Everest's in there, so Asia.", "pick": "Asia", "conf": 4}
+{"persona": "us_adults-01", "item": "pb-048", "text": "Malawi, I can't picture it on the map but it's down in Africa somewhere.", "pick": "Africa", "conf": 3}
+{"persona": "us_adults-01", "item": "pb-049", "text": "The Amazon has more of everything than anywhere. I'd go with that one over the Serengeti.", "pick": "The Amazon Basin, South America", "conf": 4}
+{"persona": "us_adults-01", "item": "pb-050", "text": "Indonesia has the biggest Muslim population, I think it's over 200 million people. India's mostly Hindu.", "pick": "Indonesia", "conf": 3}
+{"persona": "us_adults-01", "item": "pb-051", "text": "I'd have guessed higher, like 14 or 15 percent, but I haven't got a real number. Don't know.", "pick": "Between 14% and 15%", "conf": 1}
+{"persona": "us_adults-01", "item": "pb-052", "text": "Three percent sounds right, but I might be remembering that from some podcast. The ocean takes up most of the planet.", "pick": "3%", "conf": 2}
+{"persona": "us_adults-01", "item": "pb-053", "text": "Afghanistan, the Taliban harbored bin Laden. I've heard people say Pakistan too, but I'm going with Afghanistan.", "pick": "Afghanistan", "conf": 3}
+{"persona": "us_adults-01", "item": "pb-054", "text": "The Soviet Union, that's the whole reason NATO existed. Cold War stuff.", "pick": "The Soviet Union", "conf": 5}
+{"persona": "us_adults-01", "item": "pb-055", "text": "False, we're not even close to the top. I've seen stuff about Japan and parts of Europe living longer.", "pick": "False", "conf": 3}
+{"persona": "us_adults-01", "item": "pb-056", "text": "Mexico, I'd bet. Half the freight I haul comes up from Mexico. Canada's big too, but I'm going Mexico.", "pick": "Mexico", "conf": 2}
+{"persona": "us_adults-01", "item": "pb-057", "text": "The Paris Agreement, he pulled out of that one. The Clean Air Act is a US law, so that's not it.", "pick": "Paris Agreement", "conf": 5}
+{"persona": "us_adults-01", "item": "pb-058", "text": "Nine, I think. US, Russia, China, France, UK, India, Pakistan, Israel and North Korea.", "pick": "Nine", "conf": 3}
+{"persona": "us_adults-01", "item": "pb-059", "text": "Like 30 percent? It feels like a huge chunk goes overseas, that's what people always complain about.", "pick": "30%", "conf": 2}
+{"persona": "us_adults-01", "item": "pb-060", "text": "Congress, the legislative branch. Declaring war is on them, the president just does stuff.", "pick": "Legislative", "conf": 4}
+{"persona": "us_adults-01", "item": "pb-061", "text": "Department of State, that's the diplomats and the embassies. Defense is the military.", "pick": "Department of State", "conf": 3}
+{"persona": "us_adults-01", "item": "pb-062", "text": "Deficit, when you spend more than you take in during one year. National debt is all of it added up.", "pick": "Deficit", "conf": 4}
+{"persona": "us_adults-01", "item": "pb-063", "text": "President signs and Senate approves by two-thirds, that's how treaties go. I remember that from high school civics, mostly.", "pick": "President signs and Senate approves by two-thirds", "conf": 4}
+{"persona": "us_adults-02", "item": "pb-001", "text": "Ukraine's not in NATO, there was all that talk about them joining and Russia not liking it. Estonia and Bulgaria are in, I'm pretty sure.", "pick": "Ukraine", "conf": 3}
+{"persona": "us_adults-02", "item": "pb-002", "text": "That's Kim Jong Un, the North Korean leader. The haircut gives him away.", "pick": "North Korea", "conf": 5}
+{"persona": "us_adults-02", "item": "pb-003", "text": "Catholicism. Spanish and Portuguese colonists brought it over, I've watched enough history documentaries on that.", "pick": "Catholicism", "conf": 4}
+{"persona": "us_adults-02", "item": "pb-004", "text": "The euro, that's the symbol with the two lines through the E. Over in Europe.", "pick": "Euro", "conf": 4}
+{"persona": "us_adults-02", "item": "pb-005", "text": "Blinken, I think. Pompeo was under Trump and I believe Biden brought in someone else, though I'm not totally sure.", "pick": "Antony Blinken", "conf": 2}
+{"persona": "us_adults-02", "item": "pb-006", "text": "Boris Johnson. Theresa May came before him, and I think he came after her, but I'm not sure if somebody has replaced him since.", "pick": "Boris Johnson", "conf": 3}
+{"persona": "us_adults-02", "item": "pb-007", "text": "Xinjiang, that's where the Uyghurs are, I've seen documentaries on it. Tibet is mostly Buddhist.", "pick": "Xinjiang", "conf": 4}
+{"persona": "us_adults-02", "item": "pb-008", "text": "NAFTA, obviously. It was the big one in the nineties with Canada and Mexico.", "pick": "NAFTA", "conf": 5}
+{"persona": "us_adults-02", "item": "pb-009", "text": "India, the flag's got the saffron and green and the wheel in the middle.", "pick": "India", "conf": 4}
+{"persona": "us_adults-02", "item": "pb-010", "text": "Jerusalem, that was a huge story when it happened, with Israel's claim on the city.", "pick": "Jerusalem", "conf": 4}
+{"persona": "us_adults-02", "item": "pb-011", "text": "Kabul. I've read a lot about the Taliban taking it back, so that's one I know.", "pick": "Kabul", "conf": 5}
+{"persona": "us_adults-02", "item": "pb-012", "text": "Nigeria, it's the biggest in Africa for people and they have oil. I'm not sure whether Sudan or Angola has more oil, though.", "pick": "Nigeria", "conf": 3}
+{"persona": "us_adults-02", "item": "pb-039", "text": "Mexico City, it sits high up in a valley so I'd say that's the safest from a tsunami. Honolulu is on an island, that's the bigger risk.", "pick": "Mexico City", "conf": 3}
+{"persona": "us_adults-02", "item": "pb-040", "text": "South America. Venezuela is up on the top part of the continent.", "pick": "South America", "conf": 5}
+{"persona": "us_adults-02", "item": "pb-041", "text": "Africa, Rwanda's in the middle of it. The genocide happened there in the nineties.", "pick": "Africa", "conf": 4}
+{"persona": "us_adults-02", "item": "pb-042", "text": "Europe. The Alps run through France, Switzerland, Italy and Austria.", "pick": "Europe", "conf": 5}
+{"persona": "us_adults-02", "item": "pb-043", "text": "South America, the Amazon basin runs through Brazil and Peru.", "pick": "South America", "conf": 5}
+{"persona": "us_adults-02", "item": "pb-044", "text": "Africa, the Sahara is the big desert up top.", "pick": "Africa", "conf": 5}
+{"persona": "us_adults-02", "item": "pb-045", "text": "Asia, Pakistan's next to India and Afghanistan.", "pick": "Asia", "conf": 4}
+{"persona": "us_adults-02", "item": "pb-046", "text": "Africa, Sudan's in the north-east part of the continent, with Darfur.", "pick": "Africa", "conf": 3}
+{"persona": "us_adults-02", "item": "pb-047", "text": "Asia, Nepal is up in the Himalayas with Everest.", "pick": "Asia", "conf": 3}
+{"persona": "us_adults-02", "item": "pb-048", "text": "Africa, I think Malawi's down south-east near Mozambique.", "pick": "Africa", "conf": 4}
+{"persona": "us_adults-02", "item": "pb-049", "text": "The Amazon Basin, that's the biggest rainforest with the most species. The Serengeti is famous but it doesn't have as many.", "pick": "The Amazon Basin, South America", "conf": 4}
+{"persona": "us_adults-02", "item": "pb-050", "text": "Indonesia, it's the largest Muslim country by population. India is mostly Hindu.", "pick": "Indonesia", "conf": 4}
+{"persona": "us_adults-02", "item": "pb-051", "text": "Around 4 or 5 percent, I've heard that number on a documentary about population.", "pick": "Between 4% and 5%", "conf": 3}
+{"persona": "us_adults-02", "item": "pb-052", "text": "Three percent, the rest is salt water. I think I heard that on a science show.", "pick": "3%", "conf": 3}
+{"persona": "us_adults-02", "item": "pb-053", "text": "Afghanistan, the Taliban gave bin Laden shelter. Pakistan gets blamed too, but I'd say Afghanistan.", "pick": "Afghanistan", "conf": 4}
+{"persona": "us_adults-02", "item": "pb-054", "text": "The Soviet Union. That was the whole point of NATO, the Cold War.", "pick": "The Soviet Union", "conf": 5}
+{"persona": "us_adults-02", "item": "pb-055", "text": "False. I don't think the US is at the top, I think Japan and some European countries are ahead.", "pick": "False", "conf": 4}
+{"persona": "us_adults-02", "item": "pb-056", "text": "China, they're the big one in the news, and the imports from there are massive. I could be off on that.", "pick": "China", "conf": 2}
+{"persona": "us_adults-02", "item": "pb-057", "text": "The Paris Agreement, the climate one from 2015. Trump pulled out in 2017.", "pick": "Paris Agreement", "conf": 5}
+{"persona": "us_adults-02", "item": "pb-058", "text": "Nine, I think. US, Russia, China, UK, France, India, Pakistan, Israel and North Korea.", "pick": "Nine", "conf": 3}
+{"persona": "us_adults-02", "item": "pb-059", "text": "One percent, I think. It's a lot less than people think. Most of the budget is Social Security and defense.", "pick": "1%", "conf": 3}
+{"persona": "us_adults-02", "item": "pb-060", "text": "Legislative, Congress. It's written in the Constitution that Congress declares war.", "pick": "Legislative", "conf": 5}
+{"persona": "us_adults-02", "item": "pb-061", "text": "Department of State, they run the embassies.", "pick": "Department of State", "conf": 4}
+{"persona": "us_adults-02", "item": "pb-062", "text": "Deficit, the yearly one. The national debt is the running total.", "pick": "Deficit", "conf": 4}
+{"persona": "us_adults-02", "item": "pb-063", "text": "President signs and Senate approves by two-thirds. It's in the Constitution, I believe.", "pick": "President signs and Senate approves by two-thirds", "conf": 4}
+{"persona": "us_adults-03", "item": "pb-001", "text": "No clue on this one, honestly. Ukraine doesn't feel like a NATO country to me, so I'll go with that.", "pick": "Ukraine", "conf": 2}
+{"persona": "us_adults-03", "item": "pb-002", "text": "North Korea, that's Kim Jong Un. I know that much.", "pick": "North Korea", "conf": 4}
+{"persona": "us_adults-03", "item": "pb-003", "text": "Catholicism. I'm pretty sure most of Latin America is Catholic.", "pick": "Catholicism", "conf": 4}
+{"persona": "us_adults-03", "item": "pb-004", "text": "The euro, that's the currency over in Europe.", "pick": "Euro", "conf": 4}
+{"persona": "us_adults-03", "item": "pb-005", "text": "Pompeo was Secretary of State under Trump, and I haven't heard about a change, so I'll say Pompeo.", "pick": "Mike Pompeo", "conf": 2}
+{"persona": "us_adults-03", "item": "pb-006", "text": "Boris Johnson, he was all over the news for a while. I'm not sure if he's still in.", "pick": "Boris Johnson", "conf": 2}
+{"persona": "us_adults-03", "item": "pb-007", "text": "Xinjiang, that's where the Uyghurs are. It's the only one on that list that rings a bell.", "pick": "Xinjiang", "conf": 3}
+{"persona": "us_adults-03", "item": "pb-008", "text": "NAFTA, that was the big deal in the 90s, and USMCA is just the newer name for it.", "pick": "NAFTA", "conf": 5}
+{"persona": "us_adults-03", "item": "pb-009", "text": "India, orange, white, green and the wheel in the middle. Pretty sure.", "pick": "India", "conf": 4}
+{"persona": "us_adults-03", "item": "pb-010", "text": "Jerusalem. I remember it being a big deal when they moved it.", "pick": "Jerusalem", "conf": 3}
+{"persona": "us_adults-03", "item": "pb-011", "text": "Kabul, that's the capital of Afghanistan.", "pick": "Kabul", "conf": 3}
+{"persona": "us_adults-03", "item": "pb-012", "text": "Nigeria, I'm guessing. Their population is huge.", "pick": "Nigeria", "conf": 2}
+{"persona": "us_adults-03", "item": "pb-039", "text": "Mexico City, I think, because it's inland at altitude. Honolulu would be right on the coast.", "pick": "Mexico City", "conf": 1}
+{"persona": "us_adults-03", "item": "pb-040", "text": "South America, Venezuela is on the north part of that continent.", "pick": "South America", "conf": 4}
+{"persona": "us_adults-03", "item": "pb-041", "text": "Africa, Rwanda is somewhere in central Africa.", "pick": "Africa", "conf": 4}
+{"persona": "us_adults-03", "item": "pb-042", "text": "Europe, the Alps are right in the middle of it.", "pick": "Europe", "conf": 5}
+{"persona": "us_adults-03", "item": "pb-043", "text": "South America, the Amazon is obviously there.", "pick": "South America", "conf": 5}
+{"persona": "us_adults-03", "item": "pb-044", "text": "Africa, the Sahara.", "pick": "Africa", "conf": 5}
+{"persona": "us_adults-03", "item": "pb-045", "text": "Asia, Pakistan is next to India, so Asia.", "pick": "Asia", "conf": 3}
+{"persona": "us_adults-03", "item": "pb-046", "text": "Africa, Sudan is in Africa, I'm fairly sure of that.", "pick": "Africa", "conf": 3}
+{"persona": "us_adults-03", "item": "pb-047", "text": "Asia, Nepal is by the Himalayas.", "pick": "Asia", "conf": 4}
+{"persona": "us_adults-03", "item": "pb-048", "text": "Africa, Malawi is a country in Africa, I believe.", "pick": "Africa", "conf": 3}
+{"persona": "us_adults-03", "item": "pb-049", "text": "The Amazon, that's the one with the most species. I've seen it on nature shows.", "pick": "The Amazon Basin, South America", "conf": 4}
+{"persona": "us_adults-03", "item": "pb-050", "text": "Indonesia, I think it's a huge Muslim country.", "pick": "Indonesia", "conf": 3}
+{"persona": "us_adults-03", "item": "pb-051", "text": "Between 4 and 5 percent. That's roughly 330 million out of 8 billion, quick math says so.", "pick": "Between 4% and 5%", "conf": 3}
+{"persona": "us_adults-03", "item": "pb-052", "text": "Three percent, I think. The other 97 is salt water.", "pick": "3%", "conf": 3}
+{"persona": "us_adults-03", "item": "pb-053", "text": "Pakistan, I'd say. Or Afghanistan. I'm going with Pakistan, it gets mentioned a lot.", "pick": "Pakistan", "conf": 2}
+{"persona": "us_adults-03", "item": "pb-054", "text": "The Soviet Union, the Cold War thing.", "pick": "The Soviet Union", "conf": 5}
+{"persona": "us_adults-03", "item": "pb-055", "text": "False, I don't think the US is first. Other countries live longer.", "pick": "False", "conf": 3}
+{"persona": "us_adults-03", "item": "pb-056", "text": "Canada, they're our biggest neighbor and it's a huge trade relationship.", "pick": "Canada", "conf": 2}
+{"persona": "us_adults-03", "item": "pb-057", "text": "The Paris Agreement, the climate one.", "pick": "Paris Agreement", "conf": 3}
+{"persona": "us_adults-03", "item": "pb-058", "text": "Nine, I think.", "pick": "Nine", "conf": 2}
+{"persona": "us_adults-03", "item": "pb-059", "text": "Ten percent? I have no real idea. It feels like a lot of money, but I don't know the share.", "pick": "10%", "conf": 1}
+{"persona": "us_adults-03", "item": "pb-060", "text": "Legislative, Congress declares war.", "pick": "Legislative", "conf": 4}
+{"persona": "us_adults-03", "item": "pb-061", "text": "Department of State, that's the diplomats and embassies.", "pick": "Department of State", "conf": 3}
+{"persona": "us_adults-03", "item": "pb-062", "text": "Deficit, the yearly gap. The debt is the total.", "pick": "Deficit", "conf": 4}
+{"persona": "us_adults-03", "item": "pb-063", "text": "President signs and Senate approves by two-thirds, I think. That's how treaties work.", "pick": "President signs and Senate approves by two-thirds", "conf": 4}

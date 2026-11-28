@@ -1,0 +1,3262 @@
+[
+ {
+  "id": "hard-silhouette-001",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 3,
+  "est_pct_correct": 60,
+  "prompt": "Name this North Atlantic island",
+  "voice": "Volcanoes, glaciers and no army. Whose outline is this?",
+  "options": [
+   "Iceland",
+   "Ireland",
+   "Cyprus"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Iceland has no standing army, yet it was a founding member of NATO in 1949.",
+  "visual": {
+   "iso": "352",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "hard-silhouette-002",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 3,
+  "est_pct_correct": 55,
+  "prompt": "Name this Indian Ocean island",
+  "voice": "A teardrop off India's tip. Which island nation?",
+  "options": [
+   "Cuba",
+   "Sri Lanka",
+   "Madagascar"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Sri Lanka's Sirimavo Bandaranaike became the world's first female PM in 1960.",
+  "visual": {
+   "iso": "144",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "hard-silhouette-003",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 3,
+  "est_pct_correct": 45,
+  "prompt": "We've turned it on its side. Which island?",
+  "voice": "Tipped ninety degrees. A long Caribbean island.",
+  "options": [
+   "Jamaica",
+   "Dominican Rep.",
+   "Cuba"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Cuba is the Caribbean's biggest island, about 1,250 km from end to end.",
+  "visual": {
+   "iso": "192",
+   "rotate": 90
+  }
+ },
+ {
+  "id": "hard-silhouette-004",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 3,
+  "est_pct_correct": 45,
+  "prompt": "Name this island nation",
+  "voice": "Thousands of islands, one country. Which is it?",
+  "options": [
+   "Philippines",
+   "Japan",
+   "Indonesia"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "The Philippines has over 7,600 islands and is named after Spain's King Philip II.",
+  "visual": {
+   "iso": "608",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "hard-silhouette-005",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 3,
+  "est_pct_correct": 45,
+  "prompt": "Which Balkan country is this?",
+  "voice": "A crescent hugging the Adriatic. Whose outline?",
+  "options": [
+   "Montenegro",
+   "Croatia",
+   "Slovenia"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "The cravat, and so the necktie, takes its name from Croatian soldiers.",
+  "visual": {
+   "iso": "191",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "hard-silhouette-006",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "Which East African country is this?",
+  "voice": "On the equator, by the Indian Ocean. Whose shape?",
+  "options": [
+   "Ethiopia",
+   "Tanzania",
+   "Kenya"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Kenya straddles the equator, and the country is named after Mount Kenya.",
+  "visual": {
+   "iso": "404",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "hard-silhouette-007",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 4,
+  "est_pct_correct": 28,
+  "prompt": "Which country is this?",
+  "voice": "Ninth largest on Earth, yet no coastline. Whose outline?",
+  "options": [
+   "Kazakhstan",
+   "Mongolia",
+   "Turkmenistan"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Kazakhstan is the world's largest landlocked country, at 2.7 million km².",
+  "visual": {
+   "iso": "398",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "hard-silhouette-008",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 4,
+  "est_pct_correct": 30,
+  "prompt": "Which European country is this?",
+  "voice": "Baltic coast and square shoulders. Whose outline?",
+  "options": [
+   "Hungary",
+   "Poland",
+   "Belarus"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Marie Curie named the element polonium after her homeland, Poland.",
+  "visual": {
+   "iso": "616",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "hard-silhouette-009",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 4,
+  "est_pct_correct": 35,
+  "prompt": "Which two-part country is this?",
+  "voice": "Half on a peninsula, half on Borneo. Who?",
+  "options": [
+   "Indonesia",
+   "Philippines",
+   "Malaysia"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Malaysia is split in two by the South China Sea: the Malay Peninsula and Borneo.",
+  "visual": {
+   "iso": "458",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "hard-silhouette-010",
+  "category": "geography",
+  "format": "silhouette",
+  "difficulty": 3,
+  "est_pct_correct": 45,
+  "prompt": "Which country is this?",
+  "voice": "Between the Caspian and the Gulf. Whose outline?",
+  "options": [
+   "Iran",
+   "Turkey",
+   "Afghanistan"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Iran's new year, Nowruz, begins at the spring equinox.",
+  "visual": {
+   "iso": "364",
+   "rotate": 0
+  }
+ },
+ {
+  "id": "hard-zoom-001",
+  "category": "geography",
+  "format": "zoom",
+  "difficulty": 3,
+  "est_pct_correct": 55,
+  "prompt": "Which country is this?",
+  "voice": "An island in the eastern Med. Watch it zoom out.",
+  "options": [
+   "Cyprus",
+   "Malta",
+   "Lebanon"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Cyprus's flag shows the island itself, in copper orange.",
+  "visual": {
+   "iso": "196",
+   "start_zoom": 10
+  }
+ },
+ {
+  "id": "hard-zoom-002",
+  "category": "geography",
+  "format": "zoom",
+  "difficulty": 4,
+  "est_pct_correct": 40,
+  "prompt": "Which island nation is this?",
+  "voice": "Dodo country. Watch it zoom out.",
+  "options": [
+   "Comoros",
+   "Mauritius",
+   "Seychelles"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "The dodo lived only on Mauritius and was extinct by the late 1600s.",
+  "visual": {
+   "iso": "480",
+   "start_zoom": 20
+  }
+ },
+ {
+  "id": "hard-zoom-003",
+  "category": "geography",
+  "format": "zoom",
+  "difficulty": 4,
+  "est_pct_correct": 40,
+  "prompt": "Which Gulf country is this?",
+  "voice": "A small island kingdom. Watch it zoom out.",
+  "options": [
+   "Qatar",
+   "Kuwait",
+   "Bahrain"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Bahrain is linked to Saudi Arabia by the 25 km King Fahd Causeway.",
+  "visual": {
+   "iso": "048",
+   "start_zoom": 24
+  }
+ },
+ {
+  "id": "hard-zoom-004",
+  "category": "geography",
+  "format": "zoom",
+  "difficulty": 4,
+  "est_pct_correct": 20,
+  "prompt": "Which island nation is this?",
+  "voice": "Atlantic islands off Africa's western bulge. Who?",
+  "options": [
+   "Cabo Verde",
+   "Comoros",
+   "São Tomé"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Cabo Verde was uninhabited until Portuguese sailors arrived in the 1450s.",
+  "visual": {
+   "iso": "132",
+   "start_zoom": 14
+  }
+ },
+ {
+  "id": "hard-zoom-005",
+  "category": "geography",
+  "format": "zoom",
+  "difficulty": 5,
+  "est_pct_correct": 12,
+  "prompt": "Which country is this?",
+  "voice": "Islands in the Gulf of Guinea. Watch it zoom out.",
+  "options": [
+   "Eq. Guinea",
+   "São Tomé",
+   "Cabo Verde"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "São Tomé and Príncipe is Africa's second-smallest country, after the Seychelles.",
+  "visual": {
+   "iso": "678",
+   "start_zoom": 24
+  }
+ },
+ {
+  "id": "hard-zoom-006",
+  "category": "geography",
+  "format": "zoom",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "Which Asian country is this?",
+  "voice": "Half an island, and Asia's newest country. Who?",
+  "options": [
+   "Papua New Guinea",
+   "Brunei",
+   "Timor-Leste"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Timor-Leste became independent in 2002, the first new country of the century.",
+  "visual": {
+   "iso": "626",
+   "start_zoom": 12
+  }
+ },
+ {
+  "id": "hard-zoom-007",
+  "category": "geography",
+  "format": "zoom",
+  "difficulty": 3,
+  "est_pct_correct": 55,
+  "prompt": "Which African country is this?",
+  "voice": "High, landlocked and surrounded. Watch it zoom out.",
+  "options": [
+   "Lesotho",
+   "Eswatini",
+   "Botswana"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Lesotho is the only country lying entirely above 1,000 metres.",
+  "visual": {
+   "iso": "426",
+   "start_zoom": 10
+  }
+ },
+ {
+  "id": "hard-pins-001",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "Which pin is Reno, Nevada?",
+  "voice": "The Biggest Little City in the World. Where is it?",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Reno is further west than Los Angeles: 119.8°W against 118.2°W.",
+  "visual": {
+   "bbox": [
+    -124,
+    32,
+    -113,
+    42.5
+   ],
+   "target": "Reno",
+   "pins": [
+    [
+     -119.81,
+     39.53
+    ],
+    [
+     -115.76,
+     40.83
+    ],
+    [
+     -115.14,
+     36.17
+    ]
+   ]
+  }
+ },
+ {
+  "id": "hard-pins-002",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 5,
+  "est_pct_correct": 10,
+  "prompt": "Which pin is the canal's Pacific end?",
+  "voice": "Panama Canal. Where do ships meet the Pacific?",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "The canal runs north-west to south-east, so its Pacific end lies east of its Atlantic end.",
+  "visual": {
+   "bbox": [
+    -80.4,
+    8.3,
+    -79.2,
+    9.7
+   ],
+   "target": "Panama Canal (Pacific)",
+   "pins": [
+    [
+     -79.9,
+     9.36
+    ],
+    [
+     -79.57,
+     8.95
+    ],
+    [
+     -79.88,
+     8.58
+    ]
+   ]
+  }
+ },
+ {
+  "id": "hard-pins-003",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 4,
+  "est_pct_correct": 35,
+  "prompt": "Which pin is Timbuktu?",
+  "voice": "Not a myth, a real city. Find Timbuktu.",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Timbuktu is in Mali, near the River Niger, on the edge of the Sahara.",
+  "visual": {
+   "bbox": [
+    -12,
+    10,
+    12,
+    22
+   ],
+   "target": "Timbuktu",
+   "pins": [
+    [
+     7.99,
+     16.97
+    ],
+    [
+     -8.0,
+     12.64
+    ],
+    [
+     -3.0,
+     16.77
+    ]
+   ]
+  }
+ },
+ {
+  "id": "hard-pins-004",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "Which pin is Vladivostok?",
+  "voice": "Russia's big Pacific port. Find Vladivostok.",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Vladivostok sits at about 43°N, roughly level with Marseille.",
+  "visual": {
+   "bbox": [
+    120,
+    38,
+    142,
+    52
+   ],
+   "target": "Vladivostok",
+   "pins": [
+    [
+     131.89,
+     43.12
+    ],
+    [
+     126.53,
+     45.8
+    ],
+    [
+     135.07,
+     48.48
+    ]
+   ]
+  }
+ },
+ {
+  "id": "hard-pins-005",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 3,
+  "est_pct_correct": 45,
+  "prompt": "Which pin is Marrakesh?",
+  "voice": "The Red City. Find Marrakesh.",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Marrakesh gave its name to the whole country: Morocco.",
+  "visual": {
+   "bbox": [
+    -13,
+    27,
+    -1,
+    36.5
+   ],
+   "target": "Marrakesh",
+   "pins": [
+    [
+     -7.59,
+     33.57
+    ],
+    [
+     -7.99,
+     31.63
+    ],
+    [
+     -5.0,
+     34.03
+    ]
+   ]
+  }
+ },
+ {
+  "id": "hard-pins-006",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 3,
+  "est_pct_correct": 45,
+  "prompt": "Which pin is Kraków?",
+  "voice": "Poland's old royal capital. Find Kraków.",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Kraków was Poland's capital until the royal court moved to Warsaw around 1596.",
+  "visual": {
+   "bbox": [
+    14,
+    49,
+    24.2,
+    55
+   ],
+   "target": "Kraków",
+   "pins": [
+    [
+     18.65,
+     54.35
+    ],
+    [
+     17.04,
+     51.11
+    ],
+    [
+     19.94,
+     50.06
+    ]
+   ]
+  }
+ },
+ {
+  "id": "hard-pins-007",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 4,
+  "est_pct_correct": 40,
+  "prompt": "Which pin is Abuja?",
+  "voice": "Nigeria's purpose-built capital. Where is it?",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Abuja replaced Lagos as Nigeria's capital in 1991, chosen for its central spot.",
+  "visual": {
+   "bbox": [
+    2.5,
+    4,
+    15,
+    14
+   ],
+   "target": "Abuja",
+   "pins": [
+    [
+     7.49,
+     9.06
+    ],
+    [
+     3.38,
+     6.52
+    ],
+    [
+     8.52,
+     12.0
+    ]
+   ]
+  }
+ },
+ {
+  "id": "hard-pins-008",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "Which pin is Victoria, BC?",
+  "voice": "British Columbia's capital. Not where you'd guess.",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Victoria is on Vancouver Island; the city of Vancouver isn't.",
+  "visual": {
+   "bbox": [
+    -126,
+    46.5,
+    -120.5,
+    50.5
+   ],
+   "target": "Victoria",
+   "pins": [
+    [
+     -122.33,
+     47.61
+    ],
+    [
+     -123.37,
+     48.43
+    ],
+    [
+     -123.12,
+     49.28
+    ]
+   ]
+  }
+ },
+ {
+  "id": "hard-pins-009",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 3,
+  "est_pct_correct": 45,
+  "prompt": "Which pin is Salt Lake City?",
+  "voice": "Utah's capital, by the Great Salt Lake. Find it.",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Salt Lake City hosted the 2002 Winter Olympics.",
+  "visual": {
+   "bbox": [
+    -118,
+    36,
+    -102,
+    46
+   ],
+   "target": "Salt Lake City",
+   "pins": [
+    [
+     -116.2,
+     43.62
+    ],
+    [
+     -104.99,
+     39.74
+    ],
+    [
+     -111.89,
+     40.76
+    ]
+   ]
+  }
+ },
+ {
+  "id": "hard-pins-010",
+  "category": "geography",
+  "format": "pins",
+  "difficulty": 5,
+  "est_pct_correct": 12,
+  "prompt": "Which pin is the Cape of Good Hope?",
+  "voice": "Find the Cape of Good Hope. Careful now.",
+  "options": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Africa's real southern tip is Cape Agulhas, about 150 km south-east of Good Hope.",
+  "visual": {
+   "bbox": [
+    16.5,
+    -35.5,
+    27,
+    -31.5
+   ],
+   "target": "Cape of Good Hope",
+   "pins": [
+    [
+     18.47,
+     -34.36
+    ],
+    [
+     25.6,
+     -33.96
+    ],
+    [
+     20.01,
+     -34.83
+    ]
+   ]
+  }
+ },
+ {
+  "id": "hard-borders-001",
+  "category": "geography",
+  "format": "borders",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "Which country borders all three?",
+  "voice": "Spain, Belgium, and Brazil. One country touches all three.",
+  "options": [
+   "France",
+   "Netherlands",
+   "Portugal"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "France's longest land border is with Brazil, via French Guiana: about 730 km.",
+  "visual": {
+   "highlight": [
+    "724",
+    "056",
+    "076"
+   ]
+  }
+ },
+ {
+  "id": "hard-borders-002",
+  "category": "geography",
+  "format": "borders",
+  "difficulty": 3,
+  "est_pct_correct": 55,
+  "prompt": "Which country borders all three?",
+  "voice": "Germany, Hungary and Italy. Who touches all three?",
+  "options": [
+   "Slovenia",
+   "Austria",
+   "Switzerland"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Austria has eight neighbours, from Germany to tiny Liechtenstein.",
+  "visual": {
+   "highlight": [
+    "276",
+    "348",
+    "380"
+   ]
+  }
+ },
+ {
+  "id": "hard-borders-003",
+  "category": "geography",
+  "format": "borders",
+  "difficulty": 3,
+  "est_pct_correct": 45,
+  "prompt": "Which country borders all three?",
+  "voice": "Chile, Paraguay and Peru. Who touches all three?",
+  "options": [
+   "Argentina",
+   "Brazil",
+   "Bolivia"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Landlocked Bolivia still has a navy, which patrols Lake Titicaca.",
+  "visual": {
+   "highlight": [
+    "152",
+    "600",
+    "604"
+   ]
+  }
+ },
+ {
+  "id": "hard-borders-004",
+  "category": "geography",
+  "format": "borders",
+  "difficulty": 3,
+  "est_pct_correct": 45,
+  "prompt": "Which country borders all three?",
+  "voice": "Austria, Croatia and Romania. Who touches all three?",
+  "options": [
+   "Hungary",
+   "Slovenia",
+   "Serbia"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Hungary has seven neighbours, including Ukraine and Slovakia.",
+  "visual": {
+   "highlight": [
+    "040",
+    "191",
+    "642"
+   ]
+  }
+ },
+ {
+  "id": "hard-borders-005",
+  "category": "geography",
+  "format": "borders",
+  "difficulty": 3,
+  "est_pct_correct": 45,
+  "prompt": "Which country borders all three?",
+  "voice": "Afghanistan, Iraq and Armenia. Who touches all three?",
+  "options": [
+   "Turkey",
+   "Iran",
+   "Turkmenistan"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Iran has seven land neighbours, plus a long Caspian Sea shore.",
+  "visual": {
+   "highlight": [
+    "004",
+    "368",
+    "051"
+   ]
+  }
+ },
+ {
+  "id": "hard-borders-006",
+  "category": "geography",
+  "format": "borders",
+  "difficulty": 4,
+  "est_pct_correct": 35,
+  "prompt": "Which country borders all three?",
+  "voice": "Kenya, Rwanda and Zambia. Who touches all three?",
+  "options": [
+   "DR Congo",
+   "Uganda",
+   "Tanzania"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Tanzania holds Kilimanjaro, Africa's highest peak, and shares Lake Victoria.",
+  "visual": {
+   "highlight": [
+    "404",
+    "646",
+    "894"
+   ]
+  }
+ },
+ {
+  "id": "hard-borders-007",
+  "category": "geography",
+  "format": "borders",
+  "difficulty": 4,
+  "est_pct_correct": 22,
+  "prompt": "Which country borders all three?",
+  "voice": "Laos, India and Bangladesh. Who touches all three?",
+  "options": [
+   "Myanmar",
+   "China",
+   "Thailand"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Myanmar and Laos share a border of about 240 km, all along the Mekong.",
+  "visual": {
+   "highlight": [
+    "418",
+    "356",
+    "050"
+   ]
+  }
+ },
+ {
+  "id": "hard-borders-008",
+  "category": "geography",
+  "format": "borders",
+  "difficulty": 4,
+  "est_pct_correct": 40,
+  "prompt": "Which country borders all three?",
+  "voice": "Iraq, Syria and Saudi Arabia. Who touches all three?",
+  "options": [
+   "Turkey",
+   "Jordan",
+   "Kuwait"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Jordan's only coastline is a 26 km strip on the Gulf of Aqaba.",
+  "visual": {
+   "highlight": [
+    "368",
+    "760",
+    "682"
+   ]
+  }
+ },
+ {
+  "id": "hard-flag-001",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 3,
+  "est_pct_correct": 45,
+  "prompt": "Whose flag is this?",
+  "voice": "Red over white. Which European country?",
+  "options": [
+   "Monaco",
+   "Poland",
+   "Austria"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Monaco's red and white come from the Grimaldi family coat of arms.",
+  "visual": {
+   "iso2": "mc"
+  }
+ },
+ {
+  "id": "hard-flag-002",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "Whose flag is this?",
+  "voice": "Red, white and blue. Look closely at that blue.",
+  "options": [
+   "Russia",
+   "Luxembourg",
+   "Netherlands"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Luxembourg's lower stripe is a lighter sky blue than the Dutch flag's.",
+  "visual": {
+   "iso2": "lu"
+  }
+ },
+ {
+  "id": "hard-flag-003",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 3,
+  "est_pct_correct": 55,
+  "prompt": "Whose flag is this?",
+  "voice": "Union Jack and Southern Cross. Count the stars.",
+  "options": [
+   "Australia",
+   "Fiji",
+   "New Zealand"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "New Zealand's flag has four red stars; Australia's has six white ones.",
+  "visual": {
+   "iso2": "nz"
+  }
+ },
+ {
+  "id": "hard-flag-004",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 5,
+  "est_pct_correct": 14,
+  "prompt": "Whose flag is this?",
+  "voice": "Green, gold and red, nothing else. Whose flag?",
+  "options": [
+   "Mali",
+   "Senegal",
+   "Guinea"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Guinea's flag is Mali's in reverse: red, yellow, green.",
+  "visual": {
+   "iso2": "ml"
+  }
+ },
+ {
+  "id": "hard-flag-005",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 3,
+  "est_pct_correct": 50,
+  "prompt": "Whose flag is this?",
+  "voice": "A red cross edged in white, on blue. Whose?",
+  "options": [
+   "Norway",
+   "Iceland",
+   "Denmark"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Iceland's flag is Norway's with the colours swapped: a blue field, a red cross.",
+  "visual": {
+   "iso2": "is"
+  }
+ },
+ {
+  "id": "hard-flag-006",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "Whose flag is this?",
+  "voice": "White, blue, red, plus a little mountain. Whose?",
+  "options": [
+   "Russia",
+   "Slovakia",
+   "Slovenia"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Slovenia's crest shows Mount Triglav, its highest peak, under three stars.",
+  "visual": {
+   "iso2": "si"
+  }
+ },
+ {
+  "id": "hard-flag-007",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 4,
+  "est_pct_correct": 35,
+  "prompt": "Whose flag is this?",
+  "voice": "Yellow, blue and red, with a condor. Whose?",
+  "options": [
+   "Ecuador",
+   "Colombia",
+   "Venezuela"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Colombia's flag has the same stripes, minus Ecuador's coat of arms.",
+  "visual": {
+   "iso2": "ec"
+  }
+ },
+ {
+  "id": "hard-flag-008",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 4,
+  "est_pct_correct": 22,
+  "prompt": "Whose flag is this?",
+  "voice": "Blue, white, blue, and five stars. Whose flag?",
+  "options": [
+   "El Salvador",
+   "Honduras",
+   "Nicaragua"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Honduras's five stars stand for the old Federal Republic of Central America.",
+  "visual": {
+   "iso2": "hn"
+  }
+ },
+ {
+  "id": "hard-flag-009",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 3,
+  "est_pct_correct": 50,
+  "prompt": "Whose flag is this?",
+  "voice": "Red, gold, green and a black star. Whose?",
+  "options": [
+   "Bolivia",
+   "Cameroon",
+   "Ghana"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Ghana's black star gave its football team their nickname: the Black Stars.",
+  "visual": {
+   "iso2": "gh"
+  }
+ },
+ {
+  "id": "hard-flag-010",
+  "category": "geography",
+  "format": "flag",
+  "difficulty": 4,
+  "est_pct_correct": 35,
+  "prompt": "Whose flag is this?",
+  "voice": "Blue over red, with a golden crown. Whose?",
+  "options": [
+   "Liechtenstein",
+   "Andorra",
+   "Haiti"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Liechtenstein added the crown after finding Haiti had the same flag at the 1936 Olympics.",
+  "visual": {
+   "iso2": "li"
+  }
+ },
+ {
+  "id": "hard-river-001",
+  "category": "geography",
+  "format": "river",
+  "difficulty": 4,
+  "est_pct_correct": 35,
+  "prompt": "Name this river",
+  "voice": "From a Swiss glacier to the Med. Which river?",
+  "options": [
+   "Rhône",
+   "Rhine",
+   "Loire"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "The Rhône rises at the Rhône Glacier and flows through Lake Geneva.",
+  "visual": {
+   "name": "Rhône"
+  }
+ },
+ {
+  "id": "hard-river-002",
+  "category": "geography",
+  "format": "river",
+  "difficulty": 3,
+  "est_pct_correct": 50,
+  "prompt": "Name this river",
+  "voice": "From the Himalayas to the Bay of Bengal. Which?",
+  "options": [
+   "Indus",
+   "Ganges",
+   "Brahmaputra"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "The Ganges and Brahmaputra build the world's largest delta.",
+  "visual": {
+   "name": "Ganges"
+  }
+ },
+ {
+  "id": "hard-river-003",
+  "category": "geography",
+  "format": "river",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "Name this river",
+  "voice": "Rises in Canada, ends at the Pacific. Which river?",
+  "options": [
+   "Colorado",
+   "Yukon",
+   "Columbia"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "The Columbia forms much of the border between Washington and Oregon.",
+  "visual": {
+   "name": "Columbia"
+  }
+ },
+ {
+  "id": "hard-river-004",
+  "category": "geography",
+  "format": "river",
+  "difficulty": 4,
+  "est_pct_correct": 20,
+  "prompt": "Name this Siberian river",
+  "voice": "Straight north to the Arctic. Which giant is it?",
+  "options": [
+   "Yenisey",
+   "Lena",
+   "Ob"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "The Yenisey is the largest river system draining into the Arctic Ocean.",
+  "visual": {
+   "name": "Yenisey"
+  }
+ },
+ {
+  "id": "hard-river-005",
+  "category": "geography",
+  "format": "river",
+  "difficulty": 4,
+  "est_pct_correct": 22,
+  "prompt": "Name this African river",
+  "voice": "Southern Africa, out to the Indian Ocean. Which?",
+  "options": [
+   "Zambezi",
+   "Limpopo",
+   "Orange"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Kipling called it the 'great grey-green, greasy Limpopo River'.",
+  "visual": {
+   "name": "Limpopo"
+  }
+ },
+ {
+  "id": "hard-river-006",
+  "category": "geography",
+  "format": "river",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "Name this European river",
+  "voice": "Through two Polish cities to the Baltic. Which?",
+  "options": [
+   "Elbe",
+   "Oder",
+   "Vistula"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "The Vistula flows through both Kraków and Warsaw on its way to the Baltic.",
+  "visual": {
+   "name": "Vistula"
+  }
+ },
+ {
+  "id": "hard-river-007",
+  "category": "geography",
+  "format": "river",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "Name this South American river",
+  "voice": "Big dams, then out by Buenos Aires. Which river?",
+  "options": [
+   "Paraná",
+   "São Francisco",
+   "Amazon"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "The Paraná powers the Itaipu Dam, one of the world's biggest power stations.",
+  "visual": {
+   "name": "Paraná"
+  }
+ },
+ {
+  "id": "hard-river-008",
+  "category": "geography",
+  "format": "river",
+  "difficulty": 4,
+  "est_pct_correct": 40,
+  "prompt": "Name this river",
+  "voice": "From Tibet down through Pakistan. Which river?",
+  "options": [
+   "Tigris",
+   "Indus",
+   "Ganges"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "The Indus gave India its name, via the Sanskrit word 'Sindhu'.",
+  "visual": {
+   "name": "Indus"
+  }
+ },
+ {
+  "id": "hard-classic-001",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 5,
+  "est_pct_correct": 14,
+  "prompt": "Which city is furthest north?",
+  "voice": "London, Calgary or Winnipeg. Who's nearest the Pole?",
+  "options": [
+   "London",
+   "Calgary",
+   "Winnipeg"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "London is at 51.5°N, Calgary 51.0°N and Winnipeg 49.9°N.",
+  "visual": {
+   "icon": "🧭"
+  }
+ },
+ {
+  "id": "hard-classic-002",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 4,
+  "est_pct_correct": 20,
+  "prompt": "Which of these is furthest south?",
+  "voice": "Three southern ports. Which is closest to Antarctica?",
+  "options": [
+   "Sydney",
+   "Buenos Aires",
+   "Cape Town"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Buenos Aires is at 34.6°S; Cape Town and Sydney are both near 33.9°S.",
+  "visual": {
+   "icon": "🌍"
+  }
+ },
+ {
+  "id": "hard-classic-003",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 4,
+  "est_pct_correct": 35,
+  "prompt": "What is the capital of Morocco?",
+  "voice": "Morocco's capital. Not the one in the film.",
+  "options": [
+   "Casablanca",
+   "Marrakesh",
+   "Rabat"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Casablanca is Morocco's biggest city, but the capital is Rabat.",
+  "visual": {
+   "icon": "🕌"
+  }
+ },
+ {
+  "id": "hard-classic-004",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 5,
+  "est_pct_correct": 14,
+  "prompt": "Smallest country in South America?",
+  "voice": "The continent's smallest independent country. Which?",
+  "options": [
+   "Suriname",
+   "Guyana",
+   "Uruguay"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Suriname is South America's only country with Dutch as its official language.",
+  "visual": {
+   "icon": "🦜"
+  }
+ },
+ {
+  "id": "hard-classic-005",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 3,
+  "est_pct_correct": 45,
+  "prompt": "Which European capital is furthest west?",
+  "voice": "Europe's capitals. Which lies furthest west?",
+  "options": [
+   "Lisbon",
+   "Reykjavik",
+   "Dublin"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Reykjavik is at 21.9°W, far west of Lisbon at 9.1°W.",
+  "visual": {
+   "icon": "🌋"
+  }
+ },
+ {
+  "id": "hard-classic-006",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 3,
+  "est_pct_correct": 60,
+  "prompt": "What is the capital of Turkey?",
+  "voice": "Turkey's capital. It's not the famous one.",
+  "options": [
+   "Izmir",
+   "Istanbul",
+   "Ankara"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Atatürk made Ankara the capital in 1923; Istanbul is still the biggest city.",
+  "visual": {
+   "icon": "🇹🇷"
+  }
+ },
+ {
+  "id": "hard-classic-007",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 3,
+  "est_pct_correct": 50,
+  "prompt": "Longest mountain range on land?",
+  "voice": "Above sea level only. Which range is longest?",
+  "options": [
+   "Andes",
+   "Himalayas",
+   "Rockies"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "The Andes run about 7,000 km down South America's western edge.",
+  "visual": {
+   "icon": "⛰️"
+  }
+ },
+ {
+  "id": "hard-classic-008",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 5,
+  "est_pct_correct": 12,
+  "prompt": "What are the Canary Islands named after?",
+  "voice": "Spanish islands off Africa. Where does the name come from?",
+  "options": [
+   "A Roman sailor",
+   "Dogs",
+   "Canary birds"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Romans called them Canariae Insulae, 'islands of dogs'; the birds were named later.",
+  "visual": {
+   "icon": "🐕"
+  }
+ },
+ {
+  "id": "hard-classic-009",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 5,
+  "est_pct_correct": 12,
+  "prompt": "Which country has the most pyramids?",
+  "voice": "Think beyond Giza. Who has the most pyramids?",
+  "options": [
+   "Egypt",
+   "Libya",
+   "Sudan"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "The Nubian kingdoms of Sudan built over 200 pyramids, more than Egypt.",
+  "visual": {
+   "icon": "🔺"
+  }
+ },
+ {
+  "id": "hard-classic-010",
+  "category": "geography",
+  "format": "classic",
+  "difficulty": 5,
+  "est_pct_correct": 15,
+  "prompt": "Where do Panama hats come from?",
+  "voice": "Classic straw hat. Where is it really made?",
+  "options": [
+   "Ecuador",
+   "Colombia",
+   "Panama"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "They're woven in Ecuador; the name comes from being sold on via Panama.",
+  "visual": {
+   "icon": "👒"
+  }
+ },
+ {
+  "id": "hard-classic-011",
+  "category": "history",
+  "format": "classic",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "First US president to live in the White House?",
+  "voice": "Who was the first president to move in?",
+  "options": [
+   "G. Washington",
+   "John Adams",
+   "T. Jefferson"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Washington chose the site but never lived there; Adams moved in in 1800.",
+  "visual": {
+   "icon": "🏠"
+  }
+ },
+ {
+  "id": "hard-classic-012",
+  "category": "history",
+  "format": "classic",
+  "difficulty": 4,
+  "est_pct_correct": 20,
+  "prompt": "Which was the last country to abolish slavery?",
+  "voice": "Which country abolished slavery last of all?",
+  "options": [
+   "Brazil",
+   "Saudi Arabia",
+   "Mauritania"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Mauritania abolished slavery in 1981 and only made it a crime in 2007.",
+  "visual": {
+   "icon": "⛓️"
+  }
+ },
+ {
+  "id": "hard-classic-013",
+  "category": "history",
+  "format": "classic",
+  "difficulty": 3,
+  "est_pct_correct": 55,
+  "prompt": "Who was UK prime minister when WWII began?",
+  "voice": "September 1939. Who was in Number Ten?",
+  "options": [
+   "N. Chamberlain",
+   "W. Churchill",
+   "S. Baldwin"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Churchill only took over in May 1940, eight months into the war.",
+  "visual": {
+   "icon": "🎩"
+  }
+ },
+ {
+  "id": "hard-classic-014",
+  "category": "history",
+  "format": "classic",
+  "difficulty": 3,
+  "est_pct_correct": 55,
+  "prompt": "Which king sealed Magna Carta?",
+  "voice": "Runnymede, 1215. Which king put his seal on it?",
+  "options": [
+   "Henry II",
+   "King John",
+   "Richard I"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "King John sealed it at Runnymede in June 1215; the Pope annulled it weeks later.",
+  "visual": {
+   "icon": "📜"
+  }
+ },
+ {
+  "id": "hard-classic-015",
+  "category": "history",
+  "format": "classic",
+  "difficulty": 3,
+  "est_pct_correct": 45,
+  "prompt": "'Mayday' comes from which language?",
+  "voice": "The famous distress call. Where does it come from?",
+  "options": [
+   "Old English",
+   "Latin",
+   "French"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "It comes from French 'venez m'aider', come and help me, adopted in the 1920s.",
+  "visual": {
+   "icon": "🆘"
+  }
+ },
+ {
+  "id": "hard-classic-016",
+  "category": "history",
+  "format": "classic",
+  "difficulty": 5,
+  "est_pct_correct": 14,
+  "prompt": "Who first flew the Atlantic non-stop?",
+  "voice": "The first non-stop flight across the Atlantic. Who?",
+  "options": [
+   "Alcock and Brown",
+   "Amelia Earhart",
+   "Charles Lindbergh"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Alcock and Brown flew Newfoundland to Ireland in 1919, eight years before Lindbergh.",
+  "visual": {
+   "icon": "✈️"
+  }
+ },
+ {
+  "id": "hard-classic-017",
+  "category": "history",
+  "format": "classic",
+  "difficulty": 5,
+  "est_pct_correct": 10,
+  "prompt": "Who first said the Earth orbits the Sun?",
+  "voice": "Sun at the centre. Who suggested it first?",
+  "options": [
+   "Copernicus",
+   "Aristarchus",
+   "Galileo"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Aristarchus of Samos proposed it around 250 BC, 1,800 years before Copernicus.",
+  "visual": {
+   "icon": "☀️"
+  }
+ },
+ {
+  "id": "hard-higher-001",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "Which has the most people?",
+  "voice": "Three big nations. Which has the most people?",
+  "options": [
+   "Pakistan",
+   "Nigeria",
+   "Brazil"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Pakistan has about 250 million people, the world's fifth-largest population.",
+  "visual": {
+   "values": [
+    251,
+    233,
+    212
+   ],
+   "unit": "million"
+  }
+ },
+ {
+  "id": "hard-higher-002",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 3,
+  "est_pct_correct": 50,
+  "prompt": "Which mountain is tallest?",
+  "voice": "Three famous peaks. Which one is tallest?",
+  "options": [
+   "Mount Fuji",
+   "Mont Blanc",
+   "Matterhorn"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Mont Blanc's height shifts with its ice cap; it measured 4,805.6 m in 2023.",
+  "visual": {
+   "values": [
+    3776,
+    4806,
+    4478
+   ],
+   "unit": "m"
+  }
+ },
+ {
+  "id": "hard-higher-003",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 4,
+  "est_pct_correct": 35,
+  "prompt": "Which capital is highest?",
+  "voice": "Three high capitals. Which is highest?",
+  "options": [
+   "Addis Ababa",
+   "Mexico City",
+   "Quito"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Quito sits about 25 km south of the equator, at around 2,850 m.",
+  "visual": {
+   "values": [
+    2355,
+    2240,
+    2850
+   ],
+   "unit": "m"
+  }
+ },
+ {
+  "id": "hard-higher-004",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "Which country is biggest?",
+  "voice": "Look past the map. Which country covers most ground?",
+  "options": [
+   "Italy",
+   "New Zealand",
+   "United Kingdom"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Italy is about 25% bigger than the UK, and bigger than New Zealand too.",
+  "visual": {
+   "values": [
+    302073,
+    268021,
+    242495
+   ],
+   "unit": "km²"
+  }
+ },
+ {
+  "id": "hard-higher-005",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "Which has the most people?",
+  "voice": "A country, a state and a continent. Most people?",
+  "options": [
+   "California",
+   "Canada",
+   "Australia"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Canada passed 41 million people in 2024; California has about 39 million.",
+  "visual": {
+   "values": [
+    39,
+    41,
+    27
+   ],
+   "unit": "million"
+  }
+ },
+ {
+  "id": "hard-higher-006",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 4,
+  "est_pct_correct": 35,
+  "prompt": "Which has the most people?",
+  "voice": "Three big populations. Which is the largest?",
+  "options": [
+   "Germany",
+   "Japan",
+   "Mexico"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Japan's population has been shrinking since around 2010.",
+  "visual": {
+   "values": [
+    84,
+    124,
+    131
+   ],
+   "unit": "million"
+  }
+ },
+ {
+  "id": "hard-higher-007",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 3,
+  "est_pct_correct": 45,
+  "prompt": "Which lake is biggest by area?",
+  "voice": "Three great lakes. Which covers the most area?",
+  "options": [
+   "Lake Superior",
+   "Lake Victoria",
+   "Lake Baikal"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Superior is the largest freshwater lake by area; Baikal holds the most water.",
+  "visual": {
+   "values": [
+    82100,
+    59947,
+    31722
+   ],
+   "unit": "km²"
+  }
+ },
+ {
+  "id": "hard-higher-008",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 4,
+  "est_pct_correct": 20,
+  "prompt": "Which island is biggest?",
+  "voice": "Two island nations' main islands, plus Cuba. Biggest?",
+  "options": [
+   "Cuba",
+   "Honshu",
+   "Great Britain"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Honshu edges out Great Britain: they're the world's 7th and 9th biggest islands.",
+  "visual": {
+   "values": [
+    104556,
+    227960,
+    209331
+   ],
+   "unit": "km²"
+  }
+ },
+ {
+  "id": "hard-higher-009",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "Which is biggest?",
+  "voice": "A country or a giant US state. Which is biggest?",
+  "options": [
+   "Texas",
+   "Spain",
+   "Turkey"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Turkey is about 13% bigger than Texas.",
+  "visual": {
+   "values": [
+    695662,
+    505990,
+    783562
+   ],
+   "unit": "km²"
+  }
+ },
+ {
+  "id": "hard-higher-010",
+  "category": "geography",
+  "format": "higher",
+  "difficulty": 4,
+  "est_pct_correct": 30,
+  "prompt": "Which peak is highest?",
+  "voice": "Three national high points. Which is highest?",
+  "options": [
+   "Kosciuszko",
+   "Ben Nevis",
+   "Mount Washington"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Australia's highest peak, Kosciuszko, is 2,228 m; you can walk to its summit.",
+  "visual": {
+   "values": [
+    2228,
+    1345,
+    1917
+   ],
+   "unit": "m"
+  }
+ },
+ {
+  "id": "hard-image-001",
+  "category": "history",
+  "format": "image",
+  "difficulty": 3,
+  "est_pct_correct": 55,
+  "prompt": "In which country was she born?",
+  "voice": "Two Nobel Prizes. But where was she born?",
+  "options": [
+   "Poland",
+   "France",
+   "Austria"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Maria Skłodowska was born in Warsaw in 1867, then under Russian rule.",
+  "visual": {
+   "file": "history/curie.jpg",
+   "credit": "Henri Manuel, c. 1920"
+  }
+ },
+ {
+  "id": "hard-image-002",
+  "category": "history",
+  "format": "image",
+  "difficulty": 4,
+  "est_pct_correct": 22,
+  "prompt": "How tall was he for his era?",
+  "voice": "Was he really that short?",
+  "options": [
+   "Very tall",
+   "About average",
+   "Very short"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "He was about 1.69 m (5ft 7in), average for his day; British cartoons shrank him.",
+  "visual": {
+   "file": "history/napoleon.jpg",
+   "credit": "Jacques-Louis David, 1812"
+  }
+ },
+ {
+  "id": "hard-image-003",
+  "category": "history",
+  "format": "image",
+  "difficulty": 3,
+  "est_pct_correct": 45,
+  "prompt": "How long did this first flight last?",
+  "voice": "December 1903. How long was it in the air?",
+  "options": [
+   "59 seconds",
+   "3 minutes",
+   "12 seconds"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Orville flew 120 feet in 12 seconds; Wilbur managed 59 seconds later that day.",
+  "visual": {
+   "file": "history/wright_flyer.jpg",
+   "credit": "John T. Daniels, 1903"
+  }
+ },
+ {
+  "id": "hard-image-004",
+  "category": "history",
+  "format": "image",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "Who took this photo?",
+  "voice": "Apollo 11. Who was holding the camera?",
+  "options": [
+   "Neil Armstrong",
+   "Michael Collins",
+   "Buzz Aldrin"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Armstrong took it; you can see him reflected in Aldrin's visor.",
+  "visual": {
+   "file": "history/aldrin.jpg",
+   "credit": "NASA, Apollo 11, 1969"
+  }
+ },
+ {
+  "id": "hard-image-005",
+  "category": "history",
+  "format": "image",
+  "difficulty": 4,
+  "est_pct_correct": 40,
+  "prompt": "Who engineered her iron skeleton?",
+  "voice": "Lady Liberty's insides. Who designed the frame?",
+  "options": [
+   "F. Bartholdi",
+   "Gustave Eiffel",
+   "F. de Lesseps"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Bartholdi sculpted her copper skin; Gustave Eiffel designed the iron frame inside.",
+  "visual": {
+   "file": "history/liberty_workshop.jpg",
+   "credit": "Albert Fernique, c. 1882"
+  }
+ },
+ {
+  "id": "hard-image-006",
+  "category": "history",
+  "format": "image",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "Strictly speaking, what is this?",
+  "voice": "Famous for 1066. But what is it, technically?",
+  "options": [
+   "A painted cloth",
+   "A tapestry",
+   "An embroidery"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "It's wool stitched onto linen, so it's an embroidery, not a woven tapestry.",
+  "visual": {
+   "file": "history/bayeux.jpg",
+   "credit": "Bayeux, 11th century"
+  }
+ },
+ {
+  "id": "hard-image-007",
+  "category": "history",
+  "format": "image",
+  "difficulty": 3,
+  "est_pct_correct": 50,
+  "prompt": "About how old was he when he died?",
+  "voice": "The boy king. How old was he at death?",
+  "options": [
+   "About 19",
+   "About 35",
+   "About 60"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "He became pharaoh at about nine and died at around 18 or 19.",
+  "visual": {
+   "file": "history/tutankhamun_mask.jpg",
+   "credit": "Archival photograph, 1920s"
+  }
+ },
+ {
+  "id": "hard-image-008",
+  "category": "history",
+  "format": "image",
+  "difficulty": 4,
+  "est_pct_correct": 35,
+  "prompt": "Which empire did this golden king rule?",
+  "voice": "The richest man of his age. Whose empire?",
+  "options": [
+   "Ghana",
+   "Mali",
+   "Songhai"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "His 1324 pilgrimage spent so much gold in Cairo it depressed the price of gold there.",
+  "visual": {
+   "file": "history/mansa_musa.jpg",
+   "credit": "Catalan Atlas, 1375"
+  }
+ },
+ {
+  "id": "hard-image-009",
+  "category": "history",
+  "format": "image",
+  "difficulty": 4,
+  "est_pct_correct": 20,
+  "prompt": "Which emperor started building it?",
+  "voice": "Rome's great arena. Which emperor began it?",
+  "options": [
+   "Nero",
+   "Titus",
+   "Vespasian"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Vespasian began it around AD 72 on the site of Nero's lake; Titus opened it in AD 80.",
+  "visual": {
+   "file": "history/colosseum.jpg",
+   "credit": "19th-century painting"
+  }
+ },
+ {
+  "id": "hard-timeline-001",
+  "category": "history",
+  "format": "timeline",
+  "difficulty": 4,
+  "est_pct_correct": 30,
+  "prompt": "Which came FIRST?",
+  "voice": "Three New World landmarks. Which came first?",
+  "options": [
+   "Brooklyn Bridge",
+   "Statue of Liberty",
+   "Eiffel Tower"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Brooklyn Bridge opened in 1883, six years before the Eiffel Tower.",
+  "visual": {
+   "years": [
+    1883,
+    1886,
+    1889
+   ]
+  }
+ },
+ {
+  "id": "hard-timeline-002",
+  "category": "history",
+  "format": "timeline",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "Which came FIRST?",
+  "voice": "Three empires lose their emperors. Which went first?",
+  "options": [
+   "Kaiser abdicates",
+   "Qing dynasty falls",
+   "Tsar abdicates"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "China's last emperor, Puyi, abdicated in February 1912, aged six.",
+  "visual": {
+   "years": [
+    1918,
+    1912,
+    1917
+   ]
+  }
+ },
+ {
+  "id": "hard-timeline-003",
+  "category": "history",
+  "format": "timeline",
+  "difficulty": 5,
+  "est_pct_correct": 12,
+  "prompt": "Which came FIRST?",
+  "voice": "Three countries end slavery. Which came first?",
+  "options": [
+   "British abolition",
+   "US abolition",
+   "Mexican abolition"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Mexico's President Vicente Guerrero abolished slavery in 1829.",
+  "visual": {
+   "years": [
+    1833,
+    1865,
+    1829
+   ]
+  }
+ },
+ {
+  "id": "hard-timeline-004",
+  "category": "history",
+  "format": "timeline",
+  "difficulty": 3,
+  "est_pct_correct": 55,
+  "prompt": "Which came FIRST?",
+  "voice": "Three women take power. Who was first?",
+  "options": [
+   "Indira Gandhi PM",
+   "Benazir Bhutto PM",
+   "Thatcher PM"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Indira Gandhi became India's prime minister in 1966, 13 years before Thatcher.",
+  "visual": {
+   "years": [
+    1966,
+    1988,
+    1979
+   ]
+  }
+ },
+ {
+  "id": "hard-timeline-005",
+  "category": "history",
+  "format": "timeline",
+  "difficulty": 4,
+  "est_pct_correct": 30,
+  "prompt": "Which came FIRST?",
+  "voice": "Screens, medicine, skyscrapers. Which came first?",
+  "options": [
+   "Penicillin found",
+   "First TV demo",
+   "Empire State Bldg"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "John Logie Baird demonstrated television in Soho in January 1926.",
+  "visual": {
+   "years": [
+    1928,
+    1926,
+    1931
+   ]
+  }
+ },
+ {
+  "id": "hard-timeline-006",
+  "category": "history",
+  "format": "timeline",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "Which came FIRST?",
+  "voice": "Two famous buildings and a charter. Which came first?",
+  "options": [
+   "Magna Carta",
+   "Pisa tower begun",
+   "Notre-Dame begun"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Work on Notre-Dame de Paris began in 1163, ten years before Pisa's tower.",
+  "visual": {
+   "years": [
+    1215,
+    1173,
+    1163
+   ]
+  }
+ },
+ {
+  "id": "hard-timeline-007",
+  "category": "history",
+  "format": "timeline",
+  "difficulty": 4,
+  "est_pct_correct": 30,
+  "prompt": "Which came FIRST?",
+  "voice": "An empire, a plague and a dynasty. Which came first?",
+  "options": [
+   "Ottoman Empire",
+   "Black Death",
+   "Ming dynasty"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Osman I founded the Ottoman state around 1299, half a century before the Black Death.",
+  "visual": {
+   "years": [
+    1299,
+    1347,
+    1368
+   ]
+  }
+ },
+ {
+  "id": "hard-timeline-008",
+  "category": "history",
+  "format": "timeline",
+  "difficulty": 4,
+  "est_pct_correct": 20,
+  "prompt": "Which came FIRST?",
+  "voice": "Trains, war and a new nation. Which came first?",
+  "options": [
+   "Germany unifies",
+   "London Tube opens",
+   "US Civil War ends"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "The first Underground line opened in January 1863, mid-way through the US Civil War.",
+  "visual": {
+   "years": [
+    1871,
+    1863,
+    1865
+   ]
+  }
+ },
+ {
+  "id": "hard-timeline-009",
+  "category": "history",
+  "format": "timeline",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "Which came FIRST?",
+  "voice": "Ancient monuments and a city. Which came first?",
+  "options": [
+   "Great Pyramid",
+   "Rome founded",
+   "Stonehenge begun"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Stonehenge's first ditch dates to about 3000 BC, centuries before the Great Pyramid.",
+  "visual": {
+   "years": [
+    -2560,
+    -753,
+    -3000
+   ]
+  }
+ },
+ {
+  "id": "hard-year-001",
+  "category": "history",
+  "format": "year",
+  "difficulty": 3,
+  "est_pct_correct": 45,
+  "prompt": "When did Concorde make its last flight?",
+  "voice": "The supersonic jet's final airline flight. What year?",
+  "options": [
+   "2003",
+   "1998",
+   "2008"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Its final commercial flights landed at Heathrow on 24 October 2003.",
+  "visual": {
+   "icon": "✈️"
+  }
+ },
+ {
+  "id": "hard-year-002",
+  "category": "history",
+  "format": "year",
+  "difficulty": 3,
+  "est_pct_correct": 50,
+  "prompt": "When did Britain go decimal?",
+  "voice": "Goodbye shillings. When did the pound go decimal?",
+  "options": [
+   "1976",
+   "1971",
+   "1966"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "On 15 February 1971 the pound went from 240 pence to 100.",
+  "visual": {
+   "icon": "💷"
+  }
+ },
+ {
+  "id": "hard-year-003",
+  "category": "history",
+  "format": "year",
+  "difficulty": 4,
+  "est_pct_correct": 35,
+  "prompt": "When did Hawaii become a US state?",
+  "voice": "The fiftieth state. When did it join?",
+  "options": [
+   "1898",
+   "1945",
+   "1959"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Hawaii was annexed in 1898 but only became the 50th state in August 1959.",
+  "visual": {
+   "icon": "🌺"
+  }
+ },
+ {
+  "id": "hard-year-004",
+  "category": "history",
+  "format": "year",
+  "difficulty": 4,
+  "est_pct_correct": 35,
+  "prompt": "When was the Ottoman sultanate abolished?",
+  "voice": "Six centuries of sultans. When did it end?",
+  "options": [
+   "1922",
+   "1878",
+   "1918"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "The sultanate ended in November 1922; the Republic of Turkey followed in 1923.",
+  "visual": {
+   "icon": "🌙"
+  }
+ },
+ {
+  "id": "hard-year-005",
+  "category": "history",
+  "format": "year",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "When did Hiroo Onoda finally surrender?",
+  "voice": "A Japanese soldier still fighting in the jungle. Until when?",
+  "options": [
+   "1958",
+   "1974",
+   "1946"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Onoda held out in the Philippines for 29 years, until his old commander came.",
+  "visual": {
+   "icon": "🎖️"
+  }
+ },
+ {
+  "id": "hard-year-006",
+  "category": "history",
+  "format": "year",
+  "difficulty": 5,
+  "est_pct_correct": 12,
+  "prompt": "When did France last use the guillotine?",
+  "voice": "France's last guillotine execution. What year?",
+  "options": [
+   "1958",
+   "1939",
+   "1977"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "The last was in Marseille in September 1977, the year Star Wars came out.",
+  "visual": {
+   "icon": "⚖️"
+  }
+ },
+ {
+  "id": "hard-year-007",
+  "category": "history",
+  "format": "year",
+  "difficulty": 5,
+  "est_pct_correct": 14,
+  "prompt": "When did Swiss women get the national vote?",
+  "voice": "Swiss women at the federal ballot box. Since when?",
+  "options": [
+   "1971",
+   "1945",
+   "1919"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Swiss women won the national vote in 1971; one canton held out until 1990.",
+  "visual": {
+   "icon": "🗳️"
+  }
+ },
+ {
+  "id": "hard-year-008",
+  "category": "history",
+  "format": "year",
+  "difficulty": 4,
+  "est_pct_correct": 25,
+  "prompt": "When did the Holy Roman Empire end?",
+  "voice": "Neither holy, nor Roman, nor an empire. When did it end?",
+  "options": [
+   "1918",
+   "1806",
+   "1648"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Francis II dissolved it in 1806 after defeats by Napoleon.",
+  "visual": {
+   "icon": "👑"
+  }
+ },
+ {
+  "id": "hard-year-009",
+  "category": "history",
+  "format": "year",
+  "difficulty": 3,
+  "est_pct_correct": 45,
+  "prompt": "When did the Channel Tunnel open?",
+  "voice": "Britain joined to France by rail. What year?",
+  "options": [
+   "1987",
+   "2001",
+   "1994"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "The Queen and President Mitterrand opened it on 6 May 1994.",
+  "visual": {
+   "icon": "🚄"
+  }
+ },
+ {
+  "id": "hard-year-010",
+  "category": "history",
+  "format": "year",
+  "difficulty": 5,
+  "est_pct_correct": 10,
+  "prompt": "When was a coin vending machine first described?",
+  "voice": "Pop a coin in, get something out. How old is that?",
+  "options": [
+   "1st century AD",
+   "1610s",
+   "1880s"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Hero of Alexandria described a coin-operated holy-water dispenser in the 1st century AD.",
+  "visual": {
+   "icon": "🪙"
+  }
+ },
+ {
+  "id": "hard-clues-001",
+  "category": "history",
+  "format": "clues",
+  "difficulty": 4,
+  "est_pct_correct": 30,
+  "prompt": "Who am I?",
+  "voice": "Film star and inventor. Who am I?",
+  "options": [
+   "Hedy Lamarr",
+   "Marlene Dietrich",
+   "Greta Garbo"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Her 1942 frequency-hopping patent, with George Antheil, foreshadowed Wi-Fi.",
+  "visual": {
+   "clues": [
+    "I was born in Vienna",
+    "I starred in 1940s Hollywood",
+    "I co-patented frequency hopping"
+   ]
+  }
+ },
+ {
+  "id": "hard-clues-002",
+  "category": "history",
+  "format": "clues",
+  "difficulty": 3,
+  "est_pct_correct": 55,
+  "prompt": "Who am I?",
+  "voice": "Three clues, one Crimean War heroine. Who am I?",
+  "options": [
+   "Edith Cavell",
+   "Mary Seacole",
+   "F. Nightingale"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "She paid her own way to Crimea after the War Office turned her down.",
+  "visual": {
+   "clues": [
+    "I was born in Jamaica",
+    "I ran the 'British Hotel' in Crimea",
+    "I nursed soldiers near the front"
+   ]
+  }
+ },
+ {
+  "id": "hard-clues-003",
+  "category": "history",
+  "format": "clues",
+  "difficulty": 3,
+  "est_pct_correct": 50,
+  "prompt": "Who am I?",
+  "voice": "Three clues, one famous princess. Who am I?",
+  "options": [
+   "Sacagawea",
+   "Malinche",
+   "Pocahontas"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Her real name was Matoaka; she died at Gravesend in 1617, aged about 21.",
+  "visual": {
+   "clues": [
+    "I married an English tobacco planter",
+    "I visited London in 1616",
+    "I am buried in Gravesend, Kent"
+   ]
+  }
+ },
+ {
+  "id": "hard-clues-004",
+  "category": "history",
+  "format": "clues",
+  "difficulty": 3,
+  "est_pct_correct": 55,
+  "prompt": "Who am I?",
+  "voice": "Three clues, one very tall tsar. Who am I?",
+  "options": [
+   "Peter the Great",
+   "Catherine II",
+   "Ivan the Terrible"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Peter stood about two metres tall, a giant in any age.",
+  "visual": {
+   "clues": [
+    "I worked in a Dutch shipyard in disguise",
+    "I put a tax on beards",
+    "I built a new capital on the Neva"
+   ]
+  }
+ },
+ {
+  "id": "hard-clues-005",
+  "category": "history",
+  "format": "clues",
+  "difficulty": 5,
+  "est_pct_correct": 12,
+  "prompt": "Who am I?",
+  "voice": "Three clues, one fearsome pirate. Who am I?",
+  "options": [
+   "Grace O'Malley",
+   "Ching Shih",
+   "Anne Bonny"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "Ching Shih led the Red Flag Fleet, then retired under amnesty and died in 1844.",
+  "visual": {
+   "clues": [
+    "I commanded a vast pirate fleet",
+    "I ruled the South China Sea",
+    "I retired rich, with a pardon"
+   ]
+  }
+ },
+ {
+  "id": "hard-clues-006",
+  "category": "history",
+  "format": "clues",
+  "difficulty": 4,
+  "est_pct_correct": 35,
+  "prompt": "Who am I?",
+  "voice": "Three clues, one pioneering scientist. Who am I?",
+  "options": [
+   "Rosalind Franklin",
+   "Ada Lovelace",
+   "Mary Anning"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "She found the first complete plesiosaur skeleton in 1823, at Lyme Regis.",
+  "visual": {
+   "clues": [
+    "I hunted fossils at Lyme Regis",
+    "I found the first full plesiosaur",
+    "The Geological Society shut me out"
+   ]
+  }
+ },
+ {
+  "id": "hard-clues-007",
+  "category": "history",
+  "format": "clues",
+  "difficulty": 3,
+  "est_pct_correct": 55,
+  "prompt": "Who am I?",
+  "voice": "Three clues, one electric genius. Who am I?",
+  "options": [
+   "Nikola Tesla",
+   "G. Marconi",
+   "G. Westinghouse"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "The SI unit of magnetic flux density, the tesla, is named after him.",
+  "visual": {
+   "clues": [
+    "I once worked for Thomas Edison",
+    "I championed alternating current",
+    "I adored pigeons"
+   ]
+  }
+ },
+ {
+  "id": "hard-clues-008",
+  "category": "history",
+  "format": "clues",
+  "difficulty": 3,
+  "est_pct_correct": 50,
+  "prompt": "Who am I?",
+  "voice": "Three clues, one tough president. Who am I?",
+  "options": [
+   "W. H. Taft",
+   "T. Roosevelt",
+   "F. D. Roosevelt"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "In 1912 a bullet was slowed by his folded speech and glasses case.",
+  "visual": {
+   "clues": [
+    "I gave a speech after being shot",
+    "I won the Nobel Peace Prize",
+    "A toy bear is named after me"
+   ]
+  }
+ },
+ {
+  "id": "hard-quote-001",
+  "category": "history",
+  "format": "quote",
+  "difficulty": 5,
+  "est_pct_correct": 12,
+  "prompt": "Who first put it in writing?",
+  "voice": "Not the queen. Who first wrote this line down?",
+  "options": [
+   "J.-J. Rousseau",
+   "Marie Antoinette",
+   "Voltaire"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Rousseau told the tale of 'a great princess' when Marie Antoinette was a child.",
+  "visual": {
+   "quote": "Let them eat cake.",
+   "icon": "🍰"
+  }
+ },
+ {
+  "id": "hard-quote-002",
+  "category": "history",
+  "format": "quote",
+  "difficulty": 5,
+  "est_pct_correct": 14,
+  "prompt": "Who coined it?",
+  "voice": "Not who you think. Who coined this phrase?",
+  "options": [
+   "T. H. Huxley",
+   "Herbert Spencer",
+   "Charles Darwin"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Spencer coined it in 1864; Darwin adopted it in later editions of his Origin.",
+  "visual": {
+   "quote": "Survival of the fittest.",
+   "icon": "🦎"
+  }
+ },
+ {
+  "id": "hard-quote-003",
+  "category": "history",
+  "format": "quote",
+  "difficulty": 5,
+  "est_pct_correct": 8,
+  "prompt": "Who wrote it?",
+  "voice": "Free speech's great motto. Who actually wrote it?",
+  "options": [
+   "Voltaire",
+   "Thomas Paine",
+   "E. B. Hall"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "Evelyn Beatrice Hall wrote it in 1906 to sum up Voltaire's attitude.",
+  "visual": {
+   "quote": "I disapprove of what you say, but I will defend to the death your right to say it.",
+   "icon": "🪶"
+  }
+ },
+ {
+  "id": "hard-quote-004",
+  "category": "history",
+  "format": "quote",
+  "difficulty": 5,
+  "est_pct_correct": 12,
+  "prompt": "Who said it FIRST?",
+  "voice": "Apollo 13, April 1970. Who said it first?",
+  "options": [
+   "Jack Swigert",
+   "Neil Armstrong",
+   "Jim Lovell"
+  ],
+  "answer": 0,
+  "eliminate": [
+   1,
+   2
+  ],
+  "fact": "Swigert said it first; Lovell repeated it. 'We have a problem' is the film.",
+  "visual": {
+   "quote": "Houston, we've had a problem here.",
+   "icon": "🚀"
+  }
+ },
+ {
+  "id": "hard-quote-005",
+  "category": "history",
+  "format": "quote",
+  "difficulty": 5,
+  "est_pct_correct": 12,
+  "prompt": "Who wrote it?",
+  "voice": "Hell's fury. Who really wrote this line?",
+  "options": [
+   "Shakespeare",
+   "William Congreve",
+   "John Milton"
+  ],
+  "answer": 1,
+  "eliminate": [
+   2,
+   0
+  ],
+  "fact": "It's from Congreve's 1697 play The Mourning Bride, not Shakespeare.",
+  "visual": {
+   "quote": "Nor Hell a fury, like a woman scorn'd.",
+   "icon": "🎭"
+  }
+ },
+ {
+  "id": "hard-quote-006",
+  "category": "history",
+  "format": "quote",
+  "difficulty": 5,
+  "est_pct_correct": 14,
+  "prompt": "Who wrote it?",
+  "voice": "Words beat weapons. Who wrote this line?",
+  "options": [
+   "Voltaire",
+   "Shakespeare",
+   "E. Bulwer-Lytton"
+  ],
+  "answer": 2,
+  "eliminate": [
+   0,
+   1
+  ],
+  "fact": "Edward Bulwer-Lytton wrote it in his 1839 play Richelieu.",
+  "visual": {
+   "quote": "The pen is mightier than the sword.",
+   "icon": "🖋️"
+  }
+ },
+ {
+  "id": "hard-quote-007",
+  "category": "history",
+  "format": "quote",
+  "difficulty": 3,
+  "est_pct_correct": 50,
+  "prompt": "Who said it?",
+  "voice": "Genius and sweat. Whose famous line is this?",
+  "options": [
+   "Thomas Edison",
+   "Albert Einstein",
+   "Nikola Tesla"
+  ],
+  "answer": 0,
+  "eliminate": [
+   2,
+   1
+  ],
+  "fact": "Edison's team tested thousands of materials before finding a lasting bulb filament.",
+  "visual": {
+   "quote": "Genius is one per cent inspiration, ninety-nine per cent perspiration.",
+   "icon": "💡"
+  }
+ },
+ {
+  "id": "hard-quote-008",
+  "category": "history",
+  "format": "quote",
+  "difficulty": 3,
+  "est_pct_correct": 45,
+  "prompt": "Who wrote it?",
+  "voice": "Plans going wrong. Who wrote it first?",
+  "options": [
+   "Walter Scott",
+   "Robert Burns",
+   "John Steinbeck"
+  ],
+  "answer": 1,
+  "eliminate": [
+   0,
+   2
+  ],
+  "fact": "Burns wrote 'To a Mouse' in 1785; Steinbeck borrowed it for Of Mice and Men.",
+  "visual": {
+   "quote": "The best laid schemes o' mice an' men gang aft agley.",
+   "icon": "🐭"
+  }
+ },
+ {
+  "id": "hard-quote-009",
+  "category": "history",
+  "format": "quote",
+  "difficulty": 4,
+  "est_pct_correct": 35,
+  "prompt": "Who wrote it?",
+  "voice": "Stranded at sea. Who wrote these lines?",
+  "options": [
+   "W. Wordsworth",
+   "Lord Byron",
+   "S. T. Coleridge"
+  ],
+  "answer": 2,
+  "eliminate": [
+   1,
+   0
+  ],
+  "fact": "From The Rime of the Ancient Mariner, 1798; it's often misquoted as 'not a drop'.",
+  "visual": {
+   "quote": "Water, water, every where, nor any drop to drink.",
+   "icon": "🌊"
+  }
+ }
+]
