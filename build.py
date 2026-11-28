@@ -79,6 +79,14 @@ def museum_name(e):
     return "Open-access collection"
 
 plate_no = [0]
+def lqip(path):
+    """A tiny blurred stand-in, inlined, shown until the plate arrives."""
+    import base64, io
+    im = Image.open(path).convert("L")
+    im.thumbnail((20, 20))
+    buf = io.BytesIO(); im.save(buf, "JPEG", quality=40)
+    return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
+
 def figure(key):
     layout, items = FIGS[key]
     out = []
@@ -90,8 +98,14 @@ def figure(key):
         alt = html.escape(e.get("description", ""), quote=True)
         src_url = html.escape(e.get("source_url", ""), quote=True)
         coll = "Wellcome Collection" if e["_coll"] == "wellcome" else museum_name(e)
+        ar = f"{w}/{h}"
+        eager = plate_no[0] <= 2
+        lq = lqip(OUT / fname)
+        img = (f'<img src="images/{fname}" width="{w}" height="{h}" decoding="async" fetchpriority="high" alt="{alt}">' if eager else
+               f'<img data-src="images/{fname}" width="{w}" height="{h}" decoding="async" alt="{alt}">'
+               f'<noscript><img src="images/{fname}" width="{w}" height="{h}" alt="{alt}"></noscript>')
         out.append(
-            f'<figure class="plate"><div class="frame"><img src="images/{fname}" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{alt}"></div>'
+            f'<figure class="plate" style="--ar:{ar}"><div class="frame"><span class="ph" style="background-image:url({lq})">{img}</span></div>'
             f'<figcaption><span class="pl">Pl. {roman(plate_no[0])}</span><span>{cap}'
             f'<span class="src"><a href="{src_url}" target="_blank" rel="noopener">{coll}</a></span></span></figcaption></figure>')
     if not out:
@@ -106,16 +120,22 @@ if "{{FIG:coda}}" not in essay:
 essay = re.sub(r"\{\{FIG:([a-z0-9-]+)\}\}", lambda m: figure(m.group(1)), essay)
 
 # Table of contents from chapter headers
-toc = []
-for m in re.finditer(r'<section class="chapter[^"]*" id="([^"]+)">\s*<header class="ch-head">\s*<p class="ch-num">([^<]+)</p>\s*<h2>([^<]+)</h2>', essay):
-    toc.append(f'<a href="#{m.group(1)}"><span>{m.group(2)}</span><span>{m.group(3)}</span></a>')
+toc, chapters = [], []
+HOURS = ["Vigils", "Lauds", "Prime", "Terce", "Sext", "None", "Vespers", "Compline"]
+heads = list(re.finditer(r'<section class="chapter[^"]*" id="([^"]+)">\s*<header class="ch-head">\s*<p class="ch-num">([^<]+)</p>\s*<h2>([^<]+)</h2>(?:\s*<p class="ch-sub">([^<]+)</p>)?', essay))
+for k, m in enumerate(heads):
+    cid, num, title, sub = m.group(1), m.group(2), m.group(3), m.group(4) or ""
+    hour = HOURS[min(7, k * 8 // len(heads))]
+    chapters.append({"id": cid, "num": num, "title": title})
+    toc.append(f'<li><a href="#{cid}"><span class="t-num">{num}</span><span class="t-title">{title}</span>'
+               f'<span class="t-hour">{hour}</span>' + (f'<span class="t-sub">{sub}</span>' if sub else "") + '</a></li>')
 
 e, w, h = prep(HERO, 1000, 1000)
 hero_img = f'<div class="plate-disc"><img src="images/{HERO}" width="{w}" height="{h}" alt=""></div>'
 
 clocks_js = (ROOT / "src" / "clocks.js").read_text().replace("export const", "const").replace("export function", "function")
 page = (ROOT / "src" / "shell.html").read_text()
-page = (page.replace("{{ESSAY}}", essay).replace("{{CONTENTS}}", "".join(toc)).replace("{{HERO_IMG}}", hero_img)
+page = (page.replace("{{ESSAY}}", essay).replace("{{CONTENTS}}", "".join(toc)).replace("{{CHAPTERS_JSON}}", json.dumps(chapters, ensure_ascii=False)).replace("{{HERO_IMG}}", hero_img)
         .replace("{{CLOCKS_JS}}", clocks_js).replace("{{PAGE_JS}}", (ROOT / "src" / "page.js").read_text()))
 # Bare page for publishing as an artifact (the host adds the document skeleton) …
 (ROOT / "dist").mkdir(exist_ok=True)

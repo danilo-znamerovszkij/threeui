@@ -52,16 +52,19 @@
     </figcaption>
     <div class="inst-body">
       <div class="inst-controls">
-        <label for="doy">Day of the year <output id="doy-out">21 June</output></label>
-        <input type="range" id="doy" min="1" max="365" value="172">
-        <label for="lat">Latitude <output id="lat-out">51.5° N (London)</output></label>
-        <select id="lat">
-          <option value="25.7">25.7° N · Thebes (Luxor)</option>
-          <option value="32.5">32.5° N · Babylon</option>
-          <option value="41.9">41.9° N · Rome</option>
-          <option value="51.5" selected>51.5° N · London</option>
-          <option value="59.9">59.9° N · Uppsala</option>
-        </select>
+        <div class="row-head"><label for="doy">Day of the year</label><output id="doy-out" for="doy">21 June</output></div>
+        <div class="range" id="doy-range"><input type="range" id="doy" min="1" max="365" value="172" step="1"></div>
+        <div class="months" aria-hidden="true"><span>J</span><span>F</span><span>M</span><span>A</span><span>M</span><span>J</span><span>J</span><span>A</span><span>S</span><span>O</span><span>N</span><span>D</span></div>
+        <div class="row-head"><span id="lat-label">Place</span><output id="lat-out">51.5° N</output></div>
+        <div class="seg" id="lat" role="group" aria-labelledby="lat-label">
+          <span class="thumb" aria-hidden="true"></span>
+          <button type="button" data-lat="25.7" aria-pressed="false">Thebes</button>
+          <button type="button" data-lat="32.5" aria-pressed="false">Babylon</button>
+          <button type="button" data-lat="41.9" aria-pressed="false">Rome</button>
+          <button type="button" data-lat="51.5" aria-pressed="true">London</button>
+          <button type="button" data-lat="59.9" aria-pressed="false">Uppsala</button>
+        </div>
+        <div class="inst-actions"><button class="btn" type="button" id="doy-play" aria-pressed="false"><svg viewBox="0 0 12 12" id="doy-play-ico"><path d="M2 1l9 5-9 5z"/></svg><span>Play the year</span></button></div>
       </div>
       <div class="inst-readout">
         <div class="hour-bar"><span class="hb-day" id="hb-day"></span><span class="hb-night" id="hb-night"></span></div>
@@ -91,7 +94,7 @@
     <svg id="heptagram" viewBox="-185 -180 370 360" role="img" aria-labelledby="hept-t">
       <title id="hept-t">Seven planets around a circle in the old order of speed. A star traced through every third planet gives the order of the weekdays.</title>
     </svg>
-    <figcaption class="inst-note center">Around the circle, the planets in order of their apparent speed. Follow the star and you read the week. <span id="hept-day" class="hept-day">Saturn · Saturday</span></figcaption>
+    <figcaption class="inst-note center">Around the circle, the planets in order of their apparent speed. Follow the star and you read the week. Tap a planet to stop on its day. <span id="hept-day" class="hept-day" aria-live="polite">Saturn · Saturday</span><span class="hept-actions"><button class="btn" type="button" id="hept-play" aria-pressed="true"><svg viewBox="0 0 12 12" id="hept-play-ico"><path d="M2 1h3v10H2zM7 1h3v10H7z"/></svg><span>Pause</span></button></span></figcaption>
   </figure>
 
   <div class="prose">
