@@ -1,0 +1,289 @@
+[
+ {
+  "name": "paintings",
+  "title": "Who painted this?",
+  "voice": "af_heart",
+  "items": [
+   {
+    "image": "gallery/paintings/mona-lisa.jpg",
+    "q": "Who painted this?",
+    "answer": "Leonardo da Vinci",
+    "caption": "Mona Lisa · c. 1503",
+    "motion": "zoomout",
+    "focus": [
+     0.5,
+     0.27
+    ],
+    "zoom": 3.2,
+    "tile": "light"
+   },
+   {
+    "image": "gallery/paintings/starry-night.jpg",
+    "q": "Who painted this?",
+    "answer": "Vincent van Gogh",
+    "caption": "The Starry Night · 1889",
+    "motion": "zoomout",
+    "focus": [
+     0.82,
+     0.18
+    ],
+    "zoom": 3.2,
+    "tile": "dark"
+   },
+   {
+    "image": "gallery/paintings/the-scream.jpg",
+    "q": "Who painted this?",
+    "answer": "Edvard Munch",
+    "caption": "The Scream · 1893",
+    "motion": "zoomout",
+    "focus": [
+     0.45,
+     0.47
+    ],
+    "zoom": 3.2,
+    "tile": "light"
+   },
+   {
+    "image": "gallery/paintings/creation-of-adam.jpg",
+    "q": "Who painted this?",
+    "answer": "Michelangelo",
+    "caption": "The Creation of Adam · c. 1512",
+    "motion": "zoomout",
+    "focus": [
+     0.5,
+     0.42
+    ],
+    "zoom": 4.0,
+    "tile": "dark"
+   },
+   {
+    "image": "gallery/paintings/great-wave.jpg",
+    "q": "Who made this?",
+    "answer": "Hokusai",
+    "caption": "The Great Wave · c. 1831",
+    "motion": "zoomout",
+    "focus": [
+     0.62,
+     0.72
+    ],
+    "zoom": 3.2,
+    "tile": "light"
+   },
+   {
+    "image": "gallery/paintings/girl-with-a-pearl-earring.jpg",
+    "q": "Who painted this?",
+    "answer": "Johannes Vermeer",
+    "caption": "Girl with a Pearl Earring · c. 1665",
+    "motion": "zoomout",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "zoom": 3.2,
+    "tile": "dark"
+   },
+   {
+    "image": "gallery/paintings/birth-of-venus.jpg",
+    "q": "Who painted this?",
+    "answer": "Sandro Botticelli",
+    "caption": "The Birth of Venus · c. 1485",
+    "motion": "zoomout",
+    "focus": [
+     0.5,
+     0.25
+    ],
+    "zoom": 3.6,
+    "tile": "light"
+   },
+   {
+    "image": "gallery/paintings/night-watch.jpg",
+    "q": "Who painted this?",
+    "answer": "Rembrandt",
+    "caption": "The Night Watch · 1642",
+    "motion": "zoomout",
+    "focus": [
+     0.42,
+     0.55
+    ],
+    "zoom": 3.2,
+    "tile": "dark"
+   },
+   {
+    "image": "gallery/paintings/school-of-athens.jpg",
+    "q": "Who painted this?",
+    "answer": "Raphael",
+    "caption": "The School of Athens · c. 1510",
+    "motion": "zoomout",
+    "focus": [
+     0.5,
+     0.42
+    ],
+    "zoom": 3.2,
+    "tile": "light"
+   },
+   {
+    "image": "gallery/paintings/las-meninas.jpg",
+    "q": "Who painted this?",
+    "answer": "Diego Velázquez",
+    "caption": "Las Meninas · 1656",
+    "motion": "zoomout",
+    "focus": [
+     0.45,
+     0.55
+    ],
+    "zoom": 3.2,
+    "tile": "dark"
+   }
+  ],
+  "end": {
+   "title": "How many did you get?",
+   "sub": "out of 10"
+  }
+ },
+ {
+  "name": "composers",
+  "title": "Who composed this?",
+  "voice": "bm_george",
+  "items": [
+   {
+    "audio": "music/beethoven_symphony_5.m4a",
+    "portrait": "gallery/composers/beethoven.jpg",
+    "q": "Who composed this?",
+    "answer": "Ludwig van Beethoven",
+    "caption": "Symphony No. 5 · 1808",
+    "tile": "dark"
+   },
+   {
+    "audio": "music/mozart_rondo_alla_turca.m4a",
+    "portrait": "gallery/composers/mozart.jpg",
+    "q": "Who composed this?",
+    "answer": "Wolfgang Amadeus Mozart",
+    "caption": "Rondo alla Turca",
+    "tile": "light"
+   },
+   {
+    "audio": "music/grieg_in_the_hall_of_the_mountain_king.m4a",
+    "portrait": "gallery/composers/grieg.jpg",
+    "q": "Who composed this?",
+    "answer": "Edvard Grieg",
+    "caption": "In the Hall of the Mountain King",
+    "tile": "dark"
+   },
+   {
+    "audio": "music/bach_toccata_and_fugue.m4a",
+    "portrait": "gallery/composers/bach.jpg",
+    "q": "Who composed this?",
+    "answer": "Johann Sebastian Bach",
+    "caption": "Toccata and Fugue in D minor",
+    "tile": "light"
+   },
+   {
+    "audio": "music/wagner_ride_of_the_valkyries.m4a",
+    "portrait": "gallery/composers/wagner.jpg",
+    "q": "Who composed this?",
+    "answer": "Richard Wagner",
+    "caption": "Ride of the Valkyries",
+    "tile": "dark"
+   }
+  ],
+  "end": {
+   "title": "How many did you get?",
+   "sub": "out of 5",
+   "tile": "dark"
+  }
+ },
+ {
+  "name": "planets",
+  "title": "Which planet?",
+  "voice": "af_bella",
+  "items": [
+   {
+    "image": "gallery/planets/tight/earth.jpg",
+    "q": "Which planet?",
+    "answer": "Earth",
+    "caption": "Home",
+    "motion": "orbit",
+    "tile": "void"
+   },
+   {
+    "image": "gallery/planets/tight/saturn.jpg",
+    "q": "Which planet?",
+    "answer": "Saturn",
+    "caption": "Its rings are mostly ice",
+    "motion": "orbit",
+    "tile": "void"
+   },
+   {
+    "image": "gallery/planets/tight/mars.jpg",
+    "q": "Which planet?",
+    "answer": "Mars",
+    "caption": "Red from rusty iron dust",
+    "motion": "orbit",
+    "tile": "void"
+   },
+   {
+    "image": "gallery/planets/tight/jupiter.jpg",
+    "q": "Which planet?",
+    "answer": "Jupiter",
+    "caption": "The biggest planet of all",
+    "motion": "orbit",
+    "tile": "void"
+   },
+   {
+    "image": "gallery/planets/tight/moon.jpg",
+    "q": "And this?",
+    "answer": "The Moon",
+    "caption": "Not a planet: Earth’s moon",
+    "motion": "orbit",
+    "tile": "void"
+   },
+   {
+    "image": "gallery/planets/tight/uranus.jpg",
+    "q": "Which planet?",
+    "answer": "Uranus",
+    "caption": "It spins on its side",
+    "motion": "orbit",
+    "tile": "void",
+    "say": true
+   },
+   {
+    "image": "gallery/planets/tight/venus.jpg",
+    "q": "Which planet?",
+    "answer": "Venus",
+    "caption": "The hottest planet",
+    "motion": "orbit",
+    "tile": "void"
+   },
+   {
+    "image": "gallery/planets/tight/neptune.jpg",
+    "q": "Which planet?",
+    "answer": "Neptune",
+    "caption": "The farthest from the Sun",
+    "motion": "orbit",
+    "tile": "void"
+   },
+   {
+    "image": "gallery/planets/tight/mercury.jpg",
+    "q": "Which planet?",
+    "answer": "Mercury",
+    "caption": "The closest to the Sun",
+    "motion": "orbit",
+    "tile": "void"
+   },
+   {
+    "image": "gallery/planets/tight/sun.jpg",
+    "q": "And this?",
+    "answer": "The Sun",
+    "caption": "Not a planet: our star",
+    "motion": "orbit",
+    "tile": "void",
+    "say": true
+   }
+  ],
+  "end": {
+   "title": "How many did you get?",
+   "sub": "out of 10",
+   "tile": "void"
+  }
+ }
+]

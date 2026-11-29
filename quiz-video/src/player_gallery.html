@@ -55,7 +55,7 @@ function buildQ(seg,i,n){
 }
 function drawImg(o,cv,box,img,lt,seg,final){
   if(!img.complete||!img.naturalWidth)return;const iw=img.naturalWidth,ih=img.naturalHeight;
-  const r=fit(iw,ih,seg.area||AREA);css(box,{left:r.x+'px',top:r.y+'px',width:r.w+'px',height:r.h+'px'});
+  const wide=!seg.area&&seg.motion!=='orbit'&&iw/ih>1.15;const r=fit(iw,ih,seg.area||(wide?{x:0,y:470,w:1080,h:880}:AREA));box.classList.toggle('shadow',!wide&&seg.motion!=='orbit'&&box.classList.contains('shadow'));css(box,{left:r.x+'px',top:r.y+'px',width:r.w+'px',height:r.h+'px'});
   if(cv.width!==Math.round(r.w)){cv.width=Math.round(r.w);cv.height=Math.round(r.h)}
   const g=cv.getContext('2d');g.imageSmoothingQuality='high';const m=seg.marks;
   let sx=0,sy=0,sw=iw,sh=ih;
