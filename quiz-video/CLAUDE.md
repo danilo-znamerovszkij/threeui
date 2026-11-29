@@ -6,6 +6,17 @@ Read this before you change anything in this project. It covers the idea, the ta
 
 ---
 
+## ⚑ Current direction (owner decision, round 2) — overrides §3 and parts of §4 below
+- **Design system:** `DESIGN.md` (Night Owl Gallery). It adapts the Apple museum-gallery analysis: alternating parchment and dark tiles, Inter, one accent (#0066cc / #2997ff), one artwork shadow, and **no gradients**.
+- **Aesthetic:** Renaissance and old-master art, shown cleanly. The artwork *is* the design.
+- **Simplicity:** dead simple, so a 12-year-old can play. A visual, sound or clip, then a 2–5 word question, then a 3–5 s timer, then the answer. 5 or 10 questions per video, fast.
+- **Content:** general knowledge from school and everyday culture (famous paintings, composers and their music, places, planets, famous drawings). No obscure trivia, no riddles, no tarot minutiae.
+- **The owl is the account avatar only.** It never appears inside the videos.
+- **No bar or pub references anywhere**, and no black boxes.
+- **Owner votes, round 1** (62 votes, `research/owner_votes_round1.json`):
+  - liked: art-led and music formats; split and full-bleed image layouts; untreated art; classical serifs
+  - disliked: riddles, out-loud prompts, owl hero, text-only screens
+
 ## 1. The idea
 
 Most trivia content is loud, cheap and forgettable: neon gradients, stock emoji, gotcha questions. Night Owl Quiz is the opposite. It is museum-grade curiosity delivered at TikTok speed.
