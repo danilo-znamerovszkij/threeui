@@ -1,5 +1,221 @@
 [
  {
+  "id": "museum_mix",
+  "title": "Night Owl mix",
+  "voice": "No voice · music: public-domain recordings",
+  "duration": 80,
+  "count": 10,
+  "src": "media/museum_mix.mp4",
+  "poster": "media/museum_mix.jpg",
+  "caption": "10 questions, all different. a painting, a planet, a city and four pieces of music. sound on",
+  "alt": "the music ones are where everyone drops points 🦉",
+  "hashtags": [
+   "#trivia",
+   "#quiz",
+   "#classicalmusic",
+   "#arthistory",
+   "#nightowlquiz"
+  ],
+  "pinned": "answers: paris, beethoven, saturn, leonardo da vinci, vivaldi, egypt, a flea, grieg, india, bach. score /10",
+  "cover": "10 questions · sound on",
+  "questions": [
+   {
+    "q": "Where is this?",
+    "a": "Paris",
+    "c": "The Eiffel Tower · photo, 1889"
+   },
+   {
+    "q": "Who composed this?",
+    "a": "Ludwig van Beethoven",
+    "c": "Symphony No. 5 · 1808"
+   },
+   {
+    "q": "Which planet?",
+    "a": "Saturn",
+    "c": "Its rings are mostly ice"
+   },
+   {
+    "q": "Who drew this?",
+    "a": "Leonardo da Vinci",
+    "c": "Vitruvian Man · c. 1490"
+   },
+   {
+    "q": "Who composed this?",
+    "a": "Antonio Vivaldi",
+    "c": "Spring, from The Four Seasons"
+   },
+   {
+    "q": "Where is this?",
+    "a": "Egypt",
+    "c": "The Great Pyramid of Giza · photo, 1857"
+   },
+   {
+    "q": "What is this?",
+    "a": "A flea",
+    "c": "Under a microscope · Robert Hooke, 1665"
+   },
+   {
+    "q": "Who composed this?",
+    "a": "Edvard Grieg",
+    "c": "In the Hall of the Mountain King"
+   },
+   {
+    "q": "Where is this?",
+    "a": "India",
+    "c": "The Taj Mahal, Agra · c. 1890"
+   },
+   {
+    "q": "Who composed this?",
+    "a": "Johann Sebastian Bach",
+    "c": "Toccata and Fugue in D minor"
+   }
+  ]
+ },
+ {
+  "id": "museum_faces",
+  "title": "Who is this?",
+  "voice": "No voice · music: public-domain recordings",
+  "duration": 70,
+  "count": 10,
+  "src": "media/museum_faces.mp4",
+  "poster": "media/museum_faces.jpg",
+  "caption": "10 famous faces from old paintings and engravings. can you name them all?",
+  "alt": "you know their names. do you know their faces? 🦉",
+  "hashtags": [
+   "#history",
+   "#famouspeople",
+   "#trivia",
+   "#quiz",
+   "#nightowlquiz"
+  ],
+  "pinned": "answers: shakespeare, mozart, leonardo da vinci, beethoven, darwin, elizabeth i, galileo, bach, vivaldi, copernicus. score /10",
+  "cover": "who is this?",
+  "questions": [
+   {
+    "q": "Who is this?",
+    "a": "William Shakespeare",
+    "c": "Playwright · 1564–1616"
+   },
+   {
+    "q": "Who is this?",
+    "a": "Wolfgang Amadeus Mozart",
+    "c": "Composer · 1756–1791"
+   },
+   {
+    "q": "Who is this?",
+    "a": "Leonardo da Vinci",
+    "c": "Artist and inventor · 1452–1519"
+   },
+   {
+    "q": "Who is this?",
+    "a": "Ludwig van Beethoven",
+    "c": "Composer · 1770–1827"
+   },
+   {
+    "q": "Who is this?",
+    "a": "Charles Darwin",
+    "c": "Naturalist · 1809–1882"
+   },
+   {
+    "q": "Who is this?",
+    "a": "Queen Elizabeth I",
+    "c": "Queen of England · 1558–1603"
+   },
+   {
+    "q": "Who is this?",
+    "a": "Galileo Galilei",
+    "c": "Astronomer · 1564–1642"
+   },
+   {
+    "q": "Who is this?",
+    "a": "Johann Sebastian Bach",
+    "c": "Composer · 1685–1750"
+   },
+   {
+    "q": "Who is this?",
+    "a": "Antonio Vivaldi",
+    "c": "Composer · 1678–1741"
+   },
+   {
+    "q": "Who is this?",
+    "a": "Nicolaus Copernicus",
+    "c": "Astronomer · 1473–1543"
+   }
+  ]
+ },
+ {
+  "id": "museum_paintings",
+  "title": "What is this called?",
+  "voice": "No voice · music: public-domain recordings",
+  "duration": 70,
+  "count": 10,
+  "src": "media/museum_paintings.mp4",
+  "poster": "media/museum_paintings.jpg",
+  "caption": "10 famous paintings. you have seen every one. can you name them?",
+  "alt": "everyone gets the first three. the last three are for the art kids 🎨",
+  "hashtags": [
+   "#arthistory",
+   "#painting",
+   "#artquiz",
+   "#trivia",
+   "#nightowlquiz"
+  ],
+  "pinned": "answers: mona lisa, the starry night, the scream, the creation of adam, the great wave, girl with a pearl earring, the birth of venus, the night watch, the school of athens, las meninas. score /10",
+  "cover": "name the painting",
+  "questions": [
+   {
+    "q": "What is this called?",
+    "a": "Mona Lisa",
+    "c": "Leonardo da Vinci · c. 1503"
+   },
+   {
+    "q": "What is this called?",
+    "a": "The Starry Night",
+    "c": "Vincent van Gogh · 1889"
+   },
+   {
+    "q": "What is this called?",
+    "a": "The Scream",
+    "c": "Edvard Munch · 1893"
+   },
+   {
+    "q": "What is this called?",
+    "a": "The Creation of Adam",
+    "c": "Michelangelo · c. 1512"
+   },
+   {
+    "q": "What is this called?",
+    "a": "The Great Wave",
+    "c": "Hokusai · c. 1831"
+   },
+   {
+    "q": "What is this called?",
+    "a": "Girl with a Pearl Earring",
+    "c": "Johannes Vermeer · c. 1665"
+   },
+   {
+    "q": "What is this called?",
+    "a": "The Birth of Venus",
+    "c": "Sandro Botticelli · c. 1485"
+   },
+   {
+    "q": "What is this called?",
+    "a": "The Night Watch",
+    "c": "Rembrandt · 1642"
+   },
+   {
+    "q": "What is this called?",
+    "a": "The School of Athens",
+    "c": "Raphael · c. 1510"
+   },
+   {
+    "q": "What is this called?",
+    "a": "Las Meninas",
+    "c": "Diego Velázquez · 1656"
+   }
+  ]
+ },
+ {
   "id": "paintings",
   "title": "Who painted this?",
   "voice": "American woman · Kokoro “Heart”",
@@ -74,8 +290,8 @@
  {
   "id": "composers",
   "title": "Who composed this?",
-  "voice": "British man · Kokoro “George”",
-  "duration": 51,
+  "voice": "No voice · music: public-domain recordings",
+  "duration": 49,
   "count": 5,
   "src": "media/composers.mp4",
   "poster": "media/composers.jpg",

@@ -64,22 +64,22 @@ def build(video):
             seg['bars'] = [[0.03] * 36] * int(start * 30) + bars_from(clip)
             think_s = start + it.get('listen', 3.5)  # music keeps playing under the timer and the reveal
         else:
-            look = max(1.2, (0.15 + dur(qv) + 0.25) if qv is not None else 1.2)
+            look = max(video.get('look', 1.2), (0.15 + dur(qv) + 0.25) if qv is not None else 0)
             think_s = look
         think_e = think_s + think
         reveal = think_e + 0.05
         atxt = it.get('answer_voice', it['answer']); atxt += '' if atxt[-1] in '.!?' else '.'  # a full stop stops Kokoro adding a trailing vowel
         av = tts(atxt, voice, speed) if narrate else None
         if av is not None: vo.append((t0 + reveal + 0.1, av))
-        hold = max(it.get('hold', 1.7), dur(av) + 0.6) if av is not None else it.get('hold', 1.7)
+        hold = max(it.get('hold', 1.7), dur(av) + 0.6) if av is not None else it.get('hold', video.get('hold', 1.7))
         if 'audio' in it:
             hold = max(hold, start + L / SR - reveal)
         seg['marks'] = {'think': think_s, 'thinkEnd': think_e, 'reveal': reveal, 'end': reveal + hold}
         seg['t0'], seg['t1'] = t0, t0 + reveal + hold
-        if use_sfx:
+        if use_sfx and not ('audio' in it and video.get('quiet_music', True)):
             for k in range(int(think)):
-                fx.append((t0 + think_s + k, 'tick', -22))
-            fx.append((t0 + reveal, 'ding', -15))
+                fx.append((t0 + think_s + k, 'tick', video.get('tick_db', -22)))
+            fx.append((t0 + reveal, 'ding', video.get('ding_db', -15)))
         segs.append(seg); t = seg['t1']
     end = video.get('end', {})
     ev = tts(end.get('voice', end.get('title', 'How many did you get?')), voice, speed) if narrate else None
@@ -95,9 +95,24 @@ def build(video):
         s = int(tt * SR); L = min(len(a), n - s); mix[s:s + L] += a[:L]
     for tt, name, g in fx:
         a = S[name] * 10 ** (g / 20); s = int(tt * SR); L = min(len(a), n - s); mix[s:s + L] += a[:L]
+    bed = video.get('bed')
+    if bed:  # a quiet public-domain bed under the non-music questions; it fades out wherever a music question plays
+        B = load_audio(os.path.join(ROOT, 'assets', bed['src']))[int(bed.get('start', 0) * SR):]
+        if len(B) < n: B = np.tile(B, int(n / max(1, len(B))) + 1)
+        B = B[:n] / (np.max(np.abs(B[:n])) or 1) * bed.get('gain', 0.3)
+        env = np.ones(n, np.float32); f = int(.5 * SR)
+        for sg, it in zip(segs, video['items']):
+            if 'audio' in it:
+                s0, s1 = int(sg['t0'] * SR), int(sg['t1'] * SR)
+                env[max(0, s0 - f):s0] = np.minimum(env[max(0, s0 - f):s0], np.linspace(1, 0, s0 - max(0, s0 - f)))
+                env[s0:s1] = 0
+                env[s1:s1 + f] = np.minimum(env[s1:s1 + f], np.linspace(0, 1, len(env[s1:s1 + f])))
+        e = int(total * SR); env[max(0, e - int(1.5 * SR)):e] *= np.linspace(1, 0, e - max(0, e - int(1.5 * SR)))
+        env[:int(.3 * SR)] *= np.linspace(0, 1, int(.3 * SR))
+        mix += B * env
     mix = mix[:int(total * SR)]
     mix = mix / (np.max(np.abs(mix)) or 1) * 0.89
-    ep = {'name': video['name'], 'title': video['title'], 'voice': voice, 'fps': 30, 'duration': round(total, 3), 'segments': segs}
+    ep = {'handle': video.get('handle', '@nightowl_quiz'), 'name': video['name'], 'title': video['title'], 'voice': voice, 'fps': 30, 'duration': round(total, 3), 'segments': segs}
     out = os.path.join(ROOT, 'out', 'gallery', video['name']); os.makedirs(out, exist_ok=True)
     sf.write(os.path.join(out, 'audio.wav'), mix, SR)
     json.dump(ep, open(os.path.join(out, 'episode.json'), 'w'), ensure_ascii=False)

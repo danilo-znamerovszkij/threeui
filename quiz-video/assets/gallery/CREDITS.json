@@ -509,5 +509,77 @@
   "title": "Tight crops (black margin removed) of the planets/ images",
   "artist": "see planets/ entries",
   "license": "same as the planets/ source images"
+ },
+ {
+  "slug": "shakespeare",
+  "file": "faces/shakespeare.jpg",
+  "title": "William Shakespeare (Droeshout portrait, First Folio) (cropped to the face; inscription removed)",
+  "artist": "Martin Droeshout",
+  "date": "1623",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Shakespeare_Droeshout_1623.jpg",
+  "license": "Public Domain"
+ },
+ {
+  "slug": "leonardo",
+  "file": "faces/leonardo.jpg",
+  "title": "Leonardo da Vinci. Line engraving by R. Morghen after Leonardo da Vinci. (cropped to the face; inscription removed)",
+  "artist": "Leonardo da Vinci; Raffaello Sanzio Morghen",
+  "date": "undated",
+  "source_url": "https://wellcomecollection.org/works/s9mb8wwv",
+  "license": "Public Domain Mark 1.0"
+ },
+ {
+  "slug": "darwin",
+  "file": "faces/darwin.jpg",
+  "title": "Charles Robert Darwin. Lithograph. (cropped to the face; inscription removed)",
+  "artist": "Unknown",
+  "date": "undated",
+  "source_url": "https://wellcomecollection.org/works/bzrkyd8f",
+  "license": "Public Domain Mark 1.0"
+ },
+ {
+  "slug": "elizabeth",
+  "file": "faces/elizabeth.jpg",
+  "title": "Queen Elizabeth I, holding a sceptre and an orb, wearing the dress she customarily wore at the opening of Parliament. Engraving after I. Oliver, 1620. (cropped to the face; inscription removed)",
+  "artist": "Oliver, Isaac",
+  "date": "1600-1699",
+  "source_url": "https://wellcomecollection.org/works/rxth9cwa",
+  "license": "Public Domain Mark 1.0"
+ },
+ {
+  "slug": "galileo",
+  "file": "faces/galileo.jpg",
+  "title": "Galileo Galilei. Line engraving. (cropped to the face; inscription removed)",
+  "artist": "Unknown",
+  "date": "undated",
+  "source_url": "https://wellcomecollection.org/works/z5f95559",
+  "license": "Public Domain Mark 1.0"
+ },
+ {
+  "slug": "copernicus",
+  "file": "faces/copernicus.jpg",
+  "title": "Nicolaus Copernicus. Line engraving. (cropped to the face; inscription removed)",
+  "artist": "Unknown",
+  "date": "undated",
+  "source_url": "https://wellcomecollection.org/works/gc3n23d5",
+  "license": "Public Domain Mark 1.0"
+ },
+ {
+  "slug": "columbus",
+  "file": "faces/columbus.jpg",
+  "title": "Christopher Columbus (cropped to the face; inscription removed)",
+  "artist": "André Thevet (1502-1590) Details on Google Art Project",
+  "date": "1584",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Unidentified_Artist_-_Christopher_Columbus_-_Google_Art_Project.jpg",
+  "license": "Public Domain"
+ },
+ {
+  "slug": "newton",
+  "file": "faces/newton.jpg",
+  "title": "Sir Isaac Newton. Etching by W. Hoare, 1734. (cropped to the face; inscription removed)",
+  "artist": "Unknown",
+  "date": "1734",
+  "source_url": "https://wellcomecollection.org/works/w84b6gde",
+  "license": "Public Domain Mark 1.0"
  }
 ]

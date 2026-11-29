@@ -130,5 +130,21 @@
   "performer": "Free Tim",
   "source_url": "https://archive.org/details/parso-19df9720a290ff3dd7678eebf0ac9a400a8406e9",
   "license": "CC0 1.0"
+ },
+ {
+  "slug": "bed_bach_goldberg_aria",
+  "piece": "Goldberg Variations, BWV 988 - Aria (from 0:09, 150 s, gently levelled, background bed)",
+  "composer": "Johann Sebastian Bach",
+  "performer": "Kimiko Ishizaka, piano (Open Goldberg Variations, via the Musopen collection)",
+  "source_url": "https://archive.org/details/MusopenCollectionAsFlac",
+  "license": "Public Domain (released to the public domain; PDM 1.0)"
+ },
+ {
+  "slug": "bed_grieg_morning_mood",
+  "piece": "Peer Gynt Suite No. 1, Op. 46 - I. Morning Mood (first 120 s, background bed)",
+  "composer": "Edvard Grieg",
+  "performer": "Czech National Symphony Orchestra as 'Musopen Symphony Orchestra' (Musopen Kickstarter, 2012)",
+  "source_url": "https://archive.org/details/musopen-dvd-in-lossless-flac-format",
+  "license": "Public Domain (released to the public domain by Musopen; PDM 1.0)"
  }
 ]

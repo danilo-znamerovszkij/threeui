@@ -474,5 +474,295 @@
    "title": "How many did you get?",
    "sub": "out of 5"
   }
+ },
+ {
+  "name": "museum_mix",
+  "title": "Night Owl mix",
+  "items": [
+   {
+    "image": "gallery/places/paris-eiffel.jpg",
+    "q": "Where is this?",
+    "answer": "Paris",
+    "caption": "The Eiffel Tower · photo, 1889",
+    "tile": "wall"
+   },
+   {
+    "audio": "music/beethoven_symphony_5_clean.m4a",
+    "portrait": "gallery/composers/beethoven.jpg",
+    "q": "Who composed this?",
+    "answer": "Ludwig van Beethoven",
+    "caption": "Symphony No. 5 · 1808",
+    "tile": "wall",
+    "hold": 0.6
+   },
+   {
+    "image": "gallery/planets/tight/saturn.jpg",
+    "q": "Which planet?",
+    "answer": "Saturn",
+    "caption": "Its rings are mostly ice",
+    "tile": "wall"
+   },
+   {
+    "image": "gallery/whatisthis/vitruvian-man.jpg",
+    "q": "Who drew this?",
+    "answer": "Leonardo da Vinci",
+    "caption": "Vitruvian Man · c. 1490",
+    "tile": "wall"
+   },
+   {
+    "audio": "music/vivaldi_spring_clean.m4a",
+    "portrait": "gallery/composers/vivaldi.jpg",
+    "q": "Who composed this?",
+    "answer": "Antonio Vivaldi",
+    "caption": "Spring, from The Four Seasons",
+    "tile": "wall",
+    "hold": 0.6
+   },
+   {
+    "image": "gallery/places/giza-pyramids.jpg",
+    "q": "Where is this?",
+    "answer": "Egypt",
+    "caption": "The Great Pyramid of Giza · photo, 1857",
+    "tile": "wall"
+   },
+   {
+    "image": "gallery/whatisthis/hooke-flea.jpg",
+    "q": "What is this?",
+    "answer": "A flea",
+    "caption": "Under a microscope · Robert Hooke, 1665",
+    "tile": "wall"
+   },
+   {
+    "audio": "music/grieg_in_the_hall_of_the_mountain_king.m4a",
+    "portrait": "gallery/composers/grieg.jpg",
+    "q": "Who composed this?",
+    "answer": "Edvard Grieg",
+    "caption": "In the Hall of the Mountain King",
+    "tile": "wall",
+    "hold": 0.6
+   },
+   {
+    "image": "gallery/places/taj-mahal.jpg",
+    "q": "Where is this?",
+    "answer": "India",
+    "caption": "The Taj Mahal, Agra · c. 1890",
+    "tile": "wall"
+   },
+   {
+    "audio": "music/bach_toccata_organ_clean.m4a",
+    "portrait": "gallery/composers/bach.jpg",
+    "q": "Who composed this?",
+    "answer": "Johann Sebastian Bach",
+    "caption": "Toccata and Fugue in D minor",
+    "tile": "wall",
+    "hold": 0.6
+   }
+  ],
+  "end": {
+   "title": "How many did you get?",
+   "sub": "out of 10 · tell us in the comments"
+  },
+  "voice": "af_heart",
+  "narrate": false,
+  "sfx": true,
+  "quiet_music": true,
+  "tick_db": -34,
+  "ding_db": -24,
+  "look": 1.4,
+  "hold": 2.3,
+  "handle": "@nightowl_quiz",
+  "bed": {
+   "src": "music/bed_bach_goldberg_aria.ogg",
+   "start": 0,
+   "gain": 0.16
+  }
+ },
+ {
+  "name": "museum_faces",
+  "title": "Who is this?",
+  "items": [
+   {
+    "image": "gallery/faces/shakespeare.jpg",
+    "q": "Who is this?",
+    "answer": "William Shakespeare",
+    "caption": "Playwright · 1564–1616",
+    "tile": "wall"
+   },
+   {
+    "image": "gallery/composers/mozart.jpg",
+    "q": "Who is this?",
+    "answer": "Wolfgang Amadeus Mozart",
+    "caption": "Composer · 1756–1791",
+    "tile": "wall"
+   },
+   {
+    "image": "gallery/faces/leonardo.jpg",
+    "q": "Who is this?",
+    "answer": "Leonardo da Vinci",
+    "caption": "Artist and inventor · 1452–1519",
+    "tile": "wall"
+   },
+   {
+    "image": "gallery/composers/beethoven.jpg",
+    "q": "Who is this?",
+    "answer": "Ludwig van Beethoven",
+    "caption": "Composer · 1770–1827",
+    "tile": "wall"
+   },
+   {
+    "image": "gallery/faces/darwin.jpg",
+    "q": "Who is this?",
+    "answer": "Charles Darwin",
+    "caption": "Naturalist · 1809–1882",
+    "tile": "wall"
+   },
+   {
+    "image": "gallery/faces/elizabeth.jpg",
+    "q": "Who is this?",
+    "answer": "Queen Elizabeth I",
+    "caption": "Queen of England · 1558–1603",
+    "tile": "wall"
+   },
+   {
+    "image": "gallery/faces/galileo.jpg",
+    "q": "Who is this?",
+    "answer": "Galileo Galilei",
+    "caption": "Astronomer · 1564–1642",
+    "tile": "wall"
+   },
+   {
+    "image": "gallery/composers/bach.jpg",
+    "q": "Who is this?",
+    "answer": "Johann Sebastian Bach",
+    "caption": "Composer · 1685–1750",
+    "tile": "wall"
+   },
+   {
+    "image": "gallery/composers/vivaldi.jpg",
+    "q": "Who is this?",
+    "answer": "Antonio Vivaldi",
+    "caption": "Composer · 1678–1741",
+    "tile": "wall"
+   },
+   {
+    "image": "gallery/faces/copernicus.jpg",
+    "q": "Who is this?",
+    "answer": "Nicolaus Copernicus",
+    "caption": "Astronomer · 1473–1543",
+    "tile": "wall"
+   }
+  ],
+  "end": {
+   "title": "How many did you get?",
+   "sub": "out of 10 · tell us in the comments"
+  },
+  "voice": "af_heart",
+  "narrate": false,
+  "sfx": true,
+  "quiet_music": true,
+  "tick_db": -34,
+  "ding_db": -24,
+  "look": 1.4,
+  "hold": 2.3,
+  "handle": "@nightowl_quiz",
+  "bed": {
+   "src": "music/bed_grieg_morning_mood.ogg",
+   "start": 0,
+   "gain": 0.34
+  }
+ },
+ {
+  "name": "museum_paintings",
+  "title": "What is this called?",
+  "items": [
+   {
+    "image": "gallery/paintings/mona-lisa.jpg",
+    "q": "What is this called?",
+    "answer": "Mona Lisa",
+    "caption": "Leonardo da Vinci · c. 1503",
+    "tile": "wall"
+   },
+   {
+    "image": "gallery/paintings/starry-night.jpg",
+    "q": "What is this called?",
+    "answer": "The Starry Night",
+    "caption": "Vincent van Gogh · 1889",
+    "tile": "wall"
+   },
+   {
+    "image": "gallery/paintings/the-scream.jpg",
+    "q": "What is this called?",
+    "answer": "The Scream",
+    "caption": "Edvard Munch · 1893",
+    "tile": "wall"
+   },
+   {
+    "image": "gallery/paintings/creation-of-adam.jpg",
+    "q": "What is this called?",
+    "answer": "The Creation of Adam",
+    "caption": "Michelangelo · c. 1512",
+    "tile": "wall"
+   },
+   {
+    "image": "gallery/paintings/great-wave.jpg",
+    "q": "What is this called?",
+    "answer": "The Great Wave",
+    "caption": "Hokusai · c. 1831",
+    "tile": "wall"
+   },
+   {
+    "image": "gallery/paintings/girl-with-a-pearl-earring.jpg",
+    "q": "What is this called?",
+    "answer": "Girl with a Pearl Earring",
+    "caption": "Johannes Vermeer · c. 1665",
+    "tile": "wall"
+   },
+   {
+    "image": "gallery/paintings/birth-of-venus.jpg",
+    "q": "What is this called?",
+    "answer": "The Birth of Venus",
+    "caption": "Sandro Botticelli · c. 1485",
+    "tile": "wall"
+   },
+   {
+    "image": "gallery/paintings/night-watch.jpg",
+    "q": "What is this called?",
+    "answer": "The Night Watch",
+    "caption": "Rembrandt · 1642",
+    "tile": "wall"
+   },
+   {
+    "image": "gallery/paintings/school-of-athens.jpg",
+    "q": "What is this called?",
+    "answer": "The School of Athens",
+    "caption": "Raphael · c. 1510",
+    "tile": "wall"
+   },
+   {
+    "image": "gallery/paintings/las-meninas.jpg",
+    "q": "What is this called?",
+    "answer": "Las Meninas",
+    "caption": "Diego Velázquez · 1656",
+    "tile": "wall"
+   }
+  ],
+  "end": {
+   "title": "How many did you get?",
+   "sub": "out of 10 · tell us in the comments"
+  },
+  "voice": "af_heart",
+  "narrate": false,
+  "sfx": true,
+  "quiet_music": true,
+  "tick_db": -34,
+  "ding_db": -24,
+  "look": 1.4,
+  "hold": 2.3,
+  "handle": "@nightowl_quiz",
+  "bed": {
+   "src": "music/bed_bach_goldberg_aria.ogg",
+   "start": 70,
+   "gain": 0.32
+  }
  }
 ]
