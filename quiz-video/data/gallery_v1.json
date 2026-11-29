@@ -285,5 +285,142 @@
    "sub": "out of 10",
    "tile": "void"
   }
+ },
+ {
+  "name": "places",
+  "title": "Where is this?",
+  "voice": "af_heart",
+  "items": [
+   {
+    "image": "gallery/places/rome-colosseum.jpg",
+    "q": "Where is this?",
+    "answer": "Rome",
+    "caption": "The Colosseum · Piranesi, 1750s",
+    "motion": "pan",
+    "dir": 1,
+    "fy": 0.5,
+    "tile": "light"
+   },
+   {
+    "image": "gallery/places/giza-pyramids.jpg",
+    "q": "Where is this?",
+    "answer": "Egypt",
+    "caption": "The Great Pyramid of Giza · photo, 1857",
+    "motion": "pan",
+    "dir": -1,
+    "fy": 0.5,
+    "tile": "dark"
+   },
+   {
+    "image": "gallery/places/venice.jpg",
+    "q": "Where is this?",
+    "answer": "Venice",
+    "caption": "The Grand Canal · Guardi, c. 1760",
+    "motion": "pan",
+    "dir": 1,
+    "fy": 0.5,
+    "tile": "light"
+   },
+   {
+    "image": "gallery/places/mount-fuji.jpg",
+    "q": "Where is this?",
+    "answer": "Mount Fuji, Japan",
+    "caption": "Hokusai, c. 1831",
+    "motion": "pan",
+    "dir": -1,
+    "fy": 0.5,
+    "tile": "dark"
+   },
+   {
+    "image": "gallery/places/niagara-falls.jpg",
+    "q": "Where is this?",
+    "answer": "Niagara Falls",
+    "caption": "Thomas Cole, 1830",
+    "motion": "pan",
+    "dir": 1,
+    "fy": 0.5,
+    "tile": "light"
+   }
+  ],
+  "end": {
+   "title": "How many did you get?",
+   "sub": "out of 5"
+  }
+ },
+ {
+  "name": "whatisthis",
+  "title": "What is this?",
+  "voice": "bm_fable",
+  "items": [
+   {
+    "image": "gallery/whatisthis/hooke-flea.jpg",
+    "q": "What is this?",
+    "answer": "A flea",
+    "caption": "Under a microscope · Robert Hooke, 1665",
+    "motion": "zoomout",
+    "focus": [
+     0.85,
+     0.3
+    ],
+    "zoom": 3.0,
+    "tile": "light"
+   },
+   {
+    "image": "gallery/whatisthis/narwhal.jpg",
+    "q": "What animal is this?",
+    "answer": "A narwhal",
+    "caption": "Its “horn” is actually a giant tooth",
+    "motion": "zoomout",
+    "focus": [
+     0.7,
+     0.35
+    ],
+    "zoom": 2.6,
+    "tile": "dark"
+   },
+   {
+    "image": "gallery/whatisthis/leonardo-helicopter.jpg",
+    "q": "What is this?",
+    "answer": "A flying machine",
+    "caption": "Leonardo da Vinci’s “aerial screw” · c. 1489",
+    "motion": "zoomout",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "zoom": 2.4,
+    "tile": "light"
+   },
+   {
+    "image": "gallery/whatisthis/vitruvian-man.jpg",
+    "q": "Who drew this?",
+    "answer": "Leonardo da Vinci",
+    "caption": "Vitruvian Man · c. 1490",
+    "motion": "zoomout",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "zoom": 3.0,
+    "tile": "dark"
+   },
+   {
+    "image": "gallery/whatisthis/durer-young-hare.jpg",
+    "q": "Who painted this?",
+    "answer": "Albrecht Dürer",
+    "caption": "Young Hare · 1502",
+    "motion": "zoomout",
+    "focus": [
+     0.75,
+     0.45
+    ],
+    "zoom": 3.0,
+    "tile": "light"
+   }
+  ],
+  "end": {
+   "title": "How many did you get?",
+   "sub": "out of 5"
+  }
  }
 ]
