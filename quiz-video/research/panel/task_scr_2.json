@@ -1,0 +1,79 @@
+{
+ "task": "scr_2",
+ "personas": [
+  {
+   "id": "tiktok-07",
+   "bio": "34-year-old man living in United States; education: graduate degree; works as: lab technician; loves trivia apps, has travelled abroad a lot."
+  },
+  {
+   "id": "tiktok-08",
+   "bio": "36-year-old woman living in United States; education: some college / associate degree; works as: civil servant; into gardening, plays pub quizzes now and then."
+  },
+  {
+   "id": "tiktok-09",
+   "bio": "40-year-old woman living in Ireland; education: graduate degree; works as: farmer; reads novels, watches a lot of sport."
+  }
+ ],
+ "items": [
+  {
+   "item": "0877",
+   "image": "/home/user/threeui/quiz-video/out/screens/0877.jpg"
+  },
+  {
+   "item": "0535",
+   "image": "/home/user/threeui/quiz-video/out/screens/0535.jpg"
+  },
+  {
+   "item": "0760",
+   "image": "/home/user/threeui/quiz-video/out/screens/0760.jpg"
+  },
+  {
+   "item": "0528",
+   "image": "/home/user/threeui/quiz-video/out/screens/0528.jpg"
+  },
+  {
+   "item": "0097",
+   "image": "/home/user/threeui/quiz-video/out/screens/0097.jpg"
+  },
+  {
+   "item": "0705",
+   "image": "/home/user/threeui/quiz-video/out/screens/0705.jpg"
+  },
+  {
+   "item": "0777",
+   "image": "/home/user/threeui/quiz-video/out/screens/0777.jpg"
+  },
+  {
+   "item": "0843",
+   "image": "/home/user/threeui/quiz-video/out/screens/0843.jpg"
+  },
+  {
+   "item": "0359",
+   "image": "/home/user/threeui/quiz-video/out/screens/0359.jpg"
+  },
+  {
+   "item": "0086",
+   "image": "/home/user/threeui/quiz-video/out/screens/0086.jpg"
+  },
+  {
+   "item": "0094",
+   "image": "/home/user/threeui/quiz-video/out/screens/0094.jpg"
+  },
+  {
+   "item": "0629",
+   "image": "/home/user/threeui/quiz-video/out/screens/0629.jpg"
+  },
+  {
+   "item": "0167",
+   "image": "/home/user/threeui/quiz-video/out/screens/0167.jpg"
+  },
+  {
+   "item": "0489",
+   "image": "/home/user/threeui/quiz-video/out/screens/0489.jpg"
+  },
+  {
+   "item": "0642",
+   "image": "/home/user/threeui/quiz-video/out/screens/0642.jpg"
+  }
+ ]
+}

@@ -1,0 +1,2553 @@
+{
+  "meta": {
+    "brand": "Night Owl Quiz",
+    "note": "Special formats bank. chgk questions are original, written in the spirit of 'What? Where? When?'.",
+    "version": 1
+  },
+  "chgk": [
+    {
+      "id": "nf-chgk-001",
+      "question": "Old sailors tossed a rope with evenly spaced knots overboard and counted how many slipped out in a set time. What do we still call the result?",
+      "answer": "Knots (nautical speed)",
+      "logic": "Knots counted against a timer measured speed; the unit kept the name.",
+      "difficulty": "easy",
+      "hooks": [
+        "Sailors counted. We still do.",
+        "Rope, water, timer."
+      ]
+    },
+    {
+      "id": "nf-chgk-002",
+      "question": "Engineers say there's one shape a manhole cover should be, so it can never fall through its own hole. Which shape, and why does it work?",
+      "answer": "Round",
+      "logic": "A circle has the same width in every direction, so it can't drop through the opening.",
+      "difficulty": "easy",
+      "hooks": [
+        "The street has a secret shape.",
+        "Why this shape, always?"
+      ]
+    },
+    {
+      "id": "nf-chgk-003",
+      "question": "In chess notation, the king is K. The knight starts with K too, but must make do with another letter. Which?",
+      "answer": "N",
+      "logic": "K was already taken by the king, so the knight is written N.",
+      "difficulty": "easy",
+      "hooks": [
+        "Two pieces, one letter.",
+        "Chess people know this."
+      ]
+    },
+    {
+      "id": "nf-chgk-004",
+      "question": "Pencil leads are graded from H to B. If H stands for hard, what does B stand for?",
+      "answer": "Black",
+      "logic": "Softer leads leave darker marks, so B means blackness.",
+      "difficulty": "easy",
+      "hooks": [
+        "Look at your pencil.",
+        "H is hard. B is...?"
+      ]
+    },
+    {
+      "id": "nf-chgk-005",
+      "question": "Fold an A4 sheet in half and you get A5 with exactly the same proportions. What ratio between the sides makes this trick possible?",
+      "answer": "Square root of 2 (about 1:1.414)",
+      "logic": "Halving keeps the shape only if long/short = 2 x short/long, so the ratio is √2.",
+      "difficulty": "hard",
+      "hooks": [
+        "Paper hides a number.",
+        "Fold it. Same shape."
+      ]
+    },
+    {
+      "id": "nf-chgk-006",
+      "question": "In 1752 British people went to bed on 2 September and woke up on 14 September. Nobody overslept. What happened?",
+      "answer": "Britain switched to the Gregorian calendar",
+      "logic": "Adopting the Gregorian calendar required dropping 11 days.",
+      "difficulty": "medium",
+      "hooks": [
+        "Eleven days vanished.",
+        "Nobody overslept."
+      ]
+    },
+    {
+      "id": "nf-chgk-007",
+      "question": "Italians call it 'little snail', the Dutch 'monkey's tail', Russians 'little dog'. You type it every day. What is it?",
+      "answer": "The @ sign",
+      "logic": "Chiocciola, apenstaartje, sobachka: all nicknames for the at-sign's curly shape.",
+      "difficulty": "easy",
+      "hooks": [
+        "You type it daily.",
+        "Snail, monkey, dog."
+      ]
+    },
+    {
+      "id": "nf-chgk-008",
+      "question": "At night every lighthouse looks the same from the sea, yet sailors can always tell which one they're looking at. What gives each away?",
+      "answer": "Its own unique flash pattern",
+      "logic": "Each light has a distinct rhythm of flashes, its 'signature', marked on charts.",
+      "difficulty": "medium",
+      "hooks": [
+        "Every light has a name.",
+        "Sailors read the dark."
+      ]
+    },
+    {
+      "id": "nf-chgk-009",
+      "question": "Pilots in distress repeat an English-looking word three times. It's borrowed from French and means 'help me'. Which word?",
+      "answer": "Mayday",
+      "logic": "From French m'aider, 'help me', spelled the way English speakers hear it.",
+      "difficulty": "easy",
+      "hooks": [
+        "Said three times. Always.",
+        "French hides in the cockpit."
+      ]
+    },
+    {
+      "id": "nf-chgk-010",
+      "question": "A smooth golf ball would land far shorter than a normal one. What do golf balls have on their surface to fly farther?",
+      "answer": "Dimples",
+      "logic": "Dimples create a thin turbulent layer that cuts drag, so the ball carries farther.",
+      "difficulty": "easy",
+      "hooks": [
+        "Smooth is slow.",
+        "Golfers know the secret."
+      ]
+    },
+    {
+      "id": "nf-chgk-011",
+      "question": "Some people see about 16 sunrises every single day, and none of them live on Earth. Where do they live?",
+      "answer": "The International Space Station",
+      "logic": "The ISS orbits roughly every 90 minutes, giving about 16 sunrises a day.",
+      "difficulty": "medium",
+      "hooks": [
+        "16 sunrises a day.",
+        "Nobody here sees it."
+      ]
+    },
+    {
+      "id": "nf-chgk-012",
+      "question": "In 1957 two engineers sealed two shower curtains together, hoping to sell textured wallpaper. It flopped as decor, but you've definitely popped it. What is it?",
+      "answer": "Bubble wrap",
+      "logic": "Fielding and Chavannes' failed wallpaper became packing material.",
+      "difficulty": "medium",
+      "hooks": [
+        "A failed wallpaper.",
+        "You've popped this."
+      ]
+    },
+    {
+      "id": "nf-chgk-013",
+      "question": "In Japanese one reading of the number four, 'shi', sounds like the word for death. So what do many Japanese hospitals and hotels quietly leave out?",
+      "answer": "Room or floor number 4",
+      "logic": "Avoiding the unlucky number, buildings skip 4 in numbering.",
+      "difficulty": "easy",
+      "hooks": [
+        "A number goes missing.",
+        "Sound can be unlucky."
+      ]
+    },
+    {
+      "id": "nf-chgk-014",
+      "question": "Old ships steered with a big oar on the right side, the 'steer board'. Which side therefore faced the quay when docking, and got its name from it?",
+      "answer": "Port (left side)",
+      "logic": "The steering oar was on the right, so ships tied up on the left, the port side.",
+      "difficulty": "medium",
+      "hooks": [
+        "Left has a harbour name.",
+        "Follow the oar."
+      ]
+    },
+    {
+      "id": "nf-chgk-015",
+      "question": "An 18th-century earl is said to have asked for meat between bread so he could keep playing cards. His title gave the world a word. Which?",
+      "answer": "Sandwich",
+      "logic": "The 4th Earl of Sandwich lent his title to the snack.",
+      "difficulty": "easy",
+      "hooks": [
+        "A title you eat.",
+        "He wouldn't leave the table."
+      ]
+    },
+    {
+      "id": "nf-chgk-016",
+      "question": "On one planet the Sun rises in the west, and a single day there lasts longer than its whole year. Which planet?",
+      "answer": "Venus",
+      "logic": "Venus spins backwards and so slowly that its day (243 Earth days) outlasts its year (225).",
+      "difficulty": "medium",
+      "hooks": [
+        "A day longer than a year.",
+        "The Sun rises in the west."
+      ]
+    },
+    {
+      "id": "nf-chgk-017",
+      "question": "The word on the front of many ambulances is written backwards. Who is it actually written for?",
+      "answer": "Drivers ahead, looking in their mirrors",
+      "logic": "Mirror writing reads correctly in a rear-view mirror.",
+      "difficulty": "easy",
+      "hooks": [
+        "It's backwards on purpose.",
+        "Check your mirror."
+      ]
+    },
+    {
+      "id": "nf-chgk-018",
+      "question": "Soldiers marching onto a bridge are often ordered to break step. What are they trying not to do to the bridge?",
+      "answer": "Make it resonate (shake in rhythm)",
+      "logic": "Marching in step can match a bridge's natural frequency; Britain's Broughton bridge collapsed in 1831.",
+      "difficulty": "medium",
+      "hooks": [
+        "An order that saves bridges.",
+        "Why break step?"
+      ]
+    },
+    {
+      "id": "nf-chgk-019",
+      "question": "Before engines, a spotted dog trotted beside horse-drawn fire carriages, guarding and calming the horses. Name the breed.",
+      "answer": "Dalmatian",
+      "logic": "Dalmatians were bred as carriage dogs and became fire-house mascots.",
+      "difficulty": "easy",
+      "hooks": [
+        "A firefighter with spots.",
+        "Running beside the horses."
+      ]
+    },
+    {
+      "id": "nf-chgk-020",
+      "question": "This distress signal is often said to mean 'Save Our Souls', but it was chosen simply because its pattern is easy to send and spot. Which?",
+      "answer": "SOS",
+      "logic": "Three dots, three dashes, three dots: unmistakable in Morse; the phrase came later.",
+      "difficulty": "easy",
+      "hooks": [
+        "Not an acronym at all.",
+        "Dots and dashes."
+      ]
+    },
+    {
+      "id": "nf-chgk-021",
+      "question": "Drivers can recognise this road sign even from behind or under snow, thanks to its unusual shape. Which sign?",
+      "answer": "The stop sign",
+      "logic": "Its octagon shape is unique among common signs, so it's readable by shape alone.",
+      "difficulty": "medium",
+      "hooks": [
+        "Eight sides for a reason.",
+        "Read it from behind."
+      ]
+    },
+    {
+      "id": "nf-chgk-022",
+      "question": "Clock hands copy something that turns the opposite way in the Southern Hemisphere. What?",
+      "answer": "The shadow on a sundial",
+      "logic": "Clocks imitate northern sundials; in the south the shadow moves anticlockwise.",
+      "difficulty": "hard",
+      "hooks": [
+        "Clocks copied something.",
+        "Australia would disagree."
+      ]
+    },
+    {
+      "id": "nf-chgk-023",
+      "question": "In 1820s Paris a blind teenager adapted a code of raised dots meant to let soldiers read silently in the dark. What did it become?",
+      "answer": "Braille",
+      "logic": "Louis Braille simplified Charles Barbier's 'night writing'.",
+      "difficulty": "medium",
+      "hooks": [
+        "Born on a battlefield.",
+        "Read it in the dark."
+      ]
+    },
+    {
+      "id": "nf-chgk-024",
+      "question": "Every hour has 60 minutes thanks to an ancient people of Mesopotamia who counted in sixties. Who?",
+      "answer": "The Babylonians (Mesopotamians)",
+      "logic": "Base-60 counting from Mesopotamia survives in hours, minutes and degrees.",
+      "difficulty": "medium",
+      "hooks": [
+        "Why 60 and not 100?",
+        "An ancient counting habit."
+      ]
+    },
+    {
+      "id": "nf-chgk-025",
+      "question": "Before an NHL game, the pucks are kept in a freezer. Why would you want a frozen puck?",
+      "answer": "So it bounces less and glides better",
+      "logic": "Frozen rubber is harder and less springy on the ice.",
+      "difficulty": "medium",
+      "hooks": [
+        "Hockey's cold secret.",
+        "Why freeze it?"
+      ]
+    },
+    {
+      "id": "nf-chgk-026",
+      "question": "A famous Paris landmark is a few centimetres taller in summer than in winter. Why?",
+      "answer": "The iron expands in the heat",
+      "logic": "Thermal expansion makes the Eiffel Tower grow when warm.",
+      "difficulty": "easy",
+      "hooks": [
+        "It grows every summer.",
+        "Paris has a secret."
+      ]
+    },
+    {
+      "id": "nf-chgk-027",
+      "question": "On many wall maps Greenland looks as big as Africa, though Africa is about 14 times larger. Blame a 16th-century Flemish mapmaker. Who?",
+      "answer": "Gerardus Mercator",
+      "logic": "His projection stretches areas near the poles.",
+      "difficulty": "medium",
+      "hooks": [
+        "Your map is lying.",
+        "Greenland isn't that big."
+      ]
+    },
+    {
+      "id": "nf-chgk-028",
+      "question": "Traffic lights almost always stack red at the top. Who benefits most from this fixed order?",
+      "answer": "Colour-blind drivers",
+      "logic": "They can read the signal by position rather than colour.",
+      "difficulty": "medium",
+      "hooks": [
+        "Red is always on top.",
+        "Position matters."
+      ]
+    },
+    {
+      "id": "nf-chgk-029",
+      "question": "A 9-year-old named the number 1 followed by 100 zeros. A misspelling of his word later named a famous company. Which?",
+      "answer": "Google",
+      "logic": "Milton Sirotta coined 'googol'; Google is its misspelling.",
+      "difficulty": "easy",
+      "hooks": [
+        "A child named a giant.",
+        "One typo, one company."
+      ]
+    },
+    {
+      "id": "nf-chgk-030",
+      "question": "After a 1941 walk, a Swiss engineer studied burrs stuck in his dog's fur and invented a fastener. What?",
+      "answer": "Velcro",
+      "logic": "George de Mestral copied the burr's tiny hooks.",
+      "difficulty": "easy",
+      "hooks": [
+        "Inspired by a dog's walk.",
+        "Nature's fastener."
+      ]
+    },
+    {
+      "id": "nf-chgk-031",
+      "question": "In plague-era Venice, arriving ships waited 40 days before landing. Which English word, from the Italian for 'forty', remembers this?",
+      "answer": "Quarantine",
+      "logic": "Quaranta giorni, forty days, became quarantine.",
+      "difficulty": "easy",
+      "hooks": [
+        "A word counts to forty.",
+        "Venice's waiting game."
+      ]
+    },
+    {
+      "id": "nf-chgk-032",
+      "question": "Two of the keys under your fingers have tiny raised bumps. Which keys, and why?",
+      "answer": "F and J, to find the home row by touch",
+      "logic": "Touch typists rest their index fingers there without looking.",
+      "difficulty": "easy",
+      "hooks": [
+        "Feel your keyboard.",
+        "Two bumps, one reason."
+      ]
+    },
+    {
+      "id": "nf-chgk-033",
+      "question": "A wild polar bear will never eat a penguin. Not out of politeness. Why?",
+      "answer": "They live at opposite ends of the Earth",
+      "logic": "Polar bears are Arctic; wild penguins live in the Southern Hemisphere.",
+      "difficulty": "easy",
+      "hooks": [
+        "Not politeness.",
+        "Polar bears, penguins..."
+      ]
+    },
+    {
+      "id": "nf-chgk-034",
+      "question": "The 'red planet' is coated in something you'd also find on an old bicycle left in the rain. What?",
+      "answer": "Rust (iron oxide)",
+      "logic": "Iron oxide dust gives Mars its colour.",
+      "difficulty": "easy",
+      "hooks": [
+        "An old bike explains Mars.",
+        "Why is it red?"
+      ]
+    },
+    {
+      "id": "nf-chgk-035",
+      "question": "A diamond ring and the core of your pencil are made of the same element. Which?",
+      "answer": "Carbon",
+      "logic": "Diamond and graphite are both pure carbon, arranged differently.",
+      "difficulty": "easy",
+      "hooks": [
+        "Your pencil is a diamond.",
+        "Same atoms, different fate."
+      ]
+    },
+    {
+      "id": "nf-chgk-036",
+      "question": "This instrument's full Italian name means 'soft-loud', a boast the harpsichord couldn't make. Which?",
+      "answer": "Piano (pianoforte)",
+      "logic": "Its hammers let players change volume by touch.",
+      "difficulty": "easy",
+      "hooks": [
+        "Its name is a boast.",
+        "Soft. Loud. Both."
+      ]
+    },
+    {
+      "id": "nf-chgk-037",
+      "question": "Flight recorders are nicknamed 'black boxes', yet they're painted a colour you'd never call black. Which colour, and why?",
+      "answer": "Bright orange, to be found in wreckage",
+      "logic": "High-visibility orange helps searchers spot them.",
+      "difficulty": "medium",
+      "hooks": [
+        "Black boxes aren't black.",
+        "Why that colour?"
+      ]
+    },
+    {
+      "id": "nf-chgk-038",
+      "question": "In 1770 Joseph Priestley noticed a South American gum could rub out pencil marks. What English name did the material get from this?",
+      "answer": "Rubber",
+      "logic": "It rubbed marks out, so it became 'rubber'.",
+      "difficulty": "medium",
+      "hooks": [
+        "It was named for a chore.",
+        "Priestley's discovery."
+      ]
+    },
+    {
+      "id": "nf-chgk-039",
+      "question": "The hottest weeks of summer are named after a star that rose with the Sun around then in ancient Greece. Name the star behind these 'days'.",
+      "answer": "Sirius, the Dog Star (dog days)",
+      "logic": "Sirius in Canis Major gives the 'dog days' their name.",
+      "difficulty": "hard",
+      "hooks": [
+        "Summer has a star.",
+        "Why 'dog' days?"
+      ]
+    },
+    {
+      "id": "nf-chgk-040",
+      "question": "September comes from the Latin for 'seven', yet it's our ninth month. Which month once opened the Roman year?",
+      "answer": "March",
+      "logic": "Counting from March, September is the seventh month.",
+      "difficulty": "medium",
+      "hooks": [
+        "September can't count?",
+        "Seven means nine?"
+      ]
+    },
+    {
+      "id": "nf-chgk-041",
+      "question": "Before smartphones, the 'save' icon in most programs showed an object many young users have never touched. What object?",
+      "answer": "A floppy disk",
+      "logic": "Software kept the floppy as the save symbol after the disk itself vanished.",
+      "difficulty": "easy",
+      "hooks": [
+        "An icon outlived its object.",
+        "Gen Z has never seen it."
+      ]
+    }
+  ],
+  "music_id": [
+    {
+      "id": "nf-music_id-001",
+      "piece": "Für Elise (Bagatelle No. 25 in A minor, WoO 59)",
+      "composer": "Ludwig van Beethoven",
+      "options": [
+        "Ludwig van Beethoven",
+        "Wolfgang Amadeus Mozart",
+        "Franz Schubert"
+      ],
+      "answer": "Ludwig van Beethoven",
+      "recording_hint": "Musopen Fur Elise WoO 59 piano; Wikimedia Commons Fur Elise ogg",
+      "fact": "It was published in 1867, forty years after Beethoven's death.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nf-music_id-002",
+      "piece": "Eine kleine Nachtmusik, K. 525 (1st movement)",
+      "composer": "Wolfgang Amadeus Mozart",
+      "options": [
+        "Joseph Haydn",
+        "Wolfgang Amadeus Mozart",
+        "Antonio Salieri"
+      ],
+      "answer": "Wolfgang Amadeus Mozart",
+      "recording_hint": "Musopen Eine kleine Nachtmusik K 525; Wikimedia Commons Mozart K525 ogg",
+      "fact": "The title means 'a little serenade'; Mozart finished it in 1787.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nf-music_id-003",
+      "piece": "The Four Seasons: Spring (1st movement)",
+      "composer": "Antonio Vivaldi",
+      "options": [
+        "Arcangelo Corelli",
+        "Antonio Vivaldi",
+        "George Frideric Handel"
+      ],
+      "answer": "Antonio Vivaldi",
+      "recording_hint": "Musopen Vivaldi Four Seasons Spring RV 269; Wikimedia Commons Vivaldi Spring ogg",
+      "fact": "Each concerto was published with a sonnet describing the scene, possibly written by Vivaldi himself.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nf-music_id-004",
+      "piece": "Canon in D",
+      "composer": "Johann Pachelbel",
+      "options": [
+        "Johann Sebastian Bach",
+        "Johann Pachelbel",
+        "Georg Philipp Telemann"
+      ],
+      "answer": "Johann Pachelbel",
+      "recording_hint": "Musopen Pachelbel Canon in D; Wikimedia Commons Pachelbel Canon ogg",
+      "fact": "Written for three violins and continuo, it became a hit only in the 20th century.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-music_id-005",
+      "piece": "Clair de lune (Suite bergamasque)",
+      "composer": "Claude Debussy",
+      "options": [
+        "Maurice Ravel",
+        "Claude Debussy",
+        "Erik Satie"
+      ],
+      "answer": "Claude Debussy",
+      "recording_hint": "Musopen Debussy Clair de lune; Wikimedia Commons Clair de lune Debussy ogg",
+      "fact": "Its title comes from a poem by Paul Verlaine.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-music_id-006",
+      "piece": "Gymnopédie No. 1",
+      "composer": "Erik Satie",
+      "options": [
+        "Erik Satie",
+        "Claude Debussy",
+        "Gabriel Fauré"
+      ],
+      "answer": "Erik Satie",
+      "recording_hint": "Musopen Satie Gymnopedie No 1; Wikimedia Commons Gymnopedie ogg",
+      "fact": "Satie wrote the three Gymnopédies in 1888, aged 22.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-music_id-007",
+      "piece": "The Blue Danube (An der schönen blauen Donau)",
+      "composer": "Johann Strauss II",
+      "options": [
+        "Johann Strauss II",
+        "Franz Lehár",
+        "Jacques Offenbach"
+      ],
+      "answer": "Johann Strauss II",
+      "recording_hint": "Musopen Blue Danube Strauss; Wikimedia Commons Blue Danube ogg",
+      "fact": "Stanley Kubrick set a spaceship docking to it in 2001: A Space Odyssey.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nf-music_id-008",
+      "piece": "Ride of the Valkyries",
+      "composer": "Richard Wagner",
+      "options": [
+        "Giuseppe Verdi",
+        "Richard Wagner",
+        "Hector Berlioz"
+      ],
+      "answer": "Richard Wagner",
+      "recording_hint": "Musopen Ride of the Valkyries Wagner; Wikimedia Commons Walkurenritt ogg",
+      "fact": "It opens Act 3 of Die Walküre, the second opera of the Ring cycle.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nf-music_id-009",
+      "piece": "In the Hall of the Mountain King (Peer Gynt)",
+      "composer": "Edvard Grieg",
+      "options": [
+        "Jean Sibelius",
+        "Edvard Grieg",
+        "Carl Nielsen"
+      ],
+      "answer": "Edvard Grieg",
+      "recording_hint": "Musopen Hall of the Mountain King Grieg; Wikimedia Commons Peer Gynt Mountain King ogg",
+      "fact": "Grieg wrote it for Henrik Ibsen's play Peer Gynt.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nf-music_id-010",
+      "piece": "Nocturne in E-flat major, Op. 9 No. 2",
+      "composer": "Frédéric Chopin",
+      "options": [
+        "Franz Liszt",
+        "Robert Schumann",
+        "Frédéric Chopin"
+      ],
+      "answer": "Frédéric Chopin",
+      "recording_hint": "Musopen Chopin Nocturne Op 9 No 2; Wikimedia Commons Chopin Nocturne op9 no2 ogg",
+      "fact": "Chopin wrote 21 nocturnes; this is the most famous.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-music_id-011",
+      "piece": "Air on the G String (Orchestral Suite No. 3, BWV 1068)",
+      "composer": "Johann Sebastian Bach",
+      "options": [
+        "George Frideric Handel",
+        "Johann Sebastian Bach",
+        "Antonio Vivaldi"
+      ],
+      "answer": "Johann Sebastian Bach",
+      "recording_hint": "Musopen Bach Air BWV 1068; Wikimedia Commons Bach Air on the G String ogg",
+      "fact": "The nickname comes from an 1871 violin arrangement played on the G string alone.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-music_id-012",
+      "piece": "Hungarian Dance No. 5",
+      "composer": "Johannes Brahms",
+      "options": [
+        "Franz Liszt",
+        "Johannes Brahms",
+        "Antonín Dvořák"
+      ],
+      "answer": "Johannes Brahms",
+      "recording_hint": "Musopen Brahms Hungarian Dance No 5; Wikimedia Commons Hungarian Dance 5 ogg",
+      "fact": "Brahms based it on a csárdás by Béla Kéler, believing it was a folk tune.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-music_id-013",
+      "piece": "Dance of the Sugar Plum Fairy (The Nutcracker)",
+      "composer": "Pyotr Ilyich Tchaikovsky",
+      "options": [
+        "Pyotr Ilyich Tchaikovsky",
+        "Sergei Prokofiev",
+        "Nikolai Rimsky-Korsakov"
+      ],
+      "answer": "Pyotr Ilyich Tchaikovsky",
+      "recording_hint": "Musopen Dance of the Sugar Plum Fairy; Wikimedia Commons Nutcracker Sugar Plum ogg",
+      "fact": "It showcases the celesta, a new instrument Tchaikovsky discovered in Paris.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nf-music_id-014",
+      "piece": "Hallelujah Chorus (Messiah)",
+      "composer": "George Frideric Handel",
+      "options": [
+        "Johann Sebastian Bach",
+        "Henry Purcell",
+        "George Frideric Handel"
+      ],
+      "answer": "George Frideric Handel",
+      "recording_hint": "Musopen Handel Messiah Hallelujah; Wikimedia Commons Hallelujah chorus ogg",
+      "fact": "By tradition, audiences in many countries stand up for it.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nf-music_id-015",
+      "piece": "William Tell Overture (finale)",
+      "composer": "Gioachino Rossini",
+      "options": [
+        "Gioachino Rossini",
+        "Gaetano Donizetti",
+        "Vincenzo Bellini"
+      ],
+      "answer": "Gioachino Rossini",
+      "recording_hint": "Musopen William Tell Overture Rossini; Wikimedia Commons William Tell Overture ogg",
+      "fact": "William Tell (1829) was the last opera Rossini wrote, though he lived almost 40 more years.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-music_id-016",
+      "piece": "Habanera (Carmen)",
+      "composer": "Georges Bizet",
+      "options": [
+        "Jules Massenet",
+        "Georges Bizet",
+        "Charles Gounod"
+      ],
+      "answer": "Georges Bizet",
+      "recording_hint": "Musopen Carmen Habanera Bizet; Wikimedia Commons Habanera Carmen ogg",
+      "fact": "Bizet died three months after Carmen's 1875 premiere, before it became a hit.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-music_id-017",
+      "piece": "Radetzky March",
+      "composer": "Johann Strauss I",
+      "options": [
+        "Johann Strauss I",
+        "Franz von Suppé",
+        "Carl Michael Ziehrer"
+      ],
+      "answer": "Johann Strauss I",
+      "recording_hint": "Musopen Radetzky March; Wikimedia Commons Radetzky March ogg",
+      "fact": "It traditionally ends Vienna's New Year's Concert, with the audience clapping along.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nf-music_id-018",
+      "piece": "The Swan (The Carnival of the Animals)",
+      "composer": "Camille Saint-Saëns",
+      "options": [
+        "Gabriel Fauré",
+        "Camille Saint-Saëns",
+        "Jules Massenet"
+      ],
+      "answer": "Camille Saint-Saëns",
+      "recording_hint": "Musopen Saint-Saens The Swan cello; Wikimedia Commons Le Cygne Saint-Saens ogg",
+      "fact": "It was the only movement of the suite Saint-Saëns allowed to be published in his lifetime.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-music_id-019",
+      "piece": "Pomp and Circumstance March No. 1",
+      "composer": "Edward Elgar",
+      "options": [
+        "Edward Elgar",
+        "Gustav Holst",
+        "Ralph Vaughan Williams"
+      ],
+      "answer": "Edward Elgar",
+      "recording_hint": "Musopen Elgar Pomp and Circumstance March 1; Wikimedia Commons Pomp and Circumstance ogg",
+      "fact": "Its trio tune became 'Land of Hope and Glory', and it's a US graduation staple.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-music_id-020",
+      "piece": "Wedding March (A Midsummer Night's Dream)",
+      "composer": "Felix Mendelssohn",
+      "options": [
+        "Richard Wagner",
+        "Felix Mendelssohn",
+        "Robert Schumann"
+      ],
+      "answer": "Felix Mendelssohn",
+      "recording_hint": "Musopen Mendelssohn Wedding March; Wikimedia Commons Mendelssohn Wedding March ogg",
+      "fact": "Written as incidental music for Shakespeare's play, it became a wedding exit classic.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-music_id-021",
+      "piece": "Flight of the Bumblebee",
+      "composer": "Nikolai Rimsky-Korsakov",
+      "options": [
+        "Modest Mussorgsky",
+        "Nikolai Rimsky-Korsakov",
+        "Alexander Borodin"
+      ],
+      "answer": "Nikolai Rimsky-Korsakov",
+      "recording_hint": "Musopen Flight of the Bumblebee; Wikimedia Commons Flight of the Bumblebee ogg",
+      "fact": "It's an interlude from his opera The Tale of Tsar Saltan.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nf-music_id-022",
+      "piece": "Symphony No. 9 'From the New World': Largo",
+      "composer": "Antonín Dvořák",
+      "options": [
+        "Bedřich Smetana",
+        "Antonín Dvořák",
+        "Leoš Janáček"
+      ],
+      "answer": "Antonín Dvořák",
+      "recording_hint": "Musopen Dvorak New World Symphony Largo; Wikimedia Commons Dvorak Symphony 9 ogg",
+      "fact": "Dvořák composed it in the United States in 1893.",
+      "difficulty": "medium"
+    }
+  ],
+  "instrument_id": [
+    {
+      "id": "nf-instrument_id-001",
+      "instrument": "Theremin",
+      "options": [
+        "Theremin",
+        "Musical saw",
+        "Ondes Martenot"
+      ],
+      "answer": "Theremin",
+      "recording_hint": "Wikimedia Commons theremin ogg",
+      "fact": "It's played without being touched; hands move near two antennas. Leon Theremin invented it around 1920.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-instrument_id-002",
+      "instrument": "Sitar",
+      "options": [
+        "Sarod",
+        "Sitar",
+        "Veena"
+      ],
+      "answer": "Sitar",
+      "recording_hint": "Wikimedia Commons sitar raga ogg",
+      "fact": "Extra 'sympathetic' strings under the main ones ring on their own, giving its shimmer.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nf-instrument_id-003",
+      "instrument": "Oud",
+      "options": [
+        "Oud",
+        "Lute",
+        "Bouzouki"
+      ],
+      "answer": "Oud",
+      "recording_hint": "Wikimedia Commons oud taqsim ogg",
+      "fact": "The fretless oud is the ancestor of the European lute; 'lute' comes from Arabic al-'ud.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-instrument_id-004",
+      "instrument": "Hurdy-gurdy",
+      "options": [
+        "Bagpipes",
+        "Hurdy-gurdy",
+        "Nyckelharpa"
+      ],
+      "answer": "Hurdy-gurdy",
+      "recording_hint": "Wikimedia Commons hurdy-gurdy vielle a roue ogg",
+      "fact": "A cranked wooden wheel rubs the strings like an endless bow.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nf-instrument_id-005",
+      "instrument": "Glass harmonica",
+      "options": [
+        "Glass harmonica",
+        "Celesta",
+        "Vibraphone"
+      ],
+      "answer": "Glass harmonica",
+      "recording_hint": "Wikimedia Commons glass harmonica armonica ogg",
+      "fact": "Benjamin Franklin invented it in 1761, and Mozart wrote music for it.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nf-instrument_id-006",
+      "instrument": "Duduk",
+      "options": [
+        "Oboe",
+        "Duduk",
+        "Zurna"
+      ],
+      "answer": "Duduk",
+      "recording_hint": "Wikimedia Commons Armenian duduk ogg",
+      "fact": "The Armenian duduk is traditionally carved from apricot wood.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-instrument_id-007",
+      "instrument": "Kora",
+      "options": [
+        "Kora",
+        "Harp",
+        "Ngoni"
+      ],
+      "answer": "Kora",
+      "recording_hint": "Wikimedia Commons kora West Africa ogg",
+      "fact": "This West African harp-lute usually has 21 strings over a large calabash gourd.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-instrument_id-008",
+      "instrument": "Erhu",
+      "options": [
+        "Erhu",
+        "Violin",
+        "Pipa"
+      ],
+      "answer": "Erhu",
+      "recording_hint": "Wikimedia Commons erhu solo ogg",
+      "fact": "The Chinese erhu has just two strings, and its bow hair passes between them.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-instrument_id-009",
+      "instrument": "Didgeridoo",
+      "options": [
+        "Alphorn",
+        "Didgeridoo",
+        "Bass clarinet"
+      ],
+      "answer": "Didgeridoo",
+      "recording_hint": "Wikimedia Commons didgeridoo ogg",
+      "fact": "Players use circular breathing to keep the drone going without a pause.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nf-instrument_id-010",
+      "instrument": "Great Highland bagpipe",
+      "options": [
+        "Great Highland bagpipe",
+        "Accordion",
+        "Hurdy-gurdy"
+      ],
+      "answer": "Great Highland bagpipe",
+      "recording_hint": "Wikimedia Commons Highland bagpipe ogg",
+      "fact": "The bag stores air so the drones never stop, even while the piper breathes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nf-instrument_id-011",
+      "instrument": "Steelpan",
+      "options": [
+        "Marimba",
+        "Steelpan",
+        "Hang drum"
+      ],
+      "answer": "Steelpan",
+      "recording_hint": "Wikimedia Commons steelpan steel drum ogg",
+      "fact": "Born in Trinidad and Tobago from oil drums, it's the nation's national instrument.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nf-instrument_id-012",
+      "instrument": "Mbira",
+      "options": [
+        "Mbira",
+        "Music box",
+        "Xylophone"
+      ],
+      "answer": "Mbira",
+      "recording_hint": "Wikimedia Commons mbira Zimbabwe ogg",
+      "fact": "Metal tines plucked with the thumbs; it's central to Shona music in Zimbabwe.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nf-instrument_id-013",
+      "instrument": "Shakuhachi",
+      "options": [
+        "Pan flute",
+        "Shakuhachi",
+        "Recorder"
+      ],
+      "answer": "Shakuhachi",
+      "recording_hint": "Wikimedia Commons shakuhachi ogg",
+      "fact": "This Japanese bamboo flute was played by wandering Zen monks of the Fuke sect.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-instrument_id-014",
+      "instrument": "Koto",
+      "options": [
+        "Guzheng",
+        "Koto",
+        "Harp"
+      ],
+      "answer": "Koto",
+      "recording_hint": "Wikimedia Commons koto Japan ogg",
+      "fact": "The Japanese koto usually has 13 strings, each tuned by a movable bridge.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nf-instrument_id-015",
+      "instrument": "Balalaika",
+      "options": [
+        "Mandolin",
+        "Balalaika",
+        "Domra"
+      ],
+      "answer": "Balalaika",
+      "recording_hint": "Wikimedia Commons balalaika ogg",
+      "fact": "The Russian balalaika has a triangular body and three strings.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-instrument_id-016",
+      "instrument": "Bandoneon",
+      "options": [
+        "Accordion",
+        "Bandoneon",
+        "Harmonium"
+      ],
+      "answer": "Bandoneon",
+      "recording_hint": "Wikimedia Commons bandoneon tango ogg",
+      "fact": "Named after German Heinrich Band, it became the soul of Argentine tango.",
+      "difficulty": "hard"
+    }
+  ],
+  "language_id": [
+    {
+      "id": "nf-language_id-001",
+      "phrase": "Obrigado, até amanhã!",
+      "romanisation": "Obrigado, até amanhã!",
+      "translation": "Thanks, see you tomorrow!",
+      "language": "Portuguese",
+      "iso639": "pt",
+      "options": [
+        "Spanish",
+        "Portuguese",
+        "Galician"
+      ],
+      "answer": "Portuguese",
+      "fact": "Portuguese 'obrigado' literally means 'obliged'; women usually say 'obrigada'.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nf-language_id-002",
+      "phrase": "Bos días, como estás?",
+      "romanisation": "Bos días, como estás?",
+      "translation": "Good morning, how are you?",
+      "language": "Galician",
+      "iso639": "gl",
+      "options": [
+        "Galician",
+        "Portuguese",
+        "Spanish"
+      ],
+      "answer": "Galician",
+      "fact": "Galician and Portuguese grew from one medieval language, Galician-Portuguese.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nf-language_id-003",
+      "phrase": "Bon dia, com estàs?",
+      "romanisation": "Bon dia, com estàs?",
+      "translation": "Good morning, how are you?",
+      "language": "Catalan",
+      "iso639": "ca",
+      "options": [
+        "Spanish",
+        "Occitan",
+        "Catalan"
+      ],
+      "answer": "Catalan",
+      "fact": "Catalan is the only official language of Andorra.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-language_id-004",
+      "phrase": "Goedemorgen, hoe gaat het?",
+      "romanisation": "Goedemorgen, hoe gaat het?",
+      "translation": "Good morning, how are you?",
+      "language": "Dutch",
+      "iso639": "nl",
+      "options": [
+        "Dutch",
+        "German",
+        "Afrikaans"
+      ],
+      "answer": "Dutch",
+      "fact": "Afrikaans grew out of the Dutch spoken by 17th-century settlers in South Africa.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-language_id-005",
+      "phrase": "Takk for maten!",
+      "romanisation": "Takk for maten!",
+      "translation": "Thanks for the food!",
+      "language": "Norwegian",
+      "iso639": "nb",
+      "options": [
+        "Danish",
+        "Norwegian",
+        "Swedish"
+      ],
+      "answer": "Norwegian",
+      "fact": "Norwegian has two official written standards: Bokmål and Nynorsk.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nf-language_id-006",
+      "phrase": "Tack så mycket, vi ses!",
+      "romanisation": "Tack så mycket, vi ses!",
+      "translation": "Thanks so much, see you!",
+      "language": "Swedish",
+      "iso639": "sv",
+      "options": [
+        "Swedish",
+        "Norwegian",
+        "Danish"
+      ],
+      "answer": "Swedish",
+      "fact": "'Fika', a coffee-and-cake break, is a cherished daily ritual in Sweden.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-language_id-007",
+      "phrase": "Hyggeligt at møde dig.",
+      "romanisation": "Hyggeligt at møde dig.",
+      "translation": "Nice to meet you.",
+      "language": "Danish",
+      "iso639": "da",
+      "options": [
+        "Norwegian",
+        "Danish",
+        "Swedish"
+      ],
+      "answer": "Danish",
+      "fact": "The cosy word 'hygge' went global from Danish.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nf-language_id-008",
+      "phrase": "Góðan daginn!",
+      "romanisation": "Góðan daginn!",
+      "translation": "Good day!",
+      "language": "Icelandic",
+      "iso639": "is",
+      "options": [
+        "Faroese",
+        "Icelandic",
+        "Norwegian"
+      ],
+      "answer": "Icelandic",
+      "fact": "Icelandic still uses þ (thorn), a letter Old English also used.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nf-language_id-009",
+      "phrase": "Dzień dobry, co słychać?",
+      "romanisation": "Dzień dobry, co słychać?",
+      "translation": "Good day, what's new?",
+      "language": "Polish",
+      "iso639": "pl",
+      "options": [
+        "Czech",
+        "Slovak",
+        "Polish"
+      ],
+      "answer": "Polish",
+      "fact": "Polish kids grow up with the tongue twister 'W Szczebrzeszynie chrząszcz brzmi w trzcinie'.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-language_id-010",
+      "phrase": "Dobrý den, jak se máte?",
+      "romanisation": "Dobrý den, jak se máte?",
+      "translation": "Good day, how are you?",
+      "language": "Czech",
+      "iso639": "cs",
+      "options": [
+        "Czech",
+        "Slovak",
+        "Slovenian"
+      ],
+      "answer": "Czech",
+      "fact": "The word 'robot' comes from Czech, via Karel Čapek's 1920 play R.U.R.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nf-language_id-011",
+      "phrase": "Добрий день, як справи?",
+      "romanisation": "Dobryi den, yak spravy?",
+      "translation": "Good day, how are things?",
+      "language": "Ukrainian",
+      "iso639": "uk",
+      "options": [
+        "Russian",
+        "Ukrainian",
+        "Belarusian"
+      ],
+      "answer": "Ukrainian",
+      "fact": "Ukrainian still uses a vocative case when addressing people, as in 'druzhe!' (friend!).",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nf-language_id-012",
+      "phrase": "Спасибо, всё хорошо.",
+      "romanisation": "Spasibo, vsyo khorosho.",
+      "translation": "Thanks, all good.",
+      "language": "Russian",
+      "iso639": "ru",
+      "options": [
+        "Russian",
+        "Bulgarian",
+        "Ukrainian"
+      ],
+      "answer": "Russian",
+      "fact": "'Spasibo' is usually traced to 'spasi Bog', God save (you).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-language_id-013",
+      "phrase": "Mulțumesc, la revedere!",
+      "romanisation": "Multumesc, la revedere!",
+      "translation": "Thank you, goodbye!",
+      "language": "Romanian",
+      "iso639": "ro",
+      "options": [
+        "Italian",
+        "Romanian",
+        "Portuguese"
+      ],
+      "answer": "Romanian",
+      "fact": "Romanian is a Romance language that glues 'the' onto the end: lup, wolf; lupul, the wolf.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-language_id-014",
+      "phrase": "Buonanotte, a domani!",
+      "romanisation": "Buonanotte, a domani!",
+      "translation": "Good night, see you tomorrow!",
+      "language": "Italian",
+      "iso639": "it",
+      "options": [
+        "Italian",
+        "Spanish",
+        "Romanian"
+      ],
+      "answer": "Italian",
+      "fact": "Standard Italian is based on the Tuscan of Dante's Florence.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nf-language_id-015",
+      "phrase": "¿Qué tal? ¡Hasta luego!",
+      "romanisation": "Que tal? Hasta luego!",
+      "translation": "How's it going? See you later!",
+      "language": "Spanish",
+      "iso639": "es",
+      "options": [
+        "Portuguese",
+        "Catalan",
+        "Spanish"
+      ],
+      "answer": "Spanish",
+      "fact": "The ñ began as a small n written above another n to save space.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nf-language_id-016",
+      "phrase": "Bore da! Diolch.",
+      "romanisation": "Bore da! Diolch.",
+      "translation": "Good morning! Thanks.",
+      "language": "Welsh",
+      "iso639": "cy",
+      "options": [
+        "Irish",
+        "Welsh",
+        "Scottish Gaelic"
+      ],
+      "answer": "Welsh",
+      "fact": "A Welsh village has a 58-letter name: Llanfairpwllgwyngyll...gogogoch.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-language_id-017",
+      "phrase": "Dia duit!",
+      "romanisation": "Dia duit!",
+      "translation": "Hello! (literally 'God to you')",
+      "language": "Irish",
+      "iso639": "ga",
+      "options": [
+        "Irish",
+        "Scottish Gaelic",
+        "Welsh"
+      ],
+      "answer": "Irish",
+      "fact": "The reply ups the blessing: 'Dia is Muire duit', God and Mary to you.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nf-language_id-018",
+      "phrase": "Kaixo, zer moduz?",
+      "romanisation": "Kaixo, zer moduz?",
+      "translation": "Hi, how are you?",
+      "language": "Basque",
+      "iso639": "eu",
+      "options": [
+        "Catalan",
+        "Basque",
+        "Galician"
+      ],
+      "answer": "Basque",
+      "fact": "Basque is a language isolate, unrelated to any other living language.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-language_id-019",
+      "phrase": "Kiitos, hyvää yötä!",
+      "romanisation": "Kiitos, hyvää yötä!",
+      "translation": "Thanks, good night!",
+      "language": "Finnish",
+      "iso639": "fi",
+      "options": [
+        "Estonian",
+        "Finnish",
+        "Hungarian"
+      ],
+      "answer": "Finnish",
+      "fact": "Finnish has no grammatical gender: 'hän' means both he and she.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-language_id-020",
+      "phrase": "Tere hommikust!",
+      "romanisation": "Tere hommikust!",
+      "translation": "Good morning!",
+      "language": "Estonian",
+      "iso639": "et",
+      "options": [
+        "Estonian",
+        "Finnish",
+        "Latvian"
+      ],
+      "answer": "Estonian",
+      "fact": "Estonian has 14 grammatical cases.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "nf-language_id-021",
+      "phrase": "Köszönöm szépen!",
+      "romanisation": "Köszönöm szépen!",
+      "translation": "Thank you very much!",
+      "language": "Hungarian",
+      "iso639": "hu",
+      "options": [
+        "Finnish",
+        "Romanian",
+        "Hungarian"
+      ],
+      "answer": "Hungarian",
+      "fact": "Hungarians put the family name first: Rubik Ernő, not Ernő Rubik.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-language_id-022",
+      "phrase": "Teşekkür ederim!",
+      "romanisation": "Tesekkur ederim!",
+      "translation": "Thank you!",
+      "language": "Turkish",
+      "iso639": "tr",
+      "options": [
+        "Turkish",
+        "Azerbaijani",
+        "Uzbek"
+      ],
+      "answer": "Turkish",
+      "fact": "Turkish switched from Arabic to Latin script in 1928.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-language_id-023",
+      "phrase": "おやすみなさい。",
+      "romanisation": "Oyasuminasai.",
+      "translation": "Good night.",
+      "language": "Japanese",
+      "iso639": "ja",
+      "options": [
+        "Korean",
+        "Japanese",
+        "Mandarin Chinese"
+      ],
+      "answer": "Japanese",
+      "fact": "Japanese mixes three scripts: hiragana, katakana and kanji.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nf-language_id-024",
+      "phrase": "감사합니다.",
+      "romanisation": "Gamsahamnida.",
+      "translation": "Thank you.",
+      "language": "Korean",
+      "iso639": "ko",
+      "options": [
+        "Korean",
+        "Japanese",
+        "Mandarin Chinese"
+      ],
+      "answer": "Korean",
+      "fact": "The Hangul alphabet was created in the 15th century under King Sejong.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nf-language_id-025",
+      "phrase": "你好，谢谢！",
+      "romanisation": "Nǐ hǎo, xièxie!",
+      "translation": "Hello, thank you!",
+      "language": "Mandarin Chinese",
+      "iso639": "zh",
+      "options": [
+        "Cantonese",
+        "Mandarin Chinese",
+        "Vietnamese"
+      ],
+      "answer": "Mandarin Chinese",
+      "fact": "Mandarin has four main tones, so 'ma' can mean mother, hemp, horse or scold.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "nf-language_id-026",
+      "phrase": "Καλημέρα!",
+      "romanisation": "Kaliméra!",
+      "translation": "Good morning!",
+      "language": "Greek",
+      "iso639": "el",
+      "options": [
+        "Bulgarian",
+        "Greek",
+        "Albanian"
+      ],
+      "answer": "Greek",
+      "fact": "The Greek question mark looks just like an English semicolon (;).",
+      "difficulty": "easy"
+    },
+    {
+      "id": "nf-language_id-027",
+      "phrase": "Habari za asubuhi?",
+      "romanisation": "Habari za asubuhi?",
+      "translation": "How's your morning?",
+      "language": "Swahili",
+      "iso639": "sw",
+      "options": [
+        "Zulu",
+        "Swahili",
+        "Yoruba"
+      ],
+      "answer": "Swahili",
+      "fact": "'Safari' is Swahili for 'journey'.",
+      "difficulty": "medium"
+    }
+  ],
+  "one_to_ten": [
+    {
+      "id": "nf-one_to_ten-001",
+      "theme": "World capitals",
+      "format": "stop when you miss one",
+      "questions": [
+        {
+          "n": 1,
+          "question": "Capital of France?",
+          "answer": "Paris"
+        },
+        {
+          "n": 2,
+          "question": "Capital of Japan?",
+          "answer": "Tokyo"
+        },
+        {
+          "n": 3,
+          "question": "Capital of Italy?",
+          "answer": "Rome"
+        },
+        {
+          "n": 4,
+          "question": "Capital of Canada?",
+          "answer": "Ottawa"
+        },
+        {
+          "n": 5,
+          "question": "Capital of Australia?",
+          "answer": "Canberra"
+        },
+        {
+          "n": 6,
+          "question": "Capital of Turkey?",
+          "answer": "Ankara"
+        },
+        {
+          "n": 7,
+          "question": "Capital of Brazil?",
+          "answer": "Brasília"
+        },
+        {
+          "n": 8,
+          "question": "Capital of New Zealand?",
+          "answer": "Wellington"
+        },
+        {
+          "n": 9,
+          "question": "Capital of Myanmar?",
+          "answer": "Naypyidaw"
+        },
+        {
+          "n": 10,
+          "question": "Capital of Bhutan?",
+          "answer": "Thimphu"
+        }
+      ]
+    },
+    {
+      "id": "nf-one_to_ten-002",
+      "theme": "Element symbols",
+      "format": "stop when you miss one",
+      "questions": [
+        {
+          "n": 1,
+          "question": "Which element is O?",
+          "answer": "Oxygen"
+        },
+        {
+          "n": 2,
+          "question": "Which element is H?",
+          "answer": "Hydrogen"
+        },
+        {
+          "n": 3,
+          "question": "Which element is Fe?",
+          "answer": "Iron"
+        },
+        {
+          "n": 4,
+          "question": "Which element is Au?",
+          "answer": "Gold"
+        },
+        {
+          "n": 5,
+          "question": "Which element is Na?",
+          "answer": "Sodium"
+        },
+        {
+          "n": 6,
+          "question": "Which element is K?",
+          "answer": "Potassium"
+        },
+        {
+          "n": 7,
+          "question": "Which element is Pb?",
+          "answer": "Lead"
+        },
+        {
+          "n": 8,
+          "question": "Which element is Hg?",
+          "answer": "Mercury"
+        },
+        {
+          "n": 9,
+          "question": "Which element is W?",
+          "answer": "Tungsten"
+        },
+        {
+          "n": 10,
+          "question": "Which element is Sb?",
+          "answer": "Antimony"
+        }
+      ]
+    },
+    {
+      "id": "nf-one_to_ten-003",
+      "theme": "Greek gods, Roman names",
+      "format": "stop when you miss one",
+      "questions": [
+        {
+          "n": 1,
+          "question": "Zeus?",
+          "answer": "Jupiter"
+        },
+        {
+          "n": 2,
+          "question": "Aphrodite?",
+          "answer": "Venus"
+        },
+        {
+          "n": 3,
+          "question": "Ares?",
+          "answer": "Mars"
+        },
+        {
+          "n": 4,
+          "question": "Poseidon?",
+          "answer": "Neptune"
+        },
+        {
+          "n": 5,
+          "question": "Hermes?",
+          "answer": "Mercury"
+        },
+        {
+          "n": 6,
+          "question": "Hera?",
+          "answer": "Juno"
+        },
+        {
+          "n": 7,
+          "question": "Artemis?",
+          "answer": "Diana"
+        },
+        {
+          "n": 8,
+          "question": "Hephaestus?",
+          "answer": "Vulcan"
+        },
+        {
+          "n": 9,
+          "question": "Demeter?",
+          "answer": "Ceres"
+        },
+        {
+          "n": 10,
+          "question": "Hestia?",
+          "answer": "Vesta"
+        }
+      ]
+    },
+    {
+      "id": "nf-one_to_ten-004",
+      "theme": "Moons",
+      "format": "stop when you miss one",
+      "questions": [
+        {
+          "n": 1,
+          "question": "Latin name of Earth's Moon?",
+          "answer": "Luna"
+        },
+        {
+          "n": 2,
+          "question": "Jupiter's four big moons are collectively named after which astronomer?",
+          "answer": "Galileo"
+        },
+        {
+          "n": 3,
+          "question": "Saturn's largest moon?",
+          "answer": "Titan"
+        },
+        {
+          "n": 4,
+          "question": "Largest moon in the Solar System?",
+          "answer": "Ganymede"
+        },
+        {
+          "n": 5,
+          "question": "Most volcanically active world in the Solar System?",
+          "answer": "Io"
+        },
+        {
+          "n": 6,
+          "question": "Name one of Mars's two moons.",
+          "answer": "Phobos or Deimos"
+        },
+        {
+          "n": 7,
+          "question": "Pluto's largest moon?",
+          "answer": "Charon"
+        },
+        {
+          "n": 8,
+          "question": "Neptune's largest moon, which orbits backwards?",
+          "answer": "Triton"
+        },
+        {
+          "n": 9,
+          "question": "Saturn moon that sprays water geysers into space?",
+          "answer": "Enceladus"
+        },
+        {
+          "n": 10,
+          "question": "Most moons of Uranus are named after characters by which playwright?",
+          "answer": "Shakespeare"
+        }
+      ]
+    },
+    {
+      "id": "nf-one_to_ten-005",
+      "theme": "Bones of the body",
+      "format": "stop when you miss one",
+      "questions": [
+        {
+          "n": 1,
+          "question": "Thigh bone?",
+          "answer": "Femur"
+        },
+        {
+          "n": 2,
+          "question": "Kneecap?",
+          "answer": "Patella"
+        },
+        {
+          "n": 3,
+          "question": "Shin bone?",
+          "answer": "Tibia"
+        },
+        {
+          "n": 4,
+          "question": "Collarbone?",
+          "answer": "Clavicle"
+        },
+        {
+          "n": 5,
+          "question": "Breastbone?",
+          "answer": "Sternum"
+        },
+        {
+          "n": 6,
+          "question": "Shoulder blade?",
+          "answer": "Scapula"
+        },
+        {
+          "n": 7,
+          "question": "Lower jawbone?",
+          "answer": "Mandible"
+        },
+        {
+          "n": 8,
+          "question": "Forearm bone on the thumb side?",
+          "answer": "Radius"
+        },
+        {
+          "n": 9,
+          "question": "Smallest bone in the body, in the ear?",
+          "answer": "Stapes (stirrup)"
+        },
+        {
+          "n": 10,
+          "question": "The U-shaped throat bone attached to no other bone?",
+          "answer": "Hyoid"
+        }
+      ]
+    },
+    {
+      "id": "nf-one_to_ten-006",
+      "theme": "Constellations",
+      "format": "stop when you miss one",
+      "questions": [
+        {
+          "n": 1,
+          "question": "The hunter with a three-star belt?",
+          "answer": "Orion"
+        },
+        {
+          "n": 2,
+          "question": "The Big Dipper is part of which constellation?",
+          "answer": "Ursa Major"
+        },
+        {
+          "n": 3,
+          "question": "The W-shaped queen?",
+          "answer": "Cassiopeia"
+        },
+        {
+          "n": 4,
+          "question": "Polaris belongs to which constellation?",
+          "answer": "Ursa Minor"
+        },
+        {
+          "n": 5,
+          "question": "Latin name of the Southern Cross?",
+          "answer": "Crux"
+        },
+        {
+          "n": 6,
+          "question": "The Pleiades sit in which constellation?",
+          "answer": "Taurus"
+        },
+        {
+          "n": 7,
+          "question": "Sirius is in which constellation?",
+          "answer": "Canis Major"
+        },
+        {
+          "n": 8,
+          "question": "Red Antares is the heart of which constellation?",
+          "answer": "Scorpius"
+        },
+        {
+          "n": 9,
+          "question": "Vega is the brightest star of which constellation?",
+          "answer": "Lyra"
+        },
+        {
+          "n": 10,
+          "question": "Canopus is in which constellation, a ship's keel?",
+          "answer": "Carina"
+        }
+      ]
+    },
+    {
+      "id": "nf-one_to_ten-007",
+      "theme": "Painters",
+      "format": "stop when you miss one",
+      "questions": [
+        {
+          "n": 1,
+          "question": "Who painted the Mona Lisa?",
+          "answer": "Leonardo da Vinci"
+        },
+        {
+          "n": 2,
+          "question": "The Starry Night?",
+          "answer": "Vincent van Gogh"
+        },
+        {
+          "n": 3,
+          "question": "The Water Lilies series?",
+          "answer": "Claude Monet"
+        },
+        {
+          "n": 4,
+          "question": "Guernica?",
+          "answer": "Pablo Picasso"
+        },
+        {
+          "n": 5,
+          "question": "The Scream?",
+          "answer": "Edvard Munch"
+        },
+        {
+          "n": 6,
+          "question": "The Persistence of Memory?",
+          "answer": "Salvador Dalí"
+        },
+        {
+          "n": 7,
+          "question": "Girl with a Pearl Earring?",
+          "answer": "Johannes Vermeer"
+        },
+        {
+          "n": 8,
+          "question": "The Night Watch?",
+          "answer": "Rembrandt"
+        },
+        {
+          "n": 9,
+          "question": "Las Meninas?",
+          "answer": "Diego Velázquez"
+        },
+        {
+          "n": 10,
+          "question": "The Garden of Earthly Delights?",
+          "answer": "Hieronymus Bosch"
+        }
+      ]
+    },
+    {
+      "id": "nf-one_to_ten-008",
+      "theme": "Inventors",
+      "format": "stop when you miss one",
+      "questions": [
+        {
+          "n": 1,
+          "question": "Who patented the telephone in 1876?",
+          "answer": "Alexander Graham Bell"
+        },
+        {
+          "n": 2,
+          "question": "Who made the first powered airplane flights in 1903?",
+          "answer": "The Wright brothers"
+        },
+        {
+          "n": 3,
+          "question": "Who invented the phonograph?",
+          "answer": "Thomas Edison"
+        },
+        {
+          "n": 4,
+          "question": "Who brought movable-type printing to Europe?",
+          "answer": "Johannes Gutenberg"
+        },
+        {
+          "n": 5,
+          "question": "Who invented dynamite?",
+          "answer": "Alfred Nobel"
+        },
+        {
+          "n": 6,
+          "question": "Who invented the World Wide Web?",
+          "answer": "Tim Berners-Lee"
+        },
+        {
+          "n": 7,
+          "question": "Who discovered penicillin in 1928?",
+          "answer": "Alexander Fleming"
+        },
+        {
+          "n": 8,
+          "question": "Who developed the first widely used polio vaccine?",
+          "answer": "Jonas Salk"
+        },
+        {
+          "n": 9,
+          "question": "Who made the mercury thermometer with his own temperature scale?",
+          "answer": "Daniel Gabriel Fahrenheit"
+        },
+        {
+          "n": 10,
+          "question": "Which RAF engineer patented a turbojet engine in 1930?",
+          "answer": "Frank Whittle"
+        }
+      ]
+    }
+  ],
+  "globe_spin": [
+    {
+      "id": "nf-globe_spin-001",
+      "kind": "country",
+      "question": "Which country lights up?",
+      "answer": "Italy",
+      "difficulty": "easy",
+      "fact": "Italy completely surrounds two other countries: San Marino and Vatican City.",
+      "iso3": "ITA"
+    },
+    {
+      "id": "nf-globe_spin-002",
+      "kind": "country",
+      "question": "Which country lights up?",
+      "answer": "Chile",
+      "difficulty": "easy",
+      "fact": "Chile stretches over 4,000 km north to south but is rarely wider than 350 km.",
+      "iso3": "CHL"
+    },
+    {
+      "id": "nf-globe_spin-003",
+      "kind": "country",
+      "question": "Which country lights up?",
+      "answer": "Egypt",
+      "difficulty": "easy",
+      "fact": "Almost all Egyptians live in the narrow Nile valley and delta.",
+      "iso3": "EGY"
+    },
+    {
+      "id": "nf-globe_spin-004",
+      "kind": "country",
+      "question": "Which country lights up?",
+      "answer": "Mongolia",
+      "difficulty": "medium",
+      "fact": "Mongolia is the least densely populated sovereign country on Earth.",
+      "iso3": "MNG"
+    },
+    {
+      "id": "nf-globe_spin-005",
+      "kind": "country",
+      "question": "Which country lights up?",
+      "answer": "Norway",
+      "difficulty": "easy",
+      "fact": "English borrowed the word 'fjord' from Norwegian.",
+      "iso3": "NOR"
+    },
+    {
+      "id": "nf-globe_spin-006",
+      "kind": "country",
+      "question": "Which country lights up?",
+      "answer": "Madagascar",
+      "difficulty": "medium",
+      "fact": "Madagascar is the world's fourth-largest island.",
+      "iso3": "MDG"
+    },
+    {
+      "id": "nf-globe_spin-007",
+      "kind": "country",
+      "question": "Which country lights up?",
+      "answer": "New Zealand",
+      "difficulty": "easy",
+      "fact": "In 1893 it became the first self-governing country where women could vote in national elections.",
+      "iso3": "NZL"
+    },
+    {
+      "id": "nf-globe_spin-008",
+      "kind": "country",
+      "question": "Which country lights up?",
+      "answer": "Bolivia",
+      "difficulty": "medium",
+      "fact": "Bolivia's Salar de Uyuni is the world's largest salt flat.",
+      "iso3": "BOL"
+    },
+    {
+      "id": "nf-globe_spin-009",
+      "kind": "country",
+      "question": "Which country lights up?",
+      "answer": "Kazakhstan",
+      "difficulty": "medium",
+      "fact": "Kazakhstan is the world's largest landlocked country.",
+      "iso3": "KAZ"
+    },
+    {
+      "id": "nf-globe_spin-010",
+      "kind": "country",
+      "question": "Which country lights up?",
+      "answer": "Lesotho",
+      "difficulty": "hard",
+      "fact": "Lesotho's lowest point is about 1,400 m above sea level, the highest low point of any country.",
+      "iso3": "LSO"
+    },
+    {
+      "id": "nf-globe_spin-011",
+      "kind": "country",
+      "question": "Which country lights up?",
+      "answer": "Iceland",
+      "difficulty": "easy",
+      "fact": "Iceland sits on the Mid-Atlantic Ridge, where two tectonic plates pull apart.",
+      "iso3": "ISL"
+    },
+    {
+      "id": "nf-globe_spin-012",
+      "kind": "country",
+      "question": "Which country lights up?",
+      "answer": "Portugal",
+      "difficulty": "easy",
+      "fact": "Its 1386 Treaty of Windsor with England is the oldest alliance still in force.",
+      "iso3": "PRT"
+    },
+    {
+      "id": "nf-globe_spin-013",
+      "kind": "country",
+      "question": "Which country lights up?",
+      "answer": "Nepal",
+      "difficulty": "medium",
+      "fact": "Nepal's flag is the only national flag that isn't a rectangle.",
+      "iso3": "NPL"
+    },
+    {
+      "id": "nf-globe_spin-014",
+      "kind": "country",
+      "question": "Which country lights up?",
+      "answer": "Philippines",
+      "difficulty": "medium",
+      "fact": "The Philippines counts over 7,600 islands.",
+      "iso3": "PHL"
+    },
+    {
+      "id": "nf-globe_spin-015",
+      "kind": "country",
+      "question": "Which country lights up?",
+      "answer": "Indonesia",
+      "difficulty": "medium",
+      "fact": "Indonesia is the largest archipelagic country, with more than 17,000 islands.",
+      "iso3": "IDN"
+    },
+    {
+      "id": "nf-globe_spin-016",
+      "kind": "country",
+      "question": "Which country lights up?",
+      "answer": "Vietnam",
+      "difficulty": "medium",
+      "fact": "Vietnam is the world's second-largest coffee producer.",
+      "iso3": "VNM"
+    },
+    {
+      "id": "nf-globe_spin-017",
+      "kind": "country",
+      "question": "Which country lights up?",
+      "answer": "Peru",
+      "difficulty": "medium",
+      "fact": "Peru shares Lake Titicaca with Bolivia.",
+      "iso3": "PER"
+    },
+    {
+      "id": "nf-globe_spin-018",
+      "kind": "country",
+      "question": "Which country lights up?",
+      "answer": "Uruguay",
+      "difficulty": "hard",
+      "fact": "Uruguay won the first-ever FIFA World Cup, which it hosted in 1930.",
+      "iso3": "URY"
+    },
+    {
+      "id": "nf-globe_spin-019",
+      "kind": "country",
+      "question": "Which country lights up?",
+      "answer": "Bhutan",
+      "difficulty": "hard",
+      "fact": "Bhutan measures progress by Gross National Happiness.",
+      "iso3": "BTN"
+    },
+    {
+      "id": "nf-globe_spin-020",
+      "kind": "sea",
+      "question": "Which sea is this?",
+      "answer": "Mediterranean Sea",
+      "difficulty": "easy",
+      "fact": "It meets the Atlantic through the Strait of Gibraltar, only about 14 km wide.",
+      "region": "Mediterranean Sea"
+    },
+    {
+      "id": "nf-globe_spin-021",
+      "kind": "sea",
+      "question": "Which sea is this?",
+      "answer": "Dead Sea",
+      "difficulty": "medium",
+      "fact": "Its shores are the lowest land on Earth, over 400 m below sea level.",
+      "region": "Dead Sea"
+    },
+    {
+      "id": "nf-globe_spin-022",
+      "kind": "sea",
+      "question": "Which sea is this?",
+      "answer": "Caspian Sea",
+      "difficulty": "medium",
+      "fact": "The Caspian is the largest enclosed inland body of water on Earth.",
+      "region": "Caspian Sea"
+    },
+    {
+      "id": "nf-globe_spin-023",
+      "kind": "sea",
+      "question": "Which sea is this?",
+      "answer": "Red Sea",
+      "difficulty": "easy",
+      "fact": "Since 1869 the Suez Canal has linked it to the Mediterranean.",
+      "region": "Red Sea"
+    },
+    {
+      "id": "nf-globe_spin-024",
+      "kind": "sea",
+      "question": "Which sea is this?",
+      "answer": "Baltic Sea",
+      "difficulty": "medium",
+      "fact": "The Baltic is brackish: much less salty than the open ocean.",
+      "region": "Baltic Sea"
+    },
+    {
+      "id": "nf-globe_spin-025",
+      "kind": "sea",
+      "question": "Which sea is this?",
+      "answer": "Sargasso Sea",
+      "difficulty": "hard",
+      "fact": "It's the only sea with no land coastline, bounded by ocean currents.",
+      "region": "Sargasso Sea"
+    },
+    {
+      "id": "nf-globe_spin-026",
+      "kind": "sea",
+      "question": "Which sea is this?",
+      "answer": "Black Sea",
+      "difficulty": "medium",
+      "fact": "Its deep water has almost no oxygen, preserving ancient shipwrecks.",
+      "region": "Black Sea"
+    },
+    {
+      "id": "nf-globe_spin-027",
+      "kind": "sea",
+      "question": "Which sea is this?",
+      "answer": "Aral Sea",
+      "difficulty": "hard",
+      "fact": "Once among the world's largest lakes, it shrank drastically after rivers were diverted for irrigation.",
+      "region": "Aral Sea"
+    }
+  ],
+  "out_loud": [
+    {
+      "id": "nf-out_loud-001",
+      "prompt": "Name the planet with the longest day.",
+      "answer": "Venus",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-002",
+      "prompt": "Name the biggest ocean.",
+      "answer": "Pacific",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-003",
+      "prompt": "Name the fastest land animal.",
+      "answer": "Cheetah",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-004",
+      "prompt": "Name the hottest planet.",
+      "answer": "Venus",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-005",
+      "prompt": "Name the smallest planet.",
+      "answer": "Mercury",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-006",
+      "prompt": "Chemical symbol for gold?",
+      "answer": "Au",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-007",
+      "prompt": "How many sides does a hexagon have?",
+      "answer": "Six",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-008",
+      "prompt": "Name the largest planet.",
+      "answer": "Jupiter",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-009",
+      "prompt": "Name the tallest animal.",
+      "answer": "Giraffe",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-010",
+      "prompt": "Capital of Canada?",
+      "answer": "Ottawa",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-011",
+      "prompt": "Square root of 144?",
+      "answer": "12",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-012",
+      "prompt": "Hardest natural material?",
+      "answer": "Diamond",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-013",
+      "prompt": "How many bones in an adult human?",
+      "answer": "206",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-014",
+      "prompt": "Who painted the Mona Lisa?",
+      "answer": "Leonardo da Vinci",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-015",
+      "prompt": "Water freezes at how many degrees Fahrenheit?",
+      "answer": "32",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-016",
+      "prompt": "Name the largest hot desert.",
+      "answer": "Sahara",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-017",
+      "prompt": "Name the largest country by area.",
+      "answer": "Russia",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-018",
+      "prompt": "How many strings on a violin?",
+      "answer": "Four",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-019",
+      "prompt": "Language with the most native speakers?",
+      "answer": "Mandarin Chinese",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-020",
+      "prompt": "Name the smallest continent.",
+      "answer": "Australia",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-021",
+      "prompt": "Name the Red Planet.",
+      "answer": "Mars",
+      "seconds": 3
+    },
+    {
+      "id": "nf-out_loud-022",
+      "prompt": "How many minutes in a day?",
+      "answer": "1,440",
+      "seconds": 3
+    }
+  ],
+  "hooks": [
+    {
+      "id": "nf-hooks-001",
+      "text": "Bet you stop at 4.",
+      "style": "dare"
+    },
+    {
+      "id": "nf-hooks-002",
+      "text": "Ten questions. No skips.",
+      "style": "dare"
+    },
+    {
+      "id": "nf-hooks-003",
+      "text": "Pause it and you lose.",
+      "style": "dare"
+    },
+    {
+      "id": "nf-hooks-004",
+      "text": "Bet you can't get 3 in a row.",
+      "style": "dare"
+    },
+    {
+      "id": "nf-hooks-005",
+      "text": "Try this without Googling.",
+      "style": "dare"
+    },
+    {
+      "id": "nf-hooks-006",
+      "text": "Beat the owl. I dare you.",
+      "style": "dare"
+    },
+    {
+      "id": "nf-hooks-007",
+      "text": "Nobody gets the last one.",
+      "style": "dare"
+    },
+    {
+      "id": "nf-hooks-008",
+      "text": "You'll miss one. Which?",
+      "style": "dare"
+    },
+    {
+      "id": "nf-hooks-009",
+      "text": "Prove me wrong.",
+      "style": "dare"
+    },
+    {
+      "id": "nf-hooks-010",
+      "text": "Easy? Then answer fast.",
+      "style": "dare"
+    },
+    {
+      "id": "nf-hooks-011",
+      "text": "Only quiz people get past 7.",
+      "style": "status"
+    },
+    {
+      "id": "nf-hooks-012",
+      "text": "Top 1% get this one.",
+      "style": "status"
+    },
+    {
+      "id": "nf-hooks-013",
+      "text": "Trivia nerds, assemble.",
+      "style": "status"
+    },
+    {
+      "id": "nf-hooks-014",
+      "text": "If you know this, you read a lot.",
+      "style": "status"
+    },
+    {
+      "id": "nf-hooks-015",
+      "text": "Pub quiz champions only.",
+      "style": "status"
+    },
+    {
+      "id": "nf-hooks-016",
+      "text": "Smart people pause here.",
+      "style": "status"
+    },
+    {
+      "id": "nf-hooks-017",
+      "text": "Real quiz minds get 10/10.",
+      "style": "status"
+    },
+    {
+      "id": "nf-hooks-018",
+      "text": "This one separates the pros.",
+      "style": "status"
+    },
+    {
+      "id": "nf-hooks-019",
+      "text": "Your teacher would be proud.",
+      "style": "status"
+    },
+    {
+      "id": "nf-hooks-020",
+      "text": "Know this? Respect.",
+      "style": "status"
+    },
+    {
+      "id": "nf-hooks-021",
+      "text": "One for the night owls.",
+      "style": "cozy"
+    },
+    {
+      "id": "nf-hooks-022",
+      "text": "Tea, blanket, ten questions.",
+      "style": "cozy"
+    },
+    {
+      "id": "nf-hooks-023",
+      "text": "Can't sleep? Same.",
+      "style": "cozy"
+    },
+    {
+      "id": "nf-hooks-024",
+      "text": "A gentle quiz for 2 a.m.",
+      "style": "cozy"
+    },
+    {
+      "id": "nf-hooks-025",
+      "text": "Late night, soft questions.",
+      "style": "cozy"
+    },
+    {
+      "id": "nf-hooks-026",
+      "text": "Lights low, brain on.",
+      "style": "cozy"
+    },
+    {
+      "id": "nf-hooks-027",
+      "text": "Your bedtime brain teaser.",
+      "style": "cozy"
+    },
+    {
+      "id": "nf-hooks-028",
+      "text": "Quiet night. Curious mind.",
+      "style": "cozy"
+    },
+    {
+      "id": "nf-hooks-029",
+      "text": "Cuddle up and guess.",
+      "style": "cozy"
+    },
+    {
+      "id": "nf-hooks-030",
+      "text": "The owl stayed up for you.",
+      "style": "cozy"
+    },
+    {
+      "id": "nf-hooks-031",
+      "text": "1975. Moscow. A quiz begins.",
+      "style": "cinematic"
+    },
+    {
+      "id": "nf-hooks-032",
+      "text": "Midnight. One owl. Ten clues.",
+      "style": "cinematic"
+    },
+    {
+      "id": "nf-hooks-033",
+      "text": "Paris, 1889. A tower rises.",
+      "style": "cinematic"
+    },
+    {
+      "id": "nf-hooks-034",
+      "text": "Venice, 1348. Ships wait.",
+      "style": "cinematic"
+    },
+    {
+      "id": "nf-hooks-035",
+      "text": "Somewhere, a sundial turns.",
+      "style": "cinematic"
+    },
+    {
+      "id": "nf-hooks-036",
+      "text": "The lights go out. Quiz on.",
+      "style": "cinematic"
+    },
+    {
+      "id": "nf-hooks-037",
+      "text": "One question. One minute.",
+      "style": "cinematic"
+    },
+    {
+      "id": "nf-hooks-038",
+      "text": "The table is set. Clues ready.",
+      "style": "cinematic"
+    },
+    {
+      "id": "nf-hooks-039",
+      "text": "A black box. An orange truth.",
+      "style": "cinematic"
+    },
+    {
+      "id": "nf-hooks-040",
+      "text": "Night falls on the quiz room.",
+      "style": "cinematic"
+    },
+    {
+      "id": "nf-hooks-041",
+      "text": "This one breaks brains.",
+      "style": "curiosity"
+    },
+    {
+      "id": "nf-hooks-042",
+      "text": "Wait for the twist.",
+      "style": "curiosity"
+    },
+    {
+      "id": "nf-hooks-043",
+      "text": "You've seen this every day.",
+      "style": "curiosity"
+    },
+    {
+      "id": "nf-hooks-044",
+      "text": "The answer hides in the question.",
+      "style": "curiosity"
+    },
+    {
+      "id": "nf-hooks-045",
+      "text": "Nobody notices this.",
+      "style": "curiosity"
+    },
+    {
+      "id": "nf-hooks-046",
+      "text": "Why is it like this?",
+      "style": "curiosity"
+    },
+    {
+      "id": "nf-hooks-047",
+      "text": "The logic is beautiful.",
+      "style": "curiosity"
+    },
+    {
+      "id": "nf-hooks-048",
+      "text": "This changes how you see maps.",
+      "style": "curiosity"
+    },
+    {
+      "id": "nf-hooks-049",
+      "text": "Ever wondered why?",
+      "style": "curiosity"
+    },
+    {
+      "id": "nf-hooks-050",
+      "text": "The aha hits at the end.",
+      "style": "curiosity"
+    },
+    {
+      "id": "nf-hooks-051",
+      "text": "Say it before the owl does.",
+      "style": "instructional"
+    },
+    {
+      "id": "nf-hooks-052",
+      "text": "Answer out loud. 3 seconds.",
+      "style": "instructional"
+    },
+    {
+      "id": "nf-hooks-053",
+      "text": "Pause, think, then reveal.",
+      "style": "instructional"
+    },
+    {
+      "id": "nf-hooks-054",
+      "text": "Count your score in comments.",
+      "style": "instructional"
+    },
+    {
+      "id": "nf-hooks-055",
+      "text": "Guess first, then watch.",
+      "style": "instructional"
+    },
+    {
+      "id": "nf-hooks-056",
+      "text": "Shout it at the screen.",
+      "style": "instructional"
+    },
+    {
+      "id": "nf-hooks-057",
+      "text": "Stop when you miss one.",
+      "style": "instructional"
+    },
+    {
+      "id": "nf-hooks-058",
+      "text": "Pick A, B or C. Fast.",
+      "style": "instructional"
+    },
+    {
+      "id": "nf-hooks-059",
+      "text": "Listen. Then guess.",
+      "style": "instructional"
+    },
+    {
+      "id": "nf-hooks-060",
+      "text": "Close your eyes and listen.",
+      "style": "instructional"
+    }
+  ]
+}

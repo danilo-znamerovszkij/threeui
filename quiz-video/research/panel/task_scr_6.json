@@ -1,0 +1,79 @@
+{
+ "task": "scr_6",
+ "personas": [
+  {
+   "id": "tiktok-19",
+   "bio": "21-year-old woman living in United States; education: in college / university; works as: lab technician; watches a lot of sport, rarely follows the news."
+  },
+  {
+   "id": "tiktok-20",
+   "bio": "35-year-old woman living in United States; education: some college / associate degree; works as: call-centre agent; rarely follows the news, into gardening."
+  },
+  {
+   "id": "tiktok-21",
+   "bio": "65-year-old man living in United States; education: graduate degree; works as: lorry/truck driver; has travelled abroad a lot, into gardening."
+  }
+ ],
+ "items": [
+  {
+   "item": "0709",
+   "image": "/home/user/threeui/quiz-video/out/screens/0709.jpg"
+  },
+  {
+   "item": "0155",
+   "image": "/home/user/threeui/quiz-video/out/screens/0155.jpg"
+  },
+  {
+   "item": "0986",
+   "image": "/home/user/threeui/quiz-video/out/screens/0986.jpg"
+  },
+  {
+   "item": "0519",
+   "image": "/home/user/threeui/quiz-video/out/screens/0519.jpg"
+  },
+  {
+   "item": "0027",
+   "image": "/home/user/threeui/quiz-video/out/screens/0027.jpg"
+  },
+  {
+   "item": "0749",
+   "image": "/home/user/threeui/quiz-video/out/screens/0749.jpg"
+  },
+  {
+   "item": "0034",
+   "image": "/home/user/threeui/quiz-video/out/screens/0034.jpg"
+  },
+  {
+   "item": "0294",
+   "image": "/home/user/threeui/quiz-video/out/screens/0294.jpg"
+  },
+  {
+   "item": "0111",
+   "image": "/home/user/threeui/quiz-video/out/screens/0111.jpg"
+  },
+  {
+   "item": "0538",
+   "image": "/home/user/threeui/quiz-video/out/screens/0538.jpg"
+  },
+  {
+   "item": "0426",
+   "image": "/home/user/threeui/quiz-video/out/screens/0426.jpg"
+  },
+  {
+   "item": "0827",
+   "image": "/home/user/threeui/quiz-video/out/screens/0827.jpg"
+  },
+  {
+   "item": "0506",
+   "image": "/home/user/threeui/quiz-video/out/screens/0506.jpg"
+  },
+  {
+   "item": "0180",
+   "image": "/home/user/threeui/quiz-video/out/screens/0180.jpg"
+  },
+  {
+   "item": "0470",
+   "image": "/home/user/threeui/quiz-video/out/screens/0470.jpg"
+  }
+ ]
+}

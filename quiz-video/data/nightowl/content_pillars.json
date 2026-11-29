@@ -1,0 +1,5302 @@
+[
+ {
+  "id": "no-greek_mythology-001",
+  "pillar": "greek_mythology",
+  "format": "classic3",
+  "question": "Which hero beheaded the Gorgon Medusa?",
+  "answer": "Perseus",
+  "options": [
+   "Perseus",
+   "Theseus",
+   "Jason"
+  ],
+  "hooks": [
+   "Don't look her in the eye.",
+   "One mirror-bright shield. One hero.",
+   "Name the hero, keep your gaze low."
+  ],
+  "art_keywords": [
+   "medusa",
+   "perseus",
+   "gorgon"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "From Medusa's neck sprang the winged horse Pegasus.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-greek_mythology-002",
+  "pillar": "greek_mythology",
+  "format": "open",
+  "question": "Which Titan was punished for giving fire to humankind?",
+  "answer": "Prometheus",
+  "options": [],
+  "hooks": [
+   "Someone stole fire for you.",
+   "The original rule-breaker.",
+   "Every candle owes him a thank-you."
+  ],
+  "art_keywords": [
+   "prometheus",
+   "titan",
+   "fire"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "His name is read as 'forethought'; his brother Epimetheus is 'afterthought'.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-greek_mythology-003",
+  "pillar": "greek_mythology",
+  "format": "classic3",
+  "question": "Who solved the riddle of the Sphinx at Thebes?",
+  "answer": "Oedipus",
+  "options": [
+   "Oedipus",
+   "Heracles",
+   "Odysseus"
+  ],
+  "hooks": [
+   "Answer wrong and you don't leave.",
+   "The deadliest riddle in myth.",
+   "Morning, noon, evening. Who knew?"
+  ],
+  "art_keywords": [
+   "sphinx",
+   "oedipus",
+   "thebes"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "The Greek Sphinx was female: a woman's head on a winged lion's body.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-greek_mythology-004",
+  "pillar": "greek_mythology",
+  "format": "who_am_i",
+  "question": "I out-wove a goddess and was turned into the first spider. Who am I?",
+  "answer": "Arachne",
+  "options": [],
+  "hooks": [
+   "Never challenge a goddess to a contest.",
+   "She spun too well for her own good.",
+   "Every web remembers her name."
+  ],
+  "art_keywords": [
+   "arachne",
+   "athena",
+   "loom"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Her name lives on in Arachnida, the class of spiders, scorpions and mites.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-greek_mythology-005",
+  "pillar": "greek_mythology",
+  "format": "open",
+  "question": "Which river of the underworld made the dead forget their past lives?",
+  "answer": "Lethe",
+  "options": [],
+  "hooks": [
+   "One sip and it's all gone.",
+   "Drink here, forget everything.",
+   "The river that erases you."
+  ],
+  "art_keywords": [
+   "underworld",
+   "river styx",
+   "hades"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "'Lethargy' descends from the same root: Greek lethe, forgetfulness.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-greek_mythology-006",
+  "pillar": "greek_mythology",
+  "format": "classic3",
+  "question": "Who won patronage of Athens by gifting the city an olive tree?",
+  "answer": "Athena",
+  "options": [
+   "Athena",
+   "Poseidon",
+   "Hera"
+  ],
+  "hooks": [
+   "A city chose a tree over the sea.",
+   "Olympus held a gift contest.",
+   "Who out-gifted a sea god?"
+  ],
+  "art_keywords": [
+   "athena",
+   "olive",
+   "acropolis"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Poseidon's rival gift was a saltwater spring struck from the Acropolis rock.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-greek_mythology-007",
+  "pillar": "greek_mythology",
+  "format": "open",
+  "question": "What stayed inside Pandora's jar after she slammed it shut?",
+  "answer": "Hope",
+  "options": [],
+  "hooks": [
+   "It was never a box.",
+   "Every evil escaped. Except one thing.",
+   "What did she manage to keep?"
+  ],
+  "art_keywords": [
+   "pandora",
+   "jar",
+   "pithos"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "The 'box' is Erasmus's slip: he rendered Greek pithos (jar) as pyxis (box).",
+  "confidence": "high"
+ },
+ {
+  "id": "no-greek_mythology-008",
+  "pillar": "greek_mythology",
+  "format": "classic3",
+  "question": "Who built the Labyrinth for King Minos of Crete?",
+  "answer": "Daedalus",
+  "options": [
+   "Daedalus",
+   "Icarus",
+   "Talos"
+  ],
+  "hooks": [
+   "He built a maze, then needed out.",
+   "The architect of a monster's home.",
+   "Genius, inventor, escape artist."
+  ],
+  "art_keywords": [
+   "labyrinth",
+   "daedalus",
+   "minotaur"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "He fled Crete on wings of feathers and wax; his son Icarus flew too high.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-greek_mythology-009",
+  "pillar": "greek_mythology",
+  "format": "who_am_i",
+  "question": "I fell in love with my own reflection and became a flower. Who am I?",
+  "answer": "Narcissus",
+  "options": [],
+  "hooks": [
+   "The first selfie went badly.",
+   "He couldn't look away. Ever.",
+   "A pool, a face, a flower."
+  ],
+  "art_keywords": [
+   "narcissus",
+   "reflection",
+   "echo"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "The nymph Echo loved him and faded until only her voice remained.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-greek_mythology-010",
+  "pillar": "greek_mythology",
+  "format": "open",
+  "question": "What three-headed dog guards the gates of Hades?",
+  "answer": "Cerberus",
+  "options": [],
+  "hooks": [
+   "Three heads. One very good boy.",
+   "Who's guarding the exit?",
+   "Pet the left head first."
+  ],
+  "art_keywords": [
+   "cerberus",
+   "hades",
+   "underworld"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Bringing him up alive was the last of Heracles' twelve labours.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-greek_mythology-011",
+  "pillar": "greek_mythology",
+  "format": "classic3",
+  "question": "Which Muse presided over astronomy?",
+  "answer": "Urania",
+  "options": [
+   "Urania",
+   "Clio",
+   "Thalia"
+  ],
+  "hooks": [
+   "Nine sisters. One kept the stars.",
+   "The Muse of the night sky.",
+   "Who inspires the stargazers?"
+  ],
+  "art_keywords": [
+   "muse",
+   "urania",
+   "celestial globe"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "Clio kept history and Thalia comedy; Urania is shown holding a globe.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-greek_mythology-012",
+  "pillar": "greek_mythology",
+  "format": "symbol",
+  "question": "A winged staff with two twined snakes belongs to which god?",
+  "answer": "Hermes",
+  "options": [],
+  "hooks": [
+   "You've seen this on ambulances. Wrongly.",
+   "Two snakes, two wings, one god.",
+   "Whose wand is this, really?"
+  ],
+  "art_keywords": [
+   "caduceus",
+   "hermes",
+   "mercury"
+  ],
+  "visual": "symbol",
+  "difficulty": 3,
+  "fact": "It's often confused with Asclepius's rod, which has one snake and no wings.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-greek_mythology-013",
+  "pillar": "greek_mythology",
+  "format": "open",
+  "question": "Which Greek hero's only weak spot was his heel?",
+  "answer": "Achilles",
+  "options": [],
+  "hooks": [
+   "One small spot undid a legend.",
+   "Invincible, almost.",
+   "Your ankle has his name."
+  ],
+  "art_keywords": [
+   "achilles",
+   "troy",
+   "thetis"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "The heel story is late: Homer's Iliad never mentions it.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-greek_mythology-014",
+  "pillar": "greek_mythology",
+  "format": "classic3",
+  "question": "Which Titan was condemned to hold up the sky?",
+  "answer": "Atlas",
+  "options": [
+   "Atlas",
+   "Cronus",
+   "Hyperion"
+  ],
+  "hooks": [
+   "The heaviest job in the cosmos.",
+   "Shoulders of a Titan.",
+   "Who's holding everything up?"
+  ],
+  "art_keywords": [
+   "atlas",
+   "titan",
+   "celestial sphere"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "His daughters include the Pleiades, the star cluster called the Seven Sisters.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-greek_mythology-015",
+  "pillar": "greek_mythology",
+  "format": "who_am_i",
+  "question": "Taken by Hades, I ate pomegranate seeds and must return each year. Who am I?",
+  "answer": "Persephone",
+  "options": [],
+  "hooks": [
+   "Six seeds. A lifetime contract.",
+   "Why winter comes, in one myth.",
+   "Queen of the dead, part-time."
+  ],
+  "art_keywords": [
+   "persephone",
+   "pomegranate",
+   "demeter"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Her yearly return to her mother Demeter explained the seasons to the Greeks.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-greek_mythology-016",
+  "pillar": "greek_mythology",
+  "format": "open",
+  "question": "Which Greek god is known to the Romans as Vulcan?",
+  "answer": "Hephaestus",
+  "options": [],
+  "hooks": [
+   "The gods' blacksmith. Name him.",
+   "Every volcano echoes his Roman name.",
+   "Forge, fire, Olympus."
+  ],
+  "art_keywords": [
+   "hephaestus",
+   "vulcan",
+   "forge"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "He alone among the Olympians was traditionally depicted as lame.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-norse_and_world_myth-001",
+  "pillar": "norse_and_world_myth",
+  "format": "classic3",
+  "question": "What is the name of Thor's hammer?",
+  "answer": "Mjölnir",
+  "options": [
+   "Mjölnir",
+   "Gungnir",
+   "Gram"
+  ],
+  "hooks": [
+   "Only the worthy may lift it.",
+   "Thunder needs a name.",
+   "Name the hammer, mortal."
+  ],
+  "art_keywords": [
+   "thor",
+   "hammer",
+   "norse"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Gungnir was Odin's spear; Gram was the hero Sigurd's sword.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-norse_and_world_myth-002",
+  "pillar": "norse_and_world_myth",
+  "format": "open",
+  "question": "What giant ash tree binds the nine worlds of Norse myth?",
+  "answer": "Yggdrasil",
+  "options": [],
+  "hooks": [
+   "Nine worlds hang from one tree.",
+   "The tallest tree never planted.",
+   "A cosmos with roots."
+  ],
+  "art_keywords": [
+   "yggdrasil",
+   "world tree",
+   "norse"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Its name is often read as 'Odin's horse', Yggr being one of Odin's names.",
+  "confidence": "medium"
+ },
+ {
+  "id": "no-norse_and_world_myth-003",
+  "pillar": "norse_and_world_myth",
+  "format": "classic3",
+  "question": "How many legs does Sleipnir, Odin's horse, have?",
+  "answer": "Eight",
+  "options": [
+   "Six",
+   "Eight",
+   "Twelve"
+  ],
+  "hooks": [
+   "Count the hooves carefully.",
+   "The fastest horse in nine worlds.",
+   "This horse is built different."
+  ],
+  "art_keywords": [
+   "sleipnir",
+   "odin",
+   "horse"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "In the Prose Edda, the trickster Loki is Sleipnir's mother.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-norse_and_world_myth-004",
+  "pillar": "norse_and_world_myth",
+  "format": "who_am_i",
+  "question": "I gave an eye at Mímir's well in exchange for wisdom. Who am I?",
+  "answer": "Odin",
+  "options": [],
+  "hooks": [
+   "An eye for an insight.",
+   "Wisdom has a price. He paid it.",
+   "Your Wednesday is named for him."
+  ],
+  "art_keywords": [
+   "odin",
+   "wanderer",
+   "norse god"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Wednesday is Woden's day, from Odin's Old English name.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-norse_and_world_myth-005",
+  "pillar": "norse_and_world_myth",
+  "format": "open",
+  "question": "Odin's ravens Huginn and Muninn are named for what two things?",
+  "answer": "Thought and memory",
+  "options": [],
+  "hooks": [
+   "Two birds, one daily briefing.",
+   "Odin's spies have poetic names.",
+   "Who whispers the news to a god?"
+  ],
+  "art_keywords": [
+   "raven",
+   "odin",
+   "huginn"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Each day they fly over the world and return to tell Odin what they saw.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-norse_and_world_myth-006",
+  "pillar": "norse_and_world_myth",
+  "format": "classic3",
+  "question": "What is the Norse doom of the gods called?",
+  "answer": "Ragnarök",
+  "options": [
+   "Ragnarök",
+   "Valhalla",
+   "Bifröst"
+  ],
+  "hooks": [
+   "The gods know how it ends.",
+   "Even gods get a final act.",
+   "Twilight is coming."
+  ],
+  "art_keywords": [
+   "ragnarok",
+   "fenrir",
+   "norse"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Wagner's Götterdämmerung, 'Twilight of the Gods', is a German take on it.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-norse_and_world_myth-007",
+  "pillar": "norse_and_world_myth",
+  "format": "open",
+  "question": "Which jackal-headed god weighed hearts in the Egyptian afterlife?",
+  "answer": "Anubis",
+  "options": [],
+  "hooks": [
+   "Your heart goes on the scale.",
+   "Lighter than a feather, or else.",
+   "The original final judge."
+  ],
+  "art_keywords": [
+   "anubis",
+   "weighing of the heart",
+   "egyptian"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "The heart was weighed against the feather of Ma'at, goddess of truth.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-norse_and_world_myth-008",
+  "pillar": "norse_and_world_myth",
+  "format": "classic3",
+  "question": "Which Egyptian god had the head of an ibis?",
+  "answer": "Thoth",
+  "options": [
+   "Thoth",
+   "Horus",
+   "Anubis"
+  ],
+  "hooks": [
+   "A bird-headed god of words.",
+   "The scribes' favourite deity.",
+   "Long beak, longer memory."
+  ],
+  "art_keywords": [
+   "thoth",
+   "ibis",
+   "egyptian god"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Thoth was credited with inventing writing, and scribes revered him.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-norse_and_world_myth-009",
+  "pillar": "norse_and_world_myth",
+  "format": "symbol",
+  "question": "What Egyptian hieroglyph, a cross topped by a loop, means 'life'?",
+  "answer": "Ankh",
+  "options": [],
+  "hooks": [
+   "One symbol. Eternal life.",
+   "Gods hold it like a key.",
+   "Seen on every pharaoh's wall."
+  ],
+  "art_keywords": [
+   "ankh",
+   "hieroglyph",
+   "egyptian"
+  ],
+  "visual": "symbol",
+  "difficulty": 2,
+  "fact": "Gods are shown offering the ankh to a pharaoh's nose: the breath of life.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-norse_and_world_myth-010",
+  "pillar": "norse_and_world_myth",
+  "format": "open",
+  "question": "Which Mesopotamian king sought immortality after his friend Enkidu died?",
+  "answer": "Gilgamesh",
+  "options": [],
+  "hooks": [
+   "The oldest epic is about grief.",
+   "4,000 years old and still moving.",
+   "A king who feared the dark."
+  ],
+  "art_keywords": [
+   "gilgamesh",
+   "cuneiform",
+   "mesopotamia"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "His epic includes a great flood story, kept on tablets in Ashurbanipal's library.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-norse_and_world_myth-011",
+  "pillar": "norse_and_world_myth",
+  "format": "classic3",
+  "question": "Which Aztec deity was the Feathered Serpent?",
+  "answer": "Quetzalcoatl",
+  "options": [
+   "Quetzalcoatl",
+   "Tlaloc",
+   "Huitzilopochtli"
+  ],
+  "hooks": [
+   "Half bird, half snake, all god.",
+   "Feathers where scales should be.",
+   "Name the serpent of the skies."
+  ],
+  "art_keywords": [
+   "quetzalcoatl",
+   "feathered serpent",
+   "aztec"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "His name joins quetzal, a shimmering bird, with coatl, serpent.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-norse_and_world_myth-012",
+  "pillar": "norse_and_world_myth",
+  "format": "who_am_i",
+  "question": "Japanese sun goddess, I hid in a cave and the world went dark. Who am I?",
+  "answer": "Amaterasu",
+  "options": [],
+  "hooks": [
+   "The sun once sulked in a cave.",
+   "The world needed her back.",
+   "Lured out by laughter."
+  ],
+  "art_keywords": [
+   "amaterasu",
+   "sun goddess",
+   "japanese"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "The gods coaxed her out with a mirror, a dance and roaring laughter.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-norse_and_world_myth-013",
+  "pillar": "norse_and_world_myth",
+  "format": "open",
+  "question": "Which shape-shifting Norse trickster fathered the wolf Fenrir?",
+  "answer": "Loki",
+  "options": [],
+  "hooks": [
+   "Chaos has a family tree.",
+   "Trust him at your peril.",
+   "The gods' most charming problem."
+  ],
+  "art_keywords": [
+   "loki",
+   "fenrir",
+   "norse"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Loki was no Aesir by birth: his father was the giant Fárbauti.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-norse_and_world_myth-014",
+  "pillar": "norse_and_world_myth",
+  "format": "classic3",
+  "question": "Which Gaelic festival marked summer's end around 1 November?",
+  "answer": "Samhain",
+  "options": [
+   "Samhain",
+   "Beltane",
+   "Imbolc"
+  ],
+  "hooks": [
+   "When the veil grew thin.",
+   "Before Halloween, there was this.",
+   "The old new year of the Gaels."
+  ],
+  "art_keywords": [
+   "samhain",
+   "bonfire",
+   "celtic"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Many Halloween customs in Ireland and Scotland are linked to it.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-norse_and_world_myth-015",
+  "pillar": "norse_and_world_myth",
+  "format": "open",
+  "question": "Which Polynesian demigod is said to have fished up islands from the sea?",
+  "answer": "Māui",
+  "options": [],
+  "hooks": [
+   "Some fish are the size of islands.",
+   "Best fishing story ever told.",
+   "He hooked a homeland."
+  ],
+  "art_keywords": [
+   "maui",
+   "polynesian",
+   "fish hook"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "In Māori tradition, the North Island is Te Ika-a-Māui: 'Māui's fish'.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-norse_and_world_myth-016",
+  "pillar": "norse_and_world_myth",
+  "format": "classic3",
+  "question": "Where do the Valkyries carry the fallen chosen by Odin?",
+  "answer": "Valhalla",
+  "options": [
+   "Valhalla",
+   "Niflheim",
+   "Midgard"
+  ],
+  "hooks": [
+   "Choose wisely, Valkyrie.",
+   "The hall of the honoured dead.",
+   "Where heroes feast forever."
+  ],
+  "art_keywords": [
+   "valkyrie",
+   "valhalla",
+   "odin"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Half the chosen slain went instead to Fólkvangr, the field of Freyja.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-hinduism-001",
+  "pillar": "hinduism",
+  "format": "classic3",
+  "question": "Which elephant-headed deity is the remover of obstacles?",
+  "answer": "Ganesha",
+  "options": [
+   "Ganesha",
+   "Hanuman",
+   "Krishna"
+  ],
+  "hooks": [
+   "Invoked before every beginning.",
+   "He clears the road ahead.",
+   "Big ears, bigger blessings."
+  ],
+  "art_keywords": [
+   "ganesha",
+   "elephant",
+   "hindu"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "In Hindu tradition his mount is a humble mouse.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-hinduism-002",
+  "pillar": "hinduism",
+  "format": "open",
+  "question": "Shiva as Lord of the Dance, ringed by fire, is known by what name?",
+  "answer": "Nataraja",
+  "options": [],
+  "hooks": [
+   "The cosmos, as choreography.",
+   "A god who dances worlds into being.",
+   "One pose, a whole universe."
+  ],
+  "art_keywords": [
+   "nataraja",
+   "shiva",
+   "bronze"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "A Nataraja statue stands at CERN, a 2004 gift from India.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-hinduism-003",
+  "pillar": "hinduism",
+  "format": "classic3",
+  "question": "Which great epic contains the Bhagavad Gita?",
+  "answer": "Mahabharata",
+  "options": [
+   "Mahabharata",
+   "Ramayana",
+   "Rigveda"
+  ],
+  "hooks": [
+   "A battlefield. A conversation.",
+   "The poem inside the poem.",
+   "Where Krishna speaks to Arjuna."
+  ],
+  "art_keywords": [
+   "bhagavad gita",
+   "krishna",
+   "arjuna"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "The Gita is a dialogue between Arjuna and Krishna, his charioteer, before battle.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-hinduism-004",
+  "pillar": "hinduism",
+  "format": "who_am_i",
+  "question": "Monkey devotee of Rama, I leapt the sea to Lanka. Who am I?",
+  "answer": "Hanuman",
+  "options": [],
+  "hooks": [
+   "The greatest leap in literature.",
+   "Loyalty, with a tail.",
+   "He jumped an ocean for a friend."
+  ],
+  "art_keywords": [
+   "hanuman",
+   "ramayana",
+   "monkey"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "In the Ramayana he carries a whole mountain to fetch a healing herb.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-hinduism-005",
+  "pillar": "hinduism",
+  "format": "open",
+  "question": "Which festival of lights recalls Rama's return to Ayodhya, among other tales?",
+  "answer": "Diwali",
+  "options": [],
+  "hooks": [
+   "A billion lamps say welcome home.",
+   "Light wins. Every autumn.",
+   "Name the festival of lamps."
+  ],
+  "art_keywords": [
+   "diwali",
+   "diya",
+   "lamp"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "'Diwali' comes from Sanskrit dipavali: 'row of lamps'.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-hinduism-006",
+  "pillar": "hinduism",
+  "format": "classic3",
+  "question": "In the Hindu Trimurti, which god is the preserver?",
+  "answer": "Vishnu",
+  "options": [
+   "Vishnu",
+   "Brahma",
+   "Shiva"
+  ],
+  "hooks": [
+   "Creator, preserver, destroyer.",
+   "Three gods, three jobs.",
+   "Who keeps the cosmos running?"
+  ],
+  "art_keywords": [
+   "vishnu",
+   "trimurti",
+   "hindu"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "In Hindu tradition Vishnu descends as avatars, including Rama and Krishna.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-hinduism-007",
+  "pillar": "hinduism",
+  "format": "symbol",
+  "question": "What sacred syllable, often written ॐ, is chanted in Hindu practice?",
+  "answer": "Om",
+  "options": [],
+  "hooks": [
+   "The sound of everything.",
+   "One syllable, endless echo.",
+   "Say it slowly."
+  ],
+  "art_keywords": [
+   "om",
+   "aum",
+   "sanskrit"
+  ],
+  "visual": "symbol",
+  "difficulty": 2,
+  "fact": "Om is also held sacred in Buddhism and Jainism.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-hinduism-008",
+  "pillar": "hinduism",
+  "format": "open",
+  "question": "Which river, revered as a goddess, is Hinduism's holiest?",
+  "answer": "The Ganges (Ganga)",
+  "options": [],
+  "hooks": [
+   "A river that is also a goddess.",
+   "She fell from heaven, gently.",
+   "Name India's sacred river."
+  ],
+  "art_keywords": [
+   "ganges",
+   "ganga",
+   "river goddess"
+  ],
+  "visual": "globe",
+  "difficulty": 2,
+  "fact": "In Hindu tradition she fell from heaven through Shiva's hair to soften her descent.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-hinduism-009",
+  "pillar": "hinduism",
+  "format": "classic3",
+  "question": "Which goddess of wealth and fortune sits upon a lotus?",
+  "answer": "Lakshmi",
+  "options": [
+   "Lakshmi",
+   "Saraswati",
+   "Durga"
+  ],
+  "hooks": [
+   "Fortune favours the lotus.",
+   "Gold coins spill from her hands.",
+   "Who's welcomed in at Diwali?"
+  ],
+  "art_keywords": [
+   "lakshmi",
+   "lotus",
+   "goddess"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Lakshmi is Vishnu's consort and is especially honoured during Diwali.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-hinduism-010",
+  "pillar": "hinduism",
+  "format": "who_am_i",
+  "question": "Goddess of learning, music and art, I play the veena. Who am I?",
+  "answer": "Saraswati",
+  "options": [],
+  "hooks": [
+   "Students pray to her before exams.",
+   "Wisdom, with strings attached.",
+   "The goddess of every library."
+  ],
+  "art_keywords": [
+   "saraswati",
+   "veena",
+   "goddess"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Her mount is a white swan, a symbol of discernment.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-hinduism-011",
+  "pillar": "hinduism",
+  "format": "open",
+  "question": "In Hindu art, what colour is Krishna's skin usually painted?",
+  "answer": "Blue",
+  "options": [],
+  "hooks": [
+   "A god the colour of the sky.",
+   "Look closely at his skin.",
+   "Why is this god blue?"
+  ],
+  "art_keywords": [
+   "krishna",
+   "flute",
+   "miniature painting"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Krishna is often shown with a flute and a peacock feather in his crown.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-hinduism-012",
+  "pillar": "hinduism",
+  "format": "classic3",
+  "question": "Which is the oldest of the four Vedas?",
+  "answer": "Rigveda",
+  "options": [
+   "Rigveda",
+   "Samaveda",
+   "Atharvaveda"
+  ],
+  "hooks": [
+   "Older than most written words.",
+   "Hymns that outlived empires.",
+   "The first of four."
+  ],
+  "art_keywords": [
+   "veda",
+   "sanskrit manuscript",
+   "hymn"
+  ],
+  "visual": "type",
+  "difficulty": 4,
+  "fact": "It was carried orally for many centuries before being written down.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-hinduism-013",
+  "pillar": "hinduism",
+  "format": "open",
+  "question": "Which ten-headed king abducts Sita in the Ramayana?",
+  "answer": "Ravana",
+  "options": [],
+  "hooks": [
+   "Ten heads, one fatal mistake.",
+   "The epic's great antagonist.",
+   "He took Sita. Name him."
+  ],
+  "art_keywords": [
+   "ravana",
+   "ramayana",
+   "sita"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "His effigies are burned at Dussehra, marking good's victory over evil.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-hinduism-014",
+  "pillar": "hinduism",
+  "format": "classic3",
+  "question": "Which warrior goddess rides a lion and defeats the buffalo demon?",
+  "answer": "Durga",
+  "options": [
+   "Durga",
+   "Lakshmi",
+   "Saraswati"
+  ],
+  "hooks": [
+   "Ten arms. Zero fear.",
+   "Even demons fear this goddess.",
+   "She rides a lion into battle."
+  ],
+  "art_keywords": [
+   "durga",
+   "lion",
+   "mahishasura"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Kolkata's Durga Puja was added to UNESCO's heritage list in 2021.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-hinduism-015",
+  "pillar": "hinduism",
+  "format": "open",
+  "question": "Which city on the Ganges, also called Kashi, is Hinduism's holiest?",
+  "answer": "Varanasi",
+  "options": [],
+  "hooks": [
+   "A city older than memory.",
+   "Steps that lead into a river.",
+   "Where pilgrims greet the dawn."
+  ],
+  "art_keywords": [
+   "varanasi",
+   "ghats",
+   "ganges"
+  ],
+  "visual": "globe",
+  "difficulty": 3,
+  "fact": "It is often counted among the oldest continuously inhabited cities on Earth.",
+  "confidence": "medium"
+ },
+ {
+  "id": "no-hinduism-016",
+  "pillar": "hinduism",
+  "format": "classic3",
+  "question": "What does the Sanskrit word 'avatar' literally mean?",
+  "answer": "Descent",
+  "options": [
+   "Descent",
+   "Mask",
+   "Spirit"
+  ],
+  "hooks": [
+   "Your gaming profile is theological.",
+   "An old word with a new job.",
+   "What does 'avatar' really mean?"
+  ],
+  "art_keywords": [
+   "avatar",
+   "vishnu",
+   "dashavatara"
+  ],
+  "visual": "type",
+  "difficulty": 4,
+  "fact": "It names a god's descent to Earth, as with Vishnu's ten avatars.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-christianity-001",
+  "pillar": "christianity",
+  "format": "classic3",
+  "question": "In Christian art, which apostle is usually shown holding keys?",
+  "answer": "Peter",
+  "options": [
+   "Peter",
+   "Paul",
+   "John"
+  ],
+  "hooks": [
+   "Who holds the keys?",
+   "Spot the saint by his props.",
+   "Two keys, one fisherman."
+  ],
+  "art_keywords": [
+   "saint peter",
+   "keys",
+   "apostle"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "The keys recall Matthew 16: 'the keys of the kingdom of heaven'.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-christianity-002",
+  "pillar": "christianity",
+  "format": "open",
+  "question": "Which animal symbolises Saint Mark the Evangelist?",
+  "answer": "A winged lion",
+  "options": [],
+  "hooks": [
+   "Venice is full of this animal.",
+   "Every Evangelist has a creature.",
+   "Wings on a big cat."
+  ],
+  "art_keywords": [
+   "lion of saint mark",
+   "evangelist",
+   "venice"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Venice adopted the winged lion after acquiring St Mark's relics in 828.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-christianity-003",
+  "pillar": "christianity",
+  "format": "classic3",
+  "question": "Which saint is shown in art beside a spiked wheel?",
+  "answer": "Catherine",
+  "options": [
+   "Catherine",
+   "Agnes",
+   "Lucy"
+  ],
+  "hooks": [
+   "A firework is named after her.",
+   "Spot the saint by the wheel.",
+   "Royal, learned, unbreakable."
+  ],
+  "art_keywords": [
+   "saint catherine",
+   "wheel",
+   "alexandria"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "The spinning 'Catherine wheel' firework is named after her.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-christianity-004",
+  "pillar": "christianity",
+  "format": "symbol",
+  "question": "Which fish symbol, ichthys, served early Christians as a sign?",
+  "answer": "The ichthys fish",
+  "options": [],
+  "hooks": [
+   "A secret sign in two curves.",
+   "Draw half; a friend draws the rest.",
+   "Why a fish?"
+  ],
+  "art_keywords": [
+   "ichthys",
+   "fish symbol",
+   "catacomb"
+  ],
+  "visual": "symbol",
+  "difficulty": 3,
+  "fact": "ΙΧΘΥΣ gives Greek initials for 'Jesus Christ, God's Son, Saviour'.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-christianity-005",
+  "pillar": "christianity",
+  "format": "open",
+  "question": "Into which language did Jerome translate the Bible as the Vulgate?",
+  "answer": "Latin",
+  "options": [],
+  "hooks": [
+   "One scholar, one lion, one Bible.",
+   "The translation that shaped Europe.",
+   "A desk, a skull, a lion."
+  ],
+  "art_keywords": [
+   "saint jerome",
+   "study",
+   "lion"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Jerome is often painted at his desk with a lion at his feet.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-christianity-006",
+  "pillar": "christianity",
+  "format": "who_am_i",
+  "question": "Born in Roman Britain, I became patron saint of Ireland. Who am I?",
+  "answer": "Saint Patrick",
+  "options": [],
+  "hooks": [
+   "Ireland's saint wasn't Irish.",
+   "He came first as a captive.",
+   "Shamrocks, but make it history."
+  ],
+  "art_keywords": [
+   "saint patrick",
+   "shamrock",
+   "ireland"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Patrick first came to Ireland as an enslaved captive, then returned.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-christianity-007",
+  "pillar": "christianity",
+  "format": "classic3",
+  "question": "What do the letters INRI above crucifixes stand for?",
+  "answer": "Jesus King of the Jews",
+  "options": [
+   "Jesus King of the Jews",
+   "In the Name of Rome",
+   "Holy Name of God"
+  ],
+  "hooks": [
+   "Four letters on every crucifix.",
+   "Latin hiding in plain sight.",
+   "What does INRI mean?"
+  ],
+  "art_keywords": [
+   "inri",
+   "crucifix",
+   "titulus"
+  ],
+  "visual": "symbol",
+  "difficulty": 3,
+  "fact": "In John's Gospel, the sign was written in Hebrew, Latin and Greek.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-christianity-008",
+  "pillar": "christianity",
+  "format": "open",
+  "question": "What is the Christian season of forty days before Easter called?",
+  "answer": "Lent",
+  "options": [],
+  "hooks": [
+   "Forty days of giving something up.",
+   "A season named after spring.",
+   "Before the feast, the fast."
+  ],
+  "art_keywords": [
+   "lent",
+   "ash wednesday",
+   "fasting"
+  ],
+  "visual": "type",
+  "difficulty": 2,
+  "fact": "'Lent' comes from Old English lencten, 'spring': the lengthening days.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-christianity-009",
+  "pillar": "christianity",
+  "format": "classic3",
+  "question": "Which saint, friend of animals, wrote the Canticle of the Sun?",
+  "answer": "Francis of Assisi",
+  "options": [
+   "Francis of Assisi",
+   "Benedict",
+   "Dominic"
+  ],
+  "hooks": [
+   "He preached to the birds.",
+   "Brother Sun, Sister Moon.",
+   "The saint who loved wolves."
+  ],
+  "art_keywords": [
+   "saint francis",
+   "birds",
+   "assisi"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Francis is credited with staging the first live nativity scene, in 1223.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-christianity-010",
+  "pillar": "christianity",
+  "format": "open",
+  "question": "Which 4th-century bishop of Myra lies behind Santa Claus?",
+  "answer": "Saint Nicholas",
+  "options": [],
+  "hooks": [
+   "Santa had a day job.",
+   "Gold coins, secretly given.",
+   "The real man behind the beard."
+  ],
+  "art_keywords": [
+   "saint nicholas",
+   "bishop",
+   "myra"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "His relics were carried to Bari, Italy, in 1087, where they rest today.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-christianity-011",
+  "pillar": "christianity",
+  "format": "classic3",
+  "question": "Which Gospel opens 'In the beginning was the Word'?",
+  "answer": "John",
+  "options": [
+   "John",
+   "Mark",
+   "Luke"
+  ],
+  "hooks": [
+   "The most poetic first line.",
+   "Before everything, a Word.",
+   "Which Gospel starts like this?"
+  ],
+  "art_keywords": [
+   "saint john",
+   "evangelist",
+   "eagle"
+  ],
+  "visual": "type",
+  "difficulty": 3,
+  "fact": "John's symbol is the eagle, said to soar highest of the four.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-christianity-012",
+  "pillar": "christianity",
+  "format": "who_am_i",
+  "question": "Persecutor turned apostle, I was converted on the road to Damascus. Who am I?",
+  "answer": "Paul",
+  "options": [],
+  "hooks": [
+   "A blinding light on a dusty road.",
+   "The great about-turn.",
+   "From hunter to missionary."
+  ],
+  "art_keywords": [
+   "saint paul",
+   "damascus",
+   "conversion"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "His letters are among the oldest writings in the New Testament.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-christianity-013",
+  "pillar": "christianity",
+  "format": "symbol",
+  "question": "In Christian art, what does a halo around a head signify?",
+  "answer": "Holiness",
+  "options": [],
+  "hooks": [
+   "The original glow-up.",
+   "A golden ring with a meaning.",
+   "Why does that figure shine?"
+  ],
+  "art_keywords": [
+   "halo",
+   "nimbus",
+   "icon"
+  ],
+  "visual": "symbol",
+  "difficulty": 2,
+  "fact": "Halos predate Christianity: they crown sun gods and emperors in earlier art.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-christianity-014",
+  "pillar": "christianity",
+  "format": "open",
+  "question": "Which monastic rule, written around 530, shaped Western monastic life?",
+  "answer": "Rule of Saint Benedict",
+  "options": [],
+  "hooks": [
+   "A rulebook that built Europe.",
+   "73 chapters on how to live.",
+   "Monks still follow it today."
+  ],
+  "art_keywords": [
+   "saint benedict",
+   "monastery",
+   "monk"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "Its spirit is often summed up as 'ora et labora': pray and work.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-christianity-015",
+  "pillar": "christianity",
+  "format": "classic3",
+  "question": "What does 'Pentecost' literally mean in Greek?",
+  "answer": "Fiftieth",
+  "options": [
+   "Fiftieth",
+   "Flame",
+   "Spirit"
+  ],
+  "hooks": [
+   "Count the days and it's obvious.",
+   "A feast named after a number.",
+   "What's in the name Pentecost?"
+  ],
+  "art_keywords": [
+   "pentecost",
+   "tongues of fire",
+   "apostles"
+  ],
+  "visual": "type",
+  "difficulty": 4,
+  "fact": "It falls fifty days after Easter, counting Easter Sunday itself.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-christianity-016",
+  "pillar": "christianity",
+  "format": "open",
+  "question": "Which Spanish city is the goal of the Camino pilgrimage?",
+  "answer": "Santiago de Compostela",
+  "options": [],
+  "hooks": [
+   "All the ways lead west.",
+   "Pilgrims have walked here 1,000 years.",
+   "Follow the scallop shells."
+  ],
+  "art_keywords": [
+   "santiago de compostela",
+   "pilgrim",
+   "scallop shell"
+  ],
+  "visual": "globe",
+  "difficulty": 3,
+  "fact": "Pilgrims carry a scallop shell, the badge of Saint James.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-world_religions-001",
+  "pillar": "world_religions",
+  "format": "classic3",
+  "question": "Where did the Buddha give his first sermon, in a deer park?",
+  "answer": "Sarnath",
+  "options": [
+   "Sarnath",
+   "Lumbini",
+   "Bodh Gaya"
+  ],
+  "hooks": [
+   "The first teaching had deer listening.",
+   "Where the wheel first turned.",
+   "A deer park, a turning point."
+  ],
+  "art_keywords": [
+   "buddha",
+   "deer park",
+   "sermon"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "Lumbini is his birthplace; Bodh Gaya is where tradition places his awakening.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-world_religions-002",
+  "pillar": "world_religions",
+  "format": "symbol",
+  "question": "What eight-spoked wheel represents the Buddha's teaching?",
+  "answer": "Dharma wheel",
+  "options": [],
+  "hooks": [
+   "Eight spokes, one path.",
+   "A wheel set in motion 2,500 years ago.",
+   "What does this wheel teach?"
+  ],
+  "art_keywords": [
+   "dharmachakra",
+   "dharma wheel",
+   "buddhist"
+  ],
+  "visual": "symbol",
+  "difficulty": 3,
+  "fact": "Its eight spokes stand for the Noble Eightfold Path.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-world_religions-003",
+  "pillar": "world_religions",
+  "format": "open",
+  "question": "What is the gateway at the entrance to a Shinto shrine called?",
+  "answer": "Torii",
+  "options": [],
+  "hooks": [
+   "Step through and the world changes.",
+   "Two pillars, two beams, one threshold.",
+   "Japan's most iconic gate."
+  ],
+  "art_keywords": [
+   "torii",
+   "shinto shrine",
+   "japan"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Itsukushima's great torii appears to float on the sea at high tide.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-world_religions-004",
+  "pillar": "world_religions",
+  "format": "classic3",
+  "question": "Which Jewish festival lights a nine-branched menorah?",
+  "answer": "Hanukkah",
+  "options": [
+   "Hanukkah",
+   "Purim",
+   "Sukkot"
+  ],
+  "hooks": [
+   "Eight nights, nine flames.",
+   "One extra candle. Why?",
+   "Oil that lasted and lasted."
+  ],
+  "art_keywords": [
+   "menorah",
+   "hanukkah",
+   "candles"
+  ],
+  "visual": "symbol",
+  "difficulty": 2,
+  "fact": "The ninth branch holds the shamash, the 'helper' candle that lights the rest.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-world_religions-005",
+  "pillar": "world_religions",
+  "format": "open",
+  "question": "What is the cube-shaped building at the centre of Mecca's Great Mosque?",
+  "answer": "The Kaaba",
+  "options": [],
+  "hooks": [
+   "The centre all prayers face.",
+   "A cube at the heart of a faith.",
+   "Black silk, gold thread."
+  ],
+  "art_keywords": [
+   "kaaba",
+   "mecca",
+   "mosque"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Its black silk covering, the kiswa, is replaced every year.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-world_religions-006",
+  "pillar": "world_religions",
+  "format": "open",
+  "question": "What name does Western art give to Islamic interlacing plant ornament?",
+  "answer": "Arabesque",
+  "options": [],
+  "hooks": [
+   "Patterns that never end.",
+   "Infinity, carved in plaster.",
+   "Ballet borrowed this word."
+  ],
+  "art_keywords": [
+   "arabesque",
+   "islamic ornament",
+   "alhambra"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Ballet borrowed the word for a pose with one leg stretched behind.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-world_religions-007",
+  "pillar": "world_religions",
+  "format": "who_am_i",
+  "question": "In 15th-century Punjab, I founded the Sikh faith. Who am I?",
+  "answer": "Guru Nanak",
+  "options": [],
+  "hooks": [
+   "The first of ten Gurus.",
+   "He taught that all are equal.",
+   "A faith born in Punjab."
+  ],
+  "art_keywords": [
+   "guru nanak",
+   "sikh",
+   "punjab"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Sikh scripture, the Guru Granth Sahib, is revered as the living Guru.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-world_religions-008",
+  "pillar": "world_religions",
+  "format": "open",
+  "question": "What is the Hebrew name for the five books of Moses?",
+  "answer": "Torah",
+  "options": [],
+  "hooks": [
+   "Every letter written by hand.",
+   "Five books, one scroll.",
+   "The heart of Jewish scripture."
+  ],
+  "art_keywords": [
+   "torah scroll",
+   "synagogue",
+   "hebrew"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "A Torah scroll is handwritten letter by letter by a trained scribe, a sofer.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-world_religions-009",
+  "pillar": "world_religions",
+  "format": "classic3",
+  "question": "Which ancient Persian faith honours fire as a symbol of purity?",
+  "answer": "Zoroastrianism",
+  "options": [
+   "Zoroastrianism",
+   "Manichaeism",
+   "Mithraism"
+  ],
+  "hooks": [
+   "Some flames are kept for centuries.",
+   "One of the oldest living faiths.",
+   "Light, truth, and a prophet."
+  ],
+  "art_keywords": [
+   "fire temple",
+   "zoroaster",
+   "persia"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "In India its followers, the Parsis, tend temple fires said to burn for centuries.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-world_religions-010",
+  "pillar": "world_religions",
+  "format": "open",
+  "question": "What Sanskrit word for non-harm lies at the heart of Jainism?",
+  "answer": "Ahimsa",
+  "options": [],
+  "hooks": [
+   "The most radical kind of kindness.",
+   "Gandhi carried this word.",
+   "Harm nothing. Not even an ant."
+  ],
+  "art_keywords": [
+   "jain",
+   "ahimsa",
+   "hand symbol"
+  ],
+  "visual": "symbol",
+  "difficulty": 3,
+  "fact": "Some Jain monks sweep the path ahead to avoid harming tiny creatures.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-world_religions-011",
+  "pillar": "world_religions",
+  "format": "classic3",
+  "question": "In Shinto, what are the sacred spirits or deities called?",
+  "answer": "Kami",
+  "options": [
+   "Kami",
+   "Oni",
+   "Yokai"
+  ],
+  "hooks": [
+   "Spirits in rocks, rivers, trees.",
+   "The sacred lives everywhere.",
+   "Japan's word for the divine."
+  ],
+  "art_keywords": [
+   "kami",
+   "shinto",
+   "sacred tree"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Kami can dwell in mountains, waterfalls, trees, even ancient rocks.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-world_religions-012",
+  "pillar": "world_religions",
+  "format": "symbol",
+  "question": "What gesture shows the Buddha touching the ground with his right hand?",
+  "answer": "Earth-witness mudra",
+  "options": [],
+  "hooks": [
+   "A hand that speaks volumes.",
+   "He called the earth to testify.",
+   "Read the Buddha's hands."
+  ],
+  "art_keywords": [
+   "buddha",
+   "mudra",
+   "bhumisparsha"
+  ],
+  "visual": "symbol",
+  "difficulty": 4,
+  "fact": "It recalls him calling the earth to witness his awakening.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-world_religions-013",
+  "pillar": "world_religions",
+  "format": "open",
+  "question": "Which month of dawn-to-sunset fasting is observed by Muslims?",
+  "answer": "Ramadan",
+  "options": [],
+  "hooks": [
+   "A month that walks the calendar.",
+   "Fasting from first light to dusk.",
+   "The month of the crescent moon."
+  ],
+  "art_keywords": [
+   "ramadan",
+   "crescent moon",
+   "lantern"
+  ],
+  "visual": "symbol",
+  "difficulty": 2,
+  "fact": "Following a lunar calendar, it shifts about 11 days earlier each year.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-world_religions-014",
+  "pillar": "world_religions",
+  "format": "classic3",
+  "question": "Which Buddhist title contains the Mongolian word for 'ocean'?",
+  "answer": "Dalai Lama",
+  "options": [
+   "Dalai Lama",
+   "Rinpoche",
+   "Bodhisattva"
+  ],
+  "hooks": [
+   "A title as deep as the sea.",
+   "Mongolian hides in a famous title.",
+   "Wisdom vast as an ocean."
+  ],
+  "art_keywords": [
+   "dalai lama",
+   "tibet",
+   "potala"
+  ],
+  "visual": "type",
+  "difficulty": 4,
+  "fact": "The title was conferred by the Mongol ruler Altan Khan in 1578.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-world_religions-015",
+  "pillar": "world_religions",
+  "format": "open",
+  "question": "What small case holding scripture is fixed to Jewish doorposts?",
+  "answer": "Mezuzah",
+  "options": [],
+  "hooks": [
+   "Touch it on the way in.",
+   "A blessing on the doorframe.",
+   "What's inside that little case?"
+  ],
+  "art_keywords": [
+   "mezuzah",
+   "doorpost",
+   "scroll"
+  ],
+  "visual": "symbol",
+  "difficulty": 3,
+  "fact": "Inside is a tiny parchment bearing verses from Deuteronomy, including the Shema.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-world_religions-016",
+  "pillar": "world_religions",
+  "format": "classic3",
+  "question": "Which faith's holiest shrine is the Golden Temple in Amritsar?",
+  "answer": "Sikhism",
+  "options": [
+   "Sikhism",
+   "Jainism",
+   "Buddhism"
+  ],
+  "hooks": [
+   "Gold on water, open to all.",
+   "A kitchen that feeds the world.",
+   "Name the faith of Amritsar."
+  ],
+  "art_keywords": [
+   "golden temple",
+   "amritsar",
+   "harmandir sahib"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Its community kitchen serves free meals to tens of thousands of people daily.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-biology-001",
+  "pillar": "biology",
+  "format": "classic3",
+  "question": "How many hearts does an octopus have?",
+  "answer": "Three",
+  "options": [
+   "One",
+   "Two",
+   "Three"
+  ],
+  "hooks": [
+   "It loves you. Three times over.",
+   "Count the hearts.",
+   "This animal has spare parts."
+  ],
+  "art_keywords": [
+   "octopus",
+   "cephalopod",
+   "kraken"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Its blood is blue, thanks to copper-based hemocyanin.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-biology-002",
+  "pillar": "biology",
+  "format": "open",
+  "question": "Which Mexican salamander keeps its gills for life and regrows its limbs?",
+  "answer": "Axolotl",
+  "options": [],
+  "hooks": [
+   "It never grows up. On purpose.",
+   "Forever young, forever smiling.",
+   "It can regrow almost anything."
+  ],
+  "art_keywords": [
+   "axolotl",
+   "salamander",
+   "mexico"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Wild axolotls survive only in the canals of Xochimilco, Mexico City.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-biology-003",
+  "pillar": "biology",
+  "format": "classic3",
+  "question": "Which group of mammals lays eggs?",
+  "answer": "Monotremes",
+  "options": [
+   "Monotremes",
+   "Marsupials",
+   "Pangolins"
+  ],
+  "hooks": [
+   "Mammals that lay eggs. Really.",
+   "Nature broke its own rules.",
+   "A duck-billed riddle."
+  ],
+  "art_keywords": [
+   "platypus",
+   "echidna",
+   "monotreme"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Only five species survive: the platypus and four kinds of echidna.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-biology-004",
+  "pillar": "biology",
+  "format": "open",
+  "question": "What near-microscopic 'water bear' has survived open space?",
+  "answer": "Tardigrade",
+  "options": [],
+  "hooks": [
+   "The toughest animal you can't see.",
+   "It shrugged off outer space.",
+   "Eight legs, zero fear."
+  ],
+  "art_keywords": [
+   "tardigrade",
+   "water bear",
+   "microscope"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "In 2007, dried tardigrades survived 10 days exposed to space in orbit.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-biology-005",
+  "pillar": "biology",
+  "format": "who_am_i",
+  "question": "I'm a fish, and the father gives birth to our young. What am I?",
+  "answer": "Seahorse",
+  "options": [],
+  "hooks": [
+   "Dads do the heavy lifting here.",
+   "Pregnant, and he's the father.",
+   "The ocean's gentlest role reversal."
+  ],
+  "art_keywords": [
+   "seahorse",
+   "hippocampus",
+   "marine"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "The female places eggs in the male's pouch; he gives birth to live young.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-biology-006",
+  "pillar": "biology",
+  "format": "classic3",
+  "question": "Which bird can genuinely fly backwards?",
+  "answer": "Hummingbird",
+  "options": [
+   "Hummingbird",
+   "Swift",
+   "Kingfisher"
+  ],
+  "hooks": [
+   "Reverse gear, with feathers.",
+   "One bird breaks the rules.",
+   "Who can fly backwards?"
+  ],
+  "art_keywords": [
+   "hummingbird",
+   "bird",
+   "flower"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Some hummingbird hearts beat more than 1,000 times a minute.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-biology-007",
+  "pillar": "biology",
+  "format": "open",
+  "question": "Which tiny jellyfish can revert to a polyp, nearly cheating old age?",
+  "answer": "Turritopsis dohrnii",
+  "options": [],
+  "hooks": [
+   "It can hit rewind on ageing.",
+   "The jellyfish that starts over.",
+   "Death is optional here, almost."
+  ],
+  "art_keywords": [
+   "jellyfish",
+   "medusa",
+   "polyp"
+  ],
+  "visual": "art",
+  "difficulty": 5,
+  "fact": "It can still die from predators or disease; its 'immortality' is only potential.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-biology-008",
+  "pillar": "biology",
+  "format": "classic3",
+  "question": "Darwin's famous finches were collected on which islands?",
+  "answer": "Galápagos",
+  "options": [
+   "Galápagos",
+   "Canaries",
+   "Azores"
+  ],
+  "hooks": [
+   "Small birds, enormous idea.",
+   "Where evolution got its muse.",
+   "Beaks that changed science."
+  ],
+  "art_keywords": [
+   "darwin finches",
+   "galapagos",
+   "beagle"
+  ],
+  "visual": "globe",
+  "difficulty": 2,
+  "fact": "Ornithologist John Gould, not Darwin, first realised they were all finches.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-biology-009",
+  "pillar": "biology",
+  "format": "open",
+  "question": "What is the traditional collective noun for a group of crows?",
+  "answer": "A murder",
+  "options": [],
+  "hooks": [
+   "The darkest word for a flock.",
+   "Poets named this group.",
+   "What do you call these crows?"
+  ],
+  "art_keywords": [
+   "crow",
+   "raven",
+   "flock"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Such fanciful group names were popularised by 15th-century hunting books.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-biology-010",
+  "pillar": "biology",
+  "format": "classic3",
+  "question": "Which animal has the largest eyes ever measured?",
+  "answer": "Colossal squid",
+  "options": [
+   "Colossal squid",
+   "Blue whale",
+   "Ostrich"
+  ],
+  "hooks": [
+   "Eyes the size of dinner plates.",
+   "Something deep is watching.",
+   "The biggest eyes on Earth."
+  ],
+  "art_keywords": [
+   "giant squid",
+   "deep sea",
+   "kraken"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Its eyes can measure about 27 cm across.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-biology-011",
+  "pillar": "biology",
+  "format": "open",
+  "question": "Darwin called which carnivorous plant 'one of the most wonderful in the world'?",
+  "answer": "Venus flytrap",
+  "options": [],
+  "hooks": [
+   "A plant that counts.",
+   "Darwin was obsessed with it.",
+   "It snaps. It waits. It eats."
+  ],
+  "art_keywords": [
+   "venus flytrap",
+   "carnivorous plant",
+   "botanical"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "It shuts only if its trigger hairs are touched twice within about 20 seconds.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-biology-012",
+  "pillar": "biology",
+  "format": "classic3",
+  "question": "Under its fur, what colour is a polar bear's skin?",
+  "answer": "Black",
+  "options": [
+   "White",
+   "Pink",
+   "Black"
+  ],
+  "hooks": [
+   "It's not what it looks like.",
+   "Look under the coat.",
+   "The Arctic's best disguise."
+  ],
+  "art_keywords": [
+   "polar bear",
+   "arctic",
+   "bear"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Its fur hairs are actually translucent, not white.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-biology-013",
+  "pillar": "biology",
+  "format": "who_am_i",
+  "question": "Australian marsupial, I'm famous for cube-shaped droppings. What am I?",
+  "answer": "Wombat",
+  "options": [],
+  "hooks": [
+   "Nature's only cube-maker.",
+   "Geometry, the hard way.",
+   "Australia's squarest secret."
+  ],
+  "art_keywords": [
+   "wombat",
+   "marsupial",
+   "australia"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "The cubes form thanks to uneven stiffness in its intestinal walls.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-biology-014",
+  "pillar": "biology",
+  "format": "open",
+  "question": "Which ants farm fungus in underground gardens?",
+  "answer": "Leafcutter ants",
+  "options": [],
+  "hooks": [
+   "Farmers 50 million years before us.",
+   "They don't eat the leaves.",
+   "A tiny agricultural empire."
+  ],
+  "art_keywords": [
+   "leafcutter ant",
+   "ant",
+   "fungus"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "They feed the leaves to a fungus, and the fungus feeds them.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-biology-015",
+  "pillar": "biology",
+  "format": "classic3",
+  "question": "What is the closest living relative of whales?",
+  "answer": "Hippopotamus",
+  "options": [
+   "Hippopotamus",
+   "Seal",
+   "Manatee"
+  ],
+  "hooks": [
+   "Whales have a surprising cousin.",
+   "Family reunions get weird.",
+   "Guess the whale's next of kin."
+  ],
+  "art_keywords": [
+   "hippopotamus",
+   "whale",
+   "evolution"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "Whales descend from land mammals; Pakicetus walked on four legs ~50 million years ago.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-biology-016",
+  "pillar": "biology",
+  "format": "open",
+  "question": "Which flightless bird, extinct by the late 1600s, lived only on Mauritius?",
+  "answer": "Dodo",
+  "options": [],
+  "hooks": [
+   "Gone, but never forgotten.",
+   "Extinction's most famous face.",
+   "It had no reason to fear us."
+  ],
+  "art_keywords": [
+   "dodo",
+   "mauritius",
+   "extinct bird"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Its closest living relative is the shimmering Nicobar pigeon.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-anatomy_medicine-001",
+  "pillar": "anatomy_medicine",
+  "format": "classic3",
+  "question": "Which is the smallest bone in the human body?",
+  "answer": "Stapes",
+  "options": [
+   "Stapes",
+   "Incus",
+   "Hyoid"
+  ],
+  "hooks": [
+   "It's smaller than a grain of rice.",
+   "You're hearing with it now.",
+   "The tiniest bone you own."
+  ],
+  "art_keywords": [
+   "ear anatomy",
+   "stirrup",
+   "bones"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "The stapes, or stirrup, sits in the middle ear and is about 3 mm long.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-anatomy_medicine-002",
+  "pillar": "anatomy_medicine",
+  "format": "open",
+  "question": "Who discovered penicillin in 1928?",
+  "answer": "Alexander Fleming",
+  "options": [],
+  "hooks": [
+   "A messy lab saved millions.",
+   "Mould, by happy accident.",
+   "The holiday that changed medicine."
+  ],
+  "art_keywords": [
+   "petri dish",
+   "penicillin",
+   "laboratory"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "He noticed mould killing bacteria on a plate left out over a holiday.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-anatomy_medicine-003",
+  "pillar": "anatomy_medicine",
+  "format": "classic3",
+  "question": "Who published the landmark anatomy book De humani corporis fabrica in 1543?",
+  "answer": "Vesalius",
+  "options": [
+   "Vesalius",
+   "Galen",
+   "Harvey"
+  ],
+  "hooks": [
+   "The book that redrew the body.",
+   "1543 changed two sciences.",
+   "Anatomy's great correction."
+  ],
+  "art_keywords": [
+   "vesalius",
+   "anatomy engraving",
+   "skeleton"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "It appeared the same year as Copernicus's book on a Sun-centred cosmos.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-anatomy_medicine-004",
+  "pillar": "anatomy_medicine",
+  "format": "who_am_i",
+  "question": "In 1628 I showed that the heart pumps blood in a circuit. Who am I?",
+  "answer": "William Harvey",
+  "options": [],
+  "hooks": [
+   "Blood goes round. Who knew?",
+   "He followed the pulse.",
+   "The heart, finally understood."
+  ],
+  "art_keywords": [
+   "william harvey",
+   "heart",
+   "circulation"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "Harvey served as physician to both James I and Charles I.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-anatomy_medicine-005",
+  "pillar": "anatomy_medicine",
+  "format": "open",
+  "question": "Who invented the stethoscope in 1816?",
+  "answer": "René Laennec",
+  "options": [],
+  "hooks": [
+   "It started as rolled-up paper.",
+   "A doctor too polite to lean in.",
+   "Listen closely."
+  ],
+  "art_keywords": [
+   "stethoscope",
+   "laennec",
+   "physician"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "He first rolled paper into a tube to avoid pressing his ear to a chest.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-anatomy_medicine-006",
+  "pillar": "anatomy_medicine",
+  "format": "classic3",
+  "question": "Which nurse was nicknamed 'The Lady with the Lamp'?",
+  "answer": "Florence Nightingale",
+  "options": [
+   "Florence Nightingale",
+   "Mary Seacole",
+   "Clara Barton"
+  ],
+  "hooks": [
+   "She walked the wards at night.",
+   "A lamp, a ledger, a revolution.",
+   "Nursing's brightest light."
+  ],
+  "art_keywords": [
+   "florence nightingale",
+   "lamp",
+   "nurse"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "She was also a pioneering statistician, famed for her 'rose' diagrams.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-anatomy_medicine-007",
+  "pillar": "anatomy_medicine",
+  "format": "open",
+  "question": "Who urged doctors to wash hands in 1840s Vienna's maternity wards?",
+  "answer": "Ignaz Semmelweis",
+  "options": [],
+  "hooks": [
+   "The simplest idea, ignored.",
+   "Wash your hands. He said it first.",
+   "He was right too early."
+  ],
+  "art_keywords": [
+   "semmelweis",
+   "vienna",
+   "hospital"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "Many colleagues rejected his findings; germ theory later vindicated him.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-anatomy_medicine-008",
+  "pillar": "anatomy_medicine",
+  "format": "classic3",
+  "question": "Which ancient Greek physician is called the father of medicine?",
+  "answer": "Hippocrates",
+  "options": [
+   "Hippocrates",
+   "Galen",
+   "Asclepius"
+  ],
+  "hooks": [
+   "Doctors still swear by him.",
+   "Medicine's founding father.",
+   "Name the oath's namesake."
+  ],
+  "art_keywords": [
+   "hippocrates",
+   "kos",
+   "physician"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "He came from the island of Kos, where a great plane tree bears his name.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-anatomy_medicine-009",
+  "pillar": "anatomy_medicine",
+  "format": "open",
+  "question": "Edward Jenner used cowpox to protect people from which disease?",
+  "answer": "Smallpox",
+  "options": [],
+  "hooks": [
+   "A milkmaid's secret.",
+   "The first vaccine began with cows.",
+   "One disease, finally beaten."
+  ],
+  "art_keywords": [
+   "jenner",
+   "cowpox",
+   "vaccination"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "'Vaccine' comes from Latin vacca: cow.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-anatomy_medicine-010",
+  "pillar": "anatomy_medicine",
+  "format": "classic3",
+  "question": "Which human organ can regrow after part of it is removed?",
+  "answer": "Liver",
+  "options": [
+   "Liver",
+   "Kidney",
+   "Spleen"
+  ],
+  "hooks": [
+   "One organ grows back.",
+   "Your body's quiet superpower.",
+   "Which one regenerates?"
+  ],
+  "art_keywords": [
+   "liver",
+   "anatomy",
+   "organ"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "A living donor can give part of their liver; both pieces regrow.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-anatomy_medicine-011",
+  "pillar": "anatomy_medicine",
+  "format": "who_am_i",
+  "question": "I discovered X-rays in 1895 and won the first Nobel in Physics. Who am I?",
+  "answer": "Wilhelm Röntgen",
+  "options": [],
+  "hooks": [
+   "He saw through everything.",
+   "The first X-ray was a hand.",
+   "A glow in a dark lab."
+  ],
+  "art_keywords": [
+   "x-ray",
+   "rontgen",
+   "hand"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "His famous early X-ray showed his wife's hand, wedding ring and all.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-anatomy_medicine-012",
+  "pillar": "anatomy_medicine",
+  "format": "open",
+  "question": "What is the largest organ of the human body?",
+  "answer": "Skin",
+  "options": [],
+  "hooks": [
+   "It's on you right now.",
+   "Your biggest organ is showing.",
+   "Not the liver. Bigger."
+  ],
+  "art_keywords": [
+   "skin",
+   "anatomy",
+   "dermis"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "You shed tens of thousands of skin cells every minute.",
+  "confidence": "medium"
+ },
+ {
+  "id": "no-anatomy_medicine-013",
+  "pillar": "anatomy_medicine",
+  "format": "classic3",
+  "question": "Which gas did dentist Horace Wells first use as an anaesthetic in 1844?",
+  "answer": "Nitrous oxide",
+  "options": [
+   "Nitrous oxide",
+   "Ether",
+   "Chloroform"
+  ],
+  "hooks": [
+   "Pain relief began with a laugh.",
+   "A party trick turned medicine.",
+   "Surgery before anaesthesia? No."
+  ],
+  "art_keywords": [
+   "dentist",
+   "anaesthesia",
+   "laughing gas"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "Wells tried it after watching a 'laughing gas' show in Hartford.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-anatomy_medicine-014",
+  "pillar": "anatomy_medicine",
+  "format": "open",
+  "question": "What is the anatomical name for the collarbone?",
+  "answer": "Clavicle",
+  "options": [],
+  "hooks": [
+   "A bone named after a key.",
+   "Run a finger along it.",
+   "Latin hides in your shoulders."
+  ],
+  "art_keywords": [
+   "clavicle",
+   "skeleton",
+   "anatomy"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "'Clavicle' is from Latin clavicula: 'little key'.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-anatomy_medicine-015",
+  "pillar": "anatomy_medicine",
+  "format": "classic3",
+  "question": "Which blood type is the universal red-cell donor?",
+  "answer": "O negative",
+  "options": [
+   "O negative",
+   "AB positive",
+   "A negative"
+  ],
+  "hooks": [
+   "The blood everyone can receive.",
+   "Emergency rooms love this type.",
+   "Rare, generous, vital."
+  ],
+  "art_keywords": [
+   "blood",
+   "transfusion",
+   "medicine"
+  ],
+  "visual": "type",
+  "difficulty": 2,
+  "fact": "Karl Landsteiner discovered the ABO blood groups in 1901.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-anatomy_medicine-016",
+  "pillar": "anatomy_medicine",
+  "format": "open",
+  "question": "Which Persian polymath wrote the influential Canon of Medicine?",
+  "answer": "Avicenna (Ibn Sina)",
+  "options": [],
+  "hooks": [
+   "A textbook used for 600 years.",
+   "Medicine's great Persian mind.",
+   "Europe learned from his Canon."
+  ],
+  "art_keywords": [
+   "avicenna",
+   "canon of medicine",
+   "manuscript"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "It served as a medical textbook in Europe into the 17th century.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astronomy-001",
+  "pillar": "astronomy",
+  "format": "classic3",
+  "question": "Which planet has a day longer than its year?",
+  "answer": "Venus",
+  "options": [
+   "Venus",
+   "Mercury",
+   "Mars"
+  ],
+  "hooks": [
+   "Birthdays come before bedtime.",
+   "Time works oddly on this world.",
+   "A day that outlasts a year."
+  ],
+  "art_keywords": [
+   "venus",
+   "planet",
+   "astronomy"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Venus also spins backwards, so its Sun rises in the west.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astronomy-002",
+  "pillar": "astronomy",
+  "format": "open",
+  "question": "What is the brightest star in the night sky?",
+  "answer": "Sirius",
+  "options": [],
+  "hooks": [
+   "The brightest light after dark.",
+   "The Dog Star is watching.",
+   "Egypt timed floods by it."
+  ],
+  "art_keywords": [
+   "sirius",
+   "dog star",
+   "canis major"
+  ],
+  "visual": "constellation",
+  "difficulty": 2,
+  "fact": "Ancient Egyptians linked its dawn rising to the Nile's annual flood.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astronomy-003",
+  "pillar": "astronomy",
+  "format": "classic3",
+  "question": "Which moon has lakes of liquid methane?",
+  "answer": "Titan",
+  "options": [
+   "Titan",
+   "Europa",
+   "Io"
+  ],
+  "hooks": [
+   "Lakes, rain, rivers. Not water.",
+   "The most Earth-like alien world.",
+   "Don't swim in these lakes."
+  ],
+  "art_keywords": [
+   "titan",
+   "saturn moon",
+   "moon"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "In 2005 the Huygens probe landed there: the most distant landing ever made.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astronomy-004",
+  "pillar": "astronomy",
+  "format": "constellation",
+  "question": "Which constellation is home to the Pleiades?",
+  "answer": "Taurus",
+  "options": [],
+  "hooks": [
+   "Seven sisters on a bull's back.",
+   "A car logo hides up here.",
+   "Find the little cluster."
+  ],
+  "art_keywords": [
+   "pleiades",
+   "taurus",
+   "star map"
+  ],
+  "visual": "constellation",
+  "difficulty": 3,
+  "fact": "Japan's name for the Pleiades, Subaru, inspired the carmaker's star logo.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astronomy-005",
+  "pillar": "astronomy",
+  "format": "open",
+  "question": "Who discovered Jupiter's four largest moons in 1610?",
+  "answer": "Galileo",
+  "options": [],
+  "hooks": [
+   "Four moons broke an old cosmos.",
+   "A telescope, a revelation.",
+   "Who saw them first?"
+  ],
+  "art_keywords": [
+   "galileo",
+   "telescope",
+   "jupiter"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "He named them the Medicean Stars to flatter the Medici.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astronomy-006",
+  "pillar": "astronomy",
+  "format": "classic3",
+  "question": "Roughly how long does sunlight take to reach Earth?",
+  "answer": "About 8 minutes",
+  "options": [
+   "About 8 minutes",
+   "About 8 seconds",
+   "About 8 hours"
+  ],
+  "hooks": [
+   "You're seeing the past right now.",
+   "Sunlight is always a little late.",
+   "How old is this sunshine?"
+  ],
+  "art_keywords": [
+   "sun",
+   "solar",
+   "light rays"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Moonlight takes only about 1.3 seconds to reach us.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astronomy-007",
+  "pillar": "astronomy",
+  "format": "constellation",
+  "question": "Which constellation's 'belt' is three bright stars in a row?",
+  "answer": "Orion",
+  "options": [],
+  "hooks": [
+   "Three stars, one hunter.",
+   "Look up on a winter night.",
+   "The sky's best-dressed figure."
+  ],
+  "art_keywords": [
+   "orion",
+   "hunter",
+   "constellation"
+  ],
+  "visual": "constellation",
+  "difficulty": 2,
+  "fact": "Betelgeuse, Orion's red shoulder, is a supergiant destined to go supernova.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astronomy-008",
+  "pillar": "astronomy",
+  "format": "open",
+  "question": "Which comet returns roughly every 76 years?",
+  "answer": "Halley's Comet",
+  "options": [],
+  "hooks": [
+   "Once in a lifetime, literally.",
+   "Next visit: 2061.",
+   "It was there in 1066."
+  ],
+  "art_keywords": [
+   "halley's comet",
+   "comet",
+   "bayeux"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "It appears on the Bayeux Tapestry, seen in 1066.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astronomy-009",
+  "pillar": "astronomy",
+  "format": "classic3",
+  "question": "What is the nearest star system to our Sun?",
+  "answer": "Alpha Centauri",
+  "options": [
+   "Alpha Centauri",
+   "Sirius",
+   "Vega"
+  ],
+  "hooks": [
+   "Our closest stellar neighbours.",
+   "Next door, 4 light-years away.",
+   "Where would you go first?"
+  ],
+  "art_keywords": [
+   "centaurus",
+   "star",
+   "southern sky"
+  ],
+  "visual": "constellation",
+  "difficulty": 2,
+  "fact": "Its faint member Proxima Centauri is the closest star, about 4.2 light-years off.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astronomy-010",
+  "pillar": "astronomy",
+  "format": "who_am_i",
+  "question": "Danish noble, I mapped the stars without a telescope. Who am I?",
+  "answer": "Tycho Brahe",
+  "options": [],
+  "hooks": [
+   "The last great naked-eye eye.",
+   "An island, an observatory, a noble.",
+   "His data cracked the planets."
+  ],
+  "art_keywords": [
+   "tycho brahe",
+   "observatory",
+   "astronomer"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "Kepler used Tycho's observations to show that planets move in ellipses.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astronomy-011",
+  "pillar": "astronomy",
+  "format": "open",
+  "question": "Which planet is tipped on its side as it orbits the Sun?",
+  "answer": "Uranus",
+  "options": [],
+  "hooks": [
+   "This planet rolls like a ball.",
+   "Something knocked it over.",
+   "A world lying on its side."
+  ],
+  "art_keywords": [
+   "uranus",
+   "planet",
+   "herschel"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "William Herschel found it in 1781 and wanted to name it after George III.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astronomy-012",
+  "pillar": "astronomy",
+  "format": "classic3",
+  "question": "What is the name of the Milky Way's central black hole?",
+  "answer": "Sagittarius A*",
+  "options": [
+   "Sagittarius A*",
+   "Cygnus X-1",
+   "M87*"
+  ],
+  "hooks": [
+   "Something heavy sits at home.",
+   "Our galaxy's dark heart.",
+   "Name the beast in the middle."
+  ],
+  "art_keywords": [
+   "black hole",
+   "milky way",
+   "galaxy"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "Its first image was released in 2022 by the Event Horizon Telescope.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astronomy-013",
+  "pillar": "astronomy",
+  "format": "constellation",
+  "question": "Which constellation contains the Big Dipper (the Plough)?",
+  "answer": "Ursa Major",
+  "options": [],
+  "hooks": [
+   "A saucepan hides in a bear.",
+   "Follow the pointers north.",
+   "The sky's great bear."
+  ],
+  "art_keywords": [
+   "ursa major",
+   "great bear",
+   "big dipper"
+  ],
+  "visual": "constellation",
+  "difficulty": 2,
+  "fact": "Its two 'pointer' stars lead the eye to Polaris, the North Star.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astronomy-014",
+  "pillar": "astronomy",
+  "format": "open",
+  "question": "What is usually cited as the farthest object visible to the naked eye?",
+  "answer": "Andromeda Galaxy",
+  "options": [],
+  "hooks": [
+   "Light older than humanity.",
+   "A galaxy you can see unaided.",
+   "Look for a faint smudge."
+  ],
+  "art_keywords": [
+   "andromeda",
+   "galaxy",
+   "nebula"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "The light you see left it about 2.5 million years ago.",
+  "confidence": "medium"
+ },
+ {
+  "id": "no-astronomy-015",
+  "pillar": "astronomy",
+  "format": "classic3",
+  "question": "Olympus Mons, the tallest volcano known, is on which planet?",
+  "answer": "Mars",
+  "options": [
+   "Mars",
+   "Venus",
+   "Mercury"
+  ],
+  "hooks": [
+   "Everest would look modest here.",
+   "A mountain fit for gods.",
+   "Biggest volcano in the system."
+  ],
+  "art_keywords": [
+   "mars",
+   "volcano",
+   "red planet"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "It stands roughly two and a half times as tall as Everest.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astronomy-016",
+  "pillar": "astronomy",
+  "format": "open",
+  "question": "Which ancient Greek first proposed a Sun-centred cosmos?",
+  "answer": "Aristarchus of Samos",
+  "options": [],
+  "hooks": [
+   "Copernicus wasn't first.",
+   "1,800 years ahead of his time.",
+   "An idea the world wasn't ready for."
+  ],
+  "art_keywords": [
+   "aristarchus",
+   "heliocentric",
+   "armillary sphere"
+  ],
+  "visual": "art",
+  "difficulty": 5,
+  "fact": "Copernicus mentioned Aristarchus in a draft, then struck the passage out.",
+  "confidence": "medium"
+ },
+ {
+  "id": "no-astrology_and_zodiac-001",
+  "pillar": "astrology_and_zodiac",
+  "format": "classic3",
+  "question": "Which zodiac sign is symbolised by the water-bearer?",
+  "answer": "Aquarius",
+  "options": [
+   "Aquarius",
+   "Pisces",
+   "Libra"
+  ],
+  "hooks": [
+   "An old symbol pouring water.",
+   "Air sign, water jar. Odd.",
+   "Who carries the jug?"
+  ],
+  "art_keywords": [
+   "aquarius",
+   "zodiac",
+   "water bearer"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "The twelve-sign zodiac took shape in Babylon by around the 5th century BC.",
+  "confidence": "medium"
+ },
+ {
+  "id": "no-astrology_and_zodiac-002",
+  "pillar": "astrology_and_zodiac",
+  "format": "classic3",
+  "question": "Which is the only zodiac sign represented by an object?",
+  "answer": "Libra",
+  "options": [
+   "Libra",
+   "Virgo",
+   "Gemini"
+  ],
+  "hooks": [
+   "Eleven living things, one thing.",
+   "Spot the odd one out.",
+   "No creature, just balance."
+  ],
+  "art_keywords": [
+   "libra",
+   "scales",
+   "zodiac"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Libra's stars were once counted as the claws of Scorpius.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astrology_and_zodiac-003",
+  "pillar": "astrology_and_zodiac",
+  "format": "symbol",
+  "question": "The glyph ♋ stands for which zodiac sign?",
+  "answer": "Cancer",
+  "options": [],
+  "hooks": [
+   "Read this ancient squiggle.",
+   "It's sideways on purpose.",
+   "Name that glyph."
+  ],
+  "art_keywords": [
+   "cancer",
+   "crab",
+   "zodiac"
+  ],
+  "visual": "symbol",
+  "difficulty": 3,
+  "fact": "In myth, Hera placed the crab in the sky after Heracles crushed it.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astrology_and_zodiac-004",
+  "pillar": "astrology_and_zodiac",
+  "format": "open",
+  "question": "The Greek source of 'zodiac' means a circle of what?",
+  "answer": "Little animals",
+  "options": [],
+  "hooks": [
+   "The sky is a menagerie.",
+   "Zodiac and zoo are cousins.",
+   "What lives in that circle?"
+  ],
+  "art_keywords": [
+   "zodiac wheel",
+   "celestial",
+   "astrolabe"
+  ],
+  "visual": "type",
+  "difficulty": 4,
+  "fact": "It shares its root with 'zoo': Greek zoion, a living being.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astrology_and_zodiac-005",
+  "pillar": "astrology_and_zodiac",
+  "format": "classic3",
+  "question": "Which animal comes first in the Chinese zodiac cycle?",
+  "answer": "Rat",
+  "options": [
+   "Rat",
+   "Ox",
+   "Dragon"
+  ],
+  "hooks": [
+   "Small, clever, first in line.",
+   "Who won the great race?",
+   "Twelve animals. One winner."
+  ],
+  "art_keywords": [
+   "chinese zodiac",
+   "rat",
+   "lunar new year"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Legend says the Rat rode on the Ox's back, then leapt ahead at the finish.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astrology_and_zodiac-006",
+  "pillar": "astrology_and_zodiac",
+  "format": "constellation",
+  "question": "Which zodiac constellation has the red star Antares at its heart?",
+  "answer": "Scorpius",
+  "options": [],
+  "hooks": [
+   "Follow the red heart.",
+   "A tail of stars in summer.",
+   "A rival of Mars burns here."
+  ],
+  "art_keywords": [
+   "scorpius",
+   "scorpion",
+   "antares"
+  ],
+  "visual": "constellation",
+  "difficulty": 3,
+  "fact": "Antares means 'rival of Ares' (Mars), for its matching red hue.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astrology_and_zodiac-007",
+  "pillar": "astrology_and_zodiac",
+  "format": "open",
+  "question": "Which constellation does the Sun cross but isn't a zodiac sign?",
+  "answer": "Ophiuchus",
+  "options": [],
+  "hooks": [
+   "The thirteenth sign nobody uses.",
+   "The zodiac left one out.",
+   "The Sun visits it every year."
+  ],
+  "art_keywords": [
+   "ophiuchus",
+   "serpent bearer",
+   "constellation"
+  ],
+  "visual": "constellation",
+  "difficulty": 4,
+  "fact": "Ophiuchus, the serpent-bearer, is often linked with the healer Asclepius.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astrology_and_zodiac-008",
+  "pillar": "astrology_and_zodiac",
+  "format": "classic3",
+  "question": "Which sign is pictured as a goat with a fish's tail?",
+  "answer": "Capricorn",
+  "options": [
+   "Capricorn",
+   "Aries",
+   "Pisces"
+  ],
+  "hooks": [
+   "Half goat, half fish, all ancient.",
+   "A creature from Babylon.",
+   "The sea-goat of the sky."
+  ],
+  "art_keywords": [
+   "capricorn",
+   "sea goat",
+   "zodiac"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "The sea-goat image goes back to Babylon, linked to the god Ea.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astrology_and_zodiac-009",
+  "pillar": "astrology_and_zodiac",
+  "format": "open",
+  "question": "The Tropic of Cancer is named for where the Sun sat at which event?",
+  "answer": "June solstice",
+  "options": [],
+  "hooks": [
+   "Maps still carry an old sky.",
+   "Geography named after stars.",
+   "Why 'Cancer' on a globe?"
+  ],
+  "art_keywords": [
+   "tropic of cancer",
+   "globe",
+   "solstice"
+  ],
+  "visual": "globe",
+  "difficulty": 4,
+  "fact": "Due to precession, the June solstice Sun now lies in Taurus.",
+  "confidence": "medium"
+ },
+ {
+  "id": "no-astrology_and_zodiac-010",
+  "pillar": "astrology_and_zodiac",
+  "format": "who_am_i",
+  "question": "Alexandrian of the 2nd century, my Tetrabiblos shaped Western astrology. Who am I?",
+  "answer": "Ptolemy",
+  "options": [],
+  "hooks": [
+   "One man shaped 1,400 years of sky.",
+   "Earth-centred, and influential.",
+   "His star list still echoes."
+  ],
+  "art_keywords": [
+   "ptolemy",
+   "astronomer",
+   "geocentric"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "His Almagest listed 48 constellations, the backbone of today's 88.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astrology_and_zodiac-011",
+  "pillar": "astrology_and_zodiac",
+  "format": "classic3",
+  "question": "In the Chinese zodiac, which animal's year was 2024?",
+  "answer": "Dragon",
+  "options": [
+   "Dragon",
+   "Snake",
+   "Tiger"
+  ],
+  "hooks": [
+   "A very recent mythical year.",
+   "Fire, scales, and a new year.",
+   "Which beast ruled 2024?"
+  ],
+  "art_keywords": [
+   "chinese dragon",
+   "lunar new year",
+   "zodiac"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Twelve animals pair with five elements to make a 60-year cycle.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astrology_and_zodiac-012",
+  "pillar": "astrology_and_zodiac",
+  "format": "symbol",
+  "question": "Which planet's astrological symbol ♀ also came to mean 'female'?",
+  "answer": "Venus",
+  "options": [],
+  "hooks": [
+   "You've seen this on every form.",
+   "A mirror, or a planet?",
+   "Older than biology."
+  ],
+  "art_keywords": [
+   "venus symbol",
+   "planet",
+   "astronomical symbol"
+  ],
+  "visual": "symbol",
+  "difficulty": 2,
+  "fact": "Linnaeus popularised ♂ and ♀ for the sexes in 18th-century botany.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astrology_and_zodiac-013",
+  "pillar": "astrology_and_zodiac",
+  "format": "open",
+  "question": "Which mythical twins form the constellation Gemini?",
+  "answer": "Castor and Pollux",
+  "options": [],
+  "hooks": [
+   "Twins who refused to be parted.",
+   "One mortal, one divine.",
+   "Brothers in the winter sky."
+  ],
+  "art_keywords": [
+   "gemini",
+   "twins",
+   "dioscuri"
+  ],
+  "visual": "constellation",
+  "difficulty": 3,
+  "fact": "In myth, Pollux shared his immortality so the twins could stay together.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astrology_and_zodiac-014",
+  "pillar": "astrology_and_zodiac",
+  "format": "classic3",
+  "question": "Which zodiac sign is linked to the ram of the Golden Fleece?",
+  "answer": "Aries",
+  "options": [
+   "Aries",
+   "Taurus",
+   "Capricorn"
+  ],
+  "hooks": [
+   "A golden fleece in the stars.",
+   "Jason's prize has a constellation.",
+   "The ram that started it all."
+  ],
+  "art_keywords": [
+   "aries",
+   "ram",
+   "golden fleece"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "The 'First Point of Aries' still names the March equinox point, now in Pisces.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astrology_and_zodiac-015",
+  "pillar": "astrology_and_zodiac",
+  "format": "open",
+  "question": "Medieval 'Zodiac Man' diagrams linked each sign to what?",
+  "answer": "A part of the body",
+  "options": [],
+  "hooks": [
+   "Your body, mapped by stars.",
+   "Medieval medicine looked up.",
+   "Head to toe, sign by sign."
+  ],
+  "art_keywords": [
+   "zodiac man",
+   "medieval manuscript",
+   "astrology"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "In this scheme Aries ruled the head and Pisces the feet.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-astrology_and_zodiac-016",
+  "pillar": "astrology_and_zodiac",
+  "format": "art_id",
+  "question": "Whose Book of Hours has famous zodiac-arched calendar pages?",
+  "answer": "Duc de Berry",
+  "options": [
+   "Duc de Berry",
+   "Charlemagne",
+   "Henry VIII"
+  ],
+  "hooks": [
+   "The most beautiful calendar ever.",
+   "Gold, blue, and twelve months.",
+   "Name the patron of these pages."
+  ],
+  "art_keywords": [
+   "tres riches heures",
+   "book of hours",
+   "illuminated manuscript"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "The Limbourg brothers left it unfinished; all three died in 1416.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-tarot-001",
+  "pillar": "tarot",
+  "format": "classic3",
+  "question": "In most tarot decks, what number is The Fool?",
+  "answer": "Zero",
+  "options": [
+   "Zero",
+   "One",
+   "Twenty-one"
+  ],
+  "hooks": [
+   "Every journey starts here.",
+   "The card outside the count.",
+   "Where does the Fool begin?"
+  ],
+  "art_keywords": [
+   "the fool",
+   "tarot card",
+   "woodcut"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Early Italian decks left the Fool unnumbered: it played like a wild card.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-tarot-002",
+  "pillar": "tarot",
+  "format": "open",
+  "question": "In 15th-century Italy, what were tarot cards first used for?",
+  "answer": "A card game",
+  "options": [],
+  "hooks": [
+   "Before the mysticism, a game.",
+   "Tarot's surprisingly casual origin.",
+   "What were they really for?"
+  ],
+  "art_keywords": [
+   "tarocchi",
+   "playing cards",
+   "renaissance"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Tarot card games are still played in France, Italy and Austria.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-tarot-003",
+  "pillar": "tarot",
+  "format": "classic3",
+  "question": "Who drew the illustrations for the Rider-Waite deck?",
+  "answer": "Pamela Colman Smith",
+  "options": [
+   "Pamela Colman Smith",
+   "Aleister Crowley",
+   "Lady Frieda Harris"
+  ],
+  "hooks": [
+   "The artist history almost forgot.",
+   "78 cards, one brilliant hand.",
+   "Who really drew these?"
+  ],
+  "art_keywords": [
+   "rider waite",
+   "tarot",
+   "illustration"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Published in 1909, it's now often called Rider-Waite-Smith in her honour.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-tarot-004",
+  "pillar": "tarot",
+  "format": "open",
+  "question": "How many cards are in a standard tarot deck?",
+  "answer": "78",
+  "options": [],
+  "hooks": [
+   "Count the whole deck.",
+   "Bigger than a poker pack.",
+   "Major plus minor equals?"
+  ],
+  "art_keywords": [
+   "tarot deck",
+   "cards",
+   "arcana"
+  ],
+  "visual": "type",
+  "difficulty": 2,
+  "fact": "There are 22 Major Arcana and 56 Minor Arcana in four suits.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-tarot-005",
+  "pillar": "tarot",
+  "format": "classic3",
+  "question": "Which Major Arcana card is number XIII?",
+  "answer": "Death",
+  "options": [
+   "Death",
+   "The Tower",
+   "The Moon"
+  ],
+  "hooks": [
+   "Unlucky number, misunderstood card.",
+   "It means change, mostly.",
+   "Thirteen has a face."
+  ],
+  "art_keywords": [
+   "death tarot",
+   "skeleton",
+   "tarot"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Many Marseille decks leave XIII without a title: the nameless card.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-tarot-006",
+  "pillar": "tarot",
+  "format": "symbol",
+  "question": "Which card shows a man hanging upside down by one foot?",
+  "answer": "The Hanged Man",
+  "options": [],
+  "hooks": [
+   "Upside down and oddly serene.",
+   "Sometimes you just hang there.",
+   "A new angle on everything."
+  ],
+  "art_keywords": [
+   "hanged man",
+   "tarot",
+   "trump"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "His calm face, haloed in Rider-Waite, suggests surrender, not punishment.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-tarot-007",
+  "pillar": "tarot",
+  "format": "open",
+  "question": "Who claimed in 1781 that tarot preserved ancient Egyptian wisdom?",
+  "answer": "Court de Gébelin",
+  "options": [],
+  "hooks": [
+   "A theory built on nothing.",
+   "One Frenchman invented a legend.",
+   "Where did 'Egyptian tarot' begin?"
+  ],
+  "art_keywords": [
+   "court de gebelin",
+   "egyptian",
+   "tarot"
+  ],
+  "visual": "art",
+  "difficulty": 5,
+  "fact": "Hieroglyphs weren't deciphered until 1822, so his theory had no basis.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-tarot-008",
+  "pillar": "tarot",
+  "format": "classic3",
+  "question": "Which tarot suit corresponds to diamonds in playing cards?",
+  "answer": "Pentacles",
+  "options": [
+   "Pentacles",
+   "Cups",
+   "Wands"
+  ],
+  "hooks": [
+   "Your poker deck is a cousin.",
+   "Swap the suits. Which matches?",
+   "Coins, diamonds, money."
+  ],
+  "art_keywords": [
+   "pentacles",
+   "coins",
+   "tarot suit"
+  ],
+  "visual": "symbol",
+  "difficulty": 3,
+  "fact": "Cups map to hearts, swords to spades and wands to clubs.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-tarot-009",
+  "pillar": "tarot",
+  "format": "classic3",
+  "question": "Which French deck style uses bold woodcut images and plain pip cards?",
+  "answer": "Tarot de Marseille",
+  "options": [
+   "Tarot de Marseille",
+   "Rider-Waite",
+   "Thoth"
+  ],
+  "hooks": [
+   "Bold lines, five colours, old soul.",
+   "The classic French pattern.",
+   "Name the woodcut deck."
+  ],
+  "art_keywords": [
+   "tarot de marseille",
+   "woodcut",
+   "playing card"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Rider-Waite's novelty was full scenes on all 56 Minor cards.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-tarot-010",
+  "pillar": "tarot",
+  "format": "open",
+  "question": "Which 15th-century tarot was painted for Milan's ruling dynasties?",
+  "answer": "Visconti-Sforza",
+  "options": [],
+  "hooks": [
+   "Gold leaf on playing cards.",
+   "Dukes played with these.",
+   "The oldest luxury deck."
+  ],
+  "art_keywords": [
+   "visconti sforza",
+   "renaissance",
+   "milan"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "Its cards are scattered across collections, including New York's Morgan Library.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-tarot-011",
+  "pillar": "tarot",
+  "format": "classic3",
+  "question": "Which card shows a tower struck by lightning?",
+  "answer": "The Tower",
+  "options": [
+   "The Tower",
+   "The Star",
+   "Judgement"
+  ],
+  "hooks": [
+   "Lightning never misses here.",
+   "Sudden change, in one image.",
+   "Everything falls at once."
+  ],
+  "art_keywords": [
+   "the tower",
+   "lightning",
+   "tarot"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Old French decks called it La Maison Dieu, 'the House of God'.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-tarot-012",
+  "pillar": "tarot",
+  "format": "who_am_i",
+  "question": "Occultist, I created the Thoth deck with artist Lady Frieda Harris. Who am I?",
+  "answer": "Aleister Crowley",
+  "options": [],
+  "hooks": [
+   "The most notorious deck designer.",
+   "A deck painted in wartime.",
+   "Who commissioned Thoth?"
+  ],
+  "art_keywords": [
+   "thoth tarot",
+   "occult",
+   "crowley"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "The deck was painted in the early 1940s but published only in 1969.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-tarot-013",
+  "pillar": "tarot",
+  "format": "open",
+  "question": "Which card, numbered XXI, usually closes the Major Arcana?",
+  "answer": "The World",
+  "options": [],
+  "hooks": [
+   "The final card of the journey.",
+   "Twenty-one trumps, then this.",
+   "Everything comes full circle."
+  ],
+  "art_keywords": [
+   "the world tarot",
+   "wreath",
+   "tarot"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Its four corner figures echo the symbols of the four Evangelists.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-tarot-014",
+  "pillar": "tarot",
+  "format": "classic3",
+  "question": "Rider-Waite swapped which two cards between numbers 8 and 11?",
+  "answer": "Strength & Justice",
+  "options": [
+   "Strength & Justice",
+   "Sun & Moon",
+   "Star & Tower"
+  ],
+  "hooks": [
+   "Two cards traded places.",
+   "A quiet edit in 1909.",
+   "Spot the switch."
+  ],
+  "art_keywords": [
+   "strength tarot",
+   "justice tarot",
+   "lion"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "Waite swapped them to fit Golden Dawn astrological correspondences.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-tarot-015",
+  "pillar": "tarot",
+  "format": "open",
+  "question": "Rider-Waite renamed 'The Popess' as which card?",
+  "answer": "The High Priestess",
+  "options": [],
+  "hooks": [
+   "She had a more scandalous name.",
+   "A papal title, quietly changed.",
+   "Who was the Popess?"
+  ],
+  "art_keywords": [
+   "high priestess",
+   "popess",
+   "tarot"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "The Marseille deck still calls her La Papesse.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-tarot-016",
+  "pillar": "tarot",
+  "format": "symbol",
+  "question": "A cup, wand, sword and coin lie on which Rider-Waite card's table?",
+  "answer": "The Magician",
+  "options": [],
+  "hooks": [
+   "Every suit on one table.",
+   "One hand up, one hand down.",
+   "The toolkit of the deck."
+  ],
+  "art_keywords": [
+   "magician tarot",
+   "tarot",
+   "conjurer"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "His raised and lowered hands are read as 'as above, so below'.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-engineering-001",
+  "pillar": "engineering",
+  "format": "classic3",
+  "question": "What is the Golden Gate Bridge's official paint colour?",
+  "answer": "International Orange",
+  "options": [
+   "International Orange",
+   "Golden Red",
+   "Pacific Rust"
+  ],
+  "hooks": [
+   "It was never meant to be gold.",
+   "Name that colour.",
+   "A primer that became an icon."
+  ],
+  "art_keywords": [
+   "golden gate bridge",
+   "suspension bridge",
+   "san francisco"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Architect Irving Morrow chose it, partly inspired by the steel's red primer.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-engineering-002",
+  "pillar": "engineering",
+  "format": "open",
+  "question": "Which ancient Greek device is called the first analogue computer?",
+  "answer": "Antikythera mechanism",
+  "options": [],
+  "hooks": [
+   "A computer from 2,000 years ago.",
+   "Bronze gears from a shipwreck.",
+   "Who built this, and how?"
+  ],
+  "art_keywords": [
+   "antikythera mechanism",
+   "bronze gears",
+   "shipwreck"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Recovered from a shipwreck around 1901, it modelled eclipses and moon phases.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-engineering-003",
+  "pillar": "engineering",
+  "format": "classic3",
+  "question": "Who built Locomotion No. 1 for the Stockton and Darlington line?",
+  "answer": "George Stephenson",
+  "options": [
+   "George Stephenson",
+   "James Watt",
+   "Isambard Brunel"
+  ],
+  "hooks": [
+   "The railway age, day one.",
+   "Steam meets rails.",
+   "The father of railways."
+  ],
+  "art_keywords": [
+   "steam locomotive",
+   "railway",
+   "stephenson"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "It hauled the line's first train on opening day in 1825.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-engineering-004",
+  "pillar": "engineering",
+  "format": "who_am_i",
+  "question": "Self-taught clockmaker, I cracked longitude at sea with H4. Who am I?",
+  "answer": "John Harrison",
+  "options": [],
+  "hooks": [
+   "A pocket watch that saved ships.",
+   "He beat the astronomers.",
+   "The man who tamed longitude."
+  ],
+  "art_keywords": [
+   "marine chronometer",
+   "harrison",
+   "clock"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "A carpenter by trade, he built his first clocks largely of wood.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-engineering-005",
+  "pillar": "engineering",
+  "format": "open",
+  "question": "At Westminster, what is properly the name of the great bell?",
+  "answer": "Big Ben",
+  "options": [],
+  "hooks": [
+   "It's not the tower's name.",
+   "Everyone gets this slightly wrong.",
+   "Listen: that's the real Ben."
+  ],
+  "art_keywords": [
+   "big ben",
+   "clock tower",
+   "westminster"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "The tower itself was renamed the Elizabeth Tower in 2012.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-engineering-006",
+  "pillar": "engineering",
+  "format": "classic3",
+  "question": "What event was the Eiffel Tower built for?",
+  "answer": "1889 World's Fair",
+  "options": [
+   "1889 World's Fair",
+   "A radio mast",
+   "Napoleon's memorial"
+  ],
+  "hooks": [
+   "It was meant to be temporary.",
+   "Paris almost took it down.",
+   "Why did they build it?"
+  ],
+  "art_keywords": [
+   "eiffel tower",
+   "paris",
+   "iron"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "It was to stand only 20 years; its value for radio helped save it.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-engineering-007",
+  "pillar": "engineering",
+  "format": "open",
+  "question": "Which engineer built the giant steamship SS Great Eastern?",
+  "answer": "Isambard Kingdom Brunel",
+  "options": [],
+  "hooks": [
+   "A stovepipe hat, a giant ship.",
+   "Victorian engineering's showman.",
+   "He built bigger than anyone."
+  ],
+  "art_keywords": [
+   "brunel",
+   "steamship",
+   "great eastern"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "He was famously photographed before the ship's huge launching chains.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-engineering-008",
+  "pillar": "engineering",
+  "format": "classic3",
+  "question": "Which Roman building has the largest unreinforced concrete dome?",
+  "answer": "Pantheon",
+  "options": [
+   "Pantheon",
+   "Colosseum",
+   "Hagia Sophia"
+  ],
+  "hooks": [
+   "Roman concrete still wins.",
+   "A dome nearly 2,000 years old.",
+   "Look up through the oculus."
+  ],
+  "art_keywords": [
+   "pantheon",
+   "dome",
+   "rome"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Almost 1,900 years on, no unreinforced concrete dome is larger.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-engineering-009",
+  "pillar": "engineering",
+  "format": "open",
+  "question": "Which canal, opened in 1869, links the Mediterranean and the Red Sea?",
+  "answer": "Suez Canal",
+  "options": [],
+  "hooks": [
+   "A shortcut that changed the world.",
+   "Two seas, one cut.",
+   "No more sailing round Africa."
+  ],
+  "art_keywords": [
+   "suez canal",
+   "ship",
+   "egypt"
+  ],
+  "visual": "globe",
+  "difficulty": 2,
+  "fact": "It has no locks: the two seas sit at nearly the same level.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-engineering-010",
+  "pillar": "engineering",
+  "format": "classic3",
+  "question": "In a mechanical clock, what does the escapement do?",
+  "answer": "Meters power in steps",
+  "options": [
+   "Meters power in steps",
+   "Winds the spring",
+   "Rings the chime"
+  ],
+  "hooks": [
+   "The tick has a purpose.",
+   "The heart of every clock.",
+   "What makes a clock tick?"
+  ],
+  "art_keywords": [
+   "clockwork",
+   "escapement",
+   "gears"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "The tick-tock is literally the escapement catching and releasing.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-engineering-011",
+  "pillar": "engineering",
+  "format": "who_am_i",
+  "question": "My water-raising screw still bears my name 2,200 years later. Who am I?",
+  "answer": "Archimedes",
+  "options": [],
+  "hooks": [
+   "Eureka was just the start.",
+   "A spiral that lifts water.",
+   "Ancient tech, still turning."
+  ],
+  "art_keywords": [
+   "archimedes screw",
+   "archimedes",
+   "water"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Archimedean screws now also serve as fish-friendly hydropower turbines.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-engineering-012",
+  "pillar": "engineering",
+  "format": "open",
+  "question": "Which Paris cathedral lost its spire in a 2019 fire?",
+  "answer": "Notre-Dame de Paris",
+  "options": [],
+  "hooks": [
+   "The world watched it burn.",
+   "A spire fell, then rose again.",
+   "Gothic, wounded, restored."
+  ],
+  "art_keywords": [
+   "notre dame",
+   "gothic cathedral",
+   "spire"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "The spire was a 19th-century addition by Viollet-le-Duc, since rebuilt.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-engineering-013",
+  "pillar": "engineering",
+  "format": "classic3",
+  "question": "What type of bridge is London's Tower Bridge?",
+  "answer": "Bascule",
+  "options": [
+   "Bascule",
+   "Cantilever",
+   "Swing"
+  ],
+  "hooks": [
+   "This bridge opens its arms.",
+   "It lifts for tall ships.",
+   "Name the mechanism."
+  ],
+  "art_keywords": [
+   "tower bridge",
+   "bascule bridge",
+   "london"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "'Bascule' is French for seesaw: the leaves pivot like one.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-engineering-014",
+  "pillar": "engineering",
+  "format": "open",
+  "question": "Which Babbage design was the first general-purpose computer concept?",
+  "answer": "Analytical Engine",
+  "options": [],
+  "hooks": [
+   "A computer made of brass, unbuilt.",
+   "Victorian code, no electricity.",
+   "The machine ahead of its century."
+  ],
+  "art_keywords": [
+   "babbage",
+   "analytical engine",
+   "gears"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "Ada Lovelace wrote what is often called the first program for it.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-engineering-015",
+  "pillar": "engineering",
+  "format": "classic3",
+  "question": "Who improved the steam engine with a separate condenser?",
+  "answer": "James Watt",
+  "options": [
+   "James Watt",
+   "Thomas Newcomen",
+   "Richard Trevithick"
+  ],
+  "hooks": [
+   "One fix powered a revolution.",
+   "Your lightbulb carries his name.",
+   "Steam, made efficient."
+  ],
+  "art_keywords": [
+   "james watt",
+   "steam engine",
+   "industrial revolution"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "The watt, the unit of power, is named in his honour.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-engineering-016",
+  "pillar": "engineering",
+  "format": "open",
+  "question": "Which US bridge was shaken apart by wind in 1940?",
+  "answer": "Tacoma Narrows Bridge",
+  "options": [],
+  "hooks": [
+   "A bridge that danced itself apart.",
+   "Wind 1, engineers 0.",
+   "They called it Galloping Gertie."
+  ],
+  "art_keywords": [
+   "suspension bridge",
+   "tacoma narrows",
+   "bridge"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Its collapse reshaped how engineers design bridges against wind.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-famous_lives-001",
+  "pillar": "famous_lives",
+  "format": "who_am_i",
+  "question": "I invented dynamite, then left my fortune to fund prizes. Who am I?",
+  "answer": "Alfred Nobel",
+  "options": [],
+  "hooks": [
+   "He read his own obituary.",
+   "Explosives built these prizes.",
+   "A legacy rewritten."
+  ],
+  "art_keywords": [
+   "alfred nobel",
+   "dynamite",
+   "medal"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "A premature obituary reportedly called him 'the merchant of death'.",
+  "confidence": "medium"
+ },
+ {
+  "id": "no-famous_lives-002",
+  "pillar": "famous_lives",
+  "format": "who_am_i",
+  "question": "Hollywood star, I co-patented frequency hopping during WWII. Who am I?",
+  "answer": "Hedy Lamarr",
+  "options": [],
+  "hooks": [
+   "A film star with a patent.",
+   "Your Wi-Fi owes her a nod.",
+   "Glamour by day, invention by night."
+  ],
+  "art_keywords": [
+   "hedy lamarr",
+   "film star",
+   "radio"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "She co-patented it in 1942 with the composer George Antheil.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-famous_lives-003",
+  "pillar": "famous_lives",
+  "format": "who_am_i",
+  "question": "Lord Byron's daughter, I wrote notes on Babbage's engine. Who am I?",
+  "answer": "Ada Lovelace",
+  "options": [],
+  "hooks": [
+   "A poet's daughter wrote code.",
+   "Programming's first visionary.",
+   "She saw what machines could be."
+  ],
+  "art_keywords": [
+   "ada lovelace",
+   "portrait",
+   "victorian"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Her mother pushed her into mathematics to counter Byron's influence.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-famous_lives-004",
+  "pillar": "famous_lives",
+  "format": "who_am_i",
+  "question": "I composed my Ninth Symphony while almost totally deaf. Who am I?",
+  "answer": "Ludwig van Beethoven",
+  "options": [],
+  "hooks": [
+   "He couldn't hear his own triumph.",
+   "Silence didn't stop him.",
+   "Joy, written in the dark."
+  ],
+  "art_keywords": [
+   "beethoven",
+   "composer",
+   "symphony"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "At the premiere he had to be turned around to see the audience applauding.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-famous_lives-005",
+  "pillar": "famous_lives",
+  "format": "who_am_i",
+  "question": "I arrived with Halley's Comet and said I'd leave with it. I did. Who am I?",
+  "answer": "Mark Twain",
+  "options": [],
+  "hooks": [
+   "The most punctual exit ever.",
+   "He timed his life to a comet.",
+   "A writer and his comet."
+  ],
+  "art_keywords": [
+   "mark twain",
+   "comet",
+   "writer"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Born in 1835 and died in 1910, both years of Halley's return.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-famous_lives-006",
+  "pillar": "famous_lives",
+  "format": "who_am_i",
+  "question": "Before crime fiction, I learned poisons in a hospital dispensary. Who am I?",
+  "answer": "Agatha Christie",
+  "options": [],
+  "hooks": [
+   "Her research was real.",
+   "Murder, with expertise.",
+   "The Queen of Crime's day job."
+  ],
+  "art_keywords": [
+   "agatha christie",
+   "detective",
+   "poison bottle"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "She vanished for 11 days in 1926 and was found at a Harrogate hotel.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-famous_lives-007",
+  "pillar": "famous_lives",
+  "format": "who_am_i",
+  "question": "Physicist of gravity, I later ran England's Royal Mint. Who am I?",
+  "answer": "Isaac Newton",
+  "options": [],
+  "hooks": [
+   "Gravity, then counterfeiters.",
+   "A genius with a day job.",
+   "From apples to coins."
+  ],
+  "art_keywords": [
+   "isaac newton",
+   "royal mint",
+   "coins"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "As Warden of the Mint he personally pursued counterfeiters.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-famous_lives-008",
+  "pillar": "famous_lives",
+  "format": "who_am_i",
+  "question": "I wrote my notebooks in mirror script and sketched flying machines. Who am I?",
+  "answer": "Leonardo da Vinci",
+  "options": [],
+  "hooks": [
+   "Hold his notes up to a mirror.",
+   "A painter who wanted to fly.",
+   "Curiosity, unlimited."
+  ],
+  "art_keywords": [
+   "leonardo da vinci",
+   "flying machine",
+   "notebook"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Bill Gates bought his Codex Leicester notebook in 1994.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-famous_lives-009",
+  "pillar": "famous_lives",
+  "format": "who_am_i",
+  "question": "I won Nobel Prizes in two different sciences. Who am I?",
+  "answer": "Marie Curie",
+  "options": [],
+  "hooks": [
+   "Two sciences, two Nobels.",
+   "Her notebooks still glow.",
+   "A first, and still unmatched."
+  ],
+  "art_keywords": [
+   "marie curie",
+   "laboratory",
+   "scientist"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Her notebooks remain radioactive and are kept in lead-lined boxes.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-famous_lives-010",
+  "pillar": "famous_lives",
+  "format": "who_am_i",
+  "question": "I nearly became a country parson before sailing on HMS Beagle. Who am I?",
+  "answer": "Charles Darwin",
+  "options": [],
+  "hooks": [
+   "A vicar who wasn't.",
+   "One voyage changed everything.",
+   "He sat on his idea for decades."
+  ],
+  "art_keywords": [
+   "charles darwin",
+   "beagle",
+   "naturalist"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "He delayed publishing for some 20 years, until Wallace's letter arrived.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-famous_lives-011",
+  "pillar": "famous_lives",
+  "format": "classic3",
+  "question": "Which U.S. president is the only one to hold a patent?",
+  "answer": "Abraham Lincoln",
+  "options": [
+   "Abraham Lincoln",
+   "Thomas Jefferson",
+   "George Washington"
+  ],
+  "hooks": [
+   "A president who invented.",
+   "Patent No. 6,469.",
+   "Which leader tinkered?"
+  ],
+  "art_keywords": [
+   "lincoln",
+   "patent",
+   "steamboat"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "His 1849 patent was a device for lifting boats over shoals.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-famous_lives-012",
+  "pillar": "famous_lives",
+  "format": "who_am_i",
+  "question": "Master escapologist, I spent my later years exposing fake mediums. Who am I?",
+  "answer": "Harry Houdini",
+  "options": [],
+  "hooks": [
+   "No lock could hold him.",
+   "He hunted fraudulent psychics.",
+   "Magic's greatest sceptic."
+  ],
+  "art_keywords": [
+   "houdini",
+   "escape artist",
+   "chains"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Born Erik Weisz in Budapest, he took his name from magician Robert-Houdin.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-famous_lives-013",
+  "pillar": "famous_lives",
+  "format": "who_am_i",
+  "question": "Inventor who championed AC power and adored pigeons. Who am I?",
+  "answer": "Nikola Tesla",
+  "options": [],
+  "hooks": [
+   "He lit the world, then fed pigeons.",
+   "Edison's greatest rival.",
+   "A genius, quietly eccentric."
+  ],
+  "art_keywords": [
+   "nikola tesla",
+   "electricity",
+   "coil"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "The tesla, the SI unit of magnetic flux density, honours him.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-famous_lives-014",
+  "pillar": "famous_lives",
+  "format": "who_am_i",
+  "question": "Before Peter Rabbit, I wrote a scientific paper on fungal spores. Who am I?",
+  "answer": "Beatrix Potter",
+  "options": [],
+  "hooks": [
+   "Bunnies were her second act.",
+   "A scientist in a pinafore.",
+   "Mushrooms before mice."
+  ],
+  "art_keywords": [
+   "beatrix potter",
+   "mushroom",
+   "botanical"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "Her paper was read at the Linnean Society in 1897 by a man; women couldn't attend.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-famous_lives-015",
+  "pillar": "famous_lives",
+  "format": "who_am_i",
+  "question": "As a young organist I walked some 400 km to hear Buxtehude. Who am I?",
+  "answer": "Johann Sebastian Bach",
+  "options": [],
+  "hooks": [
+   "The longest walk in music history.",
+   "He went to hear a master.",
+   "Talent travels on foot."
+  ],
+  "art_keywords": [
+   "bach",
+   "organ",
+   "baroque"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "He overstayed his leave by months, irritating his employers in Arnstadt.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-famous_lives-016",
+  "pillar": "famous_lives",
+  "format": "who_am_i",
+  "question": "During a stormy summer by Lake Geneva, I began Frankenstein at 18. Who am I?",
+  "answer": "Mary Shelley",
+  "options": [],
+  "hooks": [
+   "A ghost-story contest, a classic.",
+   "Science fiction's teenage founder.",
+   "Born in a thunderstorm."
+  ],
+  "art_keywords": [
+   "mary shelley",
+   "frankenstein",
+   "gothic"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "1816 was 'the year without a summer', after Mount Tambora erupted.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-cultures_humanity-001",
+  "pillar": "cultures_humanity",
+  "format": "classic3",
+  "question": "What is the Japanese art of mending pottery with gold?",
+  "answer": "Kintsugi",
+  "options": [
+   "Kintsugi",
+   "Ikebana",
+   "Origami"
+  ],
+  "hooks": [
+   "Broken, and more beautiful.",
+   "Gold in the cracks.",
+   "Japan repairs differently."
+  ],
+  "art_keywords": [
+   "kintsugi",
+   "ceramic",
+   "gold"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "It treats breakage as part of an object's story, not something to hide.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-cultures_humanity-002",
+  "pillar": "cultures_humanity",
+  "format": "open",
+  "question": "In which country are marigold altars built for Día de Muertos?",
+  "answer": "Mexico",
+  "options": [],
+  "hooks": [
+   "Orange petals light the way home.",
+   "A festival that welcomes the dead.",
+   "Joyful remembrance."
+  ],
+  "art_keywords": [
+   "dia de muertos",
+   "marigold",
+   "calavera"
+  ],
+  "visual": "globe",
+  "difficulty": 2,
+  "fact": "Marigolds' colour and scent are said to guide spirits home.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-cultures_humanity-003",
+  "pillar": "cultures_humanity",
+  "format": "classic3",
+  "question": "Which language has the most native speakers?",
+  "answer": "Mandarin",
+  "options": [
+   "Mandarin",
+   "Spanish",
+   "English"
+  ],
+  "hooks": [
+   "Count mother tongues only.",
+   "The world's biggest first language.",
+   "Not English. Then what?"
+  ],
+  "art_keywords": [
+   "chinese calligraphy",
+   "language",
+   "writing"
+  ],
+  "visual": "globe",
+  "difficulty": 2,
+  "fact": "English leads only when second-language speakers are counted.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-cultures_humanity-004",
+  "pillar": "cultures_humanity",
+  "format": "open",
+  "question": "Which Danish word names a deep sense of cosy contentment?",
+  "answer": "Hygge",
+  "options": [],
+  "hooks": [
+   "Candles, blankets, one word.",
+   "The Danes have a word for it.",
+   "Comfort, perfected."
+  ],
+  "art_keywords": [
+   "hygge",
+   "candlelight",
+   "denmark"
+  ],
+  "visual": "type",
+  "difficulty": 2,
+  "fact": "It comes from an old Norse root meaning well-being.",
+  "confidence": "medium"
+ },
+ {
+  "id": "no-cultures_humanity-005",
+  "pillar": "cultures_humanity",
+  "format": "classic3",
+  "question": "Holi, the festival of colours, welcomes which season?",
+  "answer": "Spring",
+  "options": [
+   "Spring",
+   "Winter",
+   "Monsoon"
+  ],
+  "hooks": [
+   "A sky of thrown colour.",
+   "A festival that paints everyone.",
+   "Colours mean a new season."
+  ],
+  "art_keywords": [
+   "holi",
+   "colour powder",
+   "festival"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "It also recalls the legend of Prahlad and the burning of Holika.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-cultures_humanity-006",
+  "pillar": "cultures_humanity",
+  "format": "open",
+  "question": "Which whistled language carries across the valleys of La Gomera?",
+  "answer": "Silbo Gomero",
+  "options": [],
+  "hooks": [
+   "A language you whistle.",
+   "Words that fly across valleys.",
+   "Talk without speaking."
+  ],
+  "art_keywords": [
+   "la gomera",
+   "canary islands",
+   "whistle"
+  ],
+  "visual": "globe",
+  "difficulty": 4,
+  "fact": "It's taught in island schools and is on UNESCO's heritage list.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-cultures_humanity-007",
+  "pillar": "cultures_humanity",
+  "format": "classic3",
+  "question": "The croissant descends from the kipferl of which country?",
+  "answer": "Austria",
+  "options": [
+   "Austria",
+   "Italy",
+   "Belgium"
+  ],
+  "hooks": [
+   "Your croissant has a passport.",
+   "France didn't start it.",
+   "Follow the crescent east."
+  ],
+  "art_keywords": [
+   "croissant",
+   "bakery",
+   "vienna"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "Viennese bakers in 1830s Paris helped spread the kipferl to France.",
+  "confidence": "medium"
+ },
+ {
+  "id": "no-cultures_humanity-008",
+  "pillar": "cultures_humanity",
+  "format": "open",
+  "question": "What is the Japanese tea ceremony called in Japanese?",
+  "answer": "Chanoyu",
+  "options": [],
+  "hooks": [
+   "Hot water, made sacred.",
+   "Every gesture is chosen.",
+   "The way of tea."
+  ],
+  "art_keywords": [
+   "tea ceremony",
+   "japan",
+   "tea bowl"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "Tea master Sen no Rikyū shaped its ideal of rustic simplicity, wabi.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-cultures_humanity-009",
+  "pillar": "cultures_humanity",
+  "format": "classic3",
+  "question": "In which city is the Inca festival Inti Raymi held each June?",
+  "answer": "Cusco",
+  "options": [
+   "Cusco",
+   "Quito",
+   "La Paz"
+  ],
+  "hooks": [
+   "A festival for the Sun.",
+   "The Inca capital still celebrates.",
+   "Midwinter in the Andes."
+  ],
+  "art_keywords": [
+   "inti raymi",
+   "inca",
+   "andes"
+  ],
+  "visual": "globe",
+  "difficulty": 4,
+  "fact": "It marks the June winter solstice in the Southern Hemisphere.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-cultures_humanity-010",
+  "pillar": "cultures_humanity",
+  "format": "open",
+  "question": "Which Hawaiian word means hello, goodbye and love?",
+  "answer": "Aloha",
+  "options": [],
+  "hooks": [
+   "One word, three meanings.",
+   "Hawaii's whole philosophy.",
+   "Hello and goodbye at once."
+  ],
+  "art_keywords": [
+   "hawaii",
+   "lei",
+   "aloha"
+  ],
+  "visual": "type",
+  "difficulty": 2,
+  "fact": "The Hawaiian alphabet has just 13 letters, counting the ʻokina.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-cultures_humanity-011",
+  "pillar": "cultures_humanity",
+  "format": "classic3",
+  "question": "Which grain is the base of Japanese sake?",
+  "answer": "Rice",
+  "options": [
+   "Rice",
+   "Barley",
+   "Millet"
+  ],
+  "hooks": [
+   "Not a wine, not quite a beer.",
+   "Brewed from one humble grain.",
+   "What's sake made from?"
+  ],
+  "art_keywords": [
+   "sake",
+   "rice",
+   "japan"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Sake is brewed somewhat like beer, with kōji mould turning starch to sugar.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-cultures_humanity-012",
+  "pillar": "cultures_humanity",
+  "format": "open",
+  "question": "Which Scottish New Year celebration features 'first-footing'?",
+  "answer": "Hogmanay",
+  "options": [],
+  "hooks": [
+   "Who crosses your threshold first?",
+   "Scotland's biggest night.",
+   "Bring coal. Seriously."
+  ],
+  "art_keywords": [
+   "hogmanay",
+   "edinburgh",
+   "fireworks"
+  ],
+  "visual": "globe",
+  "difficulty": 3,
+  "fact": "A tall, dark first visitor bearing coal is traditionally lucky.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-cultures_humanity-013",
+  "pillar": "cultures_humanity",
+  "format": "classic3",
+  "question": "Tradition credits papermaking to Cai Lun of which country?",
+  "answer": "China",
+  "options": [
+   "China",
+   "Egypt",
+   "Persia"
+  ],
+  "hooks": [
+   "Every page started here.",
+   "Before paper, there was this man.",
+   "A Han court invention."
+  ],
+  "art_keywords": [
+   "papermaking",
+   "china",
+   "cai lun"
+  ],
+  "visual": "globe",
+  "difficulty": 2,
+  "fact": "Cai Lun presented his method to the Han emperor in 105 AD.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-cultures_humanity-014",
+  "pillar": "cultures_humanity",
+  "format": "open",
+  "question": "Which Thai water festival marks the traditional new year?",
+  "answer": "Songkran",
+  "options": [],
+  "hooks": [
+   "The world's biggest water fight.",
+   "A new year that drenches you.",
+   "It began with a gentle pour."
+  ],
+  "art_keywords": [
+   "songkran",
+   "thailand",
+   "water festival"
+  ],
+  "visual": "globe",
+  "difficulty": 3,
+  "fact": "It began with pouring scented water over elders' hands as a blessing.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-cultures_humanity-015",
+  "pillar": "cultures_humanity",
+  "format": "classic3",
+  "question": "What does the Swahili word 'safari' mean?",
+  "answer": "Journey",
+  "options": [
+   "Journey",
+   "Lion",
+   "Grassland"
+  ],
+  "hooks": [
+   "You've been saying it wrong-ish.",
+   "A word that travelled far.",
+   "It isn't about animals."
+  ],
+  "art_keywords": [
+   "safari",
+   "savanna",
+   "east africa"
+  ],
+  "visual": "type",
+  "difficulty": 3,
+  "fact": "Swahili borrowed it from Arabic safar, 'journey'.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-cultures_humanity-016",
+  "pillar": "cultures_humanity",
+  "format": "open",
+  "question": "Which Andean record-keeping device used knotted cords?",
+  "answer": "Quipu",
+  "options": [],
+  "hooks": [
+   "An empire run on knots.",
+   "Data, tied in string.",
+   "No writing. Perfect records."
+  ],
+  "art_keywords": [
+   "quipu",
+   "inca",
+   "knots"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Inca officials kept census and tribute records on them.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-art_history-001",
+  "pillar": "art_history",
+  "format": "art_id",
+  "question": "A girl, a pearl earring, a blue-and-yellow turban. Who painted her?",
+  "answer": "Vermeer",
+  "options": [
+   "Vermeer",
+   "Rembrandt",
+   "Frans Hals"
+  ],
+  "hooks": [
+   "She glances back. Who painted her?",
+   "Delft's quietest genius.",
+   "Name the master of light."
+  ],
+  "art_keywords": [
+   "vermeer",
+   "pearl earring",
+   "dutch painting"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "She isn't a portrait but a 'tronie': a study of a face or type.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-art_history-002",
+  "pillar": "art_history",
+  "format": "art_id",
+  "question": "Who sculpted The Thinker?",
+  "answer": "Rodin",
+  "options": [
+   "Rodin",
+   "Canova",
+   "Bernini"
+  ],
+  "hooks": [
+   "He's still thinking about it.",
+   "Bronze, brooding, famous.",
+   "Name the hand behind the pose."
+  ],
+  "art_keywords": [
+   "the thinker",
+   "rodin",
+   "bronze sculpture"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "It began as Dante, pondering atop Rodin's Gates of Hell.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-art_history-003",
+  "pillar": "art_history",
+  "format": "open",
+  "question": "Who stole the Mona Lisa from the Louvre in 1911?",
+  "answer": "Vincenzo Peruggia",
+  "options": [],
+  "hooks": [
+   "The heist that made her famous.",
+   "She vanished for two years.",
+   "An inside job, almost."
+  ],
+  "art_keywords": [
+   "mona lisa",
+   "louvre",
+   "leonardo"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "The theft made her a global icon; she was recovered in Florence in 1913.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-art_history-004",
+  "pillar": "art_history",
+  "format": "art_id",
+  "question": "Who engraved the enigmatic 'Melencolia I' in 1514?",
+  "answer": "Albrecht Dürer",
+  "options": [
+   "Albrecht Dürer",
+   "Hans Holbein",
+   "Lucas Cranach"
+  ],
+  "hooks": [
+   "The moodiest engraving ever.",
+   "A puzzle in copper.",
+   "Find the hidden square."
+  ],
+  "art_keywords": [
+   "melencolia",
+   "durer",
+   "engraving"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "It contains a magic square whose bottom row shows the year, 1514.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-art_history-005",
+  "pillar": "art_history",
+  "format": "classic3",
+  "question": "Which precious blue pigment was ground from lapis lazuli?",
+  "answer": "Ultramarine",
+  "options": [
+   "Ultramarine",
+   "Vermilion",
+   "Ochre"
+  ],
+  "hooks": [
+   "Once worth more than gold.",
+   "The bluest blue in history.",
+   "Reserved for the Virgin's robe."
+  ],
+  "art_keywords": [
+   "lapis lazuli",
+   "ultramarine",
+   "virgin mary"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Its name means 'beyond the sea': the stone came from Afghanistan.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-art_history-006",
+  "pillar": "art_history",
+  "format": "art_id",
+  "question": "Who made the woodblock print The Great Wave off Kanagawa?",
+  "answer": "Hokusai",
+  "options": [
+   "Hokusai",
+   "Hiroshige",
+   "Utamaro"
+  ],
+  "hooks": [
+   "The world's most famous wave.",
+   "Mount Fuji, tiny and calm.",
+   "Name the printmaker."
+  ],
+  "art_keywords": [
+   "great wave",
+   "hokusai",
+   "ukiyo-e"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "As a woodblock print it exists in many impressions, held by many museums.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-art_history-007",
+  "pillar": "art_history",
+  "format": "open",
+  "question": "In what technique did Michelangelo paint the Sistine Chapel ceiling?",
+  "answer": "Fresco",
+  "options": [],
+  "hooks": [
+   "Paint on wet plaster. No mistakes.",
+   "Four years, one ceiling.",
+   "He painted standing up."
+  ],
+  "art_keywords": [
+   "sistine chapel",
+   "michelangelo",
+   "fresco"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "He painted it from 1508 to 1512, standing on scaffolding, not lying down.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-art_history-008",
+  "pillar": "art_history",
+  "format": "art_id",
+  "question": "Who painted the triptych 'The Garden of Earthly Delights'?",
+  "answer": "Hieronymus Bosch",
+  "options": [
+   "Hieronymus Bosch",
+   "Pieter Bruegel",
+   "Jan van Eyck"
+  ],
+  "hooks": [
+   "The strangest painting of its age.",
+   "Paradise, pleasure, and puzzles.",
+   "Who dreamed this up?"
+  ],
+  "art_keywords": [
+   "garden of earthly delights",
+   "bosch",
+   "triptych"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "It hangs in Madrid's Prado, once owned by Philip II of Spain.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-art_history-009",
+  "pillar": "art_history",
+  "format": "who_am_i",
+  "question": "I painted myself in Tehuana dress and married Diego Rivera twice. Who am I?",
+  "answer": "Frida Kahlo",
+  "options": [],
+  "hooks": [
+   "Married the same man twice.",
+   "She was her own best subject.",
+   "Mexico's most famous gaze."
+  ],
+  "art_keywords": [
+   "frida kahlo",
+   "self portrait",
+   "mexico"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "They divorced in 1939 and remarried in 1940.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-art_history-010",
+  "pillar": "art_history",
+  "format": "classic3",
+  "question": "Which movement took its name from Monet's 'Impression, Sunrise'?",
+  "answer": "Impressionism",
+  "options": [
+   "Impressionism",
+   "Pointillism",
+   "Fauvism"
+  ],
+  "hooks": [
+   "An insult that became a movement.",
+   "One painting named an era.",
+   "A critic's jab, history's gain."
+  ],
+  "art_keywords": [
+   "monet",
+   "impressionism",
+   "sunrise"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "A critic coined the term in mockery in 1874.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-art_history-011",
+  "pillar": "art_history",
+  "format": "art_id",
+  "question": "Who signed the Arnolfini Portrait 'was here, 1434' above a mirror?",
+  "answer": "Jan van Eyck",
+  "options": [
+   "Jan van Eyck",
+   "Hans Memling",
+   "Rogier van der Weyden"
+  ],
+  "hooks": [
+   "A painter's graffiti, 1434.",
+   "Look in the convex mirror.",
+   "Name the Flemish master."
+  ],
+  "art_keywords": [
+   "arnolfini portrait",
+   "van eyck",
+   "flemish"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "The convex mirror reflects two more figures, possibly including the painter.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-art_history-012",
+  "pillar": "art_history",
+  "format": "open",
+  "question": "Which Dutch master painted 'The Night Watch'?",
+  "answer": "Rembrandt",
+  "options": [],
+  "hooks": [
+   "It's not actually night.",
+   "A militia, frozen mid-step.",
+   "Amsterdam's crown jewel."
+  ],
+  "art_keywords": [
+   "night watch",
+   "rembrandt",
+   "dutch golden age"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "Darkened varnish made it look nocturnal; it is actually a daytime scene.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-art_history-013",
+  "pillar": "art_history",
+  "format": "art_id",
+  "question": "Who painted 'The Birth of Venus', with the goddess on a shell?",
+  "answer": "Botticelli",
+  "options": [
+   "Botticelli",
+   "Titian",
+   "Raphael"
+  ],
+  "hooks": [
+   "She arrives on a seashell.",
+   "Florence's most famous goddess.",
+   "Name the Renaissance painter."
+  ],
+  "art_keywords": [
+   "birth of venus",
+   "botticelli",
+   "venus"
+  ],
+  "visual": "art",
+  "difficulty": 2,
+  "fact": "It's on canvas, unusual in 1480s Florence, where wood panels were the norm.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-art_history-014",
+  "pillar": "art_history",
+  "format": "open",
+  "question": "Which 11th-century embroidery tells the story of the Norman Conquest?",
+  "answer": "Bayeux Tapestry",
+  "options": [],
+  "hooks": [
+   "Seventy metres of storytelling.",
+   "The medieval comic strip.",
+   "1066, stitched by hand."
+  ],
+  "art_keywords": [
+   "bayeux tapestry",
+   "norman conquest",
+   "embroidery"
+  ],
+  "visual": "art",
+  "difficulty": 3,
+  "fact": "Despite the name, it's embroidery: wool stitched onto linen.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-art_history-015",
+  "pillar": "art_history",
+  "format": "art_id",
+  "question": "Who sculpted the 'Ecstasy of Saint Teresa' in Rome?",
+  "answer": "Bernini",
+  "options": [
+   "Bernini",
+   "Borromini",
+   "Canova"
+  ],
+  "hooks": [
+   "Marble that seems to breathe.",
+   "Baroque theatre in stone.",
+   "Who made marble float?"
+  ],
+  "art_keywords": [
+   "ecstasy of saint teresa",
+   "bernini",
+   "baroque sculpture"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "He staged it like theatre, with marble patrons watching from boxes.",
+  "confidence": "high"
+ },
+ {
+  "id": "no-art_history-016",
+  "pillar": "art_history",
+  "format": "classic3",
+  "question": "Which Spanish painter made the 'Black Paintings' on his house's walls?",
+  "answer": "Goya",
+  "options": [
+   "Goya",
+   "Velázquez",
+   "El Greco"
+  ],
+  "hooks": [
+   "He painted his walls with nightmares.",
+   "Art never meant to be seen.",
+   "The darkest home décor."
+  ],
+  "art_keywords": [
+   "goya",
+   "black paintings",
+   "spanish painting"
+  ],
+  "visual": "art",
+  "difficulty": 4,
+  "fact": "They were later moved onto canvas and now hang in the Prado.",
+  "confidence": "high"
+ }
+]

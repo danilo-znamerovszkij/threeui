@@ -1,0 +1,79 @@
+{
+ "task": "scr_5",
+ "personas": [
+  {
+   "id": "tiktok-16",
+   "bio": "26-year-old woman living in United States; education: graduate degree; works as: lorry/truck driver; loves trivia apps, into video games."
+  },
+  {
+   "id": "tiktok-17",
+   "bio": "49-year-old woman living in United States; education: bachelor's degree; works as: care worker; into video games, has travelled abroad a lot."
+  },
+  {
+   "id": "tiktok-18",
+   "bio": "43-year-old woman living in United States; education: graduate degree; works as: chef; into video games, has travelled abroad a lot."
+  }
+ ],
+ "items": [
+  {
+   "item": "0021",
+   "image": "/home/user/threeui/quiz-video/out/screens/0021.jpg"
+  },
+  {
+   "item": "0465",
+   "image": "/home/user/threeui/quiz-video/out/screens/0465.jpg"
+  },
+  {
+   "item": "0158",
+   "image": "/home/user/threeui/quiz-video/out/screens/0158.jpg"
+  },
+  {
+   "item": "0768",
+   "image": "/home/user/threeui/quiz-video/out/screens/0768.jpg"
+  },
+  {
+   "item": "0940",
+   "image": "/home/user/threeui/quiz-video/out/screens/0940.jpg"
+  },
+  {
+   "item": "0197",
+   "image": "/home/user/threeui/quiz-video/out/screens/0197.jpg"
+  },
+  {
+   "item": "0549",
+   "image": "/home/user/threeui/quiz-video/out/screens/0549.jpg"
+  },
+  {
+   "item": "0433",
+   "image": "/home/user/threeui/quiz-video/out/screens/0433.jpg"
+  },
+  {
+   "item": "0536",
+   "image": "/home/user/threeui/quiz-video/out/screens/0536.jpg"
+  },
+  {
+   "item": "0275",
+   "image": "/home/user/threeui/quiz-video/out/screens/0275.jpg"
+  },
+  {
+   "item": "0896",
+   "image": "/home/user/threeui/quiz-video/out/screens/0896.jpg"
+  },
+  {
+   "item": "0096",
+   "image": "/home/user/threeui/quiz-video/out/screens/0096.jpg"
+  },
+  {
+   "item": "0159",
+   "image": "/home/user/threeui/quiz-video/out/screens/0159.jpg"
+  },
+  {
+   "item": "0666",
+   "image": "/home/user/threeui/quiz-video/out/screens/0666.jpg"
+  },
+  {
+   "item": "0695",
+   "image": "/home/user/threeui/quiz-video/out/screens/0695.jpg"
+  }
+ ]
+}

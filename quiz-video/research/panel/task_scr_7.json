@@ -1,0 +1,79 @@
+{
+ "task": "scr_7",
+ "personas": [
+  {
+   "id": "tiktok-22",
+   "bio": "19-year-old woman living in United Kingdom; education: in college / university; works as: chef; has travelled abroad a lot, not into trivia at all."
+  },
+  {
+   "id": "tiktok-23",
+   "bio": "24-year-old woman living in Ireland; education: high school; works as: farmer; reads novels, watches a lot of sport."
+  },
+  {
+   "id": "tiktok-24",
+   "bio": "34-year-old woman living in United States; education: high school or less; works as: civil servant; listens to podcasts, reads novels."
+  }
+ ],
+ "items": [
+  {
+   "item": "0203",
+   "image": "/home/user/threeui/quiz-video/out/screens/0203.jpg"
+  },
+  {
+   "item": "0809",
+   "image": "/home/user/threeui/quiz-video/out/screens/0809.jpg"
+  },
+  {
+   "item": "0116",
+   "image": "/home/user/threeui/quiz-video/out/screens/0116.jpg"
+  },
+  {
+   "item": "0321",
+   "image": "/home/user/threeui/quiz-video/out/screens/0321.jpg"
+  },
+  {
+   "item": "0270",
+   "image": "/home/user/threeui/quiz-video/out/screens/0270.jpg"
+  },
+  {
+   "item": "0224",
+   "image": "/home/user/threeui/quiz-video/out/screens/0224.jpg"
+  },
+  {
+   "item": "0628",
+   "image": "/home/user/threeui/quiz-video/out/screens/0628.jpg"
+  },
+  {
+   "item": "0946",
+   "image": "/home/user/threeui/quiz-video/out/screens/0946.jpg"
+  },
+  {
+   "item": "0330",
+   "image": "/home/user/threeui/quiz-video/out/screens/0330.jpg"
+  },
+  {
+   "item": "0269",
+   "image": "/home/user/threeui/quiz-video/out/screens/0269.jpg"
+  },
+  {
+   "item": "0246",
+   "image": "/home/user/threeui/quiz-video/out/screens/0246.jpg"
+  },
+  {
+   "item": "0463",
+   "image": "/home/user/threeui/quiz-video/out/screens/0463.jpg"
+  },
+  {
+   "item": "0239",
+   "image": "/home/user/threeui/quiz-video/out/screens/0239.jpg"
+  },
+  {
+   "item": "0683",
+   "image": "/home/user/threeui/quiz-video/out/screens/0683.jpg"
+  },
+  {
+   "item": "0757",
+   "image": "/home/user/threeui/quiz-video/out/screens/0757.jpg"
+  }
+ ]
+}
