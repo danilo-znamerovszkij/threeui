@@ -1,0 +1,113 @@
+<title>Night Owl Gallery Export</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap">
+<style>
+/* Layout: the gallery's own system (DESIGN.md). Parchment ground, one blue accent, Inter only. Posting notes on top, then one row per video: player left, copy-ready text right. */
+:root{
+  --bg:#f5f5f7; --tile:#ffffff; --ink:#1d1d1f; --muted:#6e6e73; --hair:#e0e0e0; --accent:#0066cc; --ok:#1d7a3a;
+  --font:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#000000;--tile:#1c1c1e;--ink:#f5f5f7;--muted:#a1a1a6;--hair:#38383a;--accent:#2997ff;--ok:#5fd08a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#000000;--tile:#1c1c1e;--ink:#f5f5f7;--muted:#a1a1a6;--hair:#38383a;--accent:#2997ff;--ok:#5fd08a;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.5 var(--font);-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 80px}
+.kicker{font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.01em}
+h1{font-size:clamp(36px,6vw,56px);line-height:1.05;font-weight:600;letter-spacing:-.025em;margin:8px 0 14px;text-wrap:balance}
+.lede{max-width:64ch;color:var(--muted);margin:0 0 28px;font-size:17px}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:36px}
+.notes div{background:var(--tile);border-radius:14px;padding:16px 18px;font-size:14px;color:var(--muted);min-width:0}
+.notes b{display:block;color:var(--ink);font-weight:600;margin-bottom:4px;font-size:15px}
+.row{display:grid;grid-template-columns:250px 1fr;gap:28px;padding:28px 0;border-top:1px solid var(--hair)}
+@media (max-width:760px){.row{grid-template-columns:1fr}.row video{max-width:320px}}
+.row video{width:100%;aspect-ratio:9/16;background:#000;display:block;max-width:100%;border-radius:10px}
+.meta{min-width:0;display:flex;flex-direction:column;gap:10px}
+.title{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.title h2{font-size:32px;line-height:1.1;font-weight:600;letter-spacing:-.02em;margin:0}
+.facts{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.block{background:var(--tile);border-radius:14px;padding:14px 16px;min-width:0}
+.block .h{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}
+.block .h b{font-size:13px;font-weight:600;color:var(--muted)}
+.block .h .r{display:flex;gap:10px;align-items:center}
+.block pre{margin:0;white-space:pre-wrap;word-break:break-word;font:400 15.5px/1.45 var(--font)}
+.block .hash{color:var(--accent);margin-top:6px;font-size:15px;word-break:break-word}
+.count{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.btn{border:0;background:var(--accent);color:#fff;border-radius:999px;padding:7px 14px;font:600 13px var(--font);cursor:pointer;white-space:nowrap}
+.btn.ghost{background:transparent;color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent)}
+.btn[disabled]{opacity:.45;cursor:default}
+.btn:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.status{font-size:13px;color:var(--ok);min-height:18px}
+details{font-size:14px}
+summary{cursor:pointer;color:var(--accent);font-weight:600}
+ol{margin:10px 0 0;padding-left:22px;display:grid;gap:4px}
+ol li span{color:var(--muted)}
+footer{margin-top:44px;color:var(--muted);font-size:13px;max-width:90ch;border-top:1px solid var(--hair);padding-top:16px;display:grid;gap:8px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <div class="kicker">Night Owl Quiz · Gallery series</div>
+  <h1>Five videos, ready to post</h1>
+  <p class="lede">Five 1080×1920 quiz videos for TikTok, Reels and Shorts, made from public-domain paintings, photos and recordings. Each one comes with a caption, a backup caption, hashtags, cover text and an answer-key comment to pin.</p>
+
+  <div class="notes">
+    <div><b>Hook first</b>About 80 characters show before "more", so the caption opens with the challenge.</div>
+    <div><b>Pin the answers</b>Post the answer key as the first comment and pin it. People open comments to check their score.</div>
+    <div><b>Cover text</b>Use the short line under each title as the cover text when you pick the thumbnail.</div>
+    <div><b>Sound on</b>"Who composed this?" needs sound. Post it with the original audio, not a trending track.</div>
+  </div>
+
+  <div id="list"><p class="facts">Loading videos…</p></div>
+
+  <footer>
+    <span>Paintings, places and drawings are public domain or CC0 (Art Institute of Chicago, Library of Congress, Wellcome Collection, Wikimedia Commons). Planet photos are NASA, public domain. Recordings are pre-1926 public-domain releases from the Library of Congress National Jukebox and the Edison collection, plus two Musopen recordings released to the public domain. Every file is listed in the repository's credits files.</span>
+    <span>Voices are Kokoro-82M (Apache-2.0). The font is Inter (SIL OFL). Check each hashtag's volume in TikTok search before posting.</span>
+  </footer>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let DATA=[],downloads=null;
+(async()=>{try{downloads=window.claude&&window.claude.use?await window.claude.use('downloads'):null}catch(e){downloads=null}render()})();
+async function copy(text,btn){
+  try{await navigator.clipboard.writeText(text);flash(btn,'Copied')}
+  catch(e){const pre=btn.closest('.block').querySelector('pre');const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);flash(btn,'Selected, press Ctrl+C')}
+}
+function flash(btn,t){const o=btn.dataset.label||btn.textContent;btn.dataset.label=o;btn.textContent=t;setTimeout(()=>btn.textContent=o,1600)}
+async function save(v,btn,st){
+  if(!downloads){st.textContent='Downloads are not available in this view. Open the page on claude.ai in a browser.';return}
+  btn.disabled=true;st.textContent='Preparing the file…';
+  try{const blob=await (await fetch(v.src)).blob();await downloads.save({filename:`nightowl_${v.id}_1080x1920.mp4`,data:blob});st.textContent='Saved.'}
+  catch(e){st.textContent=e&&e.code==='declined'?'Download cancelled.':`Could not save the file (${e&&e.code||'error'}).`}
+  finally{btn.disabled=false}
+}
+function render(){
+  if(!DATA.length)return;
+  const L=$('#list');L.innerHTML='';
+  DATA.forEach(v=>{
+    const full=v.caption+'\n\n'+v.hashtags.join(' ');
+    const row=document.createElement('article');row.className='row';
+    row.innerHTML=`<div><video controls playsinline preload="none" poster="${esc(v.poster)}" src="${esc(v.src)}"></video></div>
+    <div class="meta">
+      <div class="title"><h2>${esc(v.title)}</h2><span class="facts">${v.count} questions · ${v.duration} s · ${esc(v.voice)}</span></div>
+      <div class="facts">Cover text: <b style="color:var(--ink)">${esc(v.cover)}</b></div>
+      <div class="block"><div class="h"><b>Caption and hashtags</b><span class="r"><span class="count">${full.length} chars</span><button class="btn c1">Copy</button></span></div><pre>${esc(v.caption)}</pre><div class="hash">${esc(v.hashtags.join(' '))}</div></div>
+      <div class="block"><div class="h"><b>Backup caption</b><button class="btn ghost c2">Copy</button></div><pre>${esc(v.alt)}</pre></div>
+      <div class="block"><div class="h"><b>Pinned comment</b><button class="btn ghost c3">Copy</button></div><pre>${esc(v.pinned)}</pre></div>
+      <div class="actions"><button class="btn dl">Download 1080p MP4</button><span class="status"></span></div>
+      <details><summary>Questions and answers</summary>
+        <ol>${v.questions.map(q=>`<li>${esc(q.q)} <b>${esc(q.a)}</b> <span>${esc(q.c)}</span></li>`).join('')}</ol></details>
+    </div>`;
+    row.querySelector('.c1').onclick=e=>copy(full,e.target);
+    row.querySelector('.c2').onclick=e=>copy(v.alt+'\n\n'+v.hashtags.join(' '),e.target);
+    row.querySelector('.c3').onclick=e=>copy(v.pinned,e.target);
+    const st=row.querySelector('.status');const dl=row.querySelector('.dl');dl.onclick=()=>save(v,dl,st);
+    row.querySelector('video').addEventListener('play',e=>document.querySelectorAll('video').forEach(o=>{if(o!==e.target)o.pause()}));
+    L.appendChild(row);
+  });
+}
+fetch('export.json').then(r=>r.json()).then(d=>{DATA=d;render()}).catch(()=>{$('#list').innerHTML='<p class="facts">Could not load the video list.</p>'});
+</script>

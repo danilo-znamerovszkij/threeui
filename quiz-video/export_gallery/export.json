@@ -1,0 +1,312 @@
+[
+ {
+  "id": "paintings",
+  "title": "Who painted this?",
+  "voice": "American woman · Kokoro “Heart”",
+  "duration": 63,
+  "count": 10,
+  "src": "media/paintings.mp4",
+  "poster": "media/paintings.jpg",
+  "caption": "10 paintings you have definitely seen. each one starts zoomed in on a detail. name the painter before the timer hits zero",
+  "alt": "the first five are easy. the last three sort the art kids from everyone else 🎨",
+  "hashtags": [
+   "#arthistory",
+   "#painting",
+   "#artquiz",
+   "#trivia",
+   "#nightowlquiz"
+  ],
+  "pinned": "answers: leonardo da vinci, van gogh, munch, michelangelo, hokusai, vermeer, botticelli, rembrandt, raphael, velázquez. drop your score /10",
+  "cover": "who painted this?",
+  "questions": [
+   {
+    "q": "Who painted this?",
+    "a": "Leonardo da Vinci",
+    "c": "Mona Lisa · c. 1503"
+   },
+   {
+    "q": "Who painted this?",
+    "a": "Vincent van Gogh",
+    "c": "The Starry Night · 1889"
+   },
+   {
+    "q": "Who painted this?",
+    "a": "Edvard Munch",
+    "c": "The Scream · 1893"
+   },
+   {
+    "q": "Who painted this?",
+    "a": "Michelangelo",
+    "c": "The Creation of Adam · c. 1512"
+   },
+   {
+    "q": "Who made this?",
+    "a": "Hokusai",
+    "c": "The Great Wave · c. 1831"
+   },
+   {
+    "q": "Who painted this?",
+    "a": "Johannes Vermeer",
+    "c": "Girl with a Pearl Earring · c. 1665"
+   },
+   {
+    "q": "Who painted this?",
+    "a": "Sandro Botticelli",
+    "c": "The Birth of Venus · c. 1485"
+   },
+   {
+    "q": "Who painted this?",
+    "a": "Rembrandt",
+    "c": "The Night Watch · 1642"
+   },
+   {
+    "q": "Who painted this?",
+    "a": "Raphael",
+    "c": "The School of Athens · c. 1510"
+   },
+   {
+    "q": "Who painted this?",
+    "a": "Diego Velázquez",
+    "c": "Las Meninas · 1656"
+   }
+  ]
+ },
+ {
+  "id": "composers",
+  "title": "Who composed this?",
+  "voice": "British man · Kokoro “George”",
+  "duration": 51,
+  "count": 5,
+  "src": "media/composers.mp4",
+  "poster": "media/composers.jpg",
+  "caption": "5 pieces you know by ear. can you name who wrote them? sound on 🎻",
+  "alt": "you have heard all five of these in films and adverts. the names are harder",
+  "hashtags": [
+   "#classicalmusic",
+   "#musicquiz",
+   "#beethoven",
+   "#trivia",
+   "#nightowlquiz"
+  ],
+  "pinned": "answers: beethoven (symphony no. 5), mozart (rondo alla turca), grieg (in the hall of the mountain king), bach (toccata and fugue in d minor), wagner (ride of the valkyries). score /5?",
+  "cover": "name the composer · sound on",
+  "questions": [
+   {
+    "q": "Who composed this?",
+    "a": "Ludwig van Beethoven",
+    "c": "Symphony No. 5 · 1808"
+   },
+   {
+    "q": "Who composed this?",
+    "a": "Wolfgang Amadeus Mozart",
+    "c": "Rondo alla Turca"
+   },
+   {
+    "q": "Who composed this?",
+    "a": "Edvard Grieg",
+    "c": "In the Hall of the Mountain King"
+   },
+   {
+    "q": "Who composed this?",
+    "a": "Johann Sebastian Bach",
+    "c": "Toccata and Fugue in D minor"
+   },
+   {
+    "q": "Who composed this?",
+    "a": "Richard Wagner",
+    "c": "Ride of the Valkyries"
+   }
+  ]
+ },
+ {
+  "id": "places",
+  "title": "Where is this?",
+  "voice": "American woman · Kokoro “Heart”",
+  "duration": 62,
+  "count": 10,
+  "src": "media/places.mp4",
+  "poster": "media/places.jpg",
+  "caption": "10 famous places, painted or photographed more than 130 years ago. where is each one?",
+  "alt": "the eiffel tower when it was brand new, the colosseum in the 1750s, and eight more. how many can you place? 🌍",
+  "hashtags": [
+   "#geography",
+   "#history",
+   "#travel",
+   "#trivia",
+   "#nightowlquiz"
+  ],
+  "pinned": "answers: paris, egypt, new york, rome, india, venice, china, stonehenge, mount fuji, niagara falls. score /10",
+  "cover": "where is this?",
+  "questions": [
+   {
+    "q": "Where is this?",
+    "a": "Paris",
+    "c": "The Eiffel Tower · photo, 1889"
+   },
+   {
+    "q": "Where is this?",
+    "a": "Egypt",
+    "c": "The Great Pyramid of Giza · photo, 1857"
+   },
+   {
+    "q": "Where is this?",
+    "a": "New York",
+    "c": "The Statue of Liberty · photo, c. 1890"
+   },
+   {
+    "q": "Where is this?",
+    "a": "Rome",
+    "c": "The Colosseum · Piranesi, 1750s"
+   },
+   {
+    "q": "Where is this?",
+    "a": "India",
+    "c": "The Taj Mahal, Agra · c. 1890"
+   },
+   {
+    "q": "Where is this?",
+    "a": "Venice",
+    "c": "The Grand Canal · Guardi, c. 1760"
+   },
+   {
+    "q": "Where is this?",
+    "a": "China",
+    "c": "The Great Wall · photo, 1874"
+   },
+   {
+    "q": "Where is this?",
+    "a": "Stonehenge",
+    "c": "England · c. 1890"
+   },
+   {
+    "q": "Where is this?",
+    "a": "Mount Fuji, Japan",
+    "c": "Hokusai, c. 1831"
+   },
+   {
+    "q": "Where is this?",
+    "a": "Niagara Falls",
+    "c": "Thomas Cole, 1830"
+   }
+  ]
+ },
+ {
+  "id": "whatisthis",
+  "title": "What is this?",
+  "voice": "British man · Kokoro “Fable”",
+  "duration": 37,
+  "count": 5,
+  "src": "media/whatisthis.mp4",
+  "poster": "media/whatisthis.jpg",
+  "caption": "5 old drawings and engravings. say the answer out loud before the timer ends",
+  "alt": "a 1665 microscope drawing, a 500-year-old flying machine and three more. what is each one? 🦉",
+  "hashtags": [
+   "#history",
+   "#science",
+   "#leonardodavinci",
+   "#trivia",
+   "#nightowlquiz"
+  ],
+  "pinned": "answers: a flea, a narwhal, a flying machine, leonardo da vinci, albrecht dürer. score /5",
+  "cover": "what is this?",
+  "questions": [
+   {
+    "q": "What is this?",
+    "a": "A flea",
+    "c": "Under a microscope · Robert Hooke, 1665"
+   },
+   {
+    "q": "What animal is this?",
+    "a": "A narwhal",
+    "c": "Its “horn” is actually a giant tooth"
+   },
+   {
+    "q": "What is this?",
+    "a": "A flying machine",
+    "c": "Leonardo da Vinci’s “aerial screw” · c. 1489"
+   },
+   {
+    "q": "Who drew this?",
+    "a": "Leonardo da Vinci",
+    "c": "Vitruvian Man · c. 1490"
+   },
+   {
+    "q": "Who painted this?",
+    "a": "Albrecht Dürer",
+    "c": "Young Hare · 1502"
+   }
+  ]
+ },
+ {
+  "id": "planets",
+  "title": "Which planet?",
+  "voice": "American woman · Kokoro “Bella”",
+  "duration": 62,
+  "count": 10,
+  "src": "media/planets.mp4",
+  "poster": "media/planets.jpg",
+  "caption": "8 planets and 2 things that are not planets, all from real nasa photos. name each one",
+  "alt": "everyone gets earth. uranus and neptune are where it gets tricky 🪐",
+  "hashtags": [
+   "#space",
+   "#astronomy",
+   "#planets",
+   "#trivia",
+   "#nightowlquiz"
+  ],
+  "pinned": "answers: earth, saturn, mars, jupiter, the moon, uranus, venus, neptune, mercury, the sun. score /10",
+  "cover": "which planet?",
+  "questions": [
+   {
+    "q": "Which planet?",
+    "a": "Earth",
+    "c": "Home"
+   },
+   {
+    "q": "Which planet?",
+    "a": "Saturn",
+    "c": "Its rings are mostly ice"
+   },
+   {
+    "q": "Which planet?",
+    "a": "Mars",
+    "c": "Red from rusty iron dust"
+   },
+   {
+    "q": "Which planet?",
+    "a": "Jupiter",
+    "c": "The biggest planet of all"
+   },
+   {
+    "q": "And this?",
+    "a": "The Moon",
+    "c": "Not a planet: Earth’s moon"
+   },
+   {
+    "q": "Which planet?",
+    "a": "Uranus",
+    "c": "It spins on its side"
+   },
+   {
+    "q": "Which planet?",
+    "a": "Venus",
+    "c": "The hottest planet"
+   },
+   {
+    "q": "Which planet?",
+    "a": "Neptune",
+    "c": "The farthest from the Sun"
+   },
+   {
+    "q": "Which planet?",
+    "a": "Mercury",
+    "c": "The closest to the Sun"
+   },
+   {
+    "q": "And this?",
+    "a": "The Sun",
+    "c": "Not a planet: our star"
+   }
+  ]
+ }
+]
