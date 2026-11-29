@@ -292,13 +292,13 @@
   "voice": "af_heart",
   "items": [
    {
-    "image": "gallery/places/rome-colosseum.jpg",
+    "image": "gallery/places/paris-eiffel.jpg",
     "q": "Where is this?",
-    "answer": "Rome",
-    "caption": "The Colosseum · Piranesi, 1750s",
+    "answer": "Paris",
+    "caption": "The Eiffel Tower · photo, 1889",
     "motion": "pan",
     "dir": 1,
-    "fy": 0.5,
+    "fy": 0.4,
     "tile": "light"
    },
    {
@@ -312,6 +312,36 @@
     "tile": "dark"
    },
    {
+    "image": "gallery/places/new-york-statue-of-liberty.jpg",
+    "q": "Where is this?",
+    "answer": "New York",
+    "caption": "The Statue of Liberty · photo, c. 1890",
+    "motion": "pan",
+    "dir": 1,
+    "fy": 0.25,
+    "tile": "light"
+   },
+   {
+    "image": "gallery/places/rome-colosseum.jpg",
+    "q": "Where is this?",
+    "answer": "Rome",
+    "caption": "The Colosseum · Piranesi, 1750s",
+    "motion": "pan",
+    "dir": -1,
+    "fy": 0.5,
+    "tile": "dark"
+   },
+   {
+    "image": "gallery/places/taj-mahal.jpg",
+    "q": "Where is this?",
+    "answer": "India",
+    "caption": "The Taj Mahal, Agra · c. 1890",
+    "motion": "pan",
+    "dir": 1,
+    "fy": 0.35,
+    "tile": "light"
+   },
+   {
     "image": "gallery/places/venice.jpg",
     "q": "Where is this?",
     "answer": "Venice",
@@ -319,7 +349,27 @@
     "motion": "pan",
     "dir": 1,
     "fy": 0.5,
+    "tile": "dark"
+   },
+   {
+    "image": "gallery/places/great-wall.jpg",
+    "q": "Where is this?",
+    "answer": "China",
+    "caption": "The Great Wall · photo, 1874",
+    "motion": "pan",
+    "dir": -1,
+    "fy": 0.5,
     "tile": "light"
+   },
+   {
+    "image": "gallery/places/stonehenge.jpg",
+    "q": "Where is this?",
+    "answer": "Stonehenge",
+    "caption": "England · c. 1890",
+    "motion": "pan",
+    "dir": 1,
+    "fy": 0.4,
+    "tile": "dark"
    },
    {
     "image": "gallery/places/mount-fuji.jpg",
@@ -329,7 +379,7 @@
     "motion": "pan",
     "dir": -1,
     "fy": 0.5,
-    "tile": "dark"
+    "tile": "light"
    },
    {
     "image": "gallery/places/niagara-falls.jpg",
@@ -339,12 +389,12 @@
     "motion": "pan",
     "dir": 1,
     "fy": 0.5,
-    "tile": "light"
+    "tile": "dark"
    }
   ],
   "end": {
    "title": "How many did you get?",
-   "sub": "out of 5"
+   "sub": "out of 10"
   }
  },
  {

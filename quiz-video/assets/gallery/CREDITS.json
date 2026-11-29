@@ -210,6 +210,17 @@
  },
  {
   "set": "places",
+  "slug": "great-wall",
+  "file": "places/great-wall.jpg",
+  "title": "The Great Wall near Zhangjiakou, Hebei Province, China, 1874.",
+  "creator": "Boiarskii, Adolf-Nikolay Erazmovich Photographer.",
+  "date": "1874",
+  "source_url": "https://www.loc.gov/item/2021669708/",
+  "license": "Public Domain (Library of Congress: no known restrictions)",
+  "artist": "Boiarskii, Adolf-Nikolay Erazmovich Photographer."
+ },
+ {
+  "set": "places",
   "slug": "london-big-ben",
   "file": "places/london-big-ben.jpg",
   "title": "Houses of Parliament, London",
@@ -229,6 +240,17 @@
   "source_url": "https://www.artic.edu/artworks/87008",
   "license": "CC0 (Art Institute of Chicago, Public Domain)",
   "artist": "Katsushika Hokusai"
+ },
+ {
+  "set": "places",
+  "slug": "new-york-statue-of-liberty",
+  "file": "places/new-york-statue-of-liberty.jpg",
+  "title": "Statue of Liberty, New York harbor",
+  "creator": "Detroit Publishing Co., publisher",
+  "date": "1890",
+  "source_url": "https://www.loc.gov/item/2016801649/",
+  "license": "Public Domain (Library of Congress: no known restrictions)",
+  "artist": "Detroit Publishing Co., publisher"
  },
  {
   "set": "places",
@@ -254,6 +276,17 @@
  },
  {
   "set": "places",
+  "slug": "paris-eiffel",
+  "file": "places/paris-eiffel.jpg",
+  "title": "Eiffel Tower at the Exposition Universelle, 1889",
+  "creator": "Neurdein",
+  "date": "1889",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Eiffel_tower_at_Exposition_Universelle,_Paris,_1889.jpg",
+  "license": "Public domain",
+  "artist": "Neurdein"
+ },
+ {
+  "set": "places",
   "slug": "rome-colosseum",
   "file": "places/rome-colosseum.jpg",
   "title": "View of the Flavian Amphitheater, called the Colosseum, from Views of Rome",
@@ -262,6 +295,28 @@
   "source_url": "https://www.artic.edu/artworks/64590",
   "license": "CC0 (Art Institute of Chicago, Public Domain)",
   "artist": "Giovanni Battista Piranesi"
+ },
+ {
+  "set": "places",
+  "slug": "stonehenge",
+  "file": "places/stonehenge.jpg",
+  "title": "[Stonehenge, near Salisbury, England]",
+  "creator": "Detroit Publishing Co. / Photoglob Zürich (photochrom)",
+  "date": "1890",
+  "source_url": "https://www.loc.gov/item/2002708089/",
+  "license": "Public Domain (Library of Congress: no known restrictions)",
+  "artist": "Detroit Publishing Co. / Photoglob Zürich (photochrom)"
+ },
+ {
+  "set": "places",
+  "slug": "taj-mahal",
+  "file": "places/taj-mahal.jpg",
+  "title": "Agra, Taj Mahal",
+  "creator": "Detroit Publishing Co. / Photoglob Zürich (photochrom)",
+  "date": "1890",
+  "source_url": "https://www.loc.gov/item/95505064/",
+  "license": "Public Domain (Library of Congress: no known restrictions)",
+  "artist": "Detroit Publishing Co. / Photoglob Zürich (photochrom)"
  },
  {
   "set": "places",
@@ -284,6 +339,17 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hare,_1502_-_Google_Art_Project.jpg",
   "license": "Public domain",
   "artist": "Albrecht Dürer"
+ },
+ {
+  "set": "whatisthis",
+  "slug": "galileo-moon",
+  "file": "whatisthis/galileo-moon.jpg",
+  "title": "Moon drawings from Sidereus Nuncius (telescopic views of the Moon)",
+  "creator": "Galileo Galilei",
+  "date": "1610 (1655 edition)",
+  "source_url": "https://www.loc.gov/item/92516404/",
+  "license": "Public Domain (Library of Congress: no known restrictions)",
+  "artist": "Galileo Galilei"
  },
  {
   "set": "whatisthis",
@@ -436,5 +502,12 @@
   "date": "undated",
   "source_url": "https://wellcomecollection.org/works/butfpab8",
   "license": "Public Domain Mark 1.0 (Wellcome Collection)"
+ },
+ {
+  "slug": "planets-tight",
+  "file": "planets/tight/*.jpg",
+  "title": "Tight crops (black margin removed) of the planets/ images",
+  "artist": "see planets/ entries",
+  "license": "same as the planets/ source images"
  }
 ]
