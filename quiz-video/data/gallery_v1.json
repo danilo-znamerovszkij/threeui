@@ -146,7 +146,7 @@
   "voice": "bm_george",
   "items": [
    {
-    "audio": "music/beethoven_symphony_5.m4a",
+    "audio": "music/beethoven_symphony_5_clean.m4a",
     "portrait": "gallery/composers/beethoven.jpg",
     "q": "Who composed this?",
     "answer": "Ludwig van Beethoven",
@@ -154,11 +154,11 @@
     "tile": "dark"
    },
    {
-    "audio": "music/mozart_rondo_alla_turca.m4a",
+    "audio": "music/mozart_symphony_40_clean.m4a",
     "portrait": "gallery/composers/mozart.jpg",
     "q": "Who composed this?",
     "answer": "Wolfgang Amadeus Mozart",
-    "caption": "Rondo alla Turca",
+    "caption": "Symphony No. 40 · 1788",
     "tile": "light"
    },
    {
@@ -170,19 +170,19 @@
     "tile": "dark"
    },
    {
-    "audio": "music/bach_toccata_and_fugue.m4a",
+    "audio": "music/vivaldi_spring_clean.m4a",
+    "portrait": "gallery/composers/vivaldi.jpg",
+    "q": "Who composed this?",
+    "answer": "Antonio Vivaldi",
+    "caption": "Spring, from The Four Seasons",
+    "tile": "light"
+   },
+   {
+    "audio": "music/bach_toccata_organ_clean.m4a",
     "portrait": "gallery/composers/bach.jpg",
     "q": "Who composed this?",
     "answer": "Johann Sebastian Bach",
     "caption": "Toccata and Fugue in D minor",
-    "tile": "light"
-   },
-   {
-    "audio": "music/wagner_ride_of_the_valkyries.m4a",
-    "portrait": "gallery/composers/wagner.jpg",
-    "q": "Who composed this?",
-    "answer": "Richard Wagner",
-    "caption": "Ride of the Valkyries",
     "tile": "dark"
    }
   ],
@@ -190,7 +190,9 @@
    "title": "How many did you get?",
    "sub": "out of 5",
    "tile": "dark"
-  }
+  },
+  "narrate": false,
+  "sfx": false
  },
  {
   "name": "planets",

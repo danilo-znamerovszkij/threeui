@@ -1,12 +1,134 @@
 [
-  {"slug": "beethoven_symphony_5", "piece": "Symphony No. 5 in C minor, Op. 67 - I. Allegro con brio (opening motif; 1916 abridged)", "composer": "Ludwig van Beethoven", "performer": "Victor Concert Orchestra, cond. Rosario Bourdon (Victor, rec. 1916-07-28)", "source_url": "https://archive.org/details/loc-jukebox-17764-fifth-symphony-first-movement-allegro-con-brio", "license": "Public Domain (pre-1926 US sound recording, Music Modernization Act; Library of Congress National Jukebox; PDM 1.0)", "excerpt_start_s": 0.0, "original_file": "originals/beethoven_symphony5.mp3"},
-  {"slug": "mozart_rondo_alla_turca", "piece": "Turkish March (Rondo alla Turca), Piano Sonata No. 11, K. 331 - III (band arrangement)", "composer": "Wolfgang Amadeus Mozart", "performer": "Creatore's Band (rec. 1911-12-15)", "source_url": "https://archive.org/details/loc-jukebox-763067-turkish-march", "license": "Public Domain (pre-1926 US sound recording, Music Modernization Act; Library of Congress National Jukebox; PDM 1.0)", "excerpt_start_s": 1.6, "original_file": "originals/mozart_rondo_alla_turca.mp3"},
-  {"slug": "bach_toccata_and_fugue", "piece": "Toccata and Fugue in D minor, BWV 565 (opening)", "composer": "Johann Sebastian Bach", "performer": "J. J. McClellan, organ (Columbia, rec. 1910-09-02)", "source_url": "https://archive.org/details/loc-jukebox-733632-toccata", "license": "Public Domain (pre-1926 US sound recording, Music Modernization Act; Library of Congress National Jukebox; PDM 1.0)", "excerpt_start_s": 0.31, "original_file": "originals/bach_toccata.mp3"},
-  {"slug": "bach_air_on_the_g_string", "piece": "Air from Orchestral Suite No. 3, BWV 1068 ('Air on the G String')", "composer": "Johann Sebastian Bach", "performer": "Victor Concert Orchestra, cond. Josef Pasternack (Victor, rec. 1917-08-02)", "source_url": "https://archive.org/details/loc-jukebox-25129-air-for-g-string", "license": "Public Domain (pre-1926 US sound recording, Music Modernization Act; Library of Congress National Jukebox; PDM 1.0)", "excerpt_start_s": 0.0, "original_file": "originals/bach_air.mp3"},
-  {"slug": "grieg_in_the_hall_of_the_mountain_king", "piece": "Peer Gynt Suite No. 1, Op. 46 - IV. In the Hall of the Mountain King (opening)", "composer": "Edvard Grieg", "performer": "Czech National Symphony Orchestra as 'Musopen Symphony Orchestra' (Musopen Kickstarter, 2012)", "source_url": "https://archive.org/details/musopen-dvd-in-lossless-flac-format", "license": "Public Domain (released to the public domain by Musopen; PDM 1.0; same recording on Commons as PD-author: https://commons.wikimedia.org/wiki/File:Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg)", "excerpt_start_s": 0.59, "original_file": "originals/grieg_mountain_king.flac"},
-  {"slug": "grieg_morning_mood", "piece": "Peer Gynt Suite No. 1, Op. 46 - I. Morning Mood (opening flute theme)", "composer": "Edvard Grieg", "performer": "Czech National Symphony Orchestra as 'Musopen Symphony Orchestra' (Musopen Kickstarter, 2012)", "source_url": "https://archive.org/details/musopen-dvd-in-lossless-flac-format", "license": "Public Domain (released to the public domain by Musopen; PDM 1.0; same recording on Commons as PD-author: https://commons.wikimedia.org/wiki/File:Musopen_-_Morning.ogg)", "excerpt_start_s": 0.09, "original_file": "originals/grieg_morning_mood.flac"},
-  {"slug": "strauss_blue_danube", "piece": "An der schönen blauen Donau (The Blue Danube), Op. 314 (main waltz theme; abridged)", "composer": "Johann Strauss II", "performer": "Victor Orchestra, cond. Walter B. Rogers (Victor, rec. 1906-05-01)", "source_url": "https://archive.org/details/loc-jukebox-119426-blue-danube-waltz", "license": "Public Domain (pre-1926 US sound recording, Music Modernization Act; Library of Congress National Jukebox; PDM 1.0)", "excerpt_start_s": 0.0, "original_file": "originals/strauss_blue_danube.mp3"},
-  {"slug": "wagner_ride_of_the_valkyries", "piece": "Die Walküre - Ride of the Valkyries (main horn/brass theme)", "composer": "Richard Wagner", "performer": "American Symphony Orchestra (Edison Diamond Disc 80638-R, rec. 1921)", "source_url": "https://archive.org/details/EDIS-SRP-0197-06", "license": "Public Domain (pre-1926 US sound recording; Thomas Edison National Historical Park collection)", "excerpt_start_s": 21.3, "original_file": "originals/wagner_valkyries.mp3"},
-  {"slug": "rossini_william_tell", "piece": "William Tell Overture - finale galop (Lone Ranger theme)", "composer": "Gioachino Rossini", "performer": "Unidentified Edison orchestra/band (Edison recording; hiss-reduced 'version 2' transfer)", "source_url": "https://archive.org/details/WilliamTellOverture_414", "license": "Public Domain (pre-1924 Edison recording via Thomas Edison NHS / NPS; item tagged PD)", "excerpt_start_s": 119.5, "original_file": "originals/rossini_william_tell.mp3"},
-  {"slug": "brahms_hungarian_dance_5", "piece": "Hungarian Dance No. 5 (opening theme)", "composer": "Johannes Brahms", "performer": "Prince's Orchestra (Columbia, rec. 1911-08-14)", "source_url": "https://archive.org/details/loc-jukebox-646176-hungarian-dance-no-5-danza-hungara-de-brahms-no-5", "license": "Public Domain (pre-1926 US sound recording, Music Modernization Act; Library of Congress National Jukebox; PDM 1.0)", "excerpt_start_s": 0.0, "original_file": "originals/brahms_hungarian5.mp3"}
+ {
+  "slug": "beethoven_symphony_5",
+  "piece": "Symphony No. 5 in C minor, Op. 67 - I. Allegro con brio (opening motif; 1916 abridged)",
+  "composer": "Ludwig van Beethoven",
+  "performer": "Victor Concert Orchestra, cond. Rosario Bourdon (Victor, rec. 1916-07-28)",
+  "source_url": "https://archive.org/details/loc-jukebox-17764-fifth-symphony-first-movement-allegro-con-brio",
+  "license": "Public Domain (pre-1926 US sound recording, Music Modernization Act; Library of Congress National Jukebox; PDM 1.0)",
+  "excerpt_start_s": 0.0,
+  "original_file": "originals/beethoven_symphony5.mp3"
+ },
+ {
+  "slug": "mozart_rondo_alla_turca",
+  "piece": "Turkish March (Rondo alla Turca), Piano Sonata No. 11, K. 331 - III (band arrangement)",
+  "composer": "Wolfgang Amadeus Mozart",
+  "performer": "Creatore's Band (rec. 1911-12-15)",
+  "source_url": "https://archive.org/details/loc-jukebox-763067-turkish-march",
+  "license": "Public Domain (pre-1926 US sound recording, Music Modernization Act; Library of Congress National Jukebox; PDM 1.0)",
+  "excerpt_start_s": 1.6,
+  "original_file": "originals/mozart_rondo_alla_turca.mp3"
+ },
+ {
+  "slug": "bach_toccata_and_fugue",
+  "piece": "Toccata and Fugue in D minor, BWV 565 (opening)",
+  "composer": "Johann Sebastian Bach",
+  "performer": "J. J. McClellan, organ (Columbia, rec. 1910-09-02)",
+  "source_url": "https://archive.org/details/loc-jukebox-733632-toccata",
+  "license": "Public Domain (pre-1926 US sound recording, Music Modernization Act; Library of Congress National Jukebox; PDM 1.0)",
+  "excerpt_start_s": 0.31,
+  "original_file": "originals/bach_toccata.mp3"
+ },
+ {
+  "slug": "bach_air_on_the_g_string",
+  "piece": "Air from Orchestral Suite No. 3, BWV 1068 ('Air on the G String')",
+  "composer": "Johann Sebastian Bach",
+  "performer": "Victor Concert Orchestra, cond. Josef Pasternack (Victor, rec. 1917-08-02)",
+  "source_url": "https://archive.org/details/loc-jukebox-25129-air-for-g-string",
+  "license": "Public Domain (pre-1926 US sound recording, Music Modernization Act; Library of Congress National Jukebox; PDM 1.0)",
+  "excerpt_start_s": 0.0,
+  "original_file": "originals/bach_air.mp3"
+ },
+ {
+  "slug": "grieg_in_the_hall_of_the_mountain_king",
+  "piece": "Peer Gynt Suite No. 1, Op. 46 - IV. In the Hall of the Mountain King (opening)",
+  "composer": "Edvard Grieg",
+  "performer": "Czech National Symphony Orchestra as 'Musopen Symphony Orchestra' (Musopen Kickstarter, 2012)",
+  "source_url": "https://archive.org/details/musopen-dvd-in-lossless-flac-format",
+  "license": "Public Domain (released to the public domain by Musopen; PDM 1.0; same recording on Commons as PD-author: https://commons.wikimedia.org/wiki/File:Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg)",
+  "excerpt_start_s": 0.59,
+  "original_file": "originals/grieg_mountain_king.flac"
+ },
+ {
+  "slug": "grieg_morning_mood",
+  "piece": "Peer Gynt Suite No. 1, Op. 46 - I. Morning Mood (opening flute theme)",
+  "composer": "Edvard Grieg",
+  "performer": "Czech National Symphony Orchestra as 'Musopen Symphony Orchestra' (Musopen Kickstarter, 2012)",
+  "source_url": "https://archive.org/details/musopen-dvd-in-lossless-flac-format",
+  "license": "Public Domain (released to the public domain by Musopen; PDM 1.0; same recording on Commons as PD-author: https://commons.wikimedia.org/wiki/File:Musopen_-_Morning.ogg)",
+  "excerpt_start_s": 0.09,
+  "original_file": "originals/grieg_morning_mood.flac"
+ },
+ {
+  "slug": "strauss_blue_danube",
+  "piece": "An der schönen blauen Donau (The Blue Danube), Op. 314 (main waltz theme; abridged)",
+  "composer": "Johann Strauss II",
+  "performer": "Victor Orchestra, cond. Walter B. Rogers (Victor, rec. 1906-05-01)",
+  "source_url": "https://archive.org/details/loc-jukebox-119426-blue-danube-waltz",
+  "license": "Public Domain (pre-1926 US sound recording, Music Modernization Act; Library of Congress National Jukebox; PDM 1.0)",
+  "excerpt_start_s": 0.0,
+  "original_file": "originals/strauss_blue_danube.mp3"
+ },
+ {
+  "slug": "wagner_ride_of_the_valkyries",
+  "piece": "Die Walküre - Ride of the Valkyries (main horn/brass theme)",
+  "composer": "Richard Wagner",
+  "performer": "American Symphony Orchestra (Edison Diamond Disc 80638-R, rec. 1921)",
+  "source_url": "https://archive.org/details/EDIS-SRP-0197-06",
+  "license": "Public Domain (pre-1926 US sound recording; Thomas Edison National Historical Park collection)",
+  "excerpt_start_s": 21.3,
+  "original_file": "originals/wagner_valkyries.mp3"
+ },
+ {
+  "slug": "rossini_william_tell",
+  "piece": "William Tell Overture - finale galop (Lone Ranger theme)",
+  "composer": "Gioachino Rossini",
+  "performer": "Unidentified Edison orchestra/band (Edison recording; hiss-reduced 'version 2' transfer)",
+  "source_url": "https://archive.org/details/WilliamTellOverture_414",
+  "license": "Public Domain (pre-1924 Edison recording via Thomas Edison NHS / NPS; item tagged PD)",
+  "excerpt_start_s": 119.5,
+  "original_file": "originals/rossini_william_tell.mp3"
+ },
+ {
+  "slug": "brahms_hungarian_dance_5",
+  "piece": "Hungarian Dance No. 5 (opening theme)",
+  "composer": "Johannes Brahms",
+  "performer": "Prince's Orchestra (Columbia, rec. 1911-08-14)",
+  "source_url": "https://archive.org/details/loc-jukebox-646176-hungarian-dance-no-5-danza-hungara-de-brahms-no-5",
+  "license": "Public Domain (pre-1926 US sound recording, Music Modernization Act; Library of Congress National Jukebox; PDM 1.0)",
+  "excerpt_start_s": 0.0,
+  "original_file": "originals/brahms_hungarian5.mp3"
+ },
+ {
+  "slug": "beethoven_symphony_5_clean",
+  "piece": "Symphony No. 5 in C minor, Op. 67 - I. Allegro con brio (opening)",
+  "composer": "Ludwig van Beethoven",
+  "performer": "Musopen recording (orchestra), released by Musopen to the public domain",
+  "source_url": "https://archive.org/details/SymphonyNo.5",
+  "license": "Public Domain (composition PD; performance released to the public domain by Musopen; PDM 1.0)"
+ },
+ {
+  "slug": "mozart_symphony_40_clean",
+  "piece": "Symphony No. 40 in G minor, K. 550 - I. Molto allegro (opening)",
+  "composer": "Wolfgang Amadeus Mozart",
+  "performer": "Czech National Symphony Orchestra as 'Musopen Symphony Orchestra' (Musopen Kickstarter, 2012)",
+  "source_url": "https://archive.org/details/musopen-dvd-in-lossless-flac-format",
+  "license": "Public Domain (released to the public domain by Musopen; PDM 1.0)"
+ },
+ {
+  "slug": "bach_toccata_organ_clean",
+  "piece": "Toccata and Fugue in D minor, BWV 565 (opening)",
+  "composer": "Johann Sebastian Bach",
+  "performer": "Ashtar Moïra, Tamburini organ (personal recording released to the public domain on Wikimedia Commons)",
+  "source_url": "https://archive.org/details/Toccata",
+  "license": "Public Domain (performer release; PDM 1.0)"
+ },
+ {
+  "slug": "vivaldi_spring_clean",
+  "piece": "The Four Seasons: Spring, RV 269 - I. Allegro (opening)",
+  "composer": "Antonio Vivaldi",
+  "performer": "Free Tim",
+  "source_url": "https://archive.org/details/parso-19df9720a290ff3dd7678eebf0ac9a400a8406e9",
+  "license": "CC0 1.0"
+ }
 ]

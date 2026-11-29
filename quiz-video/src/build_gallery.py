@@ -39,6 +39,8 @@ def build(video):
     CUR['lang'] = 'en'; CUR['i18n'] = None
     voice, speed = video['voice'], video.get('speed', 1.05)
     think = video.get('think', 3.0)
+    narrate = video.get('narrate', True)   # False: no voice at all (music rounds: the music is enough)
+    use_sfx = video.get('sfx', True)       # False: no ticks or chime over the music
     segs, vo, fx, music = [], [], [], []
     t = 0.0
     said_q = None
@@ -48,7 +50,7 @@ def build(video):
         seg['kind'] = 'q'
         # voice the question only when it changes (or on demand)
         qv = None
-        if it.get('say', it['q'] != said_q):
+        if narrate and it.get('say', it['q'] != said_q):
             qv = tts(it.get('q_voice', it['q']), voice, speed); vo.append((t0 + 0.15, qv)); said_q = it['q']
         if 'audio' in it:
             clip = load_audio(os.path.join(ROOT, 'assets', it['audio']))
@@ -57,7 +59,7 @@ def build(video):
             start = (0.15 + dur(qv) + 0.2) if qv is not None else 0.3
             # duck under the spoken answer (from the reveal), fade at the end
             r = int((start + it.get('listen', 3.5) + think) * SR); d = int(.25 * SR)
-            if r < L: fade[r:r + d] *= np.linspace(1, .3, len(fade[r:r + d])); fade[r + d:] *= .3
+            if narrate and r < L: fade[r:r + d] *= np.linspace(1, .3, len(fade[r:r + d])); fade[r + d:] *= .3
             music.append((t0 + start, clip * fade * 0.9))
             seg['bars'] = [[0.03] * 36] * int(start * 30) + bars_from(clip)
             think_s = start + it.get('listen', 3.5)  # music keeps playing under the timer and the reveal
@@ -67,22 +69,23 @@ def build(video):
         think_e = think_s + think
         reveal = think_e + 0.05
         atxt = it.get('answer_voice', it['answer']); atxt += '' if atxt[-1] in '.!?' else '.'  # a full stop stops Kokoro adding a trailing vowel
-        av = tts(atxt, voice, speed)
-        vo.append((t0 + reveal + 0.1, av))
-        hold = max(it.get('hold', 1.7), dur(av) + 0.6)
+        av = tts(atxt, voice, speed) if narrate else None
+        if av is not None: vo.append((t0 + reveal + 0.1, av))
+        hold = max(it.get('hold', 1.7), dur(av) + 0.6) if av is not None else it.get('hold', 1.7)
         if 'audio' in it:
             hold = max(hold, start + L / SR - reveal)
         seg['marks'] = {'think': think_s, 'thinkEnd': think_e, 'reveal': reveal, 'end': reveal + hold}
         seg['t0'], seg['t1'] = t0, t0 + reveal + hold
-        for k in range(int(think)):
-            fx.append((t0 + think_s + k, 'tick', -22))
-        fx.append((t0 + reveal, 'ding', -15))
+        if use_sfx:
+            for k in range(int(think)):
+                fx.append((t0 + think_s + k, 'tick', -22))
+            fx.append((t0 + reveal, 'ding', -15))
         segs.append(seg); t = seg['t1']
     end = video.get('end', {})
-    ev = tts(end.get('voice', end.get('title', 'How many did you get?')), voice, speed)
-    vo.append((t + 0.35, ev))
+    ev = tts(end.get('voice', end.get('title', 'How many did you get?')), voice, speed) if narrate else None
+    if ev is not None: vo.append((t + 0.35, ev))
     segs.append({'kind': 'end', 'title': end.get('title', 'How many did you get?'), 'sub': end.get('sub', ''), 'tile': end.get('tile', 'light'),
-                 't0': t, 't1': t + max(2.6, dur(ev) + 1.2)})
+                 't0': t, 't1': t + max(2.6, dur(ev) + 1.2 if ev is not None else 0)})
     total = segs[-1]['t1']
     # mix: voice + soft sfx + music clips, no bed
     n = int(total * SR) + SR
